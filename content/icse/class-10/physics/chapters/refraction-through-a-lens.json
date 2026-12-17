@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-refraction-lens",
+  "title": "Refraction through a Lens",
+  "kind": "physics",
+  "tagline": "Convex and concave lenses, ray diagrams, magnification, power and the lens formula",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for the CISCE ICSE Class X Physics syllabus (official-verified baseline, examination year 2027). Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The lens formula and its numericals are included on the strength of secondary sources only; whether they are examinable must be confirmed against the official CISCE syllabus PDF before this chapter is treated as final."
+  },
+  "overview": {
+    "intro": "A lens is a piece of transparent material with curved surfaces that bends light by refraction. A convex lens brings parallel rays together at a point, while a concave lens spreads them out as if they came from a point. This chapter shows how to locate the image formed by each kind of lens with three simple rays, how to describe the image by its position, size and nature, and how to measure the bending power of a lens in dioptres. It also uses the lens formula with the Cartesian sign convention for numerical work, and connects lenses to the camera, the projector, the magnifying glass and the spectacles that correct short sight and long sight.",
+    "facts": [
+      { "label": "Syllabus unit", "value": "Refraction through a Lens" },
+      { "label": "Convex lens", "value": "Thicker at the centre, converging; positive focal length and positive power" },
+      { "label": "Concave lens", "value": "Thinner at the centre, diverging; negative focal length and negative power" },
+      { "label": "Magnification", "value": "m = image height / object height = v / u" },
+      { "label": "Power of a lens", "value": "P = 1 / f with f in metres, unit dioptre (D); P = P1 + P2 for lenses in contact" },
+      { "label": "Lens formula", "value": "1/v - 1/u = 1/f with the Cartesian sign convention" }
+    ]
+  },
+  "learn": [
+    {
+      "id": "lenses-and-terms",
+      "title": "Convex and concave lenses and the terms used",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A convex lens is thicker at the middle than at the edges. A parallel beam of light that passes through it is bent towards the axis and meets at a point, so it is called a converging lens. A concave lens is thinner at the middle than at the edges. A parallel beam passing through it spreads out, as if it came from a point on the incident side, so it is called a diverging lens. Both kinds work because light bends towards the normal on entering the glass and away from the normal on leaving it."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Principal axis", "meaning": "The straight line passing through the optical centre and through the centres of curvature of both faces of the lens." },
+            { "term": "Optical centre", "meaning": "The point at the middle of a thin lens. A ray passing through it goes straight on without any deviation." },
+            { "term": "Principal focus", "meaning": "For a convex lens, the point on the principal axis where rays parallel to the axis meet after refraction. For a concave lens, the point from which such rays appear to diverge." },
+            { "term": "Focal length", "meaning": "The distance from the optical centre to the principal focus, represented by f." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A lens has two principal foci, one on each side, at equal distances from the optical centre.",
+            "The focus of a convex lens is real because rays actually pass through it. The focus of a concave lens is virtual because the rays only appear to come from it.",
+            "A thicker, more curved convex lens bends light more strongly and has a shorter focal length.",
+            "The point marked 2F is at twice the focal length from the optical centre, on each side of the lens."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A parallel beam of sunlight is passed through a convex lens and a sharp bright spot is obtained on a paper 15 cm from the lens. What is the focal length of the lens?",
+              "note": "Sunlight is a parallel beam and the spot is at the principal focus, so the focal length is 15 cm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ray-rules-and-images",
+      "title": "Rays used in ray diagrams and images by a convex lens",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To find where an image is formed, it is enough to draw two or three particular rays from the top of the object. The point where they meet, or from which they appear to come, is the position of the image of that point. The foot of the image lies on the principal axis when the object stands on the axis."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Rule 1: a ray parallel to the principal axis passes through the principal focus on the other side after refraction in a convex lens. In a concave lens it appears to come from the principal focus on the incident side.",
+            "Rule 2: a ray passing through the optical centre goes straight on without any deviation.",
+            "Rule 3: a ray passing through the principal focus of a convex lens, or directed towards the focus on the far side of a concave lens, becomes parallel to the principal axis after refraction.",
+            "Convex lens, object at infinity: image at F, real, inverted and much smaller than the object, almost a point.",
+            "Convex lens, object beyond 2F: image between F and 2F on the other side, real, inverted and smaller.",
+            "Convex lens, object at 2F: image at 2F on the other side, real, inverted and of the same size.",
+            "Convex lens, object between F and 2F: image beyond 2F on the other side, real, inverted and magnified.",
+            "Convex lens, object at F: image at infinity, real, inverted and highly magnified.",
+            "Convex lens, object between F and the optical centre: image on the same side as the object, virtual, erect and magnified."
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Real image", "meaning": "An image formed by rays that actually meet. It can be caught on a screen and is always inverted for a single lens." },
+            { "term": "Virtual image", "meaning": "An image formed by rays that only appear to meet when traced backwards. It cannot be caught on a screen and is erect." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concave-lens-uses-and-defects",
+      "title": "Concave lens, uses of lenses and defects of vision",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A concave lens forms only one kind of image for a real object: virtual, erect and smaller than the object, located between the optical centre and the principal focus on the same side as the object. As the object moves from infinity towards the lens, the image moves from the focus towards the lens and grows a little larger, but it is never larger than the object."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Camera: a convex lens forms a real, inverted and diminished image of a distant object on the film or sensor.",
+            "Projector: a convex lens placed so that the slide is between F and 2F forms a real, inverted and magnified image on a distant screen. The slide is put in upside down so that the picture on the screen is erect.",
+            "Magnifying glass: a convex lens of short focal length with the object between F and the optical centre gives a virtual, erect and magnified image.",
+            "Short sight (myopia): the eye forms the image of a distant object in front of the retina and the person cannot see far objects clearly. It is corrected with a concave lens of suitable power.",
+            "Long sight (hypermetropia): the eye forms the image of a near object behind the retina and the person cannot see near objects clearly. It is corrected with a convex lens of suitable power."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A person with long sight is advised to use spectacles of power +2.5 D. Find the focal length of each lens in centimetres.",
+              "note": "f = 1 / P = 1 / 2.5 = 0.4 m = 40 cm. The lens is convex because the power is positive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnification-power-and-lens-formula",
+      "title": "Magnification, power and the lens formula",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The linear magnification of a lens is the ratio of the height of the image to the height of the object, and it equals the ratio of the image distance to the object distance. A magnification of more than one means the image is larger than the object, and less than one means it is smaller. The power of a lens measures how strongly it bends light and is the reciprocal of the focal length in metres."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Magnification", "meaning": "m = image height / object height = v / u. It has no unit." },
+            { "term": "Power of a lens", "meaning": "P = 1 / f, with f in metres. Its SI unit is the dioptre, D. It is positive for a convex lens and negative for a concave lens." },
+            { "term": "Cartesian sign convention", "meaning": "All distances are measured from the optical centre. The direction of the incident light is taken as positive, so for an object on the left, u is negative. f is positive for a convex lens and negative for a concave lens. v is positive for a real image on the far side and negative for a virtual image on the object side. Heights above the axis are positive and heights below it are negative." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Lens formula: 1/v - 1/u = 1/f, using the signs described above.",
+            "With signs, m = v / u. A negative m means the image is inverted and a positive m means it is erect.",
+            "For thin lenses placed in contact, the combined power is the algebraic sum of the powers, P = P1 + P2, and the combined focal length is 1 / P.",
+            "Always change centimetres into metres before using P = 1 / f."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "An object is 15 cm in front of a convex lens of focal length 10 cm. Find the image distance and the magnification, using the Cartesian sign convention.",
+              "note": "Here u = -15 cm and f = +10 cm. 1/v = 1/f + 1/u = 1/10 - 1/15 = 1/30, so v = +30 cm. m = v / u = 30 / (-15) = -2, so the image is real, inverted and twice the size."
+            },
+            {
+              "text": "A convex lens has a focal length of 50 cm. Find its power. An object 2 cm high forms an image 6 cm high with another lens. Find the magnification.",
+              "note": "P = 1 / 0.5 = +2 D. Magnification = 6 / 2 = 3, so the image is three times the size of the object."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A convex lens converges parallel rays to its principal focus; a concave lens makes them diverge as if from its principal focus.",
+    "The focal length is the distance from the optical centre to the principal focus.",
+    "A ray through the optical centre is not deviated; a ray parallel to the axis passes through, or appears to come from, the principal focus.",
+    "A convex lens forms a real, inverted image for every object position outside F, and a virtual, erect, magnified image when the object is between F and the optical centre.",
+    "A concave lens always forms a virtual, erect and diminished image between F and the optical centre for a real object.",
+    "Magnification m = h' / h = v / u; a negative sign means the image is inverted.",
+    "Power P = 1 / f in metres, in dioptre; positive for convex and negative for concave lenses; P = P1 + P2 for lenses in contact.",
+    "Short sight is corrected by a concave lens and long sight by a convex lens."
+  ],
+  "examFocus": [
+    "Ray diagram questions award marks for the three rays with arrowheads, for the image in the right place and for a clear statement of its nature, so write position, size and nature in words after drawing.",
+    "State the sign convention before substituting in the lens formula, then write each quantity with its sign: u is always negative for a real object on the left.",
+    "Convert focal length to metres before finding power, and give the unit dioptre with the sign.",
+    "In defects of vision questions name the defect, the lens that corrects it and the reason, which is that the image falls in front of or behind the retina."
+  ],
+  "vocabulary": [
+    { "word": "Convex lens", "meaning": "A lens that is thicker at the centre than at the edges and converges a parallel beam." },
+    { "word": "Concave lens", "meaning": "A lens that is thinner at the centre than at the edges and diverges a parallel beam." },
+    { "word": "Optical centre", "meaning": "The middle point of a thin lens through which a ray passes without deviation." },
+    { "word": "Principal focus", "meaning": "The point on the principal axis at which rays parallel to the axis meet, or from which they appear to diverge, after refraction." },
+    { "word": "Focal length", "meaning": "The distance from the optical centre of a lens to its principal focus." },
+    { "word": "Real image", "meaning": "An image formed by rays that actually meet, which can be received on a screen." },
+    { "word": "Virtual image", "meaning": "An image formed by rays that only appear to meet, which cannot be received on a screen." },
+    { "word": "Magnification", "meaning": "The ratio of the height of the image to the height of the object." },
+    { "word": "Dioptre", "meaning": "The unit of power of a lens, equal to one per metre of focal length." },
+    { "word": "Myopia", "meaning": "Short sight, in which distant objects are seen blurred because their image forms in front of the retina." },
+    { "word": "Hypermetropia", "meaning": "Long sight, in which near objects are seen blurred because their image forms behind the retina." }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-lens-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which lens makes a parallel beam of light converge to a point after refraction?",
+      "options": ["Concave lens", "Convex lens", "Plane glass slab", "Prism with a flat base only"],
+      "correctIndex": 1,
+      "answer": "Convex lens",
+      "explanation": "A convex lens is thicker at the centre and bends rays towards the axis, so it is called a converging lens. A concave lens spreads the rays apart.",
+      "commonMistake": "Choosing the concave lens because its focus is also called the principal focus."
+    },
+    {
+      "id": "icse-10-phy-q-lens-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of the power of a lens is:",
+      "options": ["metre", "dioptre", "newton", "watt"],
+      "correctIndex": 1,
+      "answer": "dioptre",
+      "explanation": "Power is 1 divided by the focal length in metres, so its unit is per metre, which is given the name dioptre. The watt is the unit of power in mechanics, which is a different quantity.",
+      "commonMistake": "Choosing the watt because the word power is used."
+    },
+    {
+      "id": "icse-10-phy-q-lens-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A convex lens has a focal length of 20 cm. Its power is:",
+      "options": ["+5 D", "+0.05 D", "-5 D", "+20 D"],
+      "correctIndex": 0,
+      "answer": "+5 D",
+      "explanation": "Power = 1 / f with f in metres, so P = 1 / 0.2 = +5 D. The value 0.05 comes from using 20 cm directly, and the sign is positive because the lens is convex.",
+      "commonMistake": "Using the focal length in centimetres, which gives 0.05 instead of 5."
+    },
+    {
+      "id": "icse-10-phy-q-lens-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "An object is placed at 2F in front of a convex lens. The image is formed:",
+      "options": [
+        "at 2F on the other side, real, inverted and of the same size",
+        "at F on the other side, real, inverted and diminished",
+        "beyond 2F on the other side, real, inverted and magnified",
+        "on the same side as the object, virtual, erect and magnified"
+      ],
+      "correctIndex": 0,
+      "answer": "at 2F on the other side, real, inverted and of the same size",
+      "explanation": "At 2F the object and the image are the same distance from the lens, so the image has the same size as the object. It is real and inverted.",
+      "commonMistake": "Mixing up the cases for an object between F and 2F, where the image is magnified and beyond 2F."
+    },
+    {
+      "id": "icse-10-phy-q-lens-05",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "For which position of the object does a convex lens give a virtual, erect and magnified image?",
+      "options": [
+        "Between F and 2F",
+        "Between F and the optical centre",
+        "At 2F",
+        "Beyond 2F"
+      ],
+      "correctIndex": 1,
+      "answer": "Between F and the optical centre",
+      "explanation": "Only when the object is within the focal length do the refracted rays fail to meet and instead appear to diverge from a point behind the object, which gives a virtual, erect and enlarged image. This is how a magnifying glass is used.",
+      "commonMistake": "Choosing the region between F and 2F, where the image is magnified but real and inverted."
+    },
+    {
+      "id": "icse-10-phy-q-lens-06",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A concave lens forms an image of a real object that is always:",
+      "options": [
+        "real, inverted and diminished",
+        "real, erect and magnified",
+        "virtual, erect and diminished",
+        "virtual, inverted and magnified"
+      ],
+      "correctIndex": 2,
+      "answer": "virtual, erect and diminished",
+      "explanation": "The refracted rays from a concave lens never meet, so the image is virtual. It is erect and smaller than the object and lies between the optical centre and the focus.",
+      "commonMistake": "Believing that a concave lens can give a real image like a convex lens."
+    },
+    {
+      "id": "icse-10-phy-q-lens-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The distance between the optical centre of a lens and its principal focus is called the ______ of the lens.",
+      "answer": "focal length",
+      "explanation": "The focal length is denoted by f. It is positive for a convex lens and negative for a concave lens in the Cartesian sign convention.",
+      "commonMistake": "Writing radius of curvature, which is a different distance and is about twice the focal length for a thin lens."
+    },
+    {
+      "id": "icse-10-phy-q-lens-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A ray of light passing through the optical centre of a thin lens goes ______ without any deviation.",
+      "answer": "straight",
+      "explanation": "Near the optical centre the two faces of the lens are almost parallel, so the lens behaves like a thin parallel slab and the ray emerges in the same direction.",
+      "commonMistake": "Writing that the ray bends towards the focus, which is true only for a ray parallel to the axis."
+    },
+    {
+      "id": "icse-10-phy-q-lens-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Define the principal focus of a convex lens and of a concave lens.",
+      "answer": "The principal focus of a convex lens is the point on the principal axis at which a beam of rays parallel to the axis actually meets after refraction through the lens. The principal focus of a concave lens is the point on the principal axis from which a beam of rays parallel to the axis appears to diverge after refraction.",
+      "explanation": "The convex lens has a real focus and the concave lens has a virtual focus.",
+      "commonMistake": "Saying that the rays meet at the focus of a concave lens, when they only appear to come from it."
+    },
+    {
+      "id": "icse-10-phy-q-lens-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the three rays that are used to draw the image formed by a convex lens and describe the path of each after refraction.",
+      "answer": "A ray parallel to the principal axis passes through the principal focus on the other side after refraction. A ray passing through the optical centre goes straight on without any deviation. A ray passing through the principal focus on the object side becomes parallel to the principal axis after refraction. The image of the top of the object is at the point where any two of these rays meet.",
+      "explanation": "Two of the three rays are enough to locate the image, and the third is a check.",
+      "commonMistake": "Drawing the ray through the optical centre with a bend, or leaving out arrowheads on the rays."
+    },
+    {
+      "id": "icse-10-phy-q-lens-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "An object is placed between F and 2F of a convex lens. State the position, size and nature of the image and name a device that works in this way.",
+      "answer": "The image is formed beyond 2F on the other side of the lens. It is real, inverted and magnified. A slide projector works in this way: the slide is placed between F and 2F and a magnified real image is formed on a distant screen.",
+      "explanation": "The projector slide is placed upside down so that the inverted image on the screen appears erect to the audience.",
+      "commonMistake": "Saying that the image is erect, when every real image formed by a single lens is inverted."
+    },
+    {
+      "id": "icse-10-phy-q-lens-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why can a concave lens not form an image on a screen when the object is a real object?",
+      "answer": "A concave lens spreads out the rays that come from the object, so the refracted rays do not meet at any point. They only appear to diverge from a point on the object side. The image is therefore virtual, and a virtual image cannot be received on a screen.",
+      "explanation": "Only a real image, formed where rays actually meet, can be caught on a screen.",
+      "commonMistake": "Saying that the image is too small to be seen, instead of explaining that the rays do not meet."
+    },
+    {
+      "id": "icse-10-phy-q-lens-13",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Define the power of a lens. Give its SI unit and state its sign for a convex lens and for a concave lens.",
+      "answer": "The power of a lens is the reciprocal of its focal length expressed in metres, P = 1 / f. Its SI unit is the dioptre, D. The power of a convex lens is positive and the power of a concave lens is negative.",
+      "explanation": "A lens of short focal length bends light strongly and therefore has a high power.",
+      "commonMistake": "Giving the unit as per centimetre, or forgetting that a concave lens has negative power."
+    },
+    {
+      "id": "icse-10-phy-q-lens-14",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "An object is placed 30 cm in front of a convex lens of focal length 20 cm. Using the Cartesian sign convention, find the position of the image and the magnification, and state the nature of the image.",
+      "answer": "Here u = -30 cm and f = +20 cm. From 1/v - 1/u = 1/f, 1/v = 1/f + 1/u = 1/20 - 1/30 = 3/60 - 2/60 = 1/60. So v = +60 cm. The image is 60 cm from the lens on the far side. The magnification m = v / u = 60 / (-30) = -2. The image is real because v is positive, inverted because m is negative, and twice the size of the object.",
+      "explanation": "This agrees with the ray diagram, in which an object between F and 2F gives a real, inverted, magnified image beyond 2F, since 60 cm is beyond 2F at 40 cm.",
+      "commonMistake": "Taking u as positive 30 cm, which gives 1/v = 1/20 + 1/30 and the wrong image distance of 12 cm."
+    },
+    {
+      "id": "icse-10-phy-q-lens-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A concave lens of focal length 15 cm forms an image of an object placed 30 cm from it. Using the Cartesian sign convention, find the image distance and the magnification, and describe the image.",
+      "answer": "Here u = -30 cm and f = -15 cm. Then 1/v = 1/f + 1/u = -1/15 - 1/30 = -2/30 - 1/30 = -3/30 = -1/10. So v = -10 cm. The image is 10 cm from the lens on the same side as the object. The magnification m = v / u = (-10) / (-30) = +1/3. The image is virtual, because v is negative, erect, because m is positive, and one third the size of the object.",
+      "explanation": "The image is between the optical centre and the focus, 10 cm from the lens and inside the 15 cm focal length, as it must be for a concave lens.",
+      "commonMistake": "Giving f as positive 15 cm, which treats the lens as a convex lens."
+    },
+    {
+      "id": "icse-10-phy-q-lens-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A convex lens of focal length 10 cm is used as a magnifying glass, with the object 5 cm from the lens. Using the Cartesian sign convention, find the image distance and the magnification, and state the nature of the image.",
+      "answer": "Here u = -5 cm and f = +10 cm. Then 1/v = 1/10 - 1/5 = 1/10 - 2/10 = -1/10, so v = -10 cm. The image is 10 cm from the lens on the same side as the object. The magnification m = v / u = (-10) / (-5) = +2. The image is virtual, erect and twice as large as the object.",
+      "explanation": "The object is inside the focal length, 5 cm against 10 cm, which is the condition for a magnifying glass.",
+      "commonMistake": "Not noticing that the object is nearer than F, and expecting a real image."
+    },
+    {
+      "id": "icse-10-phy-q-lens-17",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A sharp image of an object placed 20 cm from a convex lens is obtained on a screen 60 cm from the lens. Using the Cartesian sign convention, find the focal length of the lens and the magnification of the image.",
+      "answer": "The image is on a screen, so it is real and v = +60 cm. The object distance is u = -20 cm. From the lens formula, 1/f = 1/v - 1/u = 1/60 + 1/20 = 1/60 + 3/60 = 4/60 = 1/15. So f = +15 cm. The magnification m = v / u = 60 / (-20) = -3. The image is real, inverted and three times the size of the object.",
+      "explanation": "A real image caught on a screen has a positive v, and its inverted nature appears as a negative magnification.",
+      "commonMistake": "Using v = -60 cm because the image is on a screen, when a real image formed by a lens is on the far side and has a positive v."
+    },
+    {
+      "id": "icse-10-phy-q-lens-18",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A convex lens has a focal length of 25 cm and a concave lens has a focal length of 50 cm. Find the power of each lens, with its sign.",
+      "answer": "For the convex lens f = +25 cm = +0.25 m, so P = 1 / 0.25 = +4 D. For the concave lens f = -50 cm = -0.5 m, so P = 1 / (-0.5) = -2 D.",
+      "explanation": "The focal length is first changed to metres and the sign of the focal length is carried into the power.",
+      "commonMistake": "Leaving the focal length in centimetres or writing the power of the concave lens without its negative sign."
+    },
+    {
+      "id": "icse-10-phy-q-lens-19",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A convex lens of power +4 D and a concave lens of power -2 D are placed in contact. Find the power and the focal length of the combination, and say whether it acts as a converging or a diverging lens.",
+      "answer": "For thin lenses in contact the powers add, so P = P1 + P2 = +4 + (-2) = +2 D. The focal length f = 1 / P = 1 / 2 = 0.5 m = 50 cm. The power is positive, so the combination acts as a converging lens, like a convex lens.",
+      "explanation": "The convex lens is stronger than the concave lens, so the net effect is converging.",
+      "commonMistake": "Adding the magnitudes, 4 + 2 = 6 D, which ignores the negative sign of the concave lens."
+    },
+    {
+      "id": "icse-10-phy-q-lens-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A student with short sight uses spectacles of power -2.5 D. Name the kind of lens used, and find its focal length in centimetres.",
+      "answer": "The lens is a concave lens, because its power is negative and short sight is corrected by a diverging lens. Focal length f = 1 / P = 1 / (-2.5) = -0.4 m = -40 cm, so the focal length is 40 cm and the sign is negative.",
+      "explanation": "Short sight is corrected by a concave lens, whose negative focal length agrees with its negative power.",
+      "commonMistake": "Giving the focal length as +40 cm, which would describe a convex lens."
+    },
+    {
+      "id": "icse-10-phy-q-lens-21",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Name the defect of vision in which a person cannot see near objects clearly. Which lens is used to correct it?",
+      "answer": "The defect is long sight, or hypermetropia. It is corrected with a convex lens of suitable power, which brings the image of a near object, which would fall behind the retina, forward on to the retina.",
+      "explanation": "The eye of a long-sighted person is too weak at converging light, and the convex spectacle lens supplies the extra convergence.",
+      "commonMistake": "Naming a concave lens, which is used for short sight."
+    },
+    {
+      "id": "icse-10-phy-q-lens-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A convex lens forms a real image four times the size of an object placed 15 cm from the lens. Find the distance of the image from the lens and the focal length of the lens.",
+      "answer": "The magnification has size 4 = v / 15, so the image distance v = 4 x 15 = 60 cm on the far side, and v = +60 cm while u = -15 cm. From the lens formula, 1/f = 1/v - 1/u = 1/60 + 1/15 = 1/60 + 4/60 = 5/60 = 1/12. So f = +12 cm.",
+      "explanation": "The object is at 15 cm, between F at 12 cm and 2F at 24 cm, which agrees with a magnified real image formed beyond 2F.",
+      "commonMistake": "Using the magnification as 4 for the image distance without multiplying by the object distance."
+    },
+    {
+      "id": "icse-10-phy-q-lens-23",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why must the object be closer to a convex lens than its focus if it is to be used as a magnifying glass?",
+      "answer": "Only when the object is between the principal focus and the optical centre do the refracted rays spread out, so that they appear to come from a point farther away than the object. This produces a virtual, erect and magnified image that the eye can see directly. If the object is beyond the focus, the image is real and inverted.",
+      "explanation": "The magnifying glass works only on the near side of the focus, which is why it is held close to the page.",
+      "commonMistake": "Saying that any convex lens gives an erect image, whatever the position of the object."
+    },
+    {
+      "id": "icse-10-phy-q-lens-24",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State two differences between a real image and a virtual image formed by a lens, and name a lens and an object position that give each.",
+      "answer": "A real image is formed by rays that actually meet and it can be received on a screen, whereas a virtual image is formed by rays that only appear to meet and it cannot be received on a screen. A real image formed by a single lens is inverted, whereas a virtual image is erect. A convex lens with the object beyond F gives a real image. A convex lens with the object between F and the optical centre, or a concave lens with any object position, gives a virtual image.",
+      "explanation": "Real and virtual images are separated by whether the refracted rays truly meet, not by their size.",
+      "commonMistake": "Saying that a real image is always magnified, when a real image can be diminished or of the same size."
+    },
+    {
+      "id": "icse-10-phy-q-lens-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A convex lens of focal length 15 cm has an object placed at a distance of 30 cm from it. Using the Cartesian sign convention, find the image distance and magnification, and state the size of the image compared with the object.",
+      "answer": "Here u = -30 cm and f = +15 cm. 1/v = 1/15 - 1/30 = 2/30 - 1/30 = 1/30, so v = +30 cm. The magnification m = v / u = 30 / (-30) = -1. The image is real, inverted and of the same size as the object, formed at 30 cm on the other side.",
+      "explanation": "The object is at 2F, because 2F is 30 cm, and an object at 2F gives an image at 2F that is the same size.",
+      "commonMistake": "Writing the magnification as +1, which would describe an erect image."
+    },
+    {
+      "id": "icse-10-phy-q-lens-26",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Describe the image formed by a camera lens and state where the object is placed with respect to the lens.",
+      "answer": "A camera uses a convex lens. The object is far away, beyond 2F. The lens forms a real, inverted and diminished image between F and 2F on the film or sensor on the other side.",
+      "explanation": "The camera is adjusted so that the sensor lies where the real image is formed.",
+      "commonMistake": "Saying that the camera forms a virtual image, which cannot be recorded on a film."
+    },
+    {
+      "id": "icse-10-phy-q-lens-27",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Two thin convex lenses of powers +5 D and +3 D are placed in contact. Find the power and the focal length of the combination in centimetres. Is the combination more or less converging than either lens alone?",
+      "answer": "For thin lenses in contact the powers add, so P = 5 + 3 = +8 D. The focal length f = 1 / 8 m = 0.125 m = 12.5 cm. The combination is more converging than either lens alone, because its power of 8 D is greater than 5 D or 3 D, and its focal length is shorter than the focal length of either lens.",
+      "explanation": "Two lenses in contact act like one lens of greater power and shorter focal length.",
+      "commonMistake": "Averaging the two powers, which would give 4 D."
+    }
+  ]
+}

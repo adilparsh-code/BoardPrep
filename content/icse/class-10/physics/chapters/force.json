@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-force",
+  "title": "Force",
+  "kind": "physics",
+  "tagline": "Moment of a force, couples, equilibrium, centre of gravity and uniform circular motion",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for the CISCE ICSE Class X Physics syllabus (official-verified baseline, examination year 2027). Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter is about the turning effect of forces. A force can push a body along a line, but it can also rotate a body about a fixed point or axis, and the size of that turning effect is called the moment of the force. Two equal and opposite forces that do not share a line form a couple, and a body stays in equilibrium only when both the resultant force and the resultant moment are zero. The chapter then locates the centre of gravity, which decides whether a body is stable, and ends with uniform circular motion, where the speed stays constant but a force towards the centre is needed to keep changing the direction.",
+    "facts": [
+      { "label": "Syllabus unit", "value": "Force" },
+      { "label": "Moment of a force", "value": "Force x perpendicular distance from the pivot, in newton metre" },
+      { "label": "Principle of moments", "value": "In equilibrium, total clockwise moment equals total anticlockwise moment" },
+      { "label": "Couple", "value": "Two equal, opposite, parallel forces on different lines; moment = force x distance between the lines" },
+      { "label": "Uniform circular motion", "value": "Constant speed, changing velocity, acceleration and net force directed towards the centre" }
+    ]
+  },
+  "learn": [
+    {
+      "id": "moment-of-a-force",
+      "title": "Moment of a force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a force acts on a body that is free to turn about a fixed point, called the pivot or fulcrum, it can make the body rotate. The turning effect is measured by the moment of the force, also called its torque. The moment of a force about a point is the product of the force and the perpendicular distance of the line of action of the force from that point."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Moment of a force", "meaning": "Force multiplied by the perpendicular distance from the pivot to the line of action of the force. Its SI unit is the newton metre." },
+            { "term": "Clockwise moment", "meaning": "A moment that tends to turn the body in the same sense as the hands of a clock." },
+            { "term": "Anticlockwise moment", "meaning": "A moment that tends to turn the body in the opposite sense to the hands of a clock." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Moment = force x perpendicular distance, so a larger force or a larger distance gives a larger turning effect.",
+            "A force acting through the pivot, or along a line that passes through the pivot, has zero moment because the perpendicular distance is zero.",
+            "The same turning effect can be produced by a small force at a large distance or a large force at a small distance, which is why a long spanner loosens a tight nut and a door handle is fixed far from the hinge.",
+            "The unit of moment is the newton metre. It is written as N m and should not be confused with the joule, which is the unit of energy."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A force of 20 N acts at right angles to a door at a distance of 0.3 m from the hinge. Find the moment of the force about the hinge.",
+              "note": "Moment = 20 x 0.3 = 6 N m, and it is clockwise or anticlockwise depending on the side from which the door is pushed."
+            },
+            {
+              "text": "A force of 40 N is applied at the end of a spanner 0.25 m long. What force would give the same moment with a spanner 0.5 m long?",
+              "note": "Moment = 40 x 0.25 = 10 N m. For the longer spanner, force = 10 / 0.5 = 20 N, which is half the force for twice the length."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "couple-and-equilibrium",
+      "title": "Couple, equilibrium and the principle of moments",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A couple consists of two forces that are equal in size, opposite in direction and parallel, but which do not act along the same line. Because the forces cancel each other, a couple produces no translation; it only turns the body. Turning a steering wheel with both hands, opening a tap or turning a key in a lock are everyday examples."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Moment of a couple", "meaning": "One of the forces multiplied by the perpendicular distance between the two lines of action. It is measured in newton metre." },
+            { "term": "Equilibrium", "meaning": "The state of a body when the resultant force on it is zero and the resultant moment on it is zero." },
+            { "term": "Principle of moments", "meaning": "For a body in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments about the same point." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "For a body to be in equilibrium two conditions must both hold: the resultant force is zero and the resultant moment is zero.",
+            "Zero resultant force alone is not enough. A couple has zero resultant force but a non-zero moment, so it still turns the body.",
+            "A body in equilibrium need not be at rest. It may be moving with uniform velocity or turning at a steady rate.",
+            "To apply the principle of moments, pick a pivot, list every force with its perpendicular distance, separate the clockwise from the anticlockwise moments and equate the totals."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A child of weight 300 N sits 2 m from the pivot of a see-saw. A second child weighs 200 N and sits on the other side. Where must the second child sit to balance the see-saw?",
+              "note": "Clockwise moment = anticlockwise moment, so 300 x 2 = 200 x d. Hence 600 = 200 d and d = 3 m."
+            },
+            {
+              "text": "Two equal and opposite forces of 15 N act on a rod along parallel lines 0.4 m apart. Find the moment of the couple.",
+              "note": "Moment = 15 x 0.4 = 6 N m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "centre-of-gravity",
+      "title": "Centre of gravity and stability",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every particle of a body is pulled towards the Earth. These many small parallel forces add up to a single force, the weight, which can be treated as acting at one point. That point is the centre of gravity of the body. It may lie inside the body or outside it, as it does for a ring."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "For a uniform rod the centre of gravity is at its midpoint; for a circular ring or disc it is at the centre; for a rectangular lamina it is where the diagonals meet.",
+            "For an irregular lamina, hang it freely from a pin through a hole near its edge together with a plumb line, and mark the vertical line. Repeat from a second hole. The centre of gravity is where the two lines cross.",
+            "A body rests in stable equilibrium if, when slightly tilted, it returns to its first position. This happens when its centre of gravity rises on tilting and the vertical through the centre of gravity still falls inside the base.",
+            "In unstable equilibrium a slight tilt makes the centre of gravity fall and the body topples further. In neutral equilibrium the centre of gravity stays at the same height, as with a ball rolling on a level floor.",
+            "A body is more stable when its centre of gravity is low and its base is wide, which is why racing cars are low and wide and why a heavily loaded bus is dangerous if the load is on the roof."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uniform-circular-motion",
+      "title": "Uniform circular motion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A body moves in uniform circular motion when it travels along a circle at constant speed. The speed does not change, but the direction of motion changes at every instant, so the velocity changes. A changing velocity means the body is accelerating, so a resultant force must act on it. This force always points towards the centre of the circle and is called the centripetal force."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Uniform circular motion", "meaning": "Motion along a circle at constant speed. The velocity changes continuously because its direction changes." },
+            { "term": "Centripetal force", "meaning": "The resultant force on a body moving in a circle, directed towards the centre. It changes the direction of the velocity and does not change the speed." },
+            { "term": "Time period", "meaning": "The time taken for one complete revolution. The speed on a circle of radius r is 2 pi r divided by the time period." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Centripetal force is not a new kind of force. It is the name for whichever real force points to the centre: the tension in the string for a whirled stone, gravity for the Moon around the Earth, friction between tyres and road for a car on a level bend.",
+            "Because the centripetal force is always at right angles to the velocity, it does no work on the body and the speed stays constant.",
+            "A larger mass, a higher speed or a smaller radius all call for a larger centripetal force.",
+            "If the force towards the centre stops, for example when the string breaks, the body moves off in a straight line along the tangent to the circle at that point, in agreement with Newton's first law.",
+            "The outward push felt by a person in a turning car is not a real force on the person. It is the person's inertia, the tendency to keep going in a straight line."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A stone tied to a string is whirled in a circle of radius 7 m and takes 4 s for one revolution. Find its speed. Take pi as 22/7.",
+              "note": "Distance in one revolution = 2 x 22/7 x 7 = 44 m. Speed = 44 / 4 = 11 m per second. The speed is constant but the velocity is not, because its direction keeps changing."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The moment of a force is force multiplied by the perpendicular distance from the pivot to its line of action, and is measured in newton metre.",
+    "A force whose line of action passes through the pivot has zero moment about it.",
+    "A couple is two equal, opposite, parallel forces on different lines of action; its moment is one force multiplied by the distance between the lines.",
+    "A body is in equilibrium when the resultant force and the resultant moment are both zero.",
+    "Principle of moments: in equilibrium, the sum of clockwise moments equals the sum of anticlockwise moments about the same point.",
+    "The centre of gravity is the point where the whole weight of a body appears to act.",
+    "A low centre of gravity and a wide base make a body more stable.",
+    "In uniform circular motion the speed is constant, the velocity changes, and a centripetal force acts towards the centre."
+  ],
+  "examFocus": [
+    "In every moment question the distance must be perpendicular to the line of action of the force, so state this in the definition and use it in the working.",
+    "Write the principle of moments as an equation with clockwise on one side and anticlockwise on the other, then substitute, which is the layout that earns method marks.",
+    "Give the unit as N m for moments and keep all lengths in metres before multiplying.",
+    "For circular motion say that velocity changes because direction changes, and name the actual force that supplies the centripetal force in the situation given."
+  ],
+  "vocabulary": [
+    { "word": "Moment of a force", "meaning": "The turning effect of a force about a pivot, equal to force multiplied by perpendicular distance." },
+    { "word": "Pivot", "meaning": "The fixed point or axis about which a body turns, also called the fulcrum." },
+    { "word": "Couple", "meaning": "Two equal and opposite parallel forces that do not act along the same line and so cause only rotation." },
+    { "word": "Equilibrium", "meaning": "The state of a body with zero resultant force and zero resultant moment." },
+    { "word": "Centre of gravity", "meaning": "The point through which the whole weight of a body appears to act." },
+    { "word": "Centripetal force", "meaning": "The force directed towards the centre that keeps a body moving in a circle." },
+    { "word": "Tangent", "meaning": "A straight line that touches a circle at one point and gives the direction of motion at that point." }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-frc-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of the moment of a force is:",
+      "options": ["newton", "newton metre", "watt", "kilogram metre per second"],
+      "correctIndex": 1,
+      "answer": "newton metre",
+      "explanation": "Moment is force multiplied by distance, so its unit is newton x metre, written N m. The newton is the unit of force and the watt is the unit of power.",
+      "commonMistake": "Choosing the newton because the moment is a property of a force, forgetting that the distance is part of the product."
+    },
+    {
+      "id": "icse-10-phy-q-frc-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The moment of a force about a point is the force multiplied by:",
+      "options": [
+        "the perpendicular distance from the point to the line of action of the force",
+        "the distance from the point to the point where the force is applied, measured in any direction",
+        "the mass of the body",
+        "the time for which the force acts"
+      ],
+      "correctIndex": 0,
+      "answer": "the perpendicular distance from the point to the line of action of the force",
+      "explanation": "Only the perpendicular distance to the line of action counts. A force pushing along a line that passes through the pivot therefore has no turning effect.",
+      "commonMistake": "Using the slanting distance from the pivot to the point of application instead of the perpendicular distance."
+    },
+    {
+      "id": "icse-10-phy-q-frc-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A force of 12 N acts at right angles to a door at 0.5 m from the hinge. The moment of the force about the hinge is:",
+      "options": ["24 N m", "6 N m", "0.04 N m", "12.5 N m"],
+      "correctIndex": 1,
+      "answer": "6 N m",
+      "explanation": "Moment = 12 x 0.5 = 6 N m. The value 24 comes from dividing instead of multiplying, and 0.04 is roughly what dividing 0.5 by 12 gives.",
+      "commonMistake": "Dividing force by distance instead of multiplying them."
+    },
+    {
+      "id": "icse-10-phy-q-frc-04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following is a couple?",
+      "options": [
+        "Two equal and opposite forces acting along the same straight line",
+        "Two equal and opposite parallel forces acting along different lines",
+        "Two equal forces acting in the same direction",
+        "A single force acting at the pivot"
+      ],
+      "correctIndex": 1,
+      "answer": "Two equal and opposite parallel forces acting along different lines",
+      "explanation": "A couple needs equal magnitudes, opposite directions and different lines of action. Two opposite forces along the same line cancel completely and produce no turning effect at all.",
+      "commonMistake": "Choosing the forces on the same line, which cancel and are in equilibrium, rather than forming a couple."
+    },
+    {
+      "id": "icse-10-phy-q-frc-05",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A body is in equilibrium under several forces. Which statement must be true?",
+      "options": [
+        "The resultant force is zero but the resultant moment may be anything",
+        "The resultant moment is zero but the resultant force may be anything",
+        "Both the resultant force and the resultant moment are zero",
+        "The body must be at rest"
+      ],
+      "correctIndex": 2,
+      "answer": "Both the resultant force and the resultant moment are zero",
+      "explanation": "A couple gives zero resultant force but still turns a body, so zero force alone is not enough. A body in equilibrium may also be moving with uniform velocity, so it need not be at rest.",
+      "commonMistake": "Believing that zero resultant force is enough, which ignores the turning effect of a couple."
+    },
+    {
+      "id": "icse-10-phy-q-frc-06",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The point through which the whole weight of a body appears to act is called its centre of ______.",
+      "answer": "gravity",
+      "explanation": "The weights of all the particles of a body add up to a single downward force that acts at the centre of gravity.",
+      "commonMistake": "Writing centre of mass, which is a different idea even though the two points often coincide."
+    },
+    {
+      "id": "icse-10-phy-q-frc-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In uniform circular motion the speed is constant but the ______ changes continuously.",
+      "answer": "velocity",
+      "explanation": "Velocity includes direction. The direction of motion changes at every point of the circle, so the velocity changes even though the speed does not.",
+      "commonMistake": "Writing speed, which is the quantity that stays constant."
+    },
+    {
+      "id": "icse-10-phy-q-frc-08",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Define the moment of a force and state its SI unit.",
+      "answer": "The moment of a force about a point is the product of the force and the perpendicular distance of the line of action of the force from that point. Its SI unit is the newton metre, N m.",
+      "explanation": "The definition must contain both the product of force and distance and the word perpendicular.",
+      "commonMistake": "Leaving out the word perpendicular, which loses the mark for the definition."
+    },
+    {
+      "id": "icse-10-phy-q-frc-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why is it easier to open a door by pushing near the handle than by pushing near the hinge?",
+      "answer": "The turning effect is the moment, which equals force multiplied by the perpendicular distance from the hinge. The handle is far from the hinge, so a small force gives the moment needed to turn the door. Near the hinge the distance is small, so a much larger force is needed for the same moment.",
+      "explanation": "The moment needed to open the door is fixed, so force and distance are inversely related.",
+      "commonMistake": "Saying the door is lighter near the handle, when the weight of the door does not change."
+    },
+    {
+      "id": "icse-10-phy-q-frc-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the principle of moments and give one everyday example of it.",
+      "answer": "The principle of moments states that when a body is in equilibrium, the sum of the clockwise moments about any point is equal to the sum of the anticlockwise moments about the same point. In a see-saw a heavy child sitting close to the pivot balances a lighter child sitting farther away, because weight x distance is the same on both sides.",
+      "explanation": "Name the condition of equilibrium, the equality of the two sums and the common point, then give a working example.",
+      "commonMistake": "Stating only that moments are equal without saying that they are the clockwise and anticlockwise totals about one point."
+    },
+    {
+      "id": "icse-10-phy-q-frc-11",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State two differences between the moment of a single force and the moment of a couple.",
+      "answer": "A single force can change the translational motion of a body as well as turn it, whereas a couple has zero resultant force and produces rotation only. The moment of a single force is its force multiplied by the distance from the pivot to its line of action, whereas the moment of a couple is one of the forces multiplied by the perpendicular distance between the two lines of action, and it is the same about every point.",
+      "explanation": "A couple has no resultant force, which is why it turns a body without moving its centre.",
+      "commonMistake": "Giving differences in the unit, which is newton metre for both."
+    },
+    {
+      "id": "icse-10-phy-q-frc-12",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A child of weight 300 N sits 2 m from the pivot of a see-saw. A second child of weight 200 N sits on the other side. At what distance from the pivot must the second child sit so that the see-saw is balanced?",
+      "answer": "For balance, clockwise moment equals anticlockwise moment. The first child gives 300 x 2 = 600 N m. The second child gives 200 x d. So 200 x d = 600, and d = 600 / 200 = 3 m. The lighter child must sit 3 m from the pivot.",
+      "explanation": "The lighter child must sit farther from the pivot, which is what the 3 m, greater than 2 m, shows.",
+      "commonMistake": "Putting both children at the same distance, which ignores the unequal weights."
+    },
+    {
+      "id": "icse-10-phy-q-frc-13",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A uniform metre rule is pivoted at its 50 cm mark. A weight of 1.5 N hangs from the 20 cm mark. Where must a weight of 2.0 N be hung to balance the rule?",
+      "answer": "The distance of the 1.5 N weight from the pivot is 50 - 20 = 30 cm = 0.3 m. Its moment is 1.5 x 0.3 = 0.45 N m. For balance, 2.0 x d = 0.45, so d = 0.225 m = 22.5 cm. The 2.0 N weight must be on the other side of the pivot at 50 + 22.5 = 72.5 cm, that is at the 72.5 cm mark.",
+      "explanation": "The weight of the uniform rule acts at its 50 cm mark, which is the pivot, so it has no moment and does not enter the equation.",
+      "commonMistake": "Reading the 22.5 cm as the position on the rule rather than the distance from the pivot, which gives the 22.5 cm mark instead of the 72.5 cm mark."
+    },
+    {
+      "id": "icse-10-phy-q-frc-14",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A force of 40 N is applied at right angles at the end of a spanner 0.25 m long to turn a nut. Find the moment of the force, and the force needed to produce the same moment with a spanner 0.5 m long.",
+      "answer": "Moment with the short spanner = 40 x 0.25 = 10 N m. With the longer spanner, F x 0.5 = 10, so F = 10 / 0.5 = 20 N. Doubling the length halves the force needed.",
+      "explanation": "For a fixed moment, force and perpendicular distance are inversely proportional.",
+      "commonMistake": "Assuming that a longer spanner needs a larger force."
+    },
+    {
+      "id": "icse-10-phy-q-frc-15",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A driver turns a steering wheel of diameter 0.4 m by applying two equal and opposite forces of 6 N at the ends of a diameter. Find the moment of this couple. What force would each hand need to apply to produce a moment of 4.8 N m?",
+      "answer": "The two forces form a couple. The perpendicular distance between their lines of action is the diameter, 0.4 m. Moment of the couple = 6 x 0.4 = 2.4 N m. For a moment of 4.8 N m, F x 0.4 = 4.8, so F = 4.8 / 0.4 = 12 N from each hand.",
+      "explanation": "The distance in a couple is measured between the two forces, so for the two ends of a diameter it is the whole diameter, not the radius.",
+      "commonMistake": "Using the radius, 0.2 m, as the distance and obtaining 1.2 N m."
+    },
+    {
+      "id": "icse-10-phy-q-frc-16",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Where is the centre of gravity of a uniform rod, of a circular ring and of a rectangular lamina?",
+      "answer": "For a uniform rod it is at the midpoint of its length. For a circular ring it is at the centre of the ring, which is not on the material of the ring itself. For a rectangular lamina it is at the point where the two diagonals meet.",
+      "explanation": "In each case the centre of gravity is at the geometric centre of a uniform body, and it can lie outside the material, as it does for the ring.",
+      "commonMistake": "Saying that the centre of gravity of the ring lies on the ring."
+    },
+    {
+      "id": "icse-10-phy-q-frc-17",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why is a double-decker bus with heavy luggage on its roof more likely to topple than one with the luggage on the floor?",
+      "answer": "Luggage on the roof raises the centre of gravity. When the bus tilts, the vertical line through the centre of gravity then leaves the base at a smaller angle of tilt, so the weight produces a moment that topples the bus. A low centre of gravity lets the bus tilt much farther before this happens.",
+      "explanation": "Stability depends on whether the vertical through the centre of gravity still falls inside the base after the tilt.",
+      "commonMistake": "Saying only that the bus is heavier, since the total weight is the same in both cases."
+    },
+    {
+      "id": "icse-10-phy-q-frc-18",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Describe briefly how the centre of gravity of an irregular lamina can be found.",
+      "answer": "Make a small hole near the edge, hang the lamina freely from a pin through it and hang a plumb line from the same pin. Mark the vertical line on the lamina. Repeat with a second hole elsewhere near the edge. The centre of gravity is at the point where the two marked lines cross.",
+      "explanation": "At rest the centre of gravity must lie vertically below the point of suspension, so each suspension gives one line that passes through it.",
+      "commonMistake": "Using only one hole, which gives a single line and not a point."
+    },
+    {
+      "id": "icse-10-phy-q-frc-19",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A stone tied to a string is whirled in a horizontal circle of radius 7 m and completes one revolution in 4 s. Taking pi as 22/7, find its speed. Is its velocity constant? Give a reason.",
+      "answer": "Distance in one revolution = 2 x pi x r = 2 x 22/7 x 7 = 44 m. Speed = 44 / 4 = 11 m per second. The velocity is not constant, because its direction changes at every point of the circle even though the speed is constant.",
+      "explanation": "The time period is the time for one revolution, so speed is circumference divided by period.",
+      "commonMistake": "Saying the velocity is constant because the speed is constant."
+    },
+    {
+      "id": "icse-10-phy-q-frc-20",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why is uniform circular motion an accelerated motion even though the speed is constant?",
+      "answer": "Acceleration is the rate of change of velocity, and velocity has direction as well as size. In uniform circular motion the direction of the velocity changes continuously, so the velocity changes and the body has an acceleration directed towards the centre of the circle.",
+      "explanation": "A body can accelerate by changing direction alone, and then a resultant force is needed.",
+      "commonMistake": "Defining acceleration only as a change of speed."
+    },
+    {
+      "id": "icse-10-phy-q-frc-21",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Name the force that provides the centripetal force when a stone is whirled on a string, when the Moon goes around the Earth, and when a car takes a level bend.",
+      "answer": "For the whirled stone it is the tension in the string. For the Moon it is the gravitational attraction of the Earth. For the car on a level bend it is the friction between the tyres and the road.",
+      "explanation": "Centripetal force is not a separate force. It is the name given to whichever real force points to the centre.",
+      "commonMistake": "Listing centripetal force as an extra force in addition to the tension, gravity or friction."
+    },
+    {
+      "id": "icse-10-phy-q-frc-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A stone whirled in a horizontal circle on a string flies off when the string suddenly breaks. Along what path does it move at that moment, and why?",
+      "answer": "It moves in a straight line along the tangent to the circle at the point where the string broke. Once the string breaks there is no force towards the centre, so no resultant force acts in the horizontal plane. By Newton's first law the stone then continues with the velocity it had at that instant, which is directed along the tangent.",
+      "explanation": "The velocity at any point of a circle is along the tangent, and with no resultant force the body keeps that velocity.",
+      "commonMistake": "Saying that the stone flies radially outwards, along the line from the centre."
+    },
+    {
+      "id": "icse-10-phy-q-frc-23",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Give two examples from everyday life in which a couple is used to turn a body.",
+      "answer": "Turning a steering wheel with the two hands on opposite sides, and opening or closing a water tap by holding it between the fingers and thumb. In both cases two equal and opposite parallel forces turn the object without pushing it sideways.",
+      "explanation": "Any case with two opposite pushes or pulls on opposite sides of an axis forms a couple, as with a key in a lock.",
+      "commonMistake": "Giving examples of a single force, such as pushing a door, which is not a couple."
+    },
+    {
+      "id": "icse-10-phy-q-frc-24",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Distinguish between stable and unstable equilibrium, with one example of each.",
+      "answer": "In stable equilibrium a body that is slightly disturbed returns to its original position, because its centre of gravity rises on tilting and the weight then restores it, as with a cone resting on its base. In unstable equilibrium a slight disturbance makes the centre of gravity fall and the body moves farther away from its position, as with a cone balanced on its tip.",
+      "explanation": "The test is whether the centre of gravity rises or falls when the body is disturbed.",
+      "commonMistake": "Describing a body that is simply at rest as being in stable equilibrium."
+    },
+    {
+      "id": "icse-10-phy-q-frc-25",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A uniform plank 4 m long is pivoted at its middle. A child of weight 400 N sits 1.5 m to the left of the pivot. At what distance on the right must an adult of weight 600 N sit to balance the plank? If the adult then moves to 1.5 m from the pivot, towards which side will the plank tilt?",
+      "answer": "The weight of a uniform plank acts at its middle, which is the pivot, so it has no moment. Anticlockwise moment of the child = 400 x 1.5 = 600 N m. For balance, 600 x d = 600, so d = 1 m. If the adult moves to 1.5 m, the moment of the adult is 600 x 1.5 = 900 N m, which is greater than 600 N m. The plank tilts down on the adult's side, the right.",
+      "explanation": "The side with the larger moment goes down. Moving the heavier person away from the pivot raises that side's moment.",
+      "commonMistake": "Thinking that a heavier person always makes their side go down, without comparing weight x distance."
+    },
+    {
+      "id": "icse-10-phy-q-frc-26",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Must a body in equilibrium be at rest? Explain your answer.",
+      "answer": "No. Equilibrium only requires that the resultant force and the resultant moment are zero. A body can then move with a constant velocity in a straight line, or turn at a steady rate, because with zero resultant force its velocity does not change. Rest is a special case of equilibrium.",
+      "explanation": "This is Newton's first law applied to both translation and rotation.",
+      "commonMistake": "Equating equilibrium with rest."
+    }
+  ]
+}

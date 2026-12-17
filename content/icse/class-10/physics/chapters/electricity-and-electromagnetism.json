@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-electricity",
+  "title": "Electricity and Electromagnetism",
+  "kind": "physics",
+  "tagline": "Ohm's law, resistance, electrical power, household circuits, electromagnets and the d.c. motor",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for the CISCE ICSE Class X Physics syllabus (official-verified baseline, examination year 2027). Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The colour codes of household wiring are given in both the older and the present Indian conventions; follow the one your school textbook uses."
+  },
+  "overview": {
+    "intro": "This chapter follows electric current from the circuit to the home and then to the motor. Ohm's law links the potential difference across a conductor to the current through it, and resistances combine in series and in parallel in different ways. Electrical power and energy tell you what an appliance does and what it costs, and household circuits show how live, neutral and earth wires, fuses and switches keep the supply safe. The chapter ends with the magnetic effect of current, which gives the electromagnet and the d.c. motor.",
+    "facts": [
+      { "label": "Syllabus unit", "value": "Electricity and Electromagnetism" },
+      { "label": "Ohm's law", "value": "V = I R at constant temperature; unit of resistance is the ohm" },
+      { "label": "Combinations", "value": "Series: R = R1 + R2. Parallel: 1/R = 1/R1 + 1/R2" },
+      { "label": "Power and energy", "value": "P = V I = I squared R = V squared / R; 1 kWh = 3.6 x 10^6 J" },
+      { "label": "Magnetic effect", "value": "A current produces a magnetic field; a current in a field feels a force (Fleming's left-hand rule)" }
+    ]
+  },
+  "learn": [
+    {
+      "id": "ohms-law-and-resistance",
+      "title": "Ohm's law, resistance and their combinations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electric current is the rate of flow of charge, measured in ampere. Charge flows through a conductor when a potential difference, measured in volt, is applied across its ends. Ohm's law states that, at constant temperature, the current through a conductor is directly proportional to the potential difference across it. The constant ratio V / I is the resistance of the conductor, measured in ohm."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Resistance", "meaning": "The opposition a conductor offers to the flow of current, R = V / I. Its SI unit is the ohm; 1 ohm is 1 volt per ampere." },
+            { "term": "Ohmic conductor", "meaning": "A conductor that obeys Ohm's law, so its V against I graph is a straight line through the origin. A metal wire at constant temperature is an example." },
+            { "term": "Non-ohmic conductor", "meaning": "A device for which V / I is not constant, so the V against I graph is curved, as for a filament lamp or a diode." },
+            { "term": "Specific resistance", "meaning": "The resistance of a wire of unit length and unit cross-section, a property of the material. It is the constant rho in R = rho x l / A." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ohm's law is V = I R. Any one of the three quantities follows from the other two: I = V / R and R = V / I.",
+            "The resistance of a wire is directly proportional to its length and inversely proportional to its area of cross-section: R = rho x l / A. Doubling the length doubles R; doubling the area halves R.",
+            "Resistance also depends on the material and rises with temperature for a metal. Silver, copper and aluminium have low specific resistance, so they are used for connecting wires.",
+            "In series the same current flows through every resistor and the potential differences add: R = R1 + R2 + R3. The total is greater than the largest resistor.",
+            "In parallel the potential difference is the same across every resistor and the currents add: 1 / R = 1 / R1 + 1 / R2 + 1 / R3. The total is less than the smallest resistor.",
+            "For two resistors in parallel R = R1 R2 / (R1 + R2), which is the product over the sum."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A potential difference of 12 V is applied across a resistor of 4 ohm. Find the current.",
+              "note": "I = V / R = 12 / 4 = 3 A."
+            },
+            {
+              "text": "Resistors of 2 ohm and 4 ohm are connected in series to a 12 V battery. Find the current and the potential difference across the 4 ohm resistor.",
+              "note": "R = 2 + 4 = 6 ohm, so I = 12 / 6 = 2 A. The potential difference across 4 ohm is 2 x 4 = 8 V, and across 2 ohm it is 4 V, which together give 12 V."
+            },
+            {
+              "text": "Find the resistance of 3 ohm and 6 ohm in parallel, and the resistance of 6 ohm, 3 ohm and 2 ohm in parallel.",
+              "note": "For two resistors, R = 3 x 6 / (3 + 6) = 18 / 9 = 2 ohm. For three, 1 / R = 1/6 + 1/3 + 1/2 = 1/6 + 2/6 + 3/6 = 1, so R = 1 ohm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrical-power-and-energy",
+      "title": "Electrical power and energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The electrical power of an appliance is the rate at which it changes electrical energy into other forms. When a current I flows under a potential difference V, the power is P = V I. Using Ohm's law this can be written as P = I squared R and as P = V squared / R. The unit of power is the watt, and the commercial unit of electrical energy is the kilowatt hour, also called a unit."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "P = V I = I squared R = V squared / R. Use I squared R when the current is known and V squared / R when the supply voltage is known.",
+            "Electrical energy = power x time. In joule, E = P t with P in watt and t in second; in commercial units, E in kWh = P in kW x t in hour.",
+            "1 kWh = 1000 W x 3600 s = 3.6 x 10^6 J.",
+            "An appliance marked 220 V, 100 W draws a current I = P / V when it works on 220 V, and has a resistance R = V squared / P.",
+            "Appliances in a house are connected in parallel, so each gets the full supply voltage and can be switched on or off independently.",
+            "The cost of energy is the number of units in kWh multiplied by the rate per unit."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A lamp is marked 220 V, 100 W. Find the resistance of its filament and the current it draws on a 220 V supply.",
+              "note": "R = V squared / P = 220 x 220 / 100 = 484 ohm. I = P / V = 100 / 220 = 5/11 A, which is about 0.45 A."
+            },
+            {
+              "text": "An iron of 1.5 kW is used for 2 hours. Find the energy used in kWh and the cost at Rs 7 per unit.",
+              "note": "Energy = 1.5 x 2 = 3 kWh. Cost = 3 x 7 = Rs 21."
+            },
+            {
+              "text": "A current of 2 A flows through a 5 ohm resistor. Find the power dissipated.",
+              "note": "P = I squared R = 2 x 2 x 5 = 20 W."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "household-circuits",
+      "title": "Household circuits and safety",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electricity reaches a house through two wires from the supply, the live wire and the neutral wire, and a third earth wire is added for safety. The live wire is at a high potential, the neutral is at nearly zero potential, and the earth wire is connected to a metal plate buried in the ground. Switches and fuses are always placed in the live wire, so that when they are off the appliance is cut off from the high potential."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Live wire", "meaning": "The wire that carries current from the supply to the appliance. It is at the high potential. Its insulation is red in the older code and brown in the present Indian code." },
+            { "term": "Neutral wire", "meaning": "The return wire, at nearly zero potential. Its insulation is black in the older code and blue in the present code." },
+            { "term": "Earth wire", "meaning": "A safety wire joined to the metal body of an appliance and to the ground. Its insulation is green, or green with a yellow stripe." },
+            { "term": "Fuse", "meaning": "A short piece of wire of low melting point and suitable thickness, placed in the live wire. It melts and breaks the circuit when the current exceeds its rating." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A fuse is made of an alloy of tin and lead with a low melting point. Its rating is chosen a little above the normal current of the appliance.",
+            "A fuse works by the heating effect of current: too large a current heats the wire above its melting point, and the circuit opens before the wires or the appliance are damaged.",
+            "A miniature circuit breaker (MCB) does the same job as a fuse but trips a switch instead of melting, and can be reset after the fault is cleared.",
+            "Earthing connects the metal body of an appliance to the ground. If the live wire touches the body, the large current flows to the earth, the fuse blows, and the user is not shocked.",
+            "A three-pin plug has the longest and thickest pin for the earth wire, which also opens the shutter of the socket.",
+            "Short circuit happens when live and neutral touch, which makes the resistance very small and the current very large. Overloading happens when too many appliances are used on one circuit and the total current becomes too large."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A heater is rated 2 kW and works on a 220 V supply. Find the current, and decide which of the fuses of 5 A, 10 A and 15 A is suitable.",
+              "note": "I = P / V = 2000 / 220 = 100/11 A, about 9.1 A. The fuse must be above this and not far above it, so the 10 A fuse is suitable. A 5 A fuse would blow at once, and a 15 A fuse would not protect the heater."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electromagnetism",
+      "title": "Magnetic effect of current, electromagnets and the d.c. motor",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 1820 Oersted found that a magnetic compass needle placed near a wire is deflected when a current flows in the wire. This showed that a current produces a magnetic field around it. The field of a straight wire is a set of circles around the wire, and the direction of the field depends on the direction of the current."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Right-hand thumb rule", "meaning": "Hold a straight wire in the right hand with the thumb pointing along the current. The curled fingers then show the direction of the magnetic field around the wire." },
+            { "term": "Solenoid", "meaning": "A long coil of insulated wire wound closely in a spiral. When a current flows it behaves like a bar magnet, with a north pole at one end and a south pole at the other." },
+            { "term": "Electromagnet", "meaning": "A solenoid wound on a soft iron core. The core becomes a strong magnet while the current flows and loses most of its magnetism when the current is switched off." },
+            { "term": "Fleming's left-hand rule", "meaning": "Stretch the forefinger, the middle finger and the thumb of the left hand at right angles to one another. If the forefinger shows the field and the middle finger the current, the thumb shows the direction of the force, that is the motion." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "For a solenoid, curl the fingers of the right hand in the direction of the current in the coils; the thumb then points to the north pole of the solenoid.",
+            "The strength of an electromagnet increases with the current, with the number of turns and with the use of a soft iron core. Soft iron is used because it magnetises and demagnetises easily.",
+            "Electromagnets are used in electric bells, cranes for lifting scrap iron, relays, loudspeakers and medical devices for removing iron splinters.",
+            "A current-carrying conductor in a magnetic field experiences a force that is greatest when the conductor is at right angles to the field and zero when it is parallel to it.",
+            "A d.c. motor changes electrical energy into mechanical energy. Its main parts are the armature coil, the strong field magnet, the split-ring commutator and the carbon brushes.",
+            "The split-ring commutator reverses the current in the coil every half turn, so that the forces on the two sides of the coil keep turning it the same way."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ohm's law: at constant temperature V = I R; resistance is measured in ohm.",
+    "Resistance of a wire is R = rho l / A, so it rises with length and falls with area.",
+    "In series R = R1 + R2 + R3; in parallel 1 / R = 1 / R1 + 1 / R2 + 1 / R3.",
+    "Electrical power P = V I = I squared R = V squared / R, in watt.",
+    "1 kWh = 3.6 x 10^6 J; cost = units in kWh x rate per unit.",
+    "Fuse, switch and MCB are placed in the live wire; the earth wire protects the user from shock.",
+    "A current produces a magnetic field; the right-hand thumb rule gives its direction.",
+    "A current-carrying conductor in a magnetic field experiences a force given by Fleming's left-hand rule, which is the principle of the d.c. motor."
+  ],
+  "examFocus": [
+    "In combination problems, first decide whether the resistors are in series or parallel, then write the formula before substituting.",
+    "For power, choose the form that uses the quantity you were given: I squared R for the current, V squared / R for the voltage.",
+    "Always give the unit: ohm for resistance, watt for power, kWh for commercial energy and joule in SI.",
+    "For household circuits, state that the fuse and switch are in the live wire and explain why; for the motor name each part with its function."
+  ],
+  "vocabulary": [
+    { "word": "Resistance", "meaning": "The opposition of a conductor to the flow of current, equal to potential difference divided by current." },
+    { "word": "Specific resistance", "meaning": "The resistance of a wire of unit length and unit area of cross-section, a property of the material." },
+    { "word": "Kilowatt hour", "meaning": "The commercial unit of electrical energy, the energy used by a 1 kW appliance in 1 hour." },
+    { "word": "Fuse", "meaning": "A low melting point wire in the live line that melts to break the circuit when the current is too large." },
+    { "word": "Earthing", "meaning": "Joining the metal body of an appliance to the ground to carry away a leakage current safely." },
+    { "word": "Solenoid", "meaning": "A long close-wound coil that behaves like a bar magnet when it carries a current." },
+    { "word": "Commutator", "meaning": "The split ring in a d.c. motor that reverses the current in the coil every half turn." }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-elec-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of resistance is:",
+      "options": ["volt", "ampere", "ohm", "watt"],
+      "correctIndex": 2,
+      "answer": "ohm",
+      "explanation": "Resistance is potential difference divided by current, so its unit is volt per ampere, which is called the ohm.",
+      "commonMistake": "Choosing the volt, which is the unit of potential difference."
+    },
+    {
+      "id": "icse-10-phy-q-elec-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A potential difference of 12 V is applied across a resistor of 4 ohm. The current through it is:",
+      "options": ["48 A", "3 A", "8 A", "0.33 A"],
+      "correctIndex": 1,
+      "answer": "3 A",
+      "explanation": "I = V / R = 12 / 4 = 3 A. The value 48 A comes from multiplying instead of dividing, and 0.33 A from dividing 4 by 12.",
+      "commonMistake": "Multiplying the voltage and the resistance instead of dividing."
+    },
+    {
+      "id": "icse-10-phy-q-elec-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Two resistors of 6 ohm and 3 ohm are connected in parallel. Their combined resistance is:",
+      "options": ["9 ohm", "2 ohm", "18 ohm", "4.5 ohm"],
+      "correctIndex": 1,
+      "answer": "2 ohm",
+      "explanation": "R = 6 x 3 / (6 + 3) = 18 / 9 = 2 ohm, which is less than the smaller resistor. The value 9 ohm is the series combination.",
+      "commonMistake": "Adding the resistors as if they were in series."
+    },
+    {
+      "id": "icse-10-phy-q-elec-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "An electric heater of power 2 kW works for 3 hours. The energy it uses is:",
+      "options": ["6 kWh", "1.5 kWh", "6 W", "2 kWh"],
+      "correctIndex": 0,
+      "answer": "6 kWh",
+      "explanation": "Energy = power x time = 2 kW x 3 h = 6 kWh. The value 6 W would be a unit of power, not of energy.",
+      "commonMistake": "Dividing the power by the time instead of multiplying."
+    },
+    {
+      "id": "icse-10-phy-q-elec-05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In a household circuit the fuse is connected in the:",
+      "options": ["neutral wire", "earth wire", "live wire", "any one of the three wires"],
+      "correctIndex": 2,
+      "answer": "live wire",
+      "explanation": "The fuse must be in the live wire so that when it blows the appliance is cut off from the high potential. A fuse in the neutral would leave the appliance connected to the live wire.",
+      "commonMistake": "Choosing the neutral wire because the current also flows through it."
+    },
+    {
+      "id": "icse-10-phy-q-elec-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The part of a d.c. motor that reverses the current in the coil every half rotation is the:",
+      "options": ["armature", "split-ring commutator", "field magnet", "carbon brush"],
+      "correctIndex": 1,
+      "answer": "split-ring commutator",
+      "explanation": "The split rings reverse the connection of the coil to the battery every half turn, so the force keeps turning the coil in the same sense. The brushes only press on the rings to carry the current.",
+      "commonMistake": "Choosing the brushes, which make contact but do not reverse the current."
+    },
+    {
+      "id": "icse-10-phy-q-elec-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Ohm's law holds only when the ______ of the conductor is constant.",
+      "answer": "temperature",
+      "explanation": "The resistance of a metal changes with temperature, so V / I stays constant only at constant temperature.",
+      "commonMistake": "Writing current, which is one of the quantities that the law connects."
+    },
+    {
+      "id": "icse-10-phy-q-elec-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In a d.c. motor, electrical energy is changed into ______ energy.",
+      "answer": "mechanical",
+      "explanation": "The force on the current-carrying coil in the magnetic field turns the coil, which is mechanical energy.",
+      "commonMistake": "Writing magnetic energy, which is only the field that makes the conversion possible."
+    },
+    {
+      "id": "icse-10-phy-q-elec-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State Ohm's law and write the formula that follows from it.",
+      "answer": "Ohm's law states that, at constant temperature, the current through a conductor is directly proportional to the potential difference across its ends. This gives V = I R, where the constant R is the resistance of the conductor.",
+      "explanation": "The statement must include the condition of constant temperature.",
+      "commonMistake": "Leaving out the constant temperature and so losing a mark."
+    },
+    {
+      "id": "icse-10-phy-q-elec-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Name the factors on which the resistance of a wire depends and state how it changes with each.",
+      "answer": "The resistance depends on the length of the wire, its area of cross-section, the material and the temperature. It is directly proportional to the length, inversely proportional to the area of cross-section, and it increases with temperature for a metal. The material is described by its specific resistance in R = rho l / A.",
+      "explanation": "Each factor needs the direction of the change as well as its name.",
+      "commonMistake": "Saying that resistance depends on the current or the voltage."
+    },
+    {
+      "id": "icse-10-phy-q-elec-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Why are the lamps and appliances in a house connected in parallel and not in series?",
+      "answer": "In parallel each appliance gets the full supply voltage, so it works at its rated power. Each can be switched on and off independently without affecting the others. In series the same current would pass through all of them, the voltage would be shared, and the failure or switching off of one would cut off the rest.",
+      "explanation": "Give the voltage reason first, then independence.",
+      "commonMistake": "Saying only that parallel is cheaper or that it uses less current."
+    },
+    {
+      "id": "icse-10-phy-q-elec-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is the function of a fuse, and what is it made of? Why must its rating be only a little above the normal current?",
+      "answer": "A fuse protects the circuit and the appliance from an excessive current. It is a wire of an alloy of tin and lead with a low melting point, and it melts when too large a current heats it, so the circuit is broken. Its rating must be only a little above the normal current because a much larger rating would let a dangerous current flow before it melted.",
+      "explanation": "The fuse works by the heating effect of current.",
+      "commonMistake": "Saying that a fuse reduces the current instead of breaking the circuit."
+    },
+    {
+      "id": "icse-10-phy-q-elec-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is earthing and why is the metal body of an electric iron earthed?",
+      "answer": "Earthing is joining the metal body of an appliance through the earth wire to a metal plate buried in the ground. If the live wire touches the body by a fault, the body would be at a high potential and a person touching it would get a shock. With earthing, a large current flows through the earth wire to the ground, the fuse blows and the supply is cut off, so the user is safe.",
+      "explanation": "Say what goes wrong without earthing and what happens with it.",
+      "commonMistake": "Saying that the earth wire carries the normal working current."
+    },
+    {
+      "id": "icse-10-phy-q-elec-14",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Resistors of 2 ohm and 4 ohm are connected in series to a 12 V battery. Find the total resistance, the current in the circuit and the potential difference across each resistor.",
+      "answer": "Total resistance R = 2 + 4 = 6 ohm. Current I = V / R = 12 / 6 = 2 A. Potential difference across the 2 ohm resistor = 2 x 2 = 4 V, and across the 4 ohm resistor = 2 x 4 = 8 V. The two add to 4 + 8 = 12 V, which equals the battery voltage.",
+      "explanation": "In series the same current flows through both, and the voltages add to the supply voltage.",
+      "commonMistake": "Dividing the 12 V equally between the two resistors."
+    },
+    {
+      "id": "icse-10-phy-q-elec-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Three resistors of 6 ohm, 3 ohm and 2 ohm are connected in parallel across a 6 V battery. Find the combined resistance, the total current and the current through each resistor.",
+      "answer": "1 / R = 1/6 + 1/3 + 1/2 = 1/6 + 2/6 + 3/6 = 6/6 = 1, so R = 1 ohm. Total current = 6 / 1 = 6 A. Each resistor has the full 6 V across it, so the currents are 6 / 6 = 1 A, 6 / 3 = 2 A and 6 / 2 = 3 A. Their sum is 1 + 2 + 3 = 6 A, which equals the total current.",
+      "explanation": "In parallel the voltage is the same across each branch, and the branch currents add to the total.",
+      "commonMistake": "Adding the three resistors to get 11 ohm."
+    },
+    {
+      "id": "icse-10-phy-q-elec-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "An electric bulb is marked 220 V, 100 W. Find the resistance of its filament and the current it draws when it is used on a 220 V supply.",
+      "answer": "R = V squared / P = 220 x 220 / 100 = 48400 / 100 = 484 ohm. I = P / V = 100 / 220 = 5/11 A, which is about 0.45 A.",
+      "explanation": "The power rating and the voltage rating together fix both the resistance and the current.",
+      "commonMistake": "Using 100 W and 220 V as if the power were the current."
+    },
+    {
+      "id": "icse-10-phy-q-elec-17",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "An electric iron of power 1.5 kW is used for 2 hours every day. Find the energy consumed in 30 days in kWh and its cost at Rs 7 per unit.",
+      "answer": "Energy per day = 1.5 kW x 2 h = 3 kWh. In 30 days the energy is 3 x 30 = 90 kWh, which is 90 units. Cost = 90 x 7 = Rs 630.",
+      "explanation": "Multiply the power in kW by the time in hours to get the energy in units.",
+      "commonMistake": "Converting the power to watt and then forgetting to convert back to units."
+    },
+    {
+      "id": "icse-10-phy-q-elec-18",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A heater is rated 2 kW and works on a 220 V supply. Find the current it draws. Which of the fuses of rating 5 A, 10 A and 15 A should be used, and why?",
+      "answer": "I = P / V = 2000 / 220 = 100/11 A, which is about 9.1 A. The fuse must carry this current without melting and must still blow soon after a fault, so the 10 A fuse is suitable. The 5 A fuse is below the working current and would blow at once. The 15 A fuse is too far above the working current and would allow a dangerous overload.",
+      "explanation": "The ideal rating is the smallest standard value above the working current.",
+      "commonMistake": "Choosing the largest fuse in the belief that it is safest."
+    },
+    {
+      "id": "icse-10-phy-q-elec-19",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "An electric heater has a resistance of 55 ohm and is connected to a 220 V supply. Find the current and the power of the heater.",
+      "answer": "I = V / R = 220 / 55 = 4 A. Power P = V I = 220 x 4 = 880 W. As a check, P = I squared R = 4 x 4 x 55 = 880 W.",
+      "explanation": "The two forms of the power formula must give the same result.",
+      "commonMistake": "Using the power formula with the resistance and voltage multiplied together."
+    },
+    {
+      "id": "icse-10-phy-q-elec-20",
+      "type": "analytical",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "A current of 2 A flows through a resistor of 5 ohm. Find the power dissipated in the resistor and the energy changed to heat in 10 s.",
+      "answer": "Power P = I squared R = 2 x 2 x 5 = 20 W. Energy in 10 s = P x t = 20 x 10 = 200 J.",
+      "explanation": "Power times time gives the energy in joule.",
+      "commonMistake": "Using I times R, which gives the potential difference, as the power."
+    },
+    {
+      "id": "icse-10-phy-q-elec-21",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State the right-hand thumb rule for the direction of the magnetic field around a straight current-carrying wire.",
+      "answer": "Hold the wire in the right hand with the thumb stretched along the direction of the current. The curled fingers then show the direction of the circular magnetic field around the wire.",
+      "explanation": "The thumb gives the current and the fingers give the field.",
+      "commonMistake": "Swapping the roles, so that the fingers are taken as the current."
+    },
+    {
+      "id": "icse-10-phy-q-elec-22",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is an electromagnet? Name three factors on which its strength depends and give one use.",
+      "answer": "An electromagnet is a coil of insulated wire wound on a soft iron core, which becomes a strong magnet when a current flows in the coil and loses most of its magnetism when the current is switched off. Its strength increases with the current, with the number of turns of the coil and with the use of a soft iron core. It is used in an electric bell, or in a crane for lifting scrap iron.",
+      "explanation": "Soft iron is used because it magnetises strongly and demagnetises easily.",
+      "commonMistake": "Using steel for the core, which stays magnetised after the current is switched off."
+    },
+    {
+      "id": "icse-10-phy-q-elec-23",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State Fleming's left-hand rule. What does each finger show?",
+      "answer": "Stretch the forefinger, the middle finger and the thumb of the left hand at right angles to each other. If the forefinger points along the magnetic field and the middle finger along the current, then the thumb points along the force on the conductor, which is the direction of its motion.",
+      "explanation": "The rule is used to find the direction in which a current-carrying conductor moves in a field.",
+      "commonMistake": "Using the right hand, which belongs to the rule for induced current."
+    },
+    {
+      "id": "icse-10-phy-q-elec-24",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Name the main parts of a simple d.c. motor and state the function of each. Which energy change takes place in it?",
+      "answer": "The armature is a rectangular coil of insulated copper wire that carries the current and turns. The field magnet is a strong magnet that supplies the magnetic field in which the coil lies. The split-ring commutator reverses the current in the coil every half turn so that the coil keeps turning in the same direction. The carbon brushes press against the split rings and carry current from the battery to the coil. Electrical energy is changed into mechanical energy.",
+      "explanation": "Name each part and give its function in one clause.",
+      "commonMistake": "Describing the generator, in which mechanical energy is changed into electrical energy."
+    },
+    {
+      "id": "icse-10-phy-q-elec-25",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between a short circuit and an overload. How does a fuse help in each case?",
+      "answer": "A short circuit is caused when the live and the neutral wires touch each other directly, so the resistance falls almost to zero and a very large current flows. An overload is caused by connecting too many appliances to one circuit, so the total current rises above the safe value. In both cases the excess current heats the fuse wire, which melts and breaks the circuit before the wiring catches fire.",
+      "explanation": "The cause is different but the effect, a large current, and the protection are the same.",
+      "commonMistake": "Saying that a short circuit is the same as a switch being off."
+    },
+    {
+      "id": "icse-10-phy-q-elec-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A wire of resistance 8 ohm is cut into two equal pieces and the pieces are connected in parallel. Find the resistance of the combination. How does it compare with the resistance of the original wire?",
+      "answer": "Each half has half the length, so its resistance is 8 / 2 = 4 ohm. Two 4 ohm resistors in parallel give R = 4 x 4 / (4 + 4) = 16 / 8 = 2 ohm. This is one quarter of the 8 ohm of the original wire, because the length is halved and the area of cross-section is doubled, so the resistance falls by a factor of 2 x 2 = 4.",
+      "explanation": "Halving the length halves the resistance, and putting two equal pieces in parallel halves it again.",
+      "commonMistake": "Taking the parallel combination of the two halves as 8 ohm."
+    }
+  ]
+}

@@ -1,0 +1,646 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-refraction-plane",
+  "title": "Refraction of Light",
+  "kind": "physics",
+  "tagline": "Laws of refraction, refractive index, apparent depth, critical angle, total internal reflection and prisms",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for the CISCE ICSE Class X Physics syllabus (official-verified baseline, examination year 2027). Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter explains why light bends when it passes from one transparent medium to another. The cause is a change in the speed of light, and the amount of bending is measured by the refractive index, which can be found from the angles or from the speeds. Refraction explains why a pool looks shallower than it is and how a glass block shifts a ray sideways. When light tries to leave a denser medium at a large enough angle it cannot emerge at all and is totally internally reflected, which explains the sparkle of a diamond, the working of prisms in periscopes and binoculars, and the way an optical fibre carries signals over long distances.",
+    "facts": [
+      {
+        "label": "Syllabus unit",
+        "value": "Refraction of Light"
+      },
+      {
+        "label": "Laws of refraction",
+        "value": "The rays and the normal lie in one plane; sin i / sin r is constant for a given pair of media"
+      },
+      {
+        "label": "Refractive index",
+        "value": "n = sin i / sin r = speed of light in vacuum / speed of light in the medium; it has no unit"
+      },
+      {
+        "label": "Real and apparent depth",
+        "value": "n = real depth / apparent depth"
+      },
+      {
+        "label": "Critical angle",
+        "value": "sin C = 1 / n, for light going from a denser to a rarer medium"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "refraction-and-its-laws",
+      "title": "Refraction and the laws of refraction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Light travels in a straight line in a single transparent medium, but its speed depends on the medium. It is greatest in vacuum, about 3 x 10^8 m per second, and smaller in water or glass. When a ray crosses the boundary between two media at an angle, the change of speed makes it change direction. This bending is called refraction. A ray that meets the boundary along the normal has its speed changed but is not bent."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Refraction",
+              "meaning": "The change in the direction of a ray of light when it passes obliquely from one transparent medium to another, caused by the change in the speed of light."
+            },
+            {
+              "term": "Angle of incidence and angle of refraction",
+              "meaning": "The angles that the incident ray and the refracted ray make with the normal at the point of incidence. They are written i and r."
+            },
+            {
+              "term": "Refractive index",
+              "meaning": "For light going from air or vacuum into a medium, n = sin i / sin r, which also equals the speed of light in vacuum divided by the speed of light in the medium. It has no unit."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "First law: the incident ray, the refracted ray and the normal at the point of incidence all lie in the same plane.",
+            "Second law, Snell's law: for light of one colour passing between two given media, sin i divided by sin r is constant. This constant is the refractive index of the second medium with respect to the first.",
+            "Going from a rarer to a denser medium the speed decreases and the ray bends towards the normal; going from a denser to a rarer medium the speed increases and the ray bends away from the normal.",
+            "Refractive index n = c / v, where c is the speed of light in vacuum and v is the speed in the medium. Since v is less than c, n is greater than 1 for every material. For water n is 4/3 and for glass n is 3/2.",
+            "The refractive index of medium 2 with respect to medium 1 is the speed in medium 1 divided by the speed in medium 2, which equals n of medium 2 divided by n of medium 1. For glass with respect to water this is (3/2) / (4/3) = 9/8."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A ray going from air into a liquid has sin i equal to 3/5 and sin r equal to 2/5. Find the refractive index of the liquid.",
+              "note": "n = sin i / sin r = (3/5) / (2/5) = 3/2."
+            },
+            {
+              "text": "Find the speed of light in glass of refractive index 3/2 and in water of refractive index 4/3. Take the speed of light in vacuum as 3 x 10^8 m per second.",
+              "note": "In glass v = c / n = 3 x 10^8 / (3/2) = 2 x 10^8 m per second. In water v = 3 x 10^8 / (4/3) = 2.25 x 10^8 m per second. Light is slower in glass because glass has the larger refractive index."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glass-block-and-apparent-depth",
+      "title": "Glass block, real depth and apparent depth",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a rectangular glass block the two faces are parallel. A slanting ray bends towards the normal on entering and away from the normal on leaving, by the same amount, so the emergent ray is parallel to the incident ray but shifted sideways. The sideways shift is called the lateral displacement. It is larger when the block is thicker, when the angle of incidence is larger and when the refractive index is larger, and it is zero for a ray that meets the faces along the normal."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Lateral displacement",
+              "meaning": "The perpendicular distance between the line of the incident ray and the line of the emergent ray."
+            },
+            {
+              "term": "Real depth",
+              "meaning": "The actual depth of an object below the surface of a transparent medium such as water."
+            },
+            {
+              "term": "Apparent depth",
+              "meaning": "The depth at which the object appears to be when viewed from directly above. It is less than the real depth when the observer is in the rarer medium."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "For a ray passing through a rectangular block the emergent ray is parallel to the incident ray because the bending on entry is exactly undone by the bending on exit.",
+            "Rays from an object under water bend away from the normal as they leave the water, so they seem to come from a point higher than the object. This makes a pool look shallower than it is and makes a pencil look bent at the water surface.",
+            "For an observer looking almost vertically down, refractive index = real depth / apparent depth, so apparent depth = real depth / refractive index.",
+            "For water the apparent depth is 3/4 of the real depth, so the object appears raised by one quarter of its real depth.",
+            "The same relation holds for a coin under a glass slab: the thicker the slab and the greater its refractive index, the more the coin is raised."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A coin lies at the bottom of a tank of water 24 cm deep. Find its apparent depth and the distance through which it appears raised. The refractive index of water is 4/3.",
+              "note": "Apparent depth = 24 / (4/3) = 18 cm. The coin appears raised by 24 - 18 = 6 cm."
+            },
+            {
+              "text": "A coin under a slab of glass looks to be 10 cm below the top surface although it is really 15 cm below. Find the refractive index of the glass.",
+              "note": "n = real depth / apparent depth = 15 / 10 = 3/2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "critical-angle-and-tir",
+      "title": "Critical angle and total internal reflection",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When light goes from a denser to a rarer medium it bends away from the normal, so the angle of refraction is larger than the angle of incidence. As the angle of incidence is increased, a stage comes when the refracted ray just grazes the boundary, making an angle of refraction of 90 degrees. The angle of incidence in the denser medium for which this happens is the critical angle C. For a larger angle of incidence there is no refracted ray at all. All the light is reflected back into the denser medium and obeys the laws of reflection. This is total internal reflection."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Critical angle",
+              "meaning": "The angle of incidence in the denser medium for which the angle of refraction in the rarer medium is 90 degrees."
+            },
+            {
+              "term": "Total internal reflection",
+              "meaning": "The complete reflection of a ray of light back into the denser medium when it meets the boundary with a rarer medium at an angle of incidence greater than the critical angle."
+            },
+            {
+              "term": "Denser and rarer medium",
+              "meaning": "The optically denser medium has the larger refractive index, so light travels more slowly in it. The rarer medium has the smaller refractive index."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Two conditions are needed for total internal reflection: the light must travel from the denser to the rarer medium, and the angle of incidence must be greater than the critical angle.",
+            "Applying Snell's law at the critical angle, with an angle of refraction of 90 degrees, gives n = 1 / sin C, so sin C = 1 / n. The greater the refractive index, the smaller the critical angle.",
+            "For glass sin C = 2/3, so C is about 42 degrees. For water sin C = 3/4, so C is about 49 degrees. For diamond, with n about 2.4, sin C = 5/12 and C is about 25 degrees.",
+            "A diamond sparkles because its critical angle is so small that light entering it is totally reflected many times before it finally leaves, mostly through the top facets.",
+            "A mirage is also due to total internal reflection. The air near hot ground is less dense and has a lower refractive index than the air above it, so a ray from the sky travelling downwards bends away from the normal in successive layers until it is totally reflected upwards, and seems to come from a pool of water on the ground.",
+            "Total internal reflection returns all the light, which is better than the reflection from a silvered mirror, so it is used in many optical devices."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find sin C for glass of refractive index 3/2 and for diamond of refractive index 12/5. How fast does light travel in the diamond? Take the speed of light in vacuum as 3 x 10^8 m per second.",
+              "note": "sin C = 1 / n. For glass sin C = 2/3 and for diamond sin C = 5/12, so diamond has the smaller critical angle. In diamond v = 3 x 10^8 / (12/5) = 1.25 x 10^8 m per second."
+            },
+            {
+              "text": "The critical angle of a material is such that sin C = 3/5. Find its refractive index.",
+              "note": "n = 1 / sin C = 5/3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prisms-and-optical-fibres",
+      "title": "Prisms, optical fibres and the deviation of a ray",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A right-angled isosceles prism has angles of 45, 45 and 90 degrees. Glass has a critical angle of about 42 degrees, which is less than 45 degrees, so a ray that meets a face of the prism at 45 degrees inside the glass is totally reflected. This makes the prism a better reflector than a silvered mirror, which absorbs some light and tarnishes with time."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Optical fibre",
+              "meaning": "A thin flexible strand of glass or plastic with a core of high refractive index surrounded by a cladding of lower refractive index. It carries light along its length by repeated total internal reflection."
+            },
+            {
+              "term": "Angle of deviation",
+              "meaning": "The angle between the direction of the incident ray and the direction of the emergent ray after passing through a prism."
+            },
+            {
+              "term": "Periscope",
+              "meaning": "An instrument used to see over an obstacle. In a prism periscope two right-angled prisms each turn the ray through 90 degrees."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Turning a ray through 90 degrees: the ray enters one of the two equal faces along the normal and goes into the glass undeviated. It meets the long face, the hypotenuse, at 45 degrees, is totally reflected through 90 degrees and leaves through the other equal face along the normal.",
+            "Turning a ray through 180 degrees: the ray enters the long face along the normal, meets each equal face in turn at 45 degrees and is totally reflected twice. It returns parallel to the incident ray but in the opposite direction. This is used in prism binoculars to fold the path of light and to turn the image the right way up.",
+            "In a periscope two right-angled isosceles prisms face each other with their long faces parallel, so that the ray from a distant object is turned through 90 degrees twice and reaches the eye of an observer hidden behind an obstacle.",
+            "An optical fibre keeps light inside because the rays meet the boundary between the core and the cladding at angles greater than the critical angle. Fibres carry telephone and internet signals with little loss, and in an endoscope they let a doctor look inside the body.",
+            "In refraction through a triangular prism the ray bends towards the base at each of the two faces, so the emergent ray is turned from its original direction. The angle of deviation is the angle between the incident ray and the emergent ray, and the ray always bends towards the base of the prism."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A ray meets the long face of a glass prism at 45 degrees inside the glass, of refractive index 3/2. Is it totally reflected?",
+              "note": "sin C = 2/3. The square of sin 45 degrees is 1/2 and the square of 2/3 is 4/9. Since 1/2 is greater than 4/9, sin 45 degrees is greater than sin C, so 45 degrees is greater than the critical angle and the ray is totally reflected."
+            },
+            {
+              "text": "Through what angle is a ray turned in the arrangement that uses two total internal reflections at 45 degrees?",
+              "note": "Each total internal reflection at 45 degrees turns the ray through 2 x 45 = 90 degrees. Two of them turn it through 90 + 90 = 180 degrees."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Refraction is the bending of light at the boundary between two media, caused by the change in the speed of light.",
+    "Laws of refraction: the incident ray, refracted ray and normal lie in one plane, and sin i / sin r is constant for a given pair of media.",
+    "Refractive index n = sin i / sin r = c / v. It has no unit and is greater than 1 for every material.",
+    "Going from a rarer to a denser medium the ray bends towards the normal; from a denser to a rarer medium it bends away from the normal.",
+    "A rectangular glass block gives an emergent ray parallel to the incident ray but displaced sideways.",
+    "Refractive index = real depth / apparent depth, so a submerged object appears raised.",
+    "sin C = 1 / n. Total internal reflection needs light going from denser to rarer medium at an angle of incidence greater than the critical angle.",
+    "A right-angled isosceles prism turns a ray through 90 or 180 degrees by total internal reflection, and an optical fibre carries light by repeated total internal reflection."
+  ],
+  "examFocus": [
+    "Write the laws of refraction as two separate statements: the first about the plane of the rays and the normal, the second about the constant ratio of sin i to sin r.",
+    "Measure both angles from the normal, not from the surface, and use the sines of the angles, not the angles themselves, in every refractive-index calculation.",
+    "For total internal reflection always state both conditions: light going from the denser to the rarer medium, and an angle of incidence greater than the critical angle.",
+    "In apparent depth questions say that the observer looks almost vertically down, use n = real depth / apparent depth, and give both depths in the same unit."
+  ],
+  "vocabulary": [
+    {
+      "word": "Refraction",
+      "meaning": "The bending of light when it passes obliquely from one transparent medium to another."
+    },
+    {
+      "word": "Normal",
+      "meaning": "The line drawn at right angles to the boundary at the point where the ray meets it."
+    },
+    {
+      "word": "Refractive index",
+      "meaning": "The ratio of the speed of light in vacuum to its speed in the medium, equal to sin i / sin r."
+    },
+    {
+      "word": "Rarer medium",
+      "meaning": "The medium with the smaller refractive index, in which light travels faster."
+    },
+    {
+      "word": "Denser medium",
+      "meaning": "The medium with the larger refractive index, in which light travels more slowly."
+    },
+    {
+      "word": "Critical angle",
+      "meaning": "The angle of incidence in the denser medium for which the angle of refraction is 90 degrees."
+    },
+    {
+      "word": "Total internal reflection",
+      "meaning": "The complete reflection of light back into the denser medium at an angle of incidence greater than the critical angle."
+    },
+    {
+      "word": "Lateral displacement",
+      "meaning": "The sideways shift between the incident ray and the emergent ray after a rectangular glass block."
+    },
+    {
+      "word": "Apparent depth",
+      "meaning": "The depth at which a submerged object appears to be when viewed from directly above."
+    },
+    {
+      "word": "Optical fibre",
+      "meaning": "A thin strand of glass or plastic that guides light by repeated total internal reflection."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-ref-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The bending of a ray of light when it passes obliquely from one transparent medium to another is called:",
+      "options": [
+        "reflection",
+        "refraction",
+        "dispersion",
+        "diffraction"
+      ],
+      "correctIndex": 1,
+      "answer": "refraction",
+      "explanation": "Refraction is the change of direction caused by the change in the speed of light at the boundary. Reflection sends the ray back into the first medium, and dispersion is the splitting of white light into its colours.",
+      "commonMistake": "Confusing refraction with reflection, in which the ray stays in the first medium."
+    },
+    {
+      "id": "icse-10-phy-q-ref-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A ray of light travelling in air enters a glass slab obliquely. Inside the glass the ray:",
+      "options": [
+        "bends towards the normal",
+        "bends away from the normal",
+        "continues without bending",
+        "is totally reflected"
+      ],
+      "correctIndex": 0,
+      "answer": "bends towards the normal",
+      "explanation": "Glass is optically denser than air, so light slows down in it and the ray bends towards the normal.",
+      "commonMistake": "Thinking that a denser medium always bends the ray away from the normal."
+    },
+    {
+      "id": "icse-10-phy-q-ref-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The refractive index of glass is 3/2. If the speed of light in vacuum is 3 x 10^8 m per second, the speed of light in glass is:",
+      "options": [
+        "2 x 10^8 m per second",
+        "4.5 x 10^8 m per second",
+        "1.5 x 10^8 m per second",
+        "3 x 10^8 m per second"
+      ],
+      "correctIndex": 0,
+      "answer": "2 x 10^8 m per second",
+      "explanation": "Speed in glass = c / n = 3 x 10^8 / (3/2) = 2 x 10^8 m per second. The value 4.5 x 10^8 comes from multiplying by n instead of dividing, which would make light faster than in vacuum, and 1.5 x 10^8 comes from dividing by 2.",
+      "commonMistake": "Multiplying the speed in vacuum by the refractive index instead of dividing by it."
+    },
+    {
+      "id": "icse-10-phy-q-ref-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The refractive index of water is 4/3. The sine of the critical angle for light going from water into air is:",
+      "options": [
+        "3/4",
+        "4/3",
+        "1/4",
+        "1/3"
+      ],
+      "correctIndex": 0,
+      "answer": "3/4",
+      "explanation": "At the critical angle sin C = 1 / n = 1 / (4/3) = 3/4. The value 4/3 cannot be a sine because a sine is never greater than 1.",
+      "commonMistake": "Giving the refractive index itself, instead of its reciprocal."
+    },
+    {
+      "id": "icse-10-phy-q-ref-05",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Total internal reflection of light can occur when light travels:",
+      "options": [
+        "from a rarer to a denser medium at any angle of incidence",
+        "from a denser to a rarer medium at an angle of incidence greater than the critical angle",
+        "from a denser to a rarer medium at an angle of incidence less than the critical angle",
+        "from air into glass at an angle of incidence of 90 degrees"
+      ],
+      "correctIndex": 1,
+      "answer": "from a denser to a rarer medium at an angle of incidence greater than the critical angle",
+      "explanation": "Both conditions are needed: the light must be moving from the denser to the rarer medium, and the angle of incidence must exceed the critical angle. From a rarer to a denser medium there is always a refracted ray.",
+      "commonMistake": "Remembering only that the light goes from denser to rarer, and forgetting the condition on the angle of incidence."
+    },
+    {
+      "id": "icse-10-phy-q-ref-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A ray enters one of the two equal faces of a right-angled isosceles glass prism along the normal and meets the long face. After total internal reflection it leaves the prism turned through:",
+      "options": [
+        "45 degrees",
+        "90 degrees",
+        "180 degrees",
+        "0 degrees"
+      ],
+      "correctIndex": 1,
+      "answer": "90 degrees",
+      "explanation": "The ray meets the long face at 45 degrees, which is greater than the critical angle of glass of about 42 degrees, so it is totally reflected. The angle between the incident and reflected rays is 2 x 45 = 90 degrees.",
+      "commonMistake": "Choosing 45 degrees because that is the angle of incidence at the long face."
+    },
+    {
+      "id": "icse-10-phy-q-ref-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The refractive index of a medium is the ratio of the speed of light in ______ to the speed of light in the medium.",
+      "answer": "vacuum",
+      "explanation": "The refractive index is n = c / v, where c is the speed of light in vacuum and v is its speed in the medium.",
+      "commonMistake": "Putting the speed in the medium in the numerator, which would give a value less than 1."
+    },
+    {
+      "id": "icse-10-phy-q-ref-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The angle of incidence in the denser medium for which the angle of refraction in the rarer medium is 90 degrees is called the ______ angle.",
+      "answer": "critical",
+      "explanation": "At this angle of incidence the refracted ray just grazes the boundary. For any larger angle of incidence total internal reflection takes place.",
+      "commonMistake": "Writing the angle of refraction, which is the 90 degrees already given in the definition."
+    },
+    {
+      "id": "icse-10-phy-q-ref-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State the two laws of refraction of light.",
+      "answer": "First law: the incident ray, the refracted ray and the normal at the point of incidence all lie in the same plane. Second law (Snell's law): for light of a given colour passing between two given media, the ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant.",
+      "explanation": "The constant in the second law is the refractive index of the second medium with respect to the first.",
+      "commonMistake": "Stating the ratio of the angles instead of the ratio of their sines."
+    },
+    {
+      "id": "icse-10-phy-q-ref-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why does a ray of light bend towards the normal when it passes from air into water?",
+      "answer": "Water is optically denser than air, so light travels more slowly in water than in air. The change of speed at the boundary makes the oblique ray change direction, and because the speed decreases the ray bends towards the normal.",
+      "explanation": "The cause of refraction is the change in the speed of light, and the direction of bending follows from whether the speed falls or rises.",
+      "commonMistake": "Saying that water pulls the ray towards the normal, instead of giving the change in speed as the cause."
+    },
+    {
+      "id": "icse-10-phy-q-ref-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the refractive index of a medium in two ways. Why does it have no unit?",
+      "answer": "For a ray passing from air or vacuum into the medium, the refractive index is n = sin i / sin r, the ratio of the sine of the angle of incidence to the sine of the angle of refraction. It is also n = c / v, the speed of light in vacuum divided by the speed of light in the medium. It has no unit because each form is a ratio of two quantities of the same kind, so the units cancel.",
+      "explanation": "Since v is always less than c, the refractive index of every material is greater than 1.",
+      "commonMistake": "Saying that the refractive index is measured in metres per second because it involves speed."
+    },
+    {
+      "id": "icse-10-phy-q-ref-12",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A swimming pool of real depth 2 m looks less deep when viewed from the edge, looking almost vertically down. Explain why, and find the apparent depth. The refractive index of water is 4/3.",
+      "answer": "Rays from the bottom bend away from the normal as they leave the water, so they appear to come from a point nearer the surface than the bottom. The apparent depth is real depth / n = 2 / (4/3) = 3/2 = 1.5 m.",
+      "explanation": "The apparent depth is three quarters of the real depth, so the bottom looks raised by 0.5 m.",
+      "commonMistake": "Multiplying the real depth by the refractive index, which would make the pool look deeper."
+    },
+    {
+      "id": "icse-10-phy-q-ref-13",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A ray of light goes from air into water of refractive index 4/3 with sin i equal to 4/5. Find sin r, state whether the ray bends towards or away from the normal, and find the speed of light in water. Take the speed of light in vacuum as 3 x 10^8 m per second.",
+      "answer": "sin r = sin i / n = (4/5) / (4/3) = 3/5. Since 3/5 is less than 4/5, r is less than i, so the ray bends towards the normal. The speed in water is v = c / n = 3 x 10^8 / (4/3) = 2.25 x 10^8 m per second.",
+      "explanation": "The ray slows down from 3 x 10^8 to 2.25 x 10^8 m per second, which is consistent with bending towards the normal.",
+      "commonMistake": "Writing sin r = n x sin i for light going from air into the denser medium."
+    },
+    {
+      "id": "icse-10-phy-q-ref-14",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A coin lies at the bottom of a tank filled with water to a depth of 24 cm. Taking the refractive index of water as 4/3, find the apparent depth of the coin and the distance through which it appears to be raised. If the water is replaced by another liquid in which the apparent depth is 16 cm, find the refractive index of that liquid.",
+      "answer": "Apparent depth in water = real depth / n = 24 / (4/3) = 18 cm. The coin appears raised by 24 - 18 = 6 cm. For the other liquid n = real depth / apparent depth = 24 / 16 = 3/2.",
+      "explanation": "The liquid with the larger refractive index makes the coin look shallower, which is why 16 cm is less than 18 cm.",
+      "commonMistake": "Using the apparent depth in the numerator, which would give a refractive index less than 1."
+    },
+    {
+      "id": "icse-10-phy-q-ref-15",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A coin under a thick glass slab looks to be 8 cm below the top surface when it is really 12 cm below. Find the refractive index of the glass and the speed of light in it. Take the speed of light in vacuum as 3 x 10^8 m per second.",
+      "answer": "n = real depth / apparent depth = 12 / 8 = 3/2. The speed in glass is v = c / n = 3 x 10^8 / (3/2) = 2 x 10^8 m per second.",
+      "explanation": "Both depths must be in the same unit, and the observer must look almost vertically down for this relation to hold.",
+      "commonMistake": "Dividing the apparent depth by the real depth and getting 2/3, which is less than 1."
+    },
+    {
+      "id": "icse-10-phy-q-ref-16",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Light inside glass of refractive index 3/2 meets the glass-air boundary. (a) If sin i = 1/2, find sin r in air. (b) If sin i = 3/4, find the value that sin r would have and say what actually happens to the ray.",
+      "answer": "(a) sin r = n x sin i = (3/2) x (1/2) = 3/4. This is less than 1, so the ray emerges into air and bends away from the normal. (b) sin r = (3/2) x (3/4) = 9/8, which is greater than 1. No angle has such a sine, so there is no refracted ray, and the light is totally internally reflected. This agrees with the critical angle, for which sin C = 2/3, because 3/4 is greater than 2/3.",
+      "explanation": "When light goes from the denser to the rarer medium the formula is sin r = n x sin i, since n is the index of the denser medium.",
+      "commonMistake": "Using sin r = sin i / n for light leaving glass, which is the formula for light entering it."
+    },
+    {
+      "id": "icse-10-phy-q-ref-17",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State the two conditions necessary for total internal reflection of light.",
+      "answer": "The light must travel from a denser medium to a rarer medium, and the angle of incidence in the denser medium must be greater than the critical angle for the pair of media.",
+      "explanation": "Both conditions must be stated, since either one alone is not enough.",
+      "commonMistake": "Giving only the first condition and leaving out the critical angle."
+    },
+    {
+      "id": "icse-10-phy-q-ref-18",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why does a diamond sparkle more than a piece of glass of the same shape?",
+      "answer": "The refractive index of diamond is about 2.4, so sin C = 1 / n = 5/12 and the critical angle is only about 25 degrees, much less than the 42 degrees for glass. Light entering the diamond meets its faces at angles greater than this and is totally reflected many times before it finally leaves, mostly through the top facets, so the diamond sparkles brilliantly.",
+      "explanation": "The facets are cut so that the light is reflected inside several times.",
+      "commonMistake": "Saying that diamond is brighter because it is harder or because it reflects like a mirror."
+    },
+    {
+      "id": "icse-10-phy-q-ref-19",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Describe, with the path of the ray, how a right-angled isosceles prism turns a ray of light through 90 degrees.",
+      "answer": "The ray enters one of the two equal faces along the normal, so it passes into the glass without bending. It then meets the long face, the hypotenuse, at an angle of incidence of 45 degrees, which is greater than the critical angle of glass, about 42 degrees. It is totally reflected, turned through 2 x 45 = 90 degrees, and leaves through the other equal face along the normal without further bending.",
+      "explanation": "This arrangement is used in a prism periscope.",
+      "commonMistake": "Saying that the ray is refracted at the long face, when it is totally reflected there."
+    },
+    {
+      "id": "icse-10-phy-q-ref-20",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Describe how a right-angled isosceles prism can turn a ray through 180 degrees. Why is a ray meeting each equal face at 45 degrees totally reflected in glass of refractive index 3/2?",
+      "answer": "The ray enters the long face along the normal, so it is not bent. It meets one equal face at 45 degrees and is totally reflected, then meets the other equal face at 45 degrees and is totally reflected again. Each reflection turns it through 90 degrees, so in all it turns through 90 + 90 = 180 degrees and comes back parallel to its original path. For glass sin C = 2/3. Now sin 45 degrees squared is 1/2 and (2/3) squared is 4/9; since 1/2 is greater than 4/9, sin 45 degrees is greater than sin C, so 45 degrees is greater than the critical angle.",
+      "explanation": "This arrangement is used in prism binoculars to fold the path of light and to turn the image the right way up.",
+      "commonMistake": "Thinking that the ray is turned through 90 degrees once only, because the second face is overlooked."
+    },
+    {
+      "id": "icse-10-phy-q-ref-21",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is an optical fibre? State one use of it.",
+      "answer": "An optical fibre is a thin flexible strand of glass or plastic with a core of high refractive index surrounded by a cladding of lower refractive index. Light entering the core meets the boundary at angles greater than the critical angle and is carried along it by repeated total internal reflection. It is used to carry telephone and internet signals, and in an endoscope to look inside the body.",
+      "explanation": "The signal can follow a bent path because the light is reflected each time it reaches the boundary.",
+      "commonMistake": "Saying that the light travels through the fibre by refraction, instead of total internal reflection."
+    },
+    {
+      "id": "icse-10-phy-q-ref-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "The refractive index of water is 4/3 and that of glass is 3/2. Taking the speed of light in vacuum as 3 x 10^8 m per second, find the speed of light in water, the speed of light in glass, and the refractive index of glass with respect to water.",
+      "answer": "Speed in water = 3 x 10^8 / (4/3) = 2.25 x 10^8 m per second. Speed in glass = 3 x 10^8 / (3/2) = 2 x 10^8 m per second. The refractive index of glass with respect to water is (3/2) / (4/3) = 9/8. This agrees with the ratio of the speeds, speed in water / speed in glass = 2.25 / 2 = 9/8.",
+      "explanation": "Light travels more slowly in glass than in water, so glass is the denser of the two.",
+      "commonMistake": "Dividing the index of water by the index of glass, which gives 8/9, the index of water with respect to glass."
+    },
+    {
+      "id": "icse-10-phy-q-ref-23",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "A ray of light passes obliquely through a rectangular glass block. How does the direction of the emergent ray compare with that of the incident ray? What is meant by lateral displacement?",
+      "answer": "The emergent ray is parallel to the incident ray, because the bending towards the normal on entering is exactly undone by the bending away from the normal on leaving. The ray is shifted sideways, and this perpendicular distance between the line of the incident ray and the line of the emergent ray is called the lateral displacement.",
+      "explanation": "A thicker block, a larger angle of incidence and a larger refractive index all give a larger lateral displacement.",
+      "commonMistake": "Saying that the emergent ray is bent through the same angle as the incident ray, instead of being parallel to it."
+    },
+    {
+      "id": "icse-10-phy-q-ref-24",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The lateral displacement of a ray of light passing through a rectangular glass block is zero when the angle of incidence is:",
+      "options": [
+        "0 degrees",
+        "30 degrees",
+        "45 degrees",
+        "60 degrees"
+      ],
+      "correctIndex": 0,
+      "answer": "0 degrees",
+      "explanation": "When the ray meets the face along the normal it is not bent at either face, so it goes straight through with no sideways shift.",
+      "commonMistake": "Choosing 45 degrees, which gives a displacement that is not zero."
+    },
+    {
+      "id": "icse-10-phy-q-ref-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Compare the time taken by light to travel 2 m in air with the time taken to travel 2 m in glass of refractive index 3/2. Take the speed of light in air as 3 x 10^8 m per second.",
+      "answer": "Time in air = 2 / (3 x 10^8) = (2/3) x 10^-8 s. In glass the speed is 2 x 10^8 m per second, so the time is 2 / (2 x 10^8) = 1 x 10^-8 s. Light takes (1/3) x 10^-8 s longer in the glass. The time in glass is 1 / (2/3) = 3/2 = 1.5 times the time in air, which equals the refractive index.",
+      "explanation": "The ratio of the times is the refractive index because the distances are equal and the speeds differ by that factor.",
+      "commonMistake": "Thinking that light takes less time in glass because the glass is a denser material."
+    },
+    {
+      "id": "icse-10-phy-q-ref-26",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain, in words, how a mirage is formed on a hot road or in a desert.",
+      "answer": "The air close to the hot ground is hotter and less dense than the air above it, so its refractive index is lower. A ray from the sky travelling downwards passes into layers of lower and lower refractive index and bends away from the normal each time. At some layer the angle of incidence exceeds the critical angle and the ray is totally internally reflected upwards. The observer then sees an inverted image of the sky which looks like a pool of water on the ground.",
+      "explanation": "The mirage is an optical effect due to total internal reflection and not a real pool of water.",
+      "commonMistake": "Saying that the ground reflects the sky like a mirror, without mentioning the change of refractive index of the air."
+    },
+    {
+      "id": "icse-10-phy-q-ref-27",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is the angle of deviation of a prism? Towards which part of the prism does a ray of light bend on passing through it?",
+      "answer": "The angle of deviation is the angle between the direction of the incident ray and the direction of the emergent ray, that is, the angle through which the ray is turned from its original direction. A ray passing through a prism bends towards the base of the prism.",
+      "explanation": "The ray bends at both faces, in the same sense each time, so the two bendings add up.",
+      "commonMistake": "Saying that the ray bends towards the apex of the prism."
+    }
+  ]
+}

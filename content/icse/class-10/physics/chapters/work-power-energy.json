@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-work-energy",
+  "title": "Work, Power and Energy",
+  "kind": "physics",
+  "tagline": "Work, kinetic and potential energy, conservation of energy, power and the commercial unit of energy",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for the CISCE ICSE Class X Physics syllabus (official-verified baseline, examination year 2027). Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter connects force to energy. Work is done when a force moves a body in the direction of the force, and the energy a body possesses is its capacity to do work. A moving body has kinetic energy, a body held at a height has potential energy, and when a body falls or swings the two change into each other while their total stays constant, which is the law of conservation of energy. Power measures how fast work is done, and the kilowatt hour is the commercial unit in which household electrical energy is bought. Throughout the chapter, take g as 10 metres per second squared, and ignore air resistance and friction unless a question says otherwise.",
+    "facts": [
+      { "label": "Syllabus unit", "value": "Work, Power and Energy" },
+      { "label": "Work", "value": "W = force x distance moved in the direction of the force; SI unit joule" },
+      { "label": "Kinetic energy", "value": "1/2 m v squared, the energy due to motion" },
+      { "label": "Potential energy", "value": "m g h, the energy due to position above a reference level" },
+      { "label": "Power", "value": "P = W / t; SI unit watt; 1 hp = 746 W; 1 kWh = 3.6 x 10^6 J" }
+    ]
+  },
+  "learn": [
+    {
+      "id": "work",
+      "title": "Work",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In physics, work is done only when a force makes a body move. The work done by a force is the product of the force and the distance moved by the body in the direction of the force. A student who pushes hard against a wall may feel tired, but if the wall does not move, no work is done on the wall, because the displacement is zero."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Work", "meaning": "The product of the force and the distance moved in the direction of the force, W = F x d. It is a scalar." },
+            { "term": "Joule", "meaning": "The SI unit of work. One joule is the work done when a force of 1 newton moves a body through 1 metre in the direction of the force." },
+            { "term": "Kilogram force metre", "meaning": "A gravitational unit of work, the work done in raising 1 kg through 1 m. Since 1 kgf = 10 N with g = 10 m per second squared, 1 kgf m = 10 J." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Work is done only if there is a displacement, and only the part of the force along the displacement counts.",
+            "If the force acts at right angles to the displacement, the work done by that force is zero. A person carrying a suitcase along a level road applies an upward force, but the displacement is horizontal, so he does no work against gravity.",
+            "Work done in lifting a body of mass m through a height h is m x g x h, because the force needed is its weight mg.",
+            "Work is positive when the force helps the motion and negative when the force opposes it, as friction does on a sliding block."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A force of 50 N moves a body through 4 m in the direction of the force. Find the work done.",
+              "note": "Work = 50 x 4 = 200 J."
+            },
+            {
+              "text": "A body of mass 5 kg is lifted through 2 m. Find the work done in joule and in kgf m. Take g as 10 m per second squared.",
+              "note": "Work = m g h = 5 x 10 x 2 = 100 J. In gravitational units it is 5 kgf x 2 m = 10 kgf m, and 10 kgf m x 10 = 100 J, which agrees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kinetic-and-potential-energy",
+      "title": "Energy, kinetic energy and potential energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The energy of a body is its capacity to do work, and it is measured in the same unit as work, the joule. Energy exists in many forms: mechanical, heat, light, sound, electrical, chemical and nuclear. Mechanical energy has two parts, the kinetic energy a body has because it is moving and the potential energy it has because of its position or state."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Kinetic energy", "meaning": "The energy a body possesses by virtue of its motion, KE = 1/2 m v squared." },
+            { "term": "Potential energy", "meaning": "The energy a body possesses by virtue of its position or state. Gravitational potential energy at a height h is PE = m g h." },
+            { "term": "Energy", "meaning": "The capacity of a body to do work, measured in joule." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Potential energy: to lift a body of mass m through a height h, a force equal to its weight mg must act through the distance h, so the work done is mgh. This work is stored in the body as potential energy.",
+            "Kinetic energy: if a constant force F accelerates a body of mass m from rest to speed v over a distance s, then v squared = 2as, so the work done, F x s = m a s = 1/2 m v squared, is stored as kinetic energy.",
+            "Kinetic energy depends on the square of the speed, so doubling the speed makes the kinetic energy four times as large.",
+            "Potential energy is always measured from a chosen reference level, usually the ground. Examples are water stored behind a dam, a stretched spring and a drawn bow.",
+            "Kinetic energy is never negative, because mass is positive and the square of the speed is positive."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the kinetic energy of a body of mass 2 kg moving at 6 m per second.",
+              "note": "KE = 1/2 x 2 x 6 squared = 1/2 x 2 x 36 = 36 J."
+            },
+            {
+              "text": "Find the potential energy of a body of mass 3 kg held 5 m above the ground. Take g as 10 m per second squared.",
+              "note": "PE = m g h = 3 x 10 x 5 = 150 J."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conservation-of-energy",
+      "title": "Transformation and conservation of energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Energy can change from one form to another, but it is never created or destroyed. The law of conservation of energy states that the total energy of an isolated system remains constant. For a body falling freely, the potential energy lost is exactly equal to the kinetic energy gained, so at every point the sum of the two is the same as the potential energy at the start."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Free fall: at the top the body has only potential energy mgh. After falling a distance x its potential energy is mg(h - x) and its kinetic energy is mgx, so the sum is still mgh. Just before it reaches the ground all of mgh has become kinetic energy.",
+            "Simple pendulum: at the extreme positions the bob is momentarily at rest and has only potential energy; at the lowest point it has only kinetic energy and its speed is greatest. The energy changes between the two forms and the total stays constant if air resistance is ignored.",
+            "In real life some mechanical energy is changed to heat and sound by friction and air resistance, so a pendulum slowly comes to rest. The energy is not lost; it is spread into the surroundings as heat.",
+            "Everyday conversions: a microphone changes sound to electrical energy, a loudspeaker changes electrical to sound, a dynamo changes mechanical to electrical, a bulb changes electrical to light and heat, and a burning fuel changes chemical energy to heat and light."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A ball of mass 0.5 kg is dropped from a height of 20 m. Find its speed on reaching the ground and check that the kinetic energy equals the potential energy at the top. Take g as 10 m per second squared.",
+              "note": "v squared = 2 g h = 2 x 10 x 20 = 400, so v = 20 m per second. KE = 1/2 x 0.5 x 400 = 100 J, and PE at the top = 0.5 x 10 x 20 = 100 J, which agree."
+            },
+            {
+              "text": "A roller coaster car of mass 400 kg starts from rest at the top of a track 5 m above the lowest point. Ignoring friction, find its speed at the bottom and its kinetic energy there. Take g as 10 m per second squared.",
+              "note": "v squared = 2 x 10 x 5 = 100, so v = 10 m per second. KE = 1/2 x 400 x 100 = 20000 J, equal to the PE at the top, 400 x 10 x 5 = 20000 J."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "Power and the commercial unit of energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two machines may do the same work, but the one that finishes it sooner is more powerful. Power is the rate of doing work, so P = W / t. Its SI unit is the watt, which is one joule per second. Larger units are the kilowatt, 1000 W, and the horse power, 1 hp = 746 W."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Power", "meaning": "The rate of doing work, or the work done per unit time. P = W / t." },
+            { "term": "Watt", "meaning": "The SI unit of power. One watt is the power of a machine that does 1 joule of work in 1 second." },
+            { "term": "Kilowatt hour", "meaning": "The commercial unit of electrical energy, the energy used by a 1 kW appliance in 1 hour. 1 kWh = 1000 W x 3600 s = 3.6 x 10^6 J." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Power can also be written as energy transferred per second, so a 100 W lamp changes 100 J of electrical energy every second.",
+            "The kilowatt hour is a unit of energy, not of power, because it is power multiplied by time.",
+            "Energy in kWh = power in kW x time in hours. Dividing by 1000 converts watt to kilowatt before multiplying by the hours.",
+            "The electricity bill is the number of kWh used, called units, multiplied by the cost of one unit."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A motor does 600 J of work in 20 s. Find its power.",
+              "note": "P = W / t = 600 / 20 = 30 W."
+            },
+            {
+              "text": "A 100 W lamp is used for 10 hours. Find the energy consumed in kWh.",
+              "note": "Energy = 100 W x 10 h = 1000 Wh = 1 kWh, which is 3.6 x 10^6 J."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Work = force x distance moved in the direction of the force; the SI unit is the joule.",
+    "No work is done if the displacement is zero or if the force is at right angles to the displacement.",
+    "Kinetic energy = 1/2 m v squared; doubling the speed makes the kinetic energy four times as large.",
+    "Potential energy = m g h, measured from a chosen reference level.",
+    "Energy changes from one form to another, and the total energy of an isolated system stays constant.",
+    "In free fall, potential energy lost equals kinetic energy gained, so v squared = 2 g h from rest.",
+    "Power = work / time; the SI unit is the watt and 1 hp = 746 W.",
+    "1 kWh = 3.6 x 10^6 J, and kWh is a unit of energy, not of power."
+  ],
+  "examFocus": [
+    "Define work with the words in the direction of the force, and give the joule as 1 N moving a body through 1 m in that direction.",
+    "For a falling body, equate mgh at the top with 1/2 m v squared at the bottom, and show that the mass cancels, so the speed does not depend on the mass.",
+    "Convert every quantity to SI units first: grams to kilograms, minutes to seconds, kilowatts to watts, unless the answer is wanted in kWh.",
+    "Write the unit of every answer: joule for work and energy, watt for power, kWh for electricity bills."
+  ],
+  "vocabulary": [
+    { "word": "Work", "meaning": "The product of force and the distance moved in the direction of the force." },
+    { "word": "Energy", "meaning": "The capacity of a body to do work." },
+    { "word": "Kinetic energy", "meaning": "The energy of a body due to its motion." },
+    { "word": "Potential energy", "meaning": "The energy of a body due to its position or state." },
+    { "word": "Conservation of energy", "meaning": "The principle that energy is neither created nor destroyed, only changed from one form to another." },
+    { "word": "Power", "meaning": "The rate of doing work." },
+    { "word": "Joule", "meaning": "The SI unit of work and energy." },
+    { "word": "Watt", "meaning": "The SI unit of power, equal to one joule per second." },
+    { "word": "Kilowatt hour", "meaning": "The commercial unit of electrical energy, equal to 3.6 x 10^6 joule." }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-wpe-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of work is the:",
+      "options": ["joule", "newton", "watt", "newton metre per second"],
+      "correctIndex": 0,
+      "answer": "joule",
+      "explanation": "Work is force multiplied by distance, and its SI unit is the joule. The newton is the unit of force, and the watt, which is a newton metre per second, is the unit of power.",
+      "commonMistake": "Choosing the watt, which measures how fast work is done rather than the work itself."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The work done by a force on a body is zero when:",
+      "options": [
+        "the force acts at right angles to the direction of displacement",
+        "the force acts in the same direction as the displacement",
+        "the force is larger than the weight of the body",
+        "the body moves through a long distance"
+      ],
+      "correctIndex": 0,
+      "answer": "the force acts at right angles to the direction of displacement",
+      "explanation": "Only the component of the force along the displacement does work. A force at right angles to the motion has no such component, so the work done by it is zero.",
+      "commonMistake": "Thinking that any force acting on a moving body must do work on it."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A body of mass 2 kg moves with a speed of 3 m per second. Its kinetic energy is:",
+      "options": ["9 J", "3 J", "6 J", "18 J"],
+      "correctIndex": 0,
+      "answer": "9 J",
+      "explanation": "KE = 1/2 x 2 x 3 squared = 1/2 x 2 x 9 = 9 J. The value 18 J forgets the half, 6 J is the product of mass and speed, and 3 J is just the speed with a unit attached.",
+      "commonMistake": "Leaving out the factor 1/2 and obtaining 18 J, or multiplying the mass by the speed instead of its square."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A body of mass 10 kg is lifted through a height of 3 m. Taking g as 10 m per second squared, the work done against gravity is:",
+      "options": ["300 J", "30 J", "3 J", "13 J"],
+      "correctIndex": 0,
+      "answer": "300 J",
+      "explanation": "Work = m g h = 10 x 10 x 3 = 300 J. The value 30 J leaves out g, and 13 J comes from adding the numbers instead of multiplying.",
+      "commonMistake": "Leaving out the factor g, so the weight of the body is replaced by its mass."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-05",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "If the speed of a moving body is doubled, its kinetic energy becomes:",
+      "options": ["two times", "four times", "half", "the same"],
+      "correctIndex": 1,
+      "answer": "four times",
+      "explanation": "Kinetic energy is proportional to the square of the speed, so doubling the speed multiplies the energy by 2 squared, which is 4.",
+      "commonMistake": "Answering two times, which treats the energy as proportional to the speed instead of its square."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "One kilowatt hour is equal to:",
+      "options": ["3.6 x 10^6 J", "3.6 x 10^3 J", "746 J", "1000 J"],
+      "correctIndex": 0,
+      "answer": "3.6 x 10^6 J",
+      "explanation": "1 kWh = 1000 W x 3600 s = 3600000 J, which is 3.6 x 10^6 J. The number 746 is the number of watts in one horse power.",
+      "commonMistake": "Taking 1000 J because the prefix kilo means a thousand, and forgetting to multiply by the 3600 seconds in an hour."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Work is the product of force and the distance moved by the body in the direction of the ______.",
+      "answer": "force",
+      "explanation": "Only the motion along the line of the force counts towards the work done by that force.",
+      "commonMistake": "Writing motion or body, which does not state the direction in which the distance is to be measured."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of power is the ______.",
+      "answer": "watt",
+      "explanation": "Power is work per unit time, so one watt is one joule per second.",
+      "commonMistake": "Writing joule, which is the unit of work and energy."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Define work and state its SI unit. When is one joule of work said to be done?",
+      "answer": "Work is the product of the force and the distance moved by the body in the direction of the force. Its SI unit is the joule. One joule of work is done when a force of 1 newton moves a body through a distance of 1 metre in the direction of the force.",
+      "explanation": "Both the product of force and distance and the phrase in the direction of the force must appear in the definition.",
+      "commonMistake": "Defining work as force x time, or as the effort felt by the person."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "A porter carries a heavy suitcase on his head and walks along a level platform. Is any work done against gravity? Explain.",
+      "answer": "No work is done against gravity. The force the porter applies on the suitcase is vertical, equal to its weight, while the displacement is horizontal. The force is at right angles to the displacement, so its component along the displacement is zero and the work done by it is zero.",
+      "explanation": "Work needs a displacement in the direction of the force. Here the two directions are perpendicular.",
+      "commonMistake": "Saying that work is done because the porter becomes tired, which confuses physical effort with work in the scientific sense."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between kinetic energy and potential energy. Give one example of each.",
+      "answer": "Kinetic energy is the energy a body has because of its motion, given by 1/2 m v squared; a moving car or a flowing river has it. Potential energy is the energy a body has because of its position or state, given by m g h for a body at a height h; water stored behind a dam or a stretched spring has it. Kinetic energy depends on the speed, while gravitational potential energy depends on the height above the chosen reference level.",
+      "explanation": "State the cause of each energy, give the formula, and connect each to the quantity it depends on.",
+      "commonMistake": "Saying that a body at rest has no energy, when it may have potential energy."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-12",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "State the law of conservation of energy. Using a body of mass m dropped from a height h, show that the sum of its potential and kinetic energies is the same at every point of its fall.",
+      "answer": "The law of conservation of energy states that energy can neither be created nor destroyed; it can only be changed from one form to another, so the total energy of an isolated system is constant. At the top the body is at rest, so its energy is all potential, PE = m g h and KE = 0, total m g h. After falling a distance x its height is h - x, so PE = m g (h - x), and its speed is given by v squared = 2 g x, so KE = 1/2 m x 2 g x = m g x. The sum is m g (h - x) + m g x = m g h. Just before reaching the ground x = h, PE is zero and KE is m g h. The total is the same at every point.",
+      "explanation": "The proof only needs the equation v squared = 2 g x for a body starting from rest.",
+      "commonMistake": "Stating the law without showing that the potential energy lost equals the kinetic energy gained."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-13",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A boy of mass 40 kg climbs a flight of stairs of total height 5 m in 20 s. Taking g as 10 m per second squared, find the work done by the boy against gravity and his power.",
+      "answer": "The force needed is the weight of the boy, m g = 40 x 10 = 400 N. Work done = force x height = 400 x 5 = 2000 J. Power = work / time = 2000 / 20 = 100 W.",
+      "explanation": "The boy has to raise his own weight through the vertical height of the stairs, so the horizontal length of the stairs does not enter the calculation.",
+      "commonMistake": "Using the length of the staircase instead of the vertical height, or leaving the answer as work without converting to power."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-14",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A stone of mass 2 kg is dropped from the top of a tower 45 m high. Taking g as 10 m per second squared and ignoring air resistance, find (a) its potential energy at the top, (b) its speed just before it hits the ground, (c) its kinetic energy and potential energy when it is 20 m above the ground.",
+      "answer": "(a) PE at the top = m g h = 2 x 10 x 45 = 900 J. (b) By conservation of energy, the kinetic energy at the ground equals 900 J, so 1/2 x 2 x v squared = 900, giving v squared = 900 and v = 30 m per second. (c) At 20 m above the ground the stone has fallen 45 - 20 = 25 m, so KE = m g x 25 = 2 x 10 x 25 = 500 J and PE = 2 x 10 x 20 = 400 J. The sum 500 + 400 = 900 J agrees with the energy at the top.",
+      "explanation": "The kinetic energy at any point equals the potential energy lost, which is mg times the distance fallen.",
+      "commonMistake": "Using 20 m as the distance fallen when finding the kinetic energy at that point."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-15",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A pump lifts 120 kg of water in each minute to a height of 10 m. Taking g as 10 m per second squared, find the power of the pump in watt.",
+      "answer": "Work done in one minute = m g h = 120 x 10 x 10 = 12000 J. Time = 60 s. Power = 12000 / 60 = 200 W.",
+      "explanation": "Power is the work done in a given time divided by that time, so the minute must be converted to seconds.",
+      "commonMistake": "Dividing by 1 minute instead of 60 seconds, which gives 12000 W."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-16",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A motor is rated 2 hp. Taking 1 hp = 746 W, find its power in watt and the work it does in 5 minutes when it works at its full rating.",
+      "answer": "Power = 2 x 746 = 1492 W. Time = 5 x 60 = 300 s. Work done = power x time = 1492 x 300 = 447600 J.",
+      "explanation": "Work = P x t, with the time in seconds so that the answer is in joule.",
+      "commonMistake": "Using 5 for the time, which gives the answer in watt hours or an unreasonably small value in joule."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-17",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Name the energy conversion that takes place in each of the following: an electric bulb, a dynamo, a burning candle and a loudspeaker.",
+      "answer": "In an electric bulb, electrical energy changes to light and heat. In a dynamo, mechanical energy changes to electrical energy. In a burning candle, chemical energy of the wax changes to heat and light. In a loudspeaker, electrical energy changes to sound energy.",
+      "explanation": "Each device takes in one form of energy and gives out another, and some heat is usually produced as well.",
+      "commonMistake": "Reversing the dynamo with the electric motor, which changes electrical energy to mechanical energy."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-18",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "The bob of a simple pendulum has mass 0.2 kg and is raised by 0.45 m above its lowest point and released. Taking g as 10 m per second squared and ignoring air resistance, find its speed at the lowest point and show that its kinetic energy there equals its potential energy at the highest point.",
+      "answer": "At the highest point PE = m g h = 0.2 x 10 x 0.45 = 0.9 J. At the lowest point all this becomes kinetic energy, so v squared = 2 g h = 2 x 10 x 0.45 = 9, and v = 3 m per second. KE = 1/2 x 0.2 x 9 = 0.9 J, which equals the potential energy at the highest point.",
+      "explanation": "The mass cancels when the potential energy at the top is equated to the kinetic energy at the bottom, so the speed depends only on the height.",
+      "commonMistake": "Thinking that the heavier the bob, the faster it moves at the lowest point."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-19",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "A girl pushes with all her strength against a heavy wall, but the wall does not move. Is any work done on the wall? Why does she still feel tired?",
+      "answer": "No work is done on the wall, because the displacement of the wall is zero and work is force x displacement. She feels tired because her muscles are continually contracting, using chemical energy that is changed into heat inside her body, even though no work is done on the wall.",
+      "explanation": "Work in physics needs a displacement of the body on which the force acts.",
+      "commonMistake": "Saying that no energy is used at all, which ignores the internal energy changes of the muscles."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-20",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Distinguish between a kilowatt and a kilowatt hour.",
+      "answer": "The kilowatt is a unit of power, equal to 1000 watts, and measures the rate at which work is done. The kilowatt hour is a unit of energy, the energy used by a 1 kW appliance in 1 hour, and 1 kWh = 3.6 x 10^6 J.",
+      "explanation": "The kilowatt hour is power multiplied by time, so it measures energy, not the rate of doing work.",
+      "commonMistake": "Saying that the kilowatt hour is the unit of power because it contains the word kilowatt."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "An electric heater of power 2 kW is used for 3 hours every day. Find the energy consumed in 30 days in kWh, and the cost at Rs 6 per unit.",
+      "answer": "Energy used per day = 2 kW x 3 h = 6 kWh. In 30 days the energy is 6 x 30 = 180 kWh, which is 180 units. Cost = 180 x 6 = Rs 1080.",
+      "explanation": "One unit of electricity is one kWh, so the bill is the number of kWh multiplied by the cost of one unit.",
+      "commonMistake": "Converting 2 kW to 2000 W and then writing the answer in kWh without dividing by 1000 again."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-22",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A 60 W lamp is switched on for 5 hours. Find the energy consumed (a) in kWh and (b) in joule. Take 1 kWh = 3.6 x 10^6 J.",
+      "answer": "(a) Energy = 60 W x 5 h = 300 Wh = 300 / 1000 = 0.3 kWh. (b) Energy in joule = 0.3 x 3.6 x 10^6 = 1080000 J. As a check, 5 h = 18000 s, and 60 x 18000 = 1080000 J.",
+      "explanation": "Multiplying the power in watt by the time in seconds gives the same answer directly in joule.",
+      "commonMistake": "Multiplying 60 by 5 and calling the answer 300 kWh without converting watt hours to kilowatt hours."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-23",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Derive an expression for the gravitational potential energy of a body of mass m at a height h above the ground.",
+      "answer": "To lift the body slowly through a height h, a force equal to its weight, F = m g, must act upwards through the distance h. The work done is W = F x h = m g h. This work is stored in the body as its potential energy, so PE = m g h.",
+      "explanation": "The potential energy is the work done against gravity in raising the body from the reference level to the height h.",
+      "commonMistake": "Writing the formula without saying that the force needed equals the weight mg."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-24",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Derive an expression for the kinetic energy of a body of mass m moving with a speed v.",
+      "answer": "Suppose a constant force F acts on a body of mass m, initially at rest, and gives it a speed v after it has moved a distance s. The acceleration is a = F / m, and v squared = 2 a s. The work done is W = F x s = m a s = m x (v squared / 2) = 1/2 m v squared. This work is stored in the body as its kinetic energy, so KE = 1/2 m v squared.",
+      "explanation": "The kinetic energy equals the work done in bringing the body from rest to the speed v.",
+      "commonMistake": "Quoting 1/2 m v squared without showing where the half comes from."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A bullet of mass 0.02 kg moving at 200 m per second strikes a wooden block and stops after penetrating 0.4 m. Find its kinetic energy before impact and the average retarding force of the block.",
+      "answer": "KE = 1/2 m v squared = 1/2 x 0.02 x 200 squared = 1/2 x 0.02 x 40000 = 400 J. All this energy is used up as work against the retarding force over 0.4 m, so F x 0.4 = 400, and F = 400 / 0.4 = 1000 N.",
+      "explanation": "The work done by the retarding force equals the kinetic energy lost by the bullet.",
+      "commonMistake": "Using the speed instead of its square in the kinetic energy, which gives 2 J."
+    },
+    {
+      "id": "icse-10-phy-q-wpe-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Two bodies of masses 2 kg and 8 kg have the same kinetic energy. Find the ratio of their speeds, and say which body moves faster.",
+      "answer": "Equal kinetic energies give 1/2 x 2 x v1 squared = 1/2 x 8 x v2 squared, so v1 squared / v2 squared = 8 / 2 = 4. Hence v1 / v2 = 2, so the ratio of the speeds is 2 : 1. The lighter body, of mass 2 kg, moves twice as fast as the heavier body.",
+      "explanation": "For equal kinetic energy the square of the speed is inversely proportional to the mass.",
+      "commonMistake": "Writing the ratio of the speeds as 4 : 1, which is the ratio of the squares, or inverting it."
+    }
+  ]
+}
