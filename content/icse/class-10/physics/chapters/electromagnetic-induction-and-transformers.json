@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-emi",
+  "title": "Electromagnetic Induction and Transformers",
+  "kind": "physics",
+  "tagline": "Induced current, Fleming's right-hand rule, the a.c. generator and the transformer",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep as supplementary practice for ICSE Class X Physics. This topic is not listed in the unit list recorded in this repository's syllabus baseline; two secondary syllabus summaries list it for the 2027 examination, so it is included, but its place in the syllabus must be confirmed against the official CISCE document before it is treated as examinable. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "A current produces a magnetic field, and the reverse is also true: a changing magnetic field can produce a current. This is electromagnetic induction, discovered by Faraday, and it is the principle behind the generators that supply our electricity and the transformers that change its voltage. The chapter explains how an emf is induced, how to find the direction of the induced current, how a simple a.c. generator works, and how a transformer steps a voltage up or down. It ends with the reason why electricity is sent over long distances at a very high voltage.",
+    "facts": [
+      { "label": "Supplementary topic", "value": "Electromagnetic induction and transformers" },
+      { "label": "Induction", "value": "A changing magnetic flux through a coil induces an emf and a current in it" },
+      { "label": "Directions", "value": "Fleming's right-hand rule gives the induced current; Lenz's law says it opposes the change" },
+      { "label": "Transformer", "value": "Vs / Vp = Ns / Np; for an ideal one Vp Ip = Vs Is; works only on a.c." },
+      { "label": "Mains frequency", "value": "50 Hz in India, so the current reverses direction 100 times each second" }
+    ]
+  },
+  "learn": [
+    {
+      "id": "electromagnetic-induction",
+      "title": "Electromagnetic induction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Faraday found that when a magnet is moved towards or away from a coil connected to a sensitive galvanometer, the needle deflects, although there is no battery in the circuit. The deflection shows that a current flows. The phenomenon of producing an emf, and so a current, in a coil by changing the magnetic field linked with it is called electromagnetic induction. The current is called the induced current and the emf the induced emf."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Electromagnetic induction", "meaning": "The production of an induced emf in a coil whenever the magnetic field linked with it changes." },
+            { "term": "Lenz's law", "meaning": "The direction of the induced current is always such that it opposes the change that produces it." },
+            { "term": "Fleming's right-hand rule", "meaning": "Stretch the forefinger, middle finger and thumb of the right hand at right angles. If the forefinger shows the field and the thumb the motion of the conductor, the middle finger shows the direction of the induced current." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The galvanometer deflects only while the magnet is moving. When the magnet is held at rest, even inside the coil, there is no deflection.",
+            "Pushing the magnet in and pulling it out give deflections in opposite directions. Reversing the pole that approaches also reverses the deflection.",
+            "The induced emf is larger when the magnet moves faster, when the magnet is stronger and when the coil has more turns.",
+            "By Lenz's law a north pole moved towards a coil makes the near face of the coil a north pole as well, which opposes the approach. This agrees with the conservation of energy: the work done in pushing the magnet appears as electrical energy.",
+            "Fleming's right-hand rule is used for a wire moved across a field, as in a generator. Fleming's left-hand rule is used for a current-carrying wire in a field, as in a motor. Right hand for generator, left hand for motor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac-generator",
+      "title": "The a.c. generator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A generator changes mechanical energy into electrical energy by electromagnetic induction. In a simple a.c. generator a rectangular coil of many turns is rotated between the poles of a strong magnet. As the coil turns, the magnetic field through it changes continuously, so an emf is induced in it. The ends of the coil are joined to two separate slip rings, which rotate with the coil. Two carbon brushes press on the slip rings and carry the current to the outside circuit."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "In half a rotation the induced current flows in one direction in the outside circuit; in the next half rotation it flows the opposite way. The current therefore alternates, and it is called an alternating current.",
+            "The supply in India has a frequency of 50 Hz, so the current completes 50 cycles each second and reverses its direction 100 times each second. The time period of one cycle is 1/50 s, which is 0.02 s.",
+            "A d.c. generator has a split-ring commutator in place of the two slip rings, so the current in the outside circuit always flows in the same direction.",
+            "The induced emf can be increased by rotating the coil faster, by using a stronger magnet, by using more turns on the coil and by using a larger area of the coil.",
+            "A generator and a motor are opposite in their energy changes: the generator changes mechanical energy to electrical energy, and the motor changes electrical energy to mechanical energy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-transformer",
+      "title": "The transformer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A transformer is a device that changes the voltage of an alternating supply. It has two coils of insulated wire, the primary and the secondary, wound on a laminated soft iron core. The alternating current in the primary produces a changing magnetic field in the core, and this changing field induces an alternating emf in the secondary. A steady direct current produces a steady field, which induces nothing, so a transformer works only on alternating current."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Step-up transformer", "meaning": "A transformer whose secondary has more turns than its primary, so that the output voltage is greater than the input voltage and the output current is smaller." },
+            { "term": "Step-down transformer", "meaning": "A transformer whose secondary has fewer turns than its primary, so that the output voltage is smaller than the input voltage and the output current is larger." },
+            { "term": "Turns ratio", "meaning": "The ratio Ns / Np of the number of turns in the secondary to the number in the primary. It equals the ratio Vs / Vp of the voltages." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "For any transformer Vs / Vp = Ns / Np, where V is the voltage and N the number of turns, with p for the primary and s for the secondary.",
+            "For an ideal transformer there is no loss of energy, so the output power equals the input power: Vs Is = Vp Ip. When the voltage is stepped up, the current is stepped down in the same ratio.",
+            "A real transformer has an efficiency less than 100 percent. The efficiency is the output power divided by the input power, multiplied by 100.",
+            "Copper loss is the heat produced by the current in the resistance of the coils, and it is reduced by using thick copper wire.",
+            "Eddy current loss is the heat produced by currents induced in the iron core itself, and it is reduced by making the core of thin insulated laminated sheets.",
+            "Hysteresis loss is the energy wasted in repeatedly magnetising and demagnetising the core, and it is reduced by using soft iron. Flux leakage is the loss of some of the magnetic field outside the core, and it is reduced by winding the coils on the same core.",
+            "Transformers are used in the power supply of radios and televisions, in the chargers of mobile phones, in welding and in the electric power grid."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A transformer has 100 turns in its primary and 500 turns in its secondary. The primary is connected to a 220 V a.c. supply. Find the secondary voltage and say what kind of transformer it is.",
+              "note": "Vs = Vp x Ns / Np = 220 x 500 / 100 = 1100 V. The turns ratio is 5, so it is a step-up transformer."
+            },
+            {
+              "text": "An ideal step-down transformer changes 220 V to 11 V. The secondary supplies a current of 10 A. Find the current in the primary.",
+              "note": "Output power = 11 x 10 = 110 W. For an ideal transformer the input power is 110 W, so Ip = 110 / 220 = 0.5 A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power-transmission",
+      "title": "Transmission of electrical power",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electrical power generated at a power station must travel a long way along cables before it reaches homes. The cables have resistance, so some of the power is lost as heat. The power lost is I squared R, which depends on the square of the current. For a given power P = V I, a higher voltage means a smaller current, so the loss is very much smaller. This is why power is sent at a very high voltage."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "At the power station a step-up transformer raises the voltage to a very high value for transmission along the lines.",
+            "Near the towns step-down transformers lower it in stages to 220 V for use in homes.",
+            "Alternating current is used for the supply because its voltage can be changed easily with transformers. A direct current cannot be changed in this way.",
+            "If the voltage is made 10 times larger for the same power, the current becomes 10 times smaller and the power lost in the cables becomes 100 times smaller."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A power of 100 kW is sent along a line of total resistance 2 ohm, first at 2000 V and then at 20000 V. Find the current and the power lost in the line in each case.",
+              "note": "At 2000 V, I = 100000 / 2000 = 50 A and the loss is 50 x 50 x 2 = 5000 W. At 20000 V, I = 100000 / 20000 = 5 A and the loss is 5 x 5 x 2 = 50 W, which is 100 times smaller."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A changing magnetic field linked with a coil induces an emf and a current in it; this is electromagnetic induction.",
+    "The induced emf is larger for a faster change, a stronger magnet and more turns.",
+    "Lenz's law: the induced current opposes the change that produces it.",
+    "Fleming's right-hand rule gives the direction of the induced current; the left-hand rule is for a motor.",
+    "An a.c. generator uses slip rings; a d.c. generator uses a split-ring commutator.",
+    "The mains supply of 50 Hz reverses its direction 100 times each second.",
+    "For a transformer Vs / Vp = Ns / Np, and for an ideal one Vp Ip = Vs Is.",
+    "Power is transmitted at high voltage because the loss I squared R is much smaller for the smaller current."
+  ],
+  "examFocus": [
+    "Keep the two hand rules apart: right hand for the generator and induced current, left hand for the motor and the force on a current.",
+    "For transformer problems write Vs / Vp = Ns / Np first, then decide whether the secondary voltage should be larger or smaller before calculating.",
+    "When asked for the cause of losses in a transformer, name the loss, its cause and the way it is reduced.",
+    "Explain transmission at high voltage with the two steps: smaller current at higher voltage, and loss proportional to the square of the current."
+  ],
+  "vocabulary": [
+    { "word": "Induced emf", "meaning": "The emf produced in a coil by a changing magnetic field linked with it." },
+    { "word": "Slip ring", "meaning": "A complete ring joined to one end of the coil of an a.c. generator, which lets the current leave through a brush." },
+    { "word": "Alternating current", "meaning": "A current that reverses its direction at regular intervals." },
+    { "word": "Primary coil", "meaning": "The coil of a transformer to which the input voltage is applied." },
+    { "word": "Secondary coil", "meaning": "The coil of a transformer from which the output voltage is taken." },
+    { "word": "Eddy current", "meaning": "A current induced in the iron core of a transformer, which only heats the core." },
+    { "word": "Laminated core", "meaning": "A core built of thin insulated sheets to reduce eddy currents." }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-emi-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A galvanometer connected to a coil shows a deflection only when:",
+      "options": [
+        "a magnet is held at rest inside the coil",
+        "a magnet is moved towards or away from the coil",
+        "the coil is cooled",
+        "the coil is placed in a dark room"
+      ],
+      "correctIndex": 1,
+      "answer": "a magnet is moved towards or away from the coil",
+      "explanation": "A current is induced only while the magnetic field linked with the coil is changing. A magnet at rest produces no change and so no deflection.",
+      "commonMistake": "Thinking that a strong magnet at rest inside the coil is enough."
+    },
+    {
+      "id": "icse-10-phy-q-emi-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Fleming's right-hand rule is used to find the direction of the:",
+      "options": [
+        "force on a current-carrying conductor",
+        "induced current in a conductor moving in a magnetic field",
+        "magnetic field of a solenoid",
+        "heat produced by a current"
+      ],
+      "correctIndex": 1,
+      "answer": "induced current in a conductor moving in a magnetic field",
+      "explanation": "The right-hand rule gives the induced current, which is the generator effect. The force on a current-carrying conductor belongs to the left-hand rule, which is the motor effect.",
+      "commonMistake": "Mixing up the two rules and using the left hand for the generator."
+    },
+    {
+      "id": "icse-10-phy-q-emi-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A transformer has 100 turns in its primary and 500 turns in its secondary. If the primary voltage is 220 V, the secondary voltage is:",
+      "options": ["44 V", "1100 V", "5500 V", "220 V"],
+      "correctIndex": 1,
+      "answer": "1100 V",
+      "explanation": "Vs = Vp x Ns / Np = 220 x 500 / 100 = 1100 V. The value 44 V comes from using the ratio upside down.",
+      "commonMistake": "Inverting the turns ratio."
+    },
+    {
+      "id": "icse-10-phy-q-emi-04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A transformer cannot be used with a battery because a battery supplies:",
+      "options": [
+        "alternating current",
+        "a current that is too large",
+        "direct current, which produces a steady magnetic field",
+        "a current of very high frequency"
+      ],
+      "correctIndex": 2,
+      "answer": "direct current, which produces a steady magnetic field",
+      "explanation": "A transformer needs a changing magnetic field in its core. A direct current gives a steady field, so no emf is induced in the secondary.",
+      "commonMistake": "Saying that a battery voltage is always too low."
+    },
+    {
+      "id": "icse-10-phy-q-emi-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The mains supply of frequency 50 Hz changes the direction of the current in a lamp:",
+      "options": ["50 times each second", "100 times each second", "25 times each second", "once each second"],
+      "correctIndex": 1,
+      "answer": "100 times each second",
+      "explanation": "Each cycle contains two reversals, one at each half cycle, so 50 cycles give 100 reversals in each second.",
+      "commonMistake": "Taking the number of reversals as equal to the frequency."
+    },
+    {
+      "id": "icse-10-phy-q-emi-06",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "An a.c. generator changes mechanical energy into ______ energy.",
+      "answer": "electrical",
+      "explanation": "The coil is turned by an outside force, and the induced current carries electrical energy to the circuit.",
+      "commonMistake": "Writing magnetic energy, which is not what is delivered."
+    },
+    {
+      "id": "icse-10-phy-q-emi-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The core of a transformer is made of thin insulated sheets to reduce ______ currents.",
+      "answer": "eddy",
+      "explanation": "Thin insulated sheets cut up the paths for the currents induced in the iron, which reduces the heating of the core.",
+      "commonMistake": "Writing induced currents, which includes the useful current in the secondary."
+    },
+    {
+      "id": "icse-10-phy-q-emi-08",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is electromagnetic induction? Name the scientist who discovered it.",
+      "answer": "Electromagnetic induction is the production of an induced emf, and so an induced current, in a coil when the magnetic field linked with it changes. It was discovered by Michael Faraday.",
+      "explanation": "The key idea is that the magnetic field linked with the coil must be changing.",
+      "commonMistake": "Saying that a magnet produces a current whenever it is near a coil."
+    },
+    {
+      "id": "icse-10-phy-q-emi-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State two ways of increasing the emf induced when a magnet is moved into a coil.",
+      "answer": "The induced emf can be increased by moving the magnet faster, because the field changes more quickly, and by using a stronger magnet. Using a coil with more turns also increases it.",
+      "explanation": "Any two of the three factors are enough for full marks.",
+      "commonMistake": "Suggesting that a thicker wire gives a larger emf."
+    },
+    {
+      "id": "icse-10-phy-q-emi-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Lenz's law. A north pole of a magnet is pushed towards a coil. What polarity does the face of the coil nearer the magnet acquire, and why?",
+      "answer": "Lenz's law states that the direction of the induced current is such that it opposes the change that produces it. When the north pole moves towards the coil, the near face becomes a north pole, so it repels the approaching magnet and opposes its motion. The work done in pushing the magnet against this repulsion appears as electrical energy.",
+      "explanation": "Like poles repel, so the induced pole opposes the approach.",
+      "commonMistake": "Saying that the near face becomes a south pole, which would help the magnet in and create energy from nothing."
+    },
+    {
+      "id": "icse-10-phy-q-emi-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State Fleming's right-hand rule. What does each finger show?",
+      "answer": "Stretch the forefinger, the middle finger and the thumb of the right hand at right angles to one another. If the forefinger points in the direction of the magnetic field and the thumb in the direction of motion of the conductor, then the middle finger points in the direction of the induced current.",
+      "explanation": "Remember right hand for the generator and left hand for the motor.",
+      "commonMistake": "Swapping the roles of the thumb and the middle finger."
+    },
+    {
+      "id": "icse-10-phy-q-emi-12",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Describe the construction of a simple a.c. generator and explain why the current it produces is alternating.",
+      "answer": "It has a rectangular coil of many turns of insulated wire that can rotate between the poles of a strong magnet. The ends of the coil are joined to two slip rings that turn with the coil, and two carbon brushes press on the rings and connect the coil to the outside circuit. When the coil rotates, the magnetic field through it changes continuously and an emf is induced. In every half rotation the sides of the coil cut the field in the opposite direction, so the induced current reverses each half turn, which makes it an alternating current.",
+      "explanation": "Name the parts, then link the reversal to the half turn of the coil.",
+      "commonMistake": "Describing a split-ring commutator, which belongs to the d.c. generator and the d.c. motor."
+    },
+    {
+      "id": "icse-10-phy-q-emi-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "How does a d.c. generator differ in its construction from an a.c. generator?",
+      "answer": "An a.c. generator has two separate slip rings, so the current in the outside circuit alternates. A d.c. generator has a split-ring commutator instead, which reverses the connection of the coil to the circuit every half turn, so that the current in the outside circuit always flows in one direction.",
+      "explanation": "The difference is in the rings: slip rings for a.c., split rings for d.c.",
+      "commonMistake": "Saying that the d.c. generator has no coil."
+    },
+    {
+      "id": "icse-10-phy-q-emi-14",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Find the time period of the mains supply of frequency 50 Hz and the number of times the current reverses in 3 seconds.",
+      "answer": "Time period = 1 / frequency = 1 / 50 = 0.02 s. The current reverses 2 x 50 = 100 times each second, so in 3 s it reverses 100 x 3 = 300 times.",
+      "explanation": "There are two reversals in every cycle.",
+      "commonMistake": "Counting only 50 reversals each second."
+    },
+    {
+      "id": "icse-10-phy-q-emi-15",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is a transformer? State the principle on which it works.",
+      "answer": "A transformer is a device used to increase or decrease the voltage of an alternating supply. It works on the principle of electromagnetic induction: a changing current in the primary coil produces a changing magnetic field in the core, which induces an emf in the secondary coil.",
+      "explanation": "State the job of the device and the principle separately.",
+      "commonMistake": "Saying that it changes the power, when an ideal transformer leaves the power unchanged."
+    },
+    {
+      "id": "icse-10-phy-q-emi-16",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between a step-up transformer and a step-down transformer in terms of the turns and the voltage and current in the two coils.",
+      "answer": "In a step-up transformer the secondary has more turns than the primary, so the secondary voltage is larger and the secondary current is smaller than in the primary. In a step-down transformer the secondary has fewer turns than the primary, so the secondary voltage is smaller and the secondary current is larger. In both cases, for an ideal transformer, the product of voltage and current is the same in the two coils.",
+      "explanation": "The voltage and the current change in opposite ways.",
+      "commonMistake": "Stating that a step-up transformer gives more power."
+    },
+    {
+      "id": "icse-10-phy-q-emi-17",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A transformer has 100 turns in its primary and 500 turns in its secondary. The primary is connected to a 220 V a.c. supply. Find the secondary voltage and state the type of transformer.",
+      "answer": "Vs / Vp = Ns / Np, so Vs = 220 x 500 / 100 = 1100 V. The secondary voltage is greater than the primary voltage, so it is a step-up transformer with a turns ratio of 5.",
+      "explanation": "The ratio of the turns gives the ratio of the voltages.",
+      "commonMistake": "Using Np over Ns instead of Ns over Np."
+    },
+    {
+      "id": "icse-10-phy-q-emi-18",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "An ideal step-down transformer changes 11000 V to 220 V and its secondary has 100 turns. Find the number of turns in the primary. If the secondary supplies a current of 10 A, find the current in the primary.",
+      "answer": "Np / Ns = Vp / Vs = 11000 / 220 = 50, so Np = 50 x 100 = 5000 turns. The output power is 220 x 10 = 2200 W. For an ideal transformer the input power is also 2200 W, so Ip = 2200 / 11000 = 0.2 A.",
+      "explanation": "The current falls by the same ratio by which the voltage rises.",
+      "commonMistake": "Assuming that the primary current is equal to the secondary current."
+    },
+    {
+      "id": "icse-10-phy-q-emi-19",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "An ideal step-down transformer converts 220 V to 11 V, and the secondary supplies a current of 10 A to a load. Find the power delivered to the load and the current in the primary.",
+      "answer": "Power delivered = Vs x Is = 11 x 10 = 110 W. For an ideal transformer the input power is 110 W, so Ip = 110 / 220 = 0.5 A.",
+      "explanation": "The primary draws only as much power as the secondary delivers in the ideal case.",
+      "commonMistake": "Taking the primary current as 10 A because the secondary current is 10 A."
+    },
+    {
+      "id": "icse-10-phy-q-emi-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A transformer takes an input power of 200 W and delivers an output power of 180 W. Find its efficiency and the power wasted. Name two causes of the loss.",
+      "answer": "Efficiency = output power / input power x 100 = 180 / 200 x 100 = 90 percent. Power wasted = 200 - 180 = 20 W. The loss is caused by the heating of the coils by the current in their resistance, which is copper loss, and by the heating of the core by eddy currents.",
+      "explanation": "The wasted power appears as heat in the coils and the core.",
+      "commonMistake": "Dividing the input power by the output power, which gives more than 100 percent."
+    },
+    {
+      "id": "icse-10-phy-q-emi-21",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Name three causes of energy loss in a transformer and state how each is reduced.",
+      "answer": "Copper loss is the heat produced by the current in the resistance of the coils, and it is reduced by using thick copper wire of low resistance. Eddy current loss is the heating of the core by induced currents in it, and it is reduced by making the core of thin insulated laminated sheets. Hysteresis loss is the energy used in repeatedly magnetising the core, and it is reduced by using soft iron for the core.",
+      "explanation": "Give the cause and the cure for each loss.",
+      "commonMistake": "Naming the losses without the way to reduce them."
+    },
+    {
+      "id": "icse-10-phy-q-emi-22",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A power of 100 kW is sent along a transmission line of resistance 2 ohm, first at 2000 V and then at 20000 V. Find the current and the power lost in the line in each case. What do you conclude?",
+      "answer": "Power is 100 kW = 100000 W. At 2000 V the current is 100000 / 2000 = 50 A, and the power lost is I squared R = 50 x 50 x 2 = 5000 W. At 20000 V the current is 100000 / 20000 = 5 A, and the power lost is 5 x 5 x 2 = 50 W. The voltage is 10 times larger, the current is 10 times smaller and the loss is 100 times smaller, so power should be sent at a high voltage.",
+      "explanation": "The loss depends on the square of the current.",
+      "commonMistake": "Thinking that the loss falls only 10 times when the voltage rises 10 times."
+    },
+    {
+      "id": "icse-10-phy-q-emi-23",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Why is electrical power transmitted over long distances at a very high voltage and then stepped down for use?",
+      "answer": "For a given power P = V I, a higher voltage means a smaller current. The power lost as heat in the cables is I squared R, so a smaller current reduces the loss very greatly. The voltage is stepped up at the power station for this reason, and it is stepped down near the consumers to a safe value of 220 V for use in homes.",
+      "explanation": "Link the high voltage to the small current and the small loss.",
+      "commonMistake": "Saying that high voltage lowers the resistance of the cables."
+    },
+    {
+      "id": "icse-10-phy-q-emi-24",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Distinguish between an electric motor and an electric generator in terms of the energy change and the hand rule used.",
+      "answer": "A motor changes electrical energy into mechanical energy, and the direction of the force on its coil is found by Fleming's left-hand rule. A generator changes mechanical energy into electrical energy, and the direction of the induced current is found by Fleming's right-hand rule.",
+      "explanation": "The two devices are opposite in their energy changes and in the rule used.",
+      "commonMistake": "Using the same hand rule for both."
+    }
+  ]
+}

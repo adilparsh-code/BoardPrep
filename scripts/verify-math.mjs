@@ -934,17 +934,334 @@ const CHECKS = [
     feq(4n * 2n, 1n, 8n, 1n) && adeq(4n, 1n, 4n, 1n, 8n, 1n), "physics"],
   ["magnetism", "24 field lines leaving the north pole must enter the south pole, so none begin or end in between", () =>
     sbeq(24n, 1n, 24n, 1n, 0n, 1n) && 24n > 0n, "physics"],
+
+  /* ICSE Class X Physics: Force (5th element names the class directory) */
+  ["force", "20 N at 0.3 m from the hinge gives a moment of 6 N m", () =>
+    meq(20n, 1n, 3n, 10n, 6n, 1n), "physics", "class-10"],
+  ["force", "40 N at 0.25 m gives 10 N m, and 10 / 0.5 = 20 N with the longer spanner", () =>
+    meq(40n, 1n, 1n, 4n, 10n, 1n) && deq(10n, 1n, 1n, 2n, 20n, 1n), "physics", "class-10"],
+  ["force", "see-saw: 300 x 2 = 600 N m, so 200 x d = 600 gives d = 3 m", () =>
+    meq(300n, 1n, 2n, 1n, 600n, 1n) && deq(600n, 1n, 200n, 1n, 3n, 1n), "physics", "class-10"],
+  ["force", "couple of 15 N with lines 0.4 m apart has moment 6 N m", () =>
+    meq(15n, 1n, 2n, 5n, 6n, 1n), "physics", "class-10"],
+  ["force", "12 N at 0.5 m gives 6 N m, and the wrong option 24 is 12 / 0.5", () =>
+    meq(12n, 1n, 1n, 2n, 6n, 1n) && deq(12n, 1n, 1n, 2n, 24n, 1n), "physics", "class-10"],
+  ["force", "metre rule: 1.5 N at 30 cm gives 0.45 N m, d = 0.225 m, so the 2.0 N weight is at the 72.5 cm mark", () =>
+    sbeq(50n, 1n, 20n, 1n, 30n, 1n) && meq(3n, 2n, 3n, 10n, 9n, 20n) &&
+    deq(9n, 20n, 2n, 1n, 9n, 40n) && adeq(50n, 1n, 45n, 2n, 145n, 2n), "physics", "class-10"],
+  ["force", "steering wheel couple: 6 x 0.4 = 2.4 N m, 4.8 / 0.4 = 12 N, and the radius slip gives 1.2 N m", () =>
+    meq(6n, 1n, 2n, 5n, 12n, 5n) && deq(24n, 5n, 2n, 5n, 12n, 1n) && meq(6n, 1n, 1n, 5n, 6n, 5n), "physics", "class-10"],
+  ["force", "stone on a 7 m circle: 2 x 22/7 x 7 = 44 m, speed 44 / 4 = 11 m per second", () =>
+    feq(2n * 22n * 7n, 7n, 44n, 1n) && deq(44n, 1n, 4n, 1n, 11n, 1n), "physics", "class-10"],
+  ["force", "plank: 400 x 1.5 = 600 N m, d = 1 m, and the adult at 1.5 m gives 900 N m which exceeds 600 N m", () =>
+    meq(400n, 1n, 3n, 2n, 600n, 1n) && deq(600n, 1n, 600n, 1n, 1n, 1n) &&
+    meq(600n, 1n, 3n, 2n, 900n, 1n) && 900n > 600n, "physics", "class-10"],
+
+  /* CLASS10:work-power-energy */
+  ["work-power-energy", "50 N through 4 m does 200 J", () =>
+    meq(50n, 1n, 4n, 1n, 200n, 1n), "physics", "class-10"],
+  ["work-power-energy", "5 kg lifted 2 m: 5 x 10 x 2 = 100 J, and 5 kgf x 2 m = 10 kgf m = 100 J", () =>
+    prod3(5n, 10n, 2n, 100n) && meq(5n, 1n, 2n, 1n, 10n, 1n) && meq(10n, 1n, 10n, 1n, 100n, 1n), "physics", "class-10"],
+  ["work-power-energy", "2 kg at 6 m per second has KE 36 J, and 3 kg at 5 m has PE 150 J", () =>
+    feq(2n * 36n, 2n, 36n, 1n) && prod3(3n, 10n, 5n, 150n), "physics", "class-10"],
+  ["work-power-energy", "0.5 kg dropped 20 m: v squared 400, v 20 m per second, KE 100 J = PE 100 J", () =>
+    prod3(2n, 10n, 20n, 400n) && 20n * 20n === 400n && feq(400n, 4n, 100n, 1n) && feq(10n * 20n, 2n, 100n, 1n), "physics", "class-10"],
+  ["work-power-energy", "400 kg car down 5 m: v squared 100, v 10 m per second, KE 20000 J = PE 20000 J", () =>
+    prod3(2n, 10n, 5n, 100n) && 10n * 10n === 100n && feq(400n * 100n, 2n, 20000n, 1n) && prod3(400n, 10n, 5n, 20000n), "physics", "class-10"],
+  ["work-power-energy", "600 J in 20 s is 30 W; 100 W for 10 h is 1 kWh = 3.6 x 10^6 J", () =>
+    deq(600n, 1n, 20n, 1n, 30n, 1n) && meq(100n, 1n, 10n, 1n, 1000n, 1n) && deq(1000n, 1n, 1000n, 1n, 1n, 1n) &&
+    meq(1000n, 1n, 3600n, 1n, 3600000n, 1n) && meq(36n, 10n, 10n ** 6n, 1n, 3600000n, 1n), "physics", "class-10"],
+  ["work-power-energy", "2 kg at 3 m per second has KE 9 J; wrong options 18 J and 6 J", () =>
+    feq(2n * 9n, 2n, 9n, 1n) && feq(2n * 9n, 1n, 18n, 1n) && meq(2n, 1n, 3n, 1n, 6n, 1n), "physics", "class-10"],
+  ["work-power-energy", "10 kg lifted 3 m is 300 J; wrong options 30 J and 13 J", () =>
+    prod3(10n, 10n, 3n, 300n) && meq(10n, 1n, 3n, 1n, 30n, 1n) && adeq(10n, 1n, 3n, 1n, 13n, 1n), "physics", "class-10"],
+  ["work-power-energy", "40 kg up 5 m in 20 s: 400 N, 2000 J, 100 W", () =>
+    meq(40n, 1n, 10n, 1n, 400n, 1n) && meq(400n, 1n, 5n, 1n, 2000n, 1n) && deq(2000n, 1n, 20n, 1n, 100n, 1n), "physics", "class-10"],
+  ["work-power-energy", "2 kg from a 45 m tower: PE 900 J, v 30 m per second, at 20 m KE 500 J + PE 400 J = 900 J", () =>
+    prod3(2n, 10n, 45n, 900n) && feq(2n * 900n, 2n, 900n, 1n) && 30n * 30n === 900n && sbeq(45n, 1n, 20n, 1n, 25n, 1n) &&
+    prod3(2n, 10n, 25n, 500n) && prod3(2n, 10n, 20n, 400n) && adeq(500n, 1n, 400n, 1n, 900n, 1n), "physics", "class-10"],
+  ["work-power-energy", "pump lifting 120 kg per minute by 10 m: 12000 J in 60 s is 200 W", () =>
+    prod3(120n, 10n, 10n, 12000n) && deq(12000n, 1n, 60n, 1n, 200n, 1n), "physics", "class-10"],
+  ["work-power-energy", "2 hp = 1492 W, and 5 minutes is 300 s giving 447600 J", () =>
+    meq(2n, 1n, 746n, 1n, 1492n, 1n) && meq(5n, 1n, 60n, 1n, 300n, 1n) && meq(1492n, 1n, 300n, 1n, 447600n, 1n), "physics", "class-10"],
+  ["work-power-energy", "0.2 kg pendulum raised 0.45 m: PE 0.9 J, v squared 9, v 3 m per second, KE 0.9 J", () =>
+    meq(1n, 5n, 10n, 1n, 2n, 1n) && meq(2n, 1n, 9n, 20n, 9n, 10n) && meq(20n, 1n, 9n, 20n, 9n, 1n) &&
+    3n * 3n === 9n && meq(1n, 10n, 9n, 1n, 9n, 10n), "physics", "class-10"],
+  ["work-power-energy", "2 kW heater for 3 h a day: 6 kWh, 180 kWh in 30 days, Rs 1080 at Rs 6 per unit", () =>
+    meq(2n, 1n, 3n, 1n, 6n, 1n) && meq(6n, 1n, 30n, 1n, 180n, 1n) && meq(180n, 1n, 6n, 1n, 1080n, 1n), "physics", "class-10"],
+  ["work-power-energy", "60 W for 5 h is 300 Wh = 0.3 kWh = 1080000 J, and 5 h = 18000 s gives 60 x 18000 = 1080000 J", () =>
+    meq(60n, 1n, 5n, 1n, 300n, 1n) && deq(300n, 1n, 1000n, 1n, 3n, 10n) && meq(3n, 10n, 3600000n, 1n, 1080000n, 1n) &&
+    meq(5n, 1n, 3600n, 1n, 18000n, 1n) && meq(60n, 1n, 18000n, 1n, 1080000n, 1n), "physics", "class-10"],
+  ["work-power-energy", "0.02 kg bullet at 200 m per second: KE 400 J, stopped in 0.4 m by 1000 N", () =>
+    meq(200n, 1n, 200n, 1n, 40000n, 1n) && feq(40000n, 100n, 400n, 1n) && deq(400n, 1n, 2n, 5n, 1000n, 1n), "physics", "class-10"],
+  ["work-power-energy", "2 kg and 8 kg with equal KE: v1 squared / v2 squared = 4, so the speed ratio is 2 : 1", () =>
+    deq(8n, 1n, 2n, 1n, 4n, 1n) && peq(2n, 1n, 2, 4n, 1n), "physics", "class-10"],
+  /* CLASS10:machines */
+  ["machines", "load 600 N, effort 150 N: MA 4; effort 2 m, load 0.4 m: VR 5; efficiency 4/5", () =>
+    deq(600n, 1n, 150n, 1n, 4n, 1n) && deq(2n, 1n, 2n, 5n, 5n, 1n) && deq(4n, 1n, 5n, 1n, 4n, 5n), "physics", "class-10"],
+  ["machines", "same machine by work: input 150 x 2 = 300 J, output 600 x 0.4 = 240 J, 240/300 = 4/5", () =>
+    meq(150n, 1n, 2n, 1n, 300n, 1n) && meq(600n, 1n, 2n, 5n, 240n, 1n) && deq(240n, 1n, 300n, 1n, 4n, 5n), "physics", "class-10"],
+  ["machines", "Class I lever, arms 0.6 m and 0.2 m: VR 3, ideal effort for 90 N is 30 N", () =>
+    deq(3n, 5n, 1n, 5n, 3n, 1n) && deq(90n, 1n, 3n, 1n, 30n, 1n), "physics", "class-10"],
+  ["machines", "crowbar 1.2 m pivoted 0.2 m from load: effort arm 1.0 m, VR 5, ideal effort for 500 N is 100 N", () =>
+    sbeq(6n, 5n, 1n, 5n, 1n, 1n) && deq(1n, 1n, 1n, 5n, 5n, 1n) && deq(500n, 1n, 5n, 1n, 100n, 1n), "physics", "class-10"],
+  ["machines", "ideal single movable pulley: VR 2, effort for 80 N load is 40 N", () =>
+    deq(80n, 1n, 2n, 1n, 40n, 1n), "physics", "class-10"],
+  ["machines", "ideal block and tackle with 5 strands: 500 / 5 = 100 N, and 10 m of effort raises the load 10 / 5 = 2 m", () =>
+    deq(500n, 1n, 5n, 1n, 100n, 1n) && deq(10n, 1n, 5n, 1n, 2n, 1n), "physics", "class-10"],
+  ["machines", "plank 5 m long, 2 m high: VR 5/2, ideal effort for 500 N is 200 N; ramp 6 m by 1.5 m has VR 4", () =>
+    deq(5n, 1n, 2n, 1n, 5n, 2n) && meq(500n, 1n, 2n, 5n, 200n, 1n) && deq(6n, 1n, 3n, 2n, 4n, 1n), "physics", "class-10"],
+  ["machines", "100 N through 2 m is 200 J in, 200 N through 0.8 m is 160 J out, 40 J wasted, efficiency 4/5", () =>
+    meq(100n, 1n, 2n, 1n, 200n, 1n) && meq(200n, 1n, 4n, 5n, 160n, 1n) &&
+    sbeq(200n, 1n, 160n, 1n, 40n, 1n) && deq(160n, 1n, 200n, 1n, 4n, 5n), "physics", "class-10"],
+  ["machines", "MA 3 and VR 4 give efficiency 3/4 = 75 percent, the inverted ratio is 4/3 and the product is 12", () =>
+    deq(3n, 1n, 4n, 1n, 3n, 4n) && deq(4n, 1n, 3n, 1n, 4n, 3n) && meq(3n, 1n, 4n, 1n, 12n, 1n), "physics", "class-10"],
+  ["machines", "250 N through 3 m, 900 N through 0.6 m: MA 18/5, VR 5, efficiency 18/25 = 72 percent", () =>
+    deq(900n, 1n, 250n, 1n, 18n, 5n) && deq(3n, 1n, 3n, 5n, 5n, 1n) &&
+    deq(18n, 5n, 5n, 1n, 18n, 25n) && feq(18n, 25n, 72n, 100n), "physics", "class-10"],
+  ["machines", "same machine by work: input 750 J, output 540 J, 540/750 = 18/25", () =>
+    meq(250n, 1n, 3n, 1n, 750n, 1n) && meq(900n, 1n, 3n, 5n, 540n, 1n) && deq(540n, 1n, 750n, 1n, 18n, 25n), "physics", "class-10"],
+  ["machines", "lever arms 1.5 m and 0.3 m: VR 5, ideal effort for 200 N is 40 N, actual 50 N gives MA 4 and efficiency 4/5", () =>
+    deq(3n, 2n, 3n, 10n, 5n, 1n) && deq(200n, 1n, 5n, 1n, 40n, 1n) &&
+    deq(200n, 1n, 50n, 1n, 4n, 1n) && deq(4n, 1n, 5n, 1n, 4n, 5n), "physics", "class-10"],
+  ["machines", "block and tackle, 4 strands, 400 N by 125 N: MA 16/5 = 3.2, efficiency 4/5, ideal effort 100 N so 25 N extra", () =>
+    deq(400n, 1n, 125n, 1n, 16n, 5n) && deq(16n, 5n, 4n, 1n, 4n, 5n) &&
+    deq(400n, 1n, 4n, 1n, 100n, 1n) && sbeq(125n, 1n, 100n, 1n, 25n, 1n), "physics", "class-10"],
+  ["machines", "single movable pulley, 90 N by 50 N: MA 9/5 = 1.8, efficiency 9/10, ideal effort 45 N so 5 N extra", () =>
+    deq(90n, 1n, 50n, 1n, 9n, 5n) && deq(9n, 5n, 2n, 1n, 9n, 10n) &&
+    deq(90n, 1n, 2n, 1n, 45n, 1n) && sbeq(50n, 1n, 45n, 1n, 5n, 1n), "physics", "class-10"],
+  ["machines", "drum 50 kg is 500 N, plank 4 m by 1 m has VR 4, ideal effort 125 N, actual 200 N gives MA 5/2 and efficiency 5/8 = 62.5 percent", () =>
+    meq(50n, 1n, 10n, 1n, 500n, 1n) && deq(4n, 1n, 1n, 1n, 4n, 1n) && deq(500n, 1n, 4n, 1n, 125n, 1n) &&
+    deq(500n, 1n, 200n, 1n, 5n, 2n) && deq(5n, 2n, 4n, 1n, 5n, 8n) && feq(5n, 8n, 625n, 1000n), "physics", "class-10"],
+  ["machines", "VR 5 and efficiency 3/5 give MA 3, and a 300 N load then needs 100 N", () =>
+    meq(3n, 5n, 5n, 1n, 3n, 1n) && deq(300n, 1n, 3n, 1n, 100n, 1n), "physics", "class-10"],
+  ["machines", "48 kg is 480 N, VR 6 and efficiency 4/5 give MA 24/5, effort 100 N, effort moves 6 x 1/2 = 3 m", () =>
+    meq(48n, 1n, 10n, 1n, 480n, 1n) && meq(4n, 5n, 6n, 1n, 24n, 5n) && deq(480n, 1n, 24n, 5n, 100n, 1n) &&
+    meq(6n, 1n, 1n, 2n, 3n, 1n), "physics", "class-10"],
+  ["machines", "same machine by work: input 100 x 3 = 300 J, output 480 x 0.5 = 240 J, efficiency 4/5", () =>
+    meq(100n, 1n, 3n, 1n, 300n, 1n) && meq(480n, 1n, 1n, 2n, 240n, 1n) && deq(240n, 1n, 300n, 1n, 4n, 5n), "physics", "class-10"],
+  ["machines", "40 N through 5 m is 200 J in, 150 N through 1 m is 150 J out, 50 J wasted, efficiency 3/4", () =>
+    meq(40n, 1n, 5n, 1n, 200n, 1n) && meq(150n, 1n, 1n, 1n, 150n, 1n) &&
+    sbeq(200n, 1n, 150n, 1n, 50n, 1n) && deq(150n, 1n, 200n, 1n, 3n, 4n), "physics", "class-10"],
+  ["machines", "same machine: MA 150/40 = 15/4 = 3.75, VR 5, MA/VR = 3/4", () =>
+    deq(150n, 1n, 40n, 1n, 15n, 4n) && deq(5n, 1n, 1n, 1n, 5n, 1n) && deq(15n, 4n, 5n, 1n, 3n, 4n), "physics", "class-10"],
+  ["machines", "ramp 3 m by 0.6 m: VR 5, 300 N by 80 N gives MA 15/4 and efficiency 3/4, ideal effort 60 N so 20 N extra", () =>
+    deq(3n, 1n, 3n, 5n, 5n, 1n) && deq(300n, 1n, 80n, 1n, 15n, 4n) && deq(15n, 4n, 5n, 1n, 3n, 4n) &&
+    deq(300n, 1n, 5n, 1n, 60n, 1n) && sbeq(80n, 1n, 60n, 1n, 20n, 1n), "physics", "class-10"],
+  /* CLASS10:refraction-of-light */
+  ["refraction-of-light", "glass with respect to water is (3/2) / (4/3) = 9/8, and sin i 3/5 over sin r 2/5 gives n = 3/2", () =>
+    deq(3n, 2n, 4n, 3n, 9n, 8n) && deq(3n, 5n, 2n, 5n, 3n, 2n), "physics", "class-10"],
+  ["refraction-of-light", "speed in glass 3 x 10^8 / (3/2) = 2 x 10^8 and in water 3 x 10^8 / (4/3) = 2.25 x 10^8 m per second", () =>
+    deq(3n * 10n ** 8n, 1n, 3n, 2n, 2n * 10n ** 8n, 1n) && deq(3n * 10n ** 8n, 1n, 4n, 3n, 225n * 10n ** 6n, 1n), "physics", "class-10"],
+  ["refraction-of-light", "coin 24 cm deep in water appears at 18 cm, raised 6 cm; apparent depth is 3/4 of real and the rise is 1/4", () =>
+    deq(24n, 1n, 4n, 3n, 18n, 1n) && sbeq(24n, 1n, 18n, 1n, 6n, 1n) && deq(1n, 1n, 4n, 3n, 3n, 4n) && sbeq(1n, 1n, 3n, 4n, 1n, 4n), "physics", "class-10"],
+  ["refraction-of-light", "coin at real depth 15 cm looking 10 cm gives n = 3/2", () =>
+    deq(15n, 1n, 10n, 1n, 3n, 2n), "physics", "class-10"],
+  ["refraction-of-light", "sin C = 1/n: glass 2/3, water 3/4, diamond 5/12 (5/12 is below 2/3), and sin C = 3/5 gives n = 5/3", () =>
+    deq(1n, 1n, 3n, 2n, 2n, 3n) && deq(1n, 1n, 4n, 3n, 3n, 4n) && deq(1n, 1n, 12n, 5n, 5n, 12n) && 5n * 3n < 2n * 12n &&
+    deq(1n, 1n, 3n, 5n, 5n, 3n), "physics", "class-10"],
+  ["refraction-of-light", "light in diamond of n = 12/5: 3 x 10^8 / (12/5) = 1.25 x 10^8 m per second", () =>
+    deq(3n * 10n ** 8n, 1n, 12n, 5n, 125n * 10n ** 6n, 1n), "physics", "class-10"],
+  ["refraction-of-light", "45 degrees in glass: sin squared is 1/2, which exceeds (2/3) squared = 4/9, so the ray is totally reflected", () =>
+    peq(2n, 3n, 2, 4n, 9n) && 1n * 9n > 4n * 2n, "physics", "class-10"],
+  ["refraction-of-light", "two total reflections at 45 degrees turn the ray 2 x 45 = 90 and 90 + 90 = 180 degrees", () =>
+    meq(2n, 1n, 45n, 1n, 90n, 1n) && adeq(90n, 1n, 90n, 1n, 180n, 1n), "physics", "class-10"],
+  ["refraction-of-light", "pool 2 m deep appears 2 / (4/3) = 3/2 m", () =>
+    deq(2n, 1n, 4n, 3n, 3n, 2n), "physics", "class-10"],
+  ["refraction-of-light", "air to water with sin i 4/5: sin r = (4/5) / (4/3) = 3/5", () =>
+    deq(4n, 5n, 4n, 3n, 3n, 5n) && 3n * 5n < 4n * 5n, "physics", "class-10"],
+  ["refraction-of-light", "real depth 24 cm with apparent depth 16 cm gives n = 3/2; 12 cm over 8 cm also gives 3/2", () =>
+    deq(24n, 1n, 16n, 1n, 3n, 2n) && deq(12n, 1n, 8n, 1n, 3n, 2n), "physics", "class-10"],
+  ["refraction-of-light", "glass to air: sin r = (3/2)(1/2) = 3/4, and (3/2)(3/4) = 9/8 exceeds 1 so 3/4 exceeds sin C = 2/3", () =>
+    meq(3n, 2n, 1n, 2n, 3n, 4n) && meq(3n, 2n, 3n, 4n, 9n, 8n) && 9n > 8n && 3n * 3n > 2n * 4n, "physics", "class-10"],
+  ["refraction-of-light", "ratio of speeds 2.25 / 2 = 9/8 equals the relative refractive index", () =>
+    deq(9n, 4n, 2n, 1n, 9n, 8n), "physics", "class-10"],
+  ["refraction-of-light", "2 m in air takes (2/3) x 10^-8 s, in glass 1 x 10^-8 s, 1/3 x 10^-8 s longer, ratio 3/2", () =>
+    meq(2n, 3n * 10n ** 8n, 10n ** 8n, 1n, 2n, 3n) && meq(2n, 2n * 10n ** 8n, 10n ** 8n, 1n, 1n, 1n) &&
+    sbeq(1n, 1n, 2n, 3n, 1n, 3n) && deq(1n, 1n, 2n, 3n, 3n, 2n), "physics", "class-10"],
+  /* CLASS10:refraction-through-a-lens */
+  ["refraction-through-a-lens", "convex f = +20, u = -30: 1/v = 1/20 - 1/30 = 1/60, v = +60 cm, m = 60 / -30 = -2, formula check 1/60 + 1/30 = 1/20, 2F = 40 cm", () =>
+    sbeq(1n, 20n, 1n, 30n, 1n, 60n) && deq(1n, 1n, 1n, 60n, 60n, 1n) && deq(60n, 1n, -30n, 1n, -2n, 1n) &&
+    adeq(1n, 60n, 1n, 30n, 1n, 20n) && meq(2n, 1n, 20n, 1n, 40n, 1n) && 60n > 40n, "physics", "class-10"],
+  ["refraction-through-a-lens", "wrong sign u = +30 with f = 20 gives 1/v = 1/12, the 12 cm slip", () =>
+    adeq(1n, 20n, 1n, 30n, 1n, 12n), "physics", "class-10"],
+  ["refraction-through-a-lens", "concave f = -15, u = -30: 1/v = -1/10, v = -10 cm, m = +1/3, and 10 cm is inside 15 cm", () =>
+    adeq(-1n, 15n, -1n, 30n, -1n, 10n) && deq(1n, 1n, -1n, 10n, -10n, 1n) && deq(-10n, 1n, -30n, 1n, 1n, 3n) && 10n < 15n, "physics", "class-10"],
+  ["refraction-through-a-lens", "magnifier f = +10, u = -5: 1/v = -1/10, v = -10 cm, m = +2", () =>
+    sbeq(1n, 10n, 1n, 5n, -1n, 10n) && deq(1n, 1n, -1n, 10n, -10n, 1n) && deq(-10n, 1n, -5n, 1n, 2n, 1n), "physics", "class-10"],
+  ["refraction-through-a-lens", "screen image v = +60, u = -20: 1/f = 1/60 + 1/20 = 1/15, f = 15 cm, m = -3", () =>
+    adeq(1n, 60n, 1n, 20n, 1n, 15n) && deq(1n, 1n, 1n, 15n, 15n, 1n) && deq(60n, 1n, -20n, 1n, -3n, 1n), "physics", "class-10"],
+  ["refraction-through-a-lens", "powers: f = 25 cm gives +4 D, f = -50 cm gives -2 D, f = 20 cm gives +5 D", () =>
+    deq(1n, 1n, 1n, 4n, 4n, 1n) && deq(1n, 1n, -1n, 2n, -2n, 1n) && deq(1n, 1n, 1n, 5n, 5n, 1n), "physics", "class-10"],
+  ["refraction-through-a-lens", "+4 D with -2 D in contact gives +2 D, f = 0.5 m = 50 cm", () =>
+    adeq(4n, 1n, -2n, 1n, 2n, 1n) && deq(1n, 1n, 2n, 1n, 1n, 2n) && meq(1n, 2n, 100n, 1n, 50n, 1n), "physics", "class-10"],
+  ["refraction-through-a-lens", "short sight -2.5 D gives f = -0.4 m = -40 cm and long sight +2.5 D gives +0.4 m = 40 cm", () =>
+    deq(1n, 1n, -5n, 2n, -2n, 5n) && meq(-2n, 5n, 100n, 1n, -40n, 1n) &&
+    deq(1n, 1n, 5n, 2n, 2n, 5n) && meq(2n, 5n, 100n, 1n, 40n, 1n), "physics", "class-10"],
+  ["refraction-through-a-lens", "4x image of object at 15 cm: v = 60 cm, 1/f = 1/60 + 1/15 = 1/12, F = 12 and 2F = 24 so 15 lies between them", () =>
+    meq(4n, 1n, 15n, 1n, 60n, 1n) && adeq(1n, 60n, 1n, 15n, 1n, 12n) && meq(2n, 1n, 12n, 1n, 24n, 1n) && 12n < 15n && 15n < 24n, "physics", "class-10"],
+  ["refraction-through-a-lens", "f = 15, u = -30 (object at 2F): 1/v = 1/30, v = +30 cm, m = -1", () =>
+    sbeq(1n, 15n, 1n, 30n, 1n, 30n) && deq(1n, 1n, 1n, 30n, 30n, 1n) && deq(30n, 1n, -30n, 1n, -1n, 1n) && meq(2n, 1n, 15n, 1n, 30n, 1n), "physics", "class-10"],
+  ["refraction-through-a-lens", "worked example f = +10, u = -15: 1/v = 1/30, v = +30 cm, m = -2; power of 50 cm lens is +2 D; 6 / 2 = 3", () =>
+    sbeq(1n, 10n, 1n, 15n, 1n, 30n) && deq(1n, 1n, 1n, 30n, 30n, 1n) && deq(30n, 1n, -15n, 1n, -2n, 1n) &&
+    deq(1n, 1n, 1n, 2n, 2n, 1n) && deq(6n, 1n, 2n, 1n, 3n, 1n), "physics", "class-10"],
+  ["refraction-through-a-lens", "+5 D with +3 D in contact gives +8 D and f = 1/8 m = 12.5 cm", () =>
+    adeq(5n, 1n, 3n, 1n, 8n, 1n) && meq(1n, 8n, 100n, 1n, 25n, 2n) && 8n > 5n, "physics", "class-10"],
+  /* CLASS10:spectrum */
+  ["spectrum", "red wavelength 8 x 10^-7 m is twice the violet wavelength 4 x 10^-7 m", () =>
+    deq(8n, 1n, 4n, 1n, 2n, 1n), "physics", "class-10"],
+  ["spectrum", "yellow light 6 x 10^-7 m: f = 3 x 10^8 / 6 x 10^-7 = 5 x 10^14 Hz, and the wrong options 5 x 10^15, 180 and 2 x 10^-15", () =>
+    deq(3n * 10n ** 8n, 1n, 6n, 10n ** 7n, 5n * 10n ** 14n, 1n) &&
+    meq(5n * 10n ** 14n, 1n, 10n, 1n, 5n * 10n ** 15n, 1n) &&
+    meq(3n * 10n ** 8n, 1n, 6n, 10n ** 7n, 180n, 1n) &&
+    deq(6n, 10n ** 7n, 3n * 10n ** 8n, 1n, 2n, 10n ** 15n), "physics", "class-10"],
+  ["spectrum", "double the frequency 5 x 10^14 gives 10^15 Hz and the wavelength 3 x 10^8 / 10^15 = 3 x 10^-7 m, half of 6 x 10^-7 m", () =>
+    meq(5n * 10n ** 14n, 1n, 2n, 1n, 10n ** 15n, 1n) &&
+    deq(3n * 10n ** 8n, 1n, 10n ** 15n, 1n, 3n, 10n ** 7n) &&
+    deq(6n, 10n ** 7n, 2n, 1n, 3n, 10n ** 7n), "physics", "class-10"],
+  ["spectrum", "radio station at 1.5 x 10^6 Hz has wavelength 3 x 10^8 / 1.5 x 10^6 = 200 m", () =>
+    deq(3n * 10n ** 8n, 1n, 15n * 10n ** 5n, 1n, 200n, 1n), "physics", "class-10"],
+  ["spectrum", "microwave of 12 cm = 0.12 m has f = 2.5 x 10^9 Hz; double frequency 5 x 10^9 Hz gives 0.06 m = 6 cm, half of 12 cm", () =>
+    deq(3n * 10n ** 8n, 1n, 12n, 100n, 25n * 10n ** 8n, 1n) &&
+    meq(25n * 10n ** 8n, 1n, 2n, 1n, 5n * 10n ** 9n, 1n) &&
+    deq(3n * 10n ** 8n, 1n, 5n * 10n ** 9n, 1n, 6n, 100n) &&
+    deq(12n, 1n, 2n, 1n, 6n, 1n), "physics", "class-10"],
+  ["spectrum", "sunlight over 1.5 x 10^11 m at 3 x 10^8 m per second takes 500 s = 8 min 20 s", () =>
+    deq(15n * 10n ** 10n, 1n, 3n * 10n ** 8n, 1n, 500n, 1n) &&
+    meq(8n, 1n, 60n, 1n, 480n, 1n) && adeq(480n, 1n, 20n, 1n, 500n, 1n), "physics", "class-10"],
+  ["spectrum", "X-rays of 3 x 10^18 Hz have wavelength 3 x 10^8 / 3 x 10^18 = 10^-10 m, a thousand times shorter than 10^-7 m", () =>
+    deq(3n * 10n ** 8n, 1n, 3n * 10n ** 18n, 1n, 1n, 10n ** 10n) &&
+    deq(1n, 10n ** 7n, 1n, 10n ** 10n, 1000n, 1n), "physics", "class-10"],
+  /* CLASS10:sound */
+  ["sound", "echo needs 330 x 0.1 = 33 m out and back, so the wall is 33 / 2 = 16.5 m away", () =>
+    meq(330n, 1n, 1n, 10n, 33n, 1n) && deq(33n, 1n, 2n, 1n, 33n, 2n), "physics", "class-10"],
+  ["sound", "echo after 4 s: 330 x 4 = 1320 m, so the cliff is 660 m away", () =>
+    meq(330n, 1n, 4n, 1n, 1320n, 1n) && deq(1320n, 1n, 2n, 1n, 660n, 1n), "physics", "class-10"],
+  ["sound", "SONAR echo after 0.4 s at 1500 m per second: 600 m out and back, depth 300 m", () =>
+    meq(1500n, 1n, 2n, 5n, 600n, 1n) && deq(600n, 1n, 2n, 1n, 300n, 1n), "physics", "class-10"],
+  ["sound", "swing with period 2 s has frequency 1/2 Hz, equal to pushes every 2 s, but pushes every 1 s are 1 Hz", () =>
+    deq(1n, 1n, 2n, 1n, 1n, 2n) && !deq(1n, 1n, 1n, 1n, 1n, 2n), "physics", "class-10"],
+  ["sound", "220 Hz at 330 m per second has wavelength 3/2 m", () =>
+    deq(330n, 1n, 220n, 1n, 3n, 2n), "physics", "class-10"],
+  ["sound", "echo after 2 s gives 660 m out and back, so 330 m; wrong options 165 m and 1320 m", () =>
+    meq(330n, 1n, 2n, 1n, 660n, 1n) && deq(660n, 1n, 2n, 1n, 330n, 1n) && deq(330n, 1n, 2n, 1n, 165n, 1n) && meq(330n, 1n, 4n, 1n, 1320n, 1n), "physics", "class-10"],
+  ["sound", "wavelength 1.2 m at 330 m per second gives 275 Hz; wrong options 396 and about 0.0036", () =>
+    deq(330n, 1n, 6n, 5n, 275n, 1n) && meq(330n, 1n, 6n, 5n, 396n, 1n) && 36n * 275n < 10000n && 10000n < 37n * 275n, "physics", "class-10"],
+  ["sound", "wall at 5 m: 10 m path in 1/33 s, under 0.1 s; wall at 20 m: 40 m path in 4/33 s, over 0.1 s", () =>
+    meq(2n, 1n, 5n, 1n, 10n, 1n) && deq(10n, 1n, 330n, 1n, 1n, 33n) && 1n * 10n < 33n * 1n &&
+    meq(2n, 1n, 20n, 1n, 40n, 1n) && deq(40n, 1n, 330n, 1n, 4n, 33n) && 4n * 10n > 33n * 1n, "physics", "class-10"],
+  ["sound", "echo after 3 s: 990 m path, hill at 495 m; a hill at 165 m gives 330 m path and 1 s", () =>
+    meq(330n, 1n, 3n, 1n, 990n, 1n) && deq(990n, 1n, 2n, 1n, 495n, 1n) && meq(2n, 1n, 165n, 1n, 330n, 1n) && deq(330n, 1n, 330n, 1n, 1n, 1n), "physics", "class-10"],
+  ["sound", "echoes after 2 s and 3 s: cliffs at 330 m and 495 m, 825 m apart", () =>
+    meq(330n, 1n, 2n, 1n, 660n, 1n) && deq(660n, 1n, 2n, 1n, 330n, 1n) && adeq(330n, 1n, 495n, 1n, 825n, 1n), "physics", "class-10"],
+  ["sound", "SONAR echo after 0.8 s at 1500 m per second: 1200 m path, depth 600 m", () =>
+    meq(1500n, 1n, 4n, 5n, 1200n, 1n) && deq(1200n, 1n, 2n, 1n, 600n, 1n), "physics", "class-10"],
+  ["sound", "300 Hz gives wavelength 330/300 = 11/10 m in air and 1500/300 = 5 m in sea water", () =>
+    deq(330n, 1n, 300n, 1n, 11n, 10n) && deq(1500n, 1n, 300n, 1n, 5n, 1n), "physics", "class-10"],
+  ["sound", "50 000 Hz gives wavelength 33/5000 m = 6.6 mm; 330 x 0.01 = 3.3 m path, insect at 1.65 m", () =>
+    deq(330n, 1n, 50000n, 1n, 33n, 5000n) && meq(33n, 5000n, 1000n, 1n, 33n, 5n) &&
+    meq(330n, 1n, 1n, 100n, 33n, 10n) && deq(33n, 10n, 2n, 1n, 33n, 20n), "physics", "class-10"],
+  ["sound", "wall at 99 m: 198 m path in 3/5 s; wall at 10 m: 20 m path in 2/33 s, under 0.1 s", () =>
+    meq(2n, 1n, 99n, 1n, 198n, 1n) && deq(198n, 1n, 330n, 1n, 3n, 5n) && 3n * 10n > 5n * 1n &&
+    deq(20n, 1n, 330n, 1n, 2n, 33n) && 2n * 10n < 33n * 1n, "physics", "class-10"],
+  ["sound", "250 Hz fork: period 1/250 = 0.004 s, 250 x 120 = 30000 vibrations in 2 minutes, wavelength 33/25 = 1.32 m", () =>
+    feq(1n, 250n, 4n, 1000n) && meq(2n, 1n, 60n, 1n, 120n, 1n) && meq(250n, 1n, 120n, 1n, 30000n, 1n) && deq(330n, 1n, 250n, 1n, 33n, 25n), "physics", "class-10"],
+  /* CLASS10:electricity-and-electromagnetism */
+  ["electricity-and-electromagnetism", "12 V across 4 ohm gives 3 A; wrong options 48 A and 1/3 A", () =>
+    deq(12n, 1n, 4n, 1n, 3n, 1n) && meq(12n, 1n, 4n, 1n, 48n, 1n) && deq(4n, 1n, 12n, 1n, 1n, 3n), "physics", "class-10"],
+  ["electricity-and-electromagnetism", "2 ohm and 4 ohm in series on 12 V: 6 ohm, 2 A, 4 V and 8 V, adding to 12 V", () =>
+    adeq(2n, 1n, 4n, 1n, 6n, 1n) && deq(12n, 1n, 6n, 1n, 2n, 1n) && meq(2n, 1n, 4n, 1n, 8n, 1n) &&
+    meq(2n, 1n, 2n, 1n, 4n, 1n) && adeq(4n, 1n, 8n, 1n, 12n, 1n), "physics", "class-10"],
+  ["electricity-and-electromagnetism", "3 ohm and 6 ohm in parallel give 18/9 = 2 ohm; 6, 3, 2 ohm in parallel give 1/6 + 1/3 + 1/2 = 1 so 1 ohm; series of 6 and 3 gives 9 and 6 + 3 + 2 gives 11", () =>
+    deq(18n, 1n, 9n, 1n, 2n, 1n) && adeq(1n, 6n, 1n, 3n, 1n, 2n) && adeq(1n, 2n, 1n, 2n, 1n, 1n) && deq(1n, 1n, 1n, 1n, 1n, 1n) &&
+    adeq(6n, 1n, 3n, 1n, 9n, 1n) && adeq(9n, 1n, 2n, 1n, 11n, 1n), "physics", "class-10"],
+  ["electricity-and-electromagnetism", "220 V, 100 W lamp: R = 220 x 220 / 100 = 484 ohm and I = 100/220 = 5/11 A", () =>
+    feq(220n * 220n, 100n, 484n, 1n) && deq(100n, 1n, 220n, 1n, 5n, 11n), "physics", "class-10"],
+  ["electricity-and-electromagnetism", "1.5 kW for 2 h is 3 kWh, Rs 21 at Rs 7 per unit; 3 kWh a day for 30 days is 90 kWh, Rs 630", () =>
+    meq(3n, 2n, 2n, 1n, 3n, 1n) && meq(3n, 1n, 7n, 1n, 21n, 1n) && meq(3n, 1n, 30n, 1n, 90n, 1n) && meq(90n, 1n, 7n, 1n, 630n, 1n), "physics", "class-10"],
+  ["electricity-and-electromagnetism", "2 A through 5 ohm dissipates 20 W, and 200 J in 10 s", () =>
+    prod3(2n, 2n, 5n, 20n) && meq(20n, 1n, 10n, 1n, 200n, 1n), "physics", "class-10"],
+  ["electricity-and-electromagnetism", "2 kW heater on 220 V draws 100/11 A, between 9 and 10 A, so the 10 A fuse fits and 5 A is too small", () =>
+    deq(2000n, 1n, 220n, 1n, 100n, 11n) && 9n * 11n < 100n && 100n < 10n * 11n && 5n * 11n < 100n, "physics", "class-10"],
+  ["electricity-and-electromagnetism", "2 kW for 3 h is 6 kWh", () =>
+    meq(2n, 1n, 3n, 1n, 6n, 1n), "physics", "class-10"],
+  ["electricity-and-electromagnetism", "6, 3, 2 ohm in parallel on 6 V: R = 1 ohm, 6 A in all, branches 1 A, 2 A, 3 A adding to 6 A", () =>
+    deq(6n, 1n, 1n, 1n, 6n, 1n) && deq(6n, 1n, 6n, 1n, 1n, 1n) && deq(6n, 1n, 3n, 1n, 2n, 1n) && deq(6n, 1n, 2n, 1n, 3n, 1n) &&
+    adeq(1n, 1n, 2n, 1n, 3n, 1n) && adeq(3n, 1n, 3n, 1n, 6n, 1n), "physics", "class-10"],
+  ["electricity-and-electromagnetism", "55 ohm on 220 V: 4 A and 880 W, and 4 x 4 x 55 = 880 W", () =>
+    deq(220n, 1n, 55n, 1n, 4n, 1n) && meq(220n, 1n, 4n, 1n, 880n, 1n) && prod3(4n, 4n, 55n, 880n), "physics", "class-10"],
+  ["electricity-and-electromagnetism", "8 ohm wire cut in two gives 4 ohm halves, in parallel 16/8 = 2 ohm, a quarter of 8", () =>
+    deq(8n, 1n, 2n, 1n, 4n, 1n) && deq(16n, 1n, 8n, 1n, 2n, 1n) && deq(2n, 1n, 8n, 1n, 1n, 4n), "physics", "class-10"],
+  ["electricity-and-electromagnetism", "1 kWh = 1000 W x 3600 s = 3.6 x 10^6 J", () =>
+    meq(1000n, 1n, 3600n, 1n, 3600000n, 1n), "physics", "class-10"],
+  /* CLASS10:electromagnetic-induction-and-transformers */
+  ["electromagnetic-induction-and-transformers", "50 Hz gives period 1/50 = 0.02 s, 100 reversals per second and 300 in 3 s", () =>
+    feq(1n, 50n, 2n, 100n) && meq(2n, 1n, 50n, 1n, 100n, 1n) && meq(100n, 1n, 3n, 1n, 300n, 1n), "physics", "class-10"],
+  ["electromagnetic-induction-and-transformers", "100 and 500 turns on 220 V give 220 x 500 / 100 = 1100 V, turns ratio 5; the inverted ratio gives 44 V", () =>
+    deq(500n, 1n, 100n, 1n, 5n, 1n) && meq(220n, 1n, 5n, 1n, 1100n, 1n) && meq(220n, 1n, 1n, 5n, 44n, 1n), "physics", "class-10"],
+  ["electromagnetic-induction-and-transformers", "11000 V to 220 V is 50 : 1, so 5000 primary turns for 100; 220 x 10 = 2200 W gives 0.2 A", () =>
+    deq(11000n, 1n, 220n, 1n, 50n, 1n) && meq(50n, 1n, 100n, 1n, 5000n, 1n) && meq(220n, 1n, 10n, 1n, 2200n, 1n) && deq(2200n, 1n, 11000n, 1n, 1n, 5n), "physics", "class-10"],
+  ["electromagnetic-induction-and-transformers", "220 V to 11 V with 10 A out: 110 W, primary current 0.5 A", () =>
+    meq(11n, 1n, 10n, 1n, 110n, 1n) && deq(110n, 1n, 220n, 1n, 1n, 2n), "physics", "class-10"],
+  ["electromagnetic-induction-and-transformers", "200 W in and 180 W out is 90 percent efficient with 20 W wasted", () =>
+    meq(180n, 200n, 100n, 1n, 90n, 1n) && sbeq(200n, 1n, 180n, 1n, 20n, 1n), "physics", "class-10"],
+  ["electromagnetic-induction-and-transformers", "100 kW at 2000 V: 50 A and 5000 W lost; at 20000 V: 5 A and 50 W lost, 100 times smaller", () =>
+    meq(100n, 1n, 1000n, 1n, 100000n, 1n) && deq(100000n, 1n, 2000n, 1n, 50n, 1n) && prod3(50n, 50n, 2n, 5000n) &&
+    deq(100000n, 1n, 20000n, 1n, 5n, 1n) && prod3(5n, 5n, 2n, 50n) && deq(5000n, 1n, 50n, 1n, 100n, 1n), "physics", "class-10"],
+  /* CLASS10:calorimetry */
+  ["calorimetry", "2 kg of water through 50 degrees C needs 2 x 4200 x 50 = 420000 J; wrong options 588000 J and 8400 J", () =>
+    sbeq(70n, 1n, 20n, 1n, 50n, 1n) && prod3(2n, 4200n, 50n, 420000n) && prod3(2n, 4200n, 70n, 588000n) && meq(2n, 1n, 4200n, 1n, 8400n, 1n), "physics", "class-10"],
+  ["calorimetry", "a 500 W heater takes 420000 / 500 = 840 s = 14 minutes", () =>
+    deq(420000n, 1n, 500n, 1n, 840n, 1n) && deq(840n, 1n, 60n, 1n, 14n, 1n), "physics", "class-10"],
+  ["calorimetry", "0.5 kg water has heat capacity 2100 J per degree C; 0.5 kg copper through 30 degrees C takes 6000 J", () =>
+    meq(1n, 2n, 4200n, 1n, 2100n, 1n) && feq(400n * 30n, 2n, 6000n, 1n), "physics", "class-10"],
+  ["calorimetry", "200 g at 80 and 300 g at 20: 200(80 - T) = 300(T - 20) gives 22000 = 500 T so T = 44 degrees C, not the plain average 50", () =>
+    meq(200n, 1n, 80n, 1n, 16000n, 1n) && meq(300n, 1n, 20n, 1n, 6000n, 1n) && adeq(16000n, 1n, 6000n, 1n, 22000n, 1n) &&
+    deq(22000n, 1n, 500n, 1n, 44n, 1n) && meq(200n, 1n, 36n, 1n, 7200n, 1n) && meq(300n, 1n, 24n, 1n, 7200n, 1n) &&
+    adeq(80n, 1n, 20n, 1n, 100n, 1n) && deq(100n, 1n, 2n, 1n, 50n, 1n), "physics", "class-10"],
+  ["calorimetry", "200 g metal at 100 into 100 g water at 20 ending at 30: 4200 J gained, 14000 c lost, c = 0.3 J per g = 300 J per kg", () =>
+    meq(100n, 1n, 21n, 5n, 420n, 1n) && meq(420n, 1n, 10n, 1n, 4200n, 1n) && meq(200n, 1n, 70n, 1n, 14000n, 1n) &&
+    deq(4200n, 1n, 14000n, 1n, 3n, 10n) && meq(3n, 10n, 1000n, 1n, 300n, 1n), "physics", "class-10"],
+  ["calorimetry", "500 W heating 2 kg of water by 10 degrees C needs 84000 J and takes 168 s", () =>
+    prod3(2n, 4200n, 10n, 84000n) && deq(84000n, 1n, 500n, 1n, 168n, 1n), "physics", "class-10"],
+  ["calorimetry", "50 g of ice needs 50 x 336 = 16800 J; 10 g of steam gives 22600 J; the wrong option 336/50 = 6.72", () =>
+    meq(50n, 1n, 336n, 1n, 16800n, 1n) && meq(10n, 1n, 2260n, 1n, 22600n, 1n) && deq(336n, 1n, 50n, 1n, 168n, 25n), "physics", "class-10"],
+  ["calorimetry", "1 kg of ice (336000 J) with a 1 kW heater takes 336 s = 5 min 36 s", () =>
+    meq(336n, 1n, 1000n, 1n, 336000n, 1n) && deq(336000n, 1n, 1000n, 1n, 336n, 1n) && meq(5n, 1n, 60n, 1n, 300n, 1n) && adeq(300n, 1n, 36n, 1n, 336n, 1n), "physics", "class-10"],
+  ["calorimetry", "100 g ice into 500 g water at 40: 84000 J available, 33600 J melts the ice, 50400 J warms 600 g by 20 degrees C", () =>
+    meq(500n, 1n, 21n, 5n, 2100n, 1n) && meq(2100n, 1n, 40n, 1n, 84000n, 1n) && meq(100n, 1n, 336n, 1n, 33600n, 1n) &&
+    33600n < 84000n && sbeq(84000n, 1n, 33600n, 1n, 50400n, 1n) && meq(600n, 1n, 21n, 5n, 2520n, 1n) && deq(50400n, 1n, 2520n, 1n, 20n, 1n), "physics", "class-10"],
+  ["calorimetry", "1 g of steam to water at 0: 2260 + 420 = 2680 J, 2260 J more than boiling water's 420 J", () =>
+    meq(21n, 5n, 100n, 1n, 420n, 1n) && adeq(2260n, 1n, 420n, 1n, 2680n, 1n) && sbeq(2680n, 1n, 420n, 1n, 2260n, 1n), "physics", "class-10"],
+  /* CLASS10:radioactivity-and-nuclear-energy */
+  ["radioactivity-and-nuclear-energy", "radium 226 and 88 emits an alpha: 222 and 86, and 222 + 4 = 226, 86 + 2 = 88", () =>
+    sbeq(226n, 1n, 4n, 1n, 222n, 1n) && sbeq(88n, 1n, 2n, 1n, 86n, 1n) && adeq(222n, 1n, 4n, 1n, 226n, 1n) && adeq(86n, 1n, 2n, 1n, 88n, 1n), "physics", "class-10"],
+  ["radioactivity-and-nuclear-energy", "uranium 238 and 92 to thorium 234 and 90 by alpha, then protactinium 234 and 91 by beta", () =>
+    sbeq(238n, 1n, 4n, 1n, 234n, 1n) && sbeq(92n, 1n, 2n, 1n, 90n, 1n) && adeq(90n, 1n, 1n, 1n, 91n, 1n), "physics", "class-10"],
+  ["radioactivity-and-nuclear-energy", "uranium 238/92 to lead 206/82: fall 32, 8 alpha particles, atomic number 76, so 6 beta particles", () =>
+    sbeq(238n, 1n, 206n, 1n, 32n, 1n) && deq(32n, 1n, 4n, 1n, 8n, 1n) && meq(8n, 1n, 2n, 1n, 16n, 1n) &&
+    sbeq(92n, 1n, 16n, 1n, 76n, 1n) && sbeq(82n, 1n, 76n, 1n, 6n, 1n), "physics", "class-10"],
+  ["radioactivity-and-nuclear-energy", "fission 235 + 1 = 141 + 92 + 3 = 236 and 56 + 36 = 92; the krypton mass number is 236 - 144 = 92", () =>
+    adeq(235n, 1n, 1n, 1n, 236n, 1n) && adeq(141n, 1n, 92n, 1n, 233n, 1n) && adeq(233n, 1n, 3n, 1n, 236n, 1n) &&
+    adeq(56n, 1n, 36n, 1n, 92n, 1n) && adeq(141n, 1n, 3n, 1n, 144n, 1n) && sbeq(236n, 1n, 144n, 1n, 92n, 1n), "physics", "class-10"],
+  ["radioactivity-and-nuclear-energy", "fusion 2 + 3 = 4 + 1 = 5 and 1 + 1 = 2 + 0, so the other particle has mass number 1 and atomic number 0", () =>
+    adeq(2n, 1n, 3n, 1n, 5n, 1n) && adeq(4n, 1n, 1n, 1n, 5n, 1n) && adeq(1n, 1n, 1n, 1n, 2n, 1n) &&
+    sbeq(5n, 1n, 4n, 1n, 1n, 1n) && sbeq(2n, 1n, 2n, 1n, 0n, 1n), "physics", "class-10"],
+  ["radioactivity-and-nuclear-energy", "1 g gives 0.001 x (3 x 10^8) squared = 9 x 10^13 J, which is 2.5 x 10^7 times 3.6 x 10^6 J", () =>
+    meq(3n * 10n ** 8n, 1n, 3n * 10n ** 8n, 1n, 9n * 10n ** 16n, 1n) && meq(1n, 1000n, 9n * 10n ** 16n, 1n, 9n * 10n ** 13n, 1n) &&
+    deq(9n * 10n ** 13n, 1n, 36n * 10n ** 5n, 1n, 25n * 10n ** 6n, 1n), "physics", "class-10"],
 ];
 
 /* ---------- run ---------- */
 
 const base = process.argv[2] ? path.dirname(process.argv[2]) : path.join(process.cwd(), "content", "icse", "class-9");
-const rootFor = (subject) => path.join(base, subject);
+const rootFor = (subject, cls) =>
+  cls ? path.join(path.dirname(base), cls, subject) : path.join(base, subject);
 let pass = 0;
 const failures = [];
 
-for (const [slug, label, fn, subject = "mathematics"] of CHECKS) {
-  const file = path.join(rootFor(subject), "chapters", `${slug}.json`);
+for (const [slug, label, fn, subject = "mathematics", cls] of CHECKS) {
+  const file = path.join(rootFor(subject, cls), "chapters", `${slug}.json`);
   if (!fs.existsSync(file)) {
     failures.push(`${subject}/${slug}: chapter file missing, cannot verify "${label}"`);
     continue;

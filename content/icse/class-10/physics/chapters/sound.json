@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-sound",
+  "title": "Sound",
+  "kind": "physics",
+  "tagline": "Echoes, natural and forced vibrations, resonance, loudness, pitch and quality",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for the CISCE ICSE Class X Physics syllabus (examination year 2027 baseline recorded in the subject manifest). Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs, using 330 m per second for the speed of sound in air and 1500 m per second in sea water unless a question says otherwise. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter builds on the Class IX study of how sound travels and asks what happens when sound meets a surface and when a body is made to vibrate. A reflected sound that returns after at least a tenth of a second is heard as an echo, and timing an echo is how bats, dolphins and SONAR find distances in the dark or under water. A body left alone vibrates with its own natural frequency, but a periodic push can force it to vibrate at another frequency, and when the push matches the natural frequency the amplitude grows large, which is resonance. The chapter ends with the three characteristics that tell one sound from another, loudness, pitch and quality, and with noise pollution.",
+    "facts": [
+      { "label": "Syllabus unit", "value": "Sound" },
+      { "label": "Echo", "value": "Reflected sound heard separately; needs a gap of at least 0.1 s, so a reflector about 17 m away in air" },
+      { "label": "Echo distance", "value": "2d = v x t, so d = v x t / 2" },
+      { "label": "Resonance", "value": "Large-amplitude vibration when the driving frequency equals the natural frequency" },
+      { "label": "Characteristics", "value": "Loudness (amplitude, unit decibel), pitch (frequency), quality (waveform)" }
+    ]
+  },
+  "learn": [
+    {
+      "id": "reflection-and-echo",
+      "title": "Reflection of sound and echo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sound is reflected by hard, smooth surfaces such as walls, cliffs and the surface of water, and it obeys the same laws of reflection as light. The reflected sound reaches the listener a little later than the original sound because it has travelled a longer path. If the delay is long enough, the listener hears the original sound and the reflected sound one after the other, and the repeated sound is called an echo."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Echo", "meaning": "The repetition of a sound heard after its reflection from a distant obstacle, separated clearly in time from the original sound." },
+            { "term": "Persistence of hearing", "meaning": "The sensation of a sound stays in the ear for about 0.1 s, so two sounds arriving less than 0.1 s apart cannot be heard separately." },
+            { "term": "Reverberation", "meaning": "The prolonged sound in a large hall caused by repeated reflections from walls, floor and ceiling after the source has stopped." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "For a distinct echo the reflected sound must arrive at least 0.1 s after the original sound.",
+            "In that time the sound travels out and back, so the total path is 330 x 0.1 = 33 m and the reflector must be at least 16.5 m away. This is usually quoted as about 17 m.",
+            "The sound goes to the obstacle and returns, so the distance travelled is twice the distance of the obstacle: 2d = v x t, which gives d = v x t / 2.",
+            "In a small room the reflector is too near, the reflected sound merges with the original and no echo is heard, although the sound seems prolonged.",
+            "Rough, soft or porous surfaces such as curtains, carpets and cloth absorb sound instead of reflecting it, so they reduce echo and reverberation."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A person claps in front of a cliff and hears the echo 4 s later. Taking the speed of sound in air as 330 m per second, find the distance of the cliff.",
+              "note": "Total distance = 330 x 4 = 1320 m, and this is out and back, so the cliff is 1320 / 2 = 660 m away."
+            },
+            {
+              "text": "Find the least distance from a wall at which an echo can be heard, taking the speed of sound as 330 m per second and the persistence of hearing as 0.1 s.",
+              "note": "Distance travelled in 0.1 s = 330 x 0.1 = 33 m. The wall is half this, 33 / 2 = 16.5 m, which is about 17 m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uses-of-echoes",
+      "title": "Uses of echoes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because the time of an echo gives the distance of the reflector, echoes are used to find where things are when they cannot be seen. Bats and dolphins do this naturally, and engineers copy the idea in SONAR, a name made from the words Sound Navigation And Ranging."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Bats emit ultrasonic waves, which are sound waves of frequency above 20 000 Hz. The waves bounce back from insects and obstacles, and the time delay tells the bat how far away the object is. This lets bats fly and hunt in complete darkness.",
+            "Dolphins also use ultrasonic pulses and their echoes to find fish and to avoid obstacles in water.",
+            "SONAR sends an ultrasonic pulse downwards from a ship. The pulse is reflected from the sea bed or from a shoal of fish or a submarine, and the time between sending and receiving gives the depth or distance: d = v x t / 2, with v the speed of sound in sea water.",
+            "Fishermen use echo sounders to find shoals of fish, and ships use them to measure the depth of the sea and to detect icebergs and wrecks.",
+            "Ultrasonic waves are used because their short wavelength lets them travel in a narrow beam and be reflected by small objects, and because they are inaudible and so do not disturb anyone."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A ship sends an ultrasonic pulse towards the sea bed and receives the echo 0.4 s later. The speed of sound in sea water is 1500 m per second. Find the depth of the sea.",
+              "note": "Distance out and back = 1500 x 0.4 = 600 m. The depth is half of this, 600 / 2 = 300 m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vibrations-and-resonance",
+      "title": "Natural vibrations, forced vibrations and resonance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a body is displaced and then left alone it vibrates with a frequency that depends on its own size, shape and material. This frequency is its natural frequency. If a periodic force from outside keeps acting on the body, it is made to vibrate at the frequency of that force instead. When the frequency of the outside force is equal to the natural frequency, the body vibrates with a very large amplitude, and this special case is resonance."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Natural vibrations", "meaning": "Vibrations of a body when it is free of any outside periodic force, with a frequency fixed by the body itself. They are also called free vibrations." },
+            { "term": "Damped vibrations", "meaning": "Vibrations whose amplitude decreases steadily with time because the energy is lost as work against friction and air resistance, until the body stops." },
+            { "term": "Forced vibrations", "meaning": "Vibrations of a body under the action of an external periodic force, at the frequency of that force and not at the natural frequency of the body." },
+            { "term": "Resonance", "meaning": "The phenomenon in which a body vibrates with maximum amplitude when the frequency of the applied periodic force equals the natural frequency of the body." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A simple pendulum left to swing in air shows damped vibrations because its amplitude falls until it comes to rest.",
+            "The stem of a vibrating tuning fork pressed on a table makes the table vibrate by forced vibrations. The large surface sets a large amount of air into motion, so the sound is much louder, though it dies away sooner because the energy is given out faster.",
+            "A child on a swing pushed at the right instant every time builds up a large amplitude, because the pushes have the same frequency as the natural frequency of the swing.",
+            "A radio is tuned to a station by adjusting the natural frequency of its circuit until it equals the frequency of the signal sent by the station, which is resonance.",
+            "A singer holding a high note whose frequency equals the natural frequency of a wine glass can make the glass vibrate so strongly that it shatters.",
+            "Resonance of an air column: a vibrating tuning fork is held over the open end of a tube standing in water. When the length of the air column is adjusted until its natural frequency equals that of the fork, the air column resonates and a loud sound is heard."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A child on a swing has a natural period of 2 s. A friend pushes the swing once every 2 s. Does resonance occur?",
+              "note": "The natural frequency is 1 / 2 = 0.5 Hz and the pushes also come at 1 / 2 = 0.5 Hz. The frequencies are equal, so the swing resonates and its amplitude grows large."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "characteristics-of-sound",
+      "title": "Loudness, pitch, quality and noise pollution",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three characteristics let us tell sounds apart: loudness, pitch and quality. Each is related to a different property of the sound wave. Loudness is how strong the sensation is and depends on the amplitude, pitch is how shrill or deep the note is and depends on the frequency, and quality is what distinguishes two notes of the same pitch and loudness and depends on the waveform."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Loudness", "meaning": "The sensation by which a loud sound is distinguished from a faint one. It depends on the amplitude of the wave, which fixes the intensity, and is measured in decibel, written dB." },
+            { "term": "Pitch", "meaning": "The sensation by which a shrill sound is distinguished from a flat one. It depends on the frequency; the greater the frequency, the higher the pitch." },
+            { "term": "Quality or timbre", "meaning": "The characteristic that lets us tell apart two sounds of the same pitch and loudness, for example the same note on a flute and a violin. It depends on the waveform, that is, on the extra frequencies present with the main note." },
+            { "term": "Noise", "meaning": "Unpleasant sound made of irregular, unrelated frequencies, in contrast with a musical sound, which has a regular waveform and is pleasant to hear." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The audible range of the human ear is from 20 Hz to 20 000 Hz.",
+            "Doubling the amplitude of a sound changes its loudness but not its pitch, since the frequency is unchanged.",
+            "Women and children usually have higher-pitched voices than men because their vocal cords vibrate at higher frequencies. A mosquito produces a high-pitched sound and a lion a low-pitched roar.",
+            "Wavelength, frequency and speed are linked by v = f x lambda, so a sound of fixed speed has a shorter wavelength when its frequency is higher.",
+            "Noise pollution is the excess of unwanted loud sound in the environment. It causes headaches, irritation, loss of sleep, high blood pressure and, over a long time, loss of hearing.",
+            "Noise can be controlled by silencers on machines and vehicles, by banning loudspeakers and horns near hospitals and schools, by planting trees, and by lining walls and ceilings with soft sound-absorbing material."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A sound of frequency 220 Hz travels in air at 330 m per second. Find its wavelength.",
+              "note": "Wavelength = speed / frequency = 330 / 220 = 1.5 m."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An echo is a reflected sound heard separately from the original sound, which needs a delay of at least 0.1 s.",
+    "In air the reflector must be at least about 17 m away for a distinct echo, since 330 x 0.1 / 2 = 16.5 m.",
+    "Echo distance: d = v x t / 2, because the sound travels to the obstacle and back.",
+    "Echoes are used by bats and dolphins and in SONAR, with ultrasonic waves of frequency above 20 000 Hz.",
+    "Natural vibrations have a frequency fixed by the body, damped vibrations lose amplitude with time, and forced vibrations take the frequency of the external force.",
+    "Resonance occurs when the frequency of the applied force equals the natural frequency, and gives maximum amplitude.",
+    "Loudness depends on amplitude and is measured in decibel, pitch depends on frequency, and quality depends on waveform.",
+    "Noise pollution harms health and is controlled by cutting noise at the source, by absorbing it and by laws on loudspeakers and horns."
+  ],
+  "examFocus": [
+    "In every echo numerical write the working as 2d = v x t, because the sound travels the distance twice, and then divide by two.",
+    "State the speed of sound used and keep all times in seconds and all distances in metres before substituting.",
+    "Give the condition for a distinct echo in terms of the 0.1 s time gap and not only as a distance of 17 m.",
+    "For resonance questions state clearly that the frequency of the force equals the natural frequency of the body, and name the effect, which is a large amplitude.",
+    "Match each characteristic to the right wave property: loudness to amplitude, pitch to frequency, quality to waveform."
+  ],
+  "vocabulary": [
+    { "word": "Echo", "meaning": "A reflected sound heard distinctly and separately after the original sound." },
+    { "word": "Reverberation", "meaning": "The prolonged sound in a large hall caused by repeated reflections of sound from its surfaces." },
+    { "word": "SONAR", "meaning": "A device that uses ultrasonic pulses and their echoes to find the depth of water or the position of objects under it." },
+    { "word": "Ultrasonic waves", "meaning": "Sound waves of frequency higher than 20 000 Hz, which the human ear cannot hear." },
+    { "word": "Natural frequency", "meaning": "The frequency with which a body vibrates freely when it is disturbed and left alone." },
+    { "word": "Resonance", "meaning": "Vibration of large amplitude produced when an external periodic force has the same frequency as the natural frequency of the body." },
+    { "word": "Decibel", "meaning": "The unit in which the loudness of a sound is measured, written dB." },
+    { "word": "Timbre", "meaning": "Another name for quality of sound, which depends on the waveform." }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-snd-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The pitch of a musical note is determined by its:",
+      "options": ["amplitude", "frequency", "waveform", "speed in air"],
+      "correctIndex": 1,
+      "answer": "frequency",
+      "explanation": "A note of higher frequency has a higher pitch. Amplitude decides the loudness and the waveform decides the quality of the note.",
+      "commonMistake": "Choosing amplitude because a louder sound seems to be higher."
+    },
+    {
+      "id": "icse-10-phy-q-snd-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "For an echo to be heard distinctly, the reflected sound must reach the ear after the original sound by at least:",
+      "options": ["0.01 s", "0.1 s", "1 s", "10 s"],
+      "correctIndex": 1,
+      "answer": "0.1 s",
+      "explanation": "The sensation of a sound stays in the ear for about 0.1 s, so a reflected sound that arrives sooner than this merges with the original sound and is not heard as a separate echo.",
+      "commonMistake": "Mixing up 0.1 s with 0.01 s, which is far too short to be heard apart."
+    },
+    {
+      "id": "icse-10-phy-q-snd-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A girl shouts in front of a cliff and hears the echo 2 s later. Taking the speed of sound as 330 m per second, the distance of the cliff is:",
+      "options": ["660 m", "330 m", "165 m", "1320 m"],
+      "correctIndex": 1,
+      "answer": "330 m",
+      "explanation": "The sound travels 330 x 2 = 660 m in 2 s, but this is the journey to the cliff and back, so the cliff is 660 / 2 = 330 m away. The value 660 m forgets to halve, 165 m halves twice and 1320 m doubles instead.",
+      "commonMistake": "Giving 660 m, the total distance travelled, instead of the one-way distance."
+    },
+    {
+      "id": "icse-10-phy-q-snd-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The vibrations of a tuning fork after it is struck and then left alone, with a frequency fixed by the size and material of the fork, are called:",
+      "options": ["forced vibrations", "damped vibrations", "natural vibrations", "resonant vibrations"],
+      "correctIndex": 2,
+      "answer": "natural vibrations",
+      "explanation": "With no outside periodic force acting, a body vibrates at its own natural frequency. Forced vibrations need an external force, and damped vibrations describe the decay of amplitude with time.",
+      "commonMistake": "Choosing damped vibrations because the fork gradually dies down, which describes the amplitude and not the frequency."
+    },
+    {
+      "id": "icse-10-phy-q-snd-05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Resonance takes place when the frequency of the applied periodic force is:",
+      "options": [
+        "equal to the natural frequency of the body",
+        "double the natural frequency of the body",
+        "half the natural frequency of the body",
+        "much greater than the natural frequency of the body"
+      ],
+      "correctIndex": 0,
+      "answer": "equal to the natural frequency of the body",
+      "explanation": "Only when the driving frequency matches the natural frequency does the body take in energy at every cycle and build up a large amplitude.",
+      "commonMistake": "Thinking that a stronger force at any frequency produces resonance."
+    },
+    {
+      "id": "icse-10-phy-q-snd-06",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The unit in which the loudness of a sound is measured is the:",
+      "options": ["hertz", "decibel", "metre per second", "newton"],
+      "correctIndex": 1,
+      "answer": "decibel",
+      "explanation": "Loudness is measured in decibel, written dB. The hertz is the unit of frequency, which relates to pitch.",
+      "commonMistake": "Choosing the hertz, which measures frequency and not loudness."
+    },
+    {
+      "id": "icse-10-phy-q-snd-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A sound wave of wavelength 1.2 m travels in air at 330 m per second. Its frequency is:",
+      "options": ["275 Hz", "396 Hz", "0.0036 Hz", "330 Hz"],
+      "correctIndex": 0,
+      "answer": "275 Hz",
+      "explanation": "Frequency = speed / wavelength = 330 / 1.2 = 275 Hz. The value 396 Hz comes from multiplying 330 by 1.2 and 0.0036 Hz comes from dividing the wavelength by the speed.",
+      "commonMistake": "Multiplying speed by wavelength instead of dividing, since v = f x lambda gives f = v / lambda."
+    },
+    {
+      "id": "icse-10-phy-q-snd-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The prolonged sound heard in a large hall because of repeated reflections from its walls and ceiling, even after the source has stopped, is called ______.",
+      "answer": "reverberation",
+      "explanation": "The repeated reflections follow each other so closely that they blend into one lingering sound, which can make speech hard to follow.",
+      "commonMistake": "Writing echo, which is a single reflection heard separately."
+    },
+    {
+      "id": "icse-10-phy-q-snd-09",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A body set vibrating with large amplitude by an external periodic force whose frequency equals its natural frequency is said to show ______.",
+      "answer": "resonance",
+      "explanation": "Resonance is the matching of the driving frequency to the natural frequency, and it gives the maximum amplitude.",
+      "commonMistake": "Writing forced vibrations, which is the general term and does not require equal frequencies."
+    },
+    {
+      "id": "icse-10-phy-q-snd-10",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Vibrations whose amplitude gradually decreases with time because of friction and air resistance are called ______ vibrations.",
+      "answer": "damped",
+      "explanation": "Energy is steadily lost as work against resistive forces, so the amplitude falls until the body comes to rest.",
+      "commonMistake": "Writing natural, which refers to the frequency of free vibrations and not to the loss of amplitude."
+    },
+    {
+      "id": "icse-10-phy-q-snd-11",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is an echo? State the condition that must be satisfied for an echo to be heard distinctly.",
+      "answer": "An echo is the repetition of a sound heard after it has been reflected from a distant obstacle such as a cliff or a large wall. For a distinct echo the reflected sound must reach the listener at least 0.1 s after the original sound, which in air means that the reflecting surface must be at least about 17 m away.",
+      "explanation": "The condition is a time gap, from the persistence of hearing, and the distance of about 17 m follows from it.",
+      "commonMistake": "Giving only the distance and not the 0.1 s time gap that causes it."
+    },
+    {
+      "id": "icse-10-phy-q-snd-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain how a bat uses echoes to catch an insect in the dark. Name one other animal that uses echoes in a similar way.",
+      "answer": "A bat sends out ultrasonic waves, which are sound waves of frequency above 20 000 Hz. When these waves strike an insect they are reflected back to the bat as an echo. The time taken for the echo to return tells the bat how far the insect is, and the direction of the echo shows where it is, so the bat can find and catch the insect without seeing it. Dolphins use echoes in a similar way under water.",
+      "explanation": "The key steps are emission of ultrasound, reflection from the insect and use of the time delay to judge distance.",
+      "commonMistake": "Saying that bats see in the dark with very sensitive eyes, when they rely on echoes."
+    },
+    {
+      "id": "icse-10-phy-q-snd-13",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State two differences between natural vibrations and forced vibrations.",
+      "answer": "Natural vibrations occur when a body vibrates on its own after being disturbed, with no external periodic force acting, whereas forced vibrations occur under the action of an external periodic force. In natural vibrations the body vibrates at its own natural frequency, whereas in forced vibrations it vibrates at the frequency of the applied force.",
+      "explanation": "The two ideas to contrast are the presence of an outside force and the frequency of vibration.",
+      "commonMistake": "Saying that forced vibrations always have a larger amplitude, which is true only near resonance."
+    },
+    {
+      "id": "icse-10-phy-q-snd-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "A singer holding a very high note can sometimes break a glass tumbler. Explain why this happens.",
+      "answer": "The glass has a natural frequency of its own. If the frequency of the note sung is equal to this natural frequency, the sound waves act as a periodic force that makes the glass resonate. Its vibrations then build up to a very large amplitude, and the glass cracks and shatters.",
+      "explanation": "The explanation needs the equality of the sound frequency and the natural frequency of the glass, and the large amplitude that results.",
+      "commonMistake": "Blaming the loudness alone, since a loud sound of a different frequency would not break the glass."
+    },
+    {
+      "id": "icse-10-phy-q-snd-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Name the three characteristics of a musical sound and state the property of the wave on which each depends.",
+      "answer": "Loudness depends on the amplitude of the wave, since a larger amplitude gives a greater intensity and a louder sound. Pitch depends on the frequency of the wave, and a greater frequency gives a higher pitch. Quality, also called timbre, depends on the waveform, that is, on the extra frequencies that accompany the main note, and it lets us tell apart the same note played on two different instruments.",
+      "explanation": "Each characteristic matches exactly one wave property, and this one-to-one link is what the examiner looks for.",
+      "commonMistake": "Saying that loudness depends on frequency, which confuses it with pitch."
+    },
+    {
+      "id": "icse-10-phy-q-snd-16",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Distinguish between a musical sound and a noise.",
+      "answer": "A musical sound has a regular, repeating waveform made of related frequencies and it is pleasant to hear, as with a note on a sitar. A noise has an irregular waveform made of unrelated frequencies, so it is unpleasant to hear, as with the sound of a drill or of a passing lorry.",
+      "explanation": "The contrast lies in the regularity of the waveform and in the pleasantness of the sensation.",
+      "commonMistake": "Defining noise only as a loud sound, when a soft sound can also be a noise."
+    },
+    {
+      "id": "icse-10-phy-q-snd-17",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is noise pollution? State two harmful effects of it on human beings and one way in which it can be reduced.",
+      "answer": "Noise pollution is the presence of too much unwanted and loud sound in the environment. It can cause headaches and loss of sleep and, if a person is exposed for a long time, damage to hearing and a rise in blood pressure. It can be reduced by fitting silencers to vehicles and machines, by keeping loudspeakers and horns away from hospitals and schools, or by planting trees along roads.",
+      "explanation": "The definition earns a mark, and each effect and the remedy earn the rest.",
+      "commonMistake": "Listing only remedies and omitting the definition."
+    },
+    {
+      "id": "icse-10-phy-q-snd-18",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "The sound of a vibrating tuning fork held in the air is faint, but it becomes much louder when the stem of the fork is pressed on a table. Explain this, and say what happens to the time for which the sound lasts.",
+      "answer": "Pressing the stem on the table makes the table vibrate by forced vibrations with the frequency of the fork. The table has a large surface, so it sets a much larger volume of air into vibration than the small prongs alone can, and the sound is therefore louder. The energy of the fork is given out faster, so the sound dies away sooner than when the fork is held in the air.",
+      "explanation": "The loudness comes from forced vibrations of a large surface, and the energy given out cannot be more than the fork started with, so the sound is shorter.",
+      "commonMistake": "Saying that the table adds energy, when it only helps to radiate the energy of the fork more quickly."
+    },
+    {
+      "id": "icse-10-phy-q-snd-19",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A person claps in a small room 5 m from the wall, and then in a large hall 20 m from the wall. Taking the speed of sound as 330 m per second, find the time after which the reflected sound returns in each case, and say in which case an echo is heard.",
+      "answer": "In the room the sound travels 2 x 5 = 10 m, so the time is 10 / 330 = 1/33 s, which is about 0.03 s. This is less than 0.1 s, so the reflected sound merges with the clap and no echo is heard. In the hall the sound travels 2 x 20 = 40 m, so the time is 40 / 330 = 4/33 s, which is about 0.12 s. This is more than 0.1 s, so a distinct echo is heard in the hall.",
+      "explanation": "The decision rests on comparing the return time with the persistence of hearing, 0.1 s.",
+      "commonMistake": "Using 5 m or 20 m as the distance travelled and forgetting that the sound goes to the wall and back."
+    },
+    {
+      "id": "icse-10-phy-q-snd-20",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Describe briefly how resonance of an air column is shown with a tuning fork and a tube partly filled with water.",
+      "answer": "A tube is placed upright in a jar of water so that the length of the air column in the tube can be changed by raising or lowering it. A vibrating tuning fork is held over the open end of the tube. The length of the air column is adjusted slowly until the sound suddenly becomes very loud. At that length the natural frequency of the air column is equal to the frequency of the fork, so the air column resonates with a large amplitude.",
+      "explanation": "The sudden loud sound at one particular length is the sign of resonance, since only then are the two frequencies equal.",
+      "commonMistake": "Forgetting to say that the air column length is varied until the frequencies match."
+    },
+    {
+      "id": "icse-10-phy-q-snd-21",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A man standing in front of a hill fires a gun and hears the echo after 3 s. Taking the speed of sound in air as 330 m per second, find the distance of the hill. How long would the echo take to return if the hill were 165 m away?",
+      "answer": "The sound travels from the man to the hill and back in 3 s, so the total distance is 330 x 3 = 990 m. The distance of the hill is 990 / 2 = 495 m. If the hill were 165 m away, the sound would travel 2 x 165 = 330 m, and the time would be 330 / 330 = 1 s.",
+      "explanation": "Both parts use 2d = v x t, once to find d and once to find t.",
+      "commonMistake": "Stating 990 m as the answer to the first part without halving."
+    },
+    {
+      "id": "icse-10-phy-q-snd-22",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A boy stands between two parallel cliffs and fires a gun. He hears the first echo after 2 s and the second echo after 3 s. Taking the speed of sound as 330 m per second, find his distance from each cliff and the distance between the two cliffs.",
+      "answer": "For the nearer cliff the sound travels 330 x 2 = 660 m, so the distance is 660 / 2 = 330 m. For the farther cliff the sound travels 330 x 3 = 990 m, so the distance is 990 / 2 = 495 m. The distance between the cliffs is 330 + 495 = 825 m.",
+      "explanation": "Each echo is a separate out-and-back journey, and the boy lies between the cliffs, so the two distances are added.",
+      "commonMistake": "Subtracting the two distances, which would be right only if the boy stood outside the cliffs on one side."
+    },
+    {
+      "id": "icse-10-phy-q-snd-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A ship uses SONAR to measure the depth of the sea. An ultrasonic pulse is sent down and its echo from the sea bed is received 0.8 s later. If the speed of sound in sea water is 1500 m per second, find the depth of the sea.",
+      "answer": "The pulse travels down and back in 0.8 s, so the total distance is 1500 x 0.8 = 1200 m. The depth is half of this, 1200 / 2 = 600 m.",
+      "explanation": "The depth is the one-way distance, which is half the total distance travelled by the pulse.",
+      "commonMistake": "Using the speed of sound in air, 330 m per second, instead of the speed in sea water."
+    },
+    {
+      "id": "icse-10-phy-q-snd-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A sound wave of frequency 300 Hz travels first in air at 330 m per second and then in sea water at 1500 m per second. Find its wavelength in each medium, and say what happens to the frequency.",
+      "answer": "In air, wavelength = speed / frequency = 330 / 300 = 1.1 m. In sea water, wavelength = 1500 / 300 = 5 m. The frequency stays at 300 Hz in both media, because it is fixed by the source, so the wavelength changes in proportion to the speed.",
+      "explanation": "On entering a new medium the speed and wavelength change but the frequency does not.",
+      "commonMistake": "Stating that the frequency changes when the speed changes."
+    },
+    {
+      "id": "icse-10-phy-q-snd-25",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A bat emits ultrasonic waves of frequency 50 000 Hz. Taking the speed of sound in air as 330 m per second, find the wavelength of these waves in millimetres. The bat receives the echo from an insect 0.01 s later. How far away is the insect?",
+      "answer": "Wavelength = speed / frequency = 330 / 50 000 = 0.0066 m, which is 6.6 mm. In 0.01 s the sound travels 330 x 0.01 = 3.3 m out and back, so the insect is 3.3 / 2 = 1.65 m away.",
+      "explanation": "The wavelength is tiny, which is why ultrasound can be reflected by small objects such as insects.",
+      "commonMistake": "Leaving the wavelength in metres when the question asks for millimetres, or giving 3.3 m as the distance."
+    },
+    {
+      "id": "icse-10-phy-q-snd-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A boy stands 99 m from a high wall and claps. After how long does he hear the echo, taking the speed of sound as 330 m per second? Is the echo distinct? He then moves to 10 m from the wall. Is the echo distinct now?",
+      "answer": "At 99 m the sound travels 2 x 99 = 198 m, so the time is 198 / 330 = 0.6 s. This is more than 0.1 s, so the echo is distinct. At 10 m the sound travels 20 m and the time is 20 / 330 = 2/33 s, which is about 0.06 s. This is less than 0.1 s, so the echo merges with the clap and is not distinct.",
+      "explanation": "Compare each return time with the persistence of hearing, 0.1 s.",
+      "commonMistake": "Deciding only from the distance without working out the time."
+    },
+    {
+      "id": "icse-10-phy-q-snd-27",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A tuning fork vibrates with a frequency of 250 Hz. Find its time period, the number of vibrations it makes in 2 minutes and the wavelength of the sound in air, taking the speed of sound as 330 m per second.",
+      "answer": "Time period = 1 / frequency = 1 / 250 = 0.004 s. In 2 minutes, which is 120 s, the number of vibrations = 250 x 120 = 30 000. Wavelength = speed / frequency = 330 / 250 = 1.32 m.",
+      "explanation": "Each part uses a single relation, T = 1 / f, number of vibrations = f x time and lambda = v / f.",
+      "commonMistake": "Using 2 as the time instead of converting 2 minutes to 120 s."
+    },
+    {
+      "id": "icse-10-phy-q-snd-28",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A child on a swing has a natural period of 2 s. A friend pushes it once every 2 s for a while and then once every 1 s. In which case does the amplitude grow large? Give a reason using frequencies.",
+      "answer": "The natural frequency of the swing is 1 / 2 = 0.5 Hz. Pushes once every 2 s have frequency 1 / 2 = 0.5 Hz, which equals the natural frequency, so the swing resonates and its amplitude grows large. Pushes once every 1 s have frequency 1 Hz, which is not equal to 0.5 Hz, so the swing is only forced to vibrate and its amplitude stays small.",
+      "explanation": "Convert each period to a frequency and compare it with the natural frequency.",
+      "commonMistake": "Thinking that more frequent pushes always give a larger amplitude."
+    }
+  ]
+}

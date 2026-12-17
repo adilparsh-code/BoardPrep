@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-calorimetry",
+  "title": "Calorimetry",
+  "kind": "physics",
+  "tagline": "Heat capacity, specific heat capacity, the method of mixtures and latent heat",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep as supplementary practice for ICSE Class X Physics. This topic is not listed in the unit list recorded in this repository's syllabus baseline; two secondary syllabus summaries list it for the 2027 examination, so it is included, but its place in the syllabus must be confirmed against the official CISCE document before it is treated as examinable. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "Calorimetry is the measurement of heat. Heat is a form of energy that flows from a hotter body to a colder one, and temperature tells us how hot a body is. This chapter defines heat capacity and specific heat capacity, shows why water is such a good store and carrier of heat, and uses the principle that heat lost equals heat gained to find unknown temperatures and specific heats by the method of mixtures. It ends with latent heat, the heat that changes the state of a substance without changing its temperature.",
+    "facts": [
+      { "label": "Supplementary topic", "value": "Calorimetry and heat" },
+      { "label": "Heat required", "value": "Q = m c (change in temperature), in joule" },
+      { "label": "Water", "value": "Specific heat capacity 4200 J per kg per degree C, which is 4.2 J per g per degree C" },
+      { "label": "Latent heat", "value": "Q = m L; for ice L = 336 J per g and for steam L = 2260 J per g" },
+      { "label": "Principle", "value": "Heat lost by the hot body = heat gained by the cold body, if no heat escapes" }
+    ]
+  },
+  "learn": [
+    {
+      "id": "heat-and-specific-heat",
+      "title": "Heat, heat capacity and specific heat capacity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Heat is the energy that passes from one body to another because of a difference in temperature. Its SI unit is the joule; an older unit is the calorie, where 1 calorie is about 4.2 joule. Temperature is not heat: it measures the hotness of a body, and heat is the energy that flows when two bodies of different temperatures are in contact. When a body takes in heat its temperature rises by an amount that depends on the heat supplied, the mass of the body and the material of which it is made."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Heat capacity", "meaning": "The heat needed to raise the temperature of the whole body by 1 degree C. Its unit is joule per degree C, and it depends on the mass and on the material." },
+            { "term": "Specific heat capacity", "meaning": "The heat needed to raise the temperature of 1 kg of a substance by 1 degree C. Its unit is joule per kilogram per degree C, written J per kg per degree C." },
+            { "term": "Calorimeter", "meaning": "A polished metal vessel, usually of copper, with a stirrer, kept in an insulating jacket, used for measuring heat with little loss to the surroundings." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Heat taken in or given out is Q = m c t, where m is the mass, c the specific heat capacity and t the change in temperature.",
+            "Heat capacity C = m c, so Q = C t. A body of large mass has a large heat capacity even when its specific heat capacity is small.",
+            "The specific heat capacity of water is about 4200 J per kg per degree C, which is the same as 4.2 J per g per degree C. It is high compared with most substances; copper has about 400 J per kg per degree C.",
+            "Because of its high specific heat capacity water warms up and cools down slowly. It is therefore used as a coolant in car radiators, as the filling of hot water bottles and for heating in homes.",
+            "The same reason explains why the sea breeze blows by day: the land heats faster than the sea, the warm air above the land rises, and cooler air from the sea moves in to take its place."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "How much heat is needed to raise the temperature of 2 kg of water from 20 degrees C to 70 degrees C? Take the specific heat capacity of water as 4200 J per kg per degree C.",
+              "note": "Rise in temperature = 70 - 20 = 50 degrees C. Q = m c t = 2 x 4200 x 50 = 420000 J."
+            },
+            {
+              "text": "Find the heat capacity of 0.5 kg of water, and the heat taken by a 0.5 kg copper block when it is warmed through 30 degrees C. Take c as 4200 for water and 400 for copper, both in J per kg per degree C.",
+              "note": "Heat capacity of the water = 0.5 x 4200 = 2100 J per degree C. Heat taken by the copper = 0.5 x 400 x 30 = 6000 J."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "method-of-mixtures",
+      "title": "The principle of calorimetry and the method of mixtures",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a hot body is mixed or placed in contact with a cold body in an insulated vessel, heat flows from the hot body to the cold body until both reach the same temperature. If no heat escapes to the surroundings, the heat lost by the hot body is equal to the heat gained by the cold body. This is the principle of calorimetry, which is the law of conservation of energy applied to heat. Using it to find an unknown temperature or specific heat capacity is called the method of mixtures."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Principle of calorimetry: heat lost by the hot body = heat gained by the cold body.",
+            "Write the heat lost as m c (higher initial temperature minus final temperature) and the heat gained as m c (final temperature minus lower initial temperature). Then equate them.",
+            "To find the specific heat capacity of a solid, heat the solid in boiling water, drop it quickly into water in a calorimeter and stir. Measure the final temperature and use the principle of calorimetry.",
+            "Precautions: stir well, transfer the solid quickly, keep the calorimeter in an insulating jacket and use a calorimeter that is polished so that it radiates little heat.",
+            "If the two bodies are of the same material, the unknown final temperature of a mixture is the weighted average of the two temperatures, weighted by the masses."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "200 g of water at 80 degrees C is mixed with 300 g of water at 20 degrees C. Find the final temperature, ignoring heat losses.",
+              "note": "Let the final temperature be T. Heat lost = 200 x 4.2 x (80 - T). Heat gained = 300 x 4.2 x (T - 20). Equating, 200 (80 - T) = 300 (T - 20), so 16000 - 200 T = 300 T - 6000, so 22000 = 500 T and T = 44 degrees C."
+            },
+            {
+              "text": "A metal piece of mass 200 g is heated to 100 degrees C and dropped into 100 g of water at 20 degrees C. The final temperature is 30 degrees C. Find the specific heat capacity of the metal. Take the specific heat capacity of water as 4.2 J per g per degree C and ignore the calorimeter.",
+              "note": "Heat gained by water = 100 x 4.2 x (30 - 20) = 4200 J. Heat lost by the metal = 200 x c x (100 - 30) = 14000 c. Equating, c = 4200 / 14000 = 0.3 J per g per degree C, which is 300 J per kg per degree C."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "latent-heat",
+      "title": "Change of state and latent heat",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When ice at 0 degrees C is heated, it melts at 0 degrees C and the temperature does not rise until all of it has melted, although heat is being supplied. The heat is used to change the state of the substance, not to raise its temperature. This heat is called latent heat, which means hidden heat. Similarly, boiling water at 100 degrees C needs heat to turn into steam at 100 degrees C without any rise of temperature."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Specific latent heat of fusion", "meaning": "The heat needed to change 1 kg of a solid into a liquid at its melting point without any change of temperature. For ice it is 336 J per g, or 3.36 x 10^5 J per kg." },
+            { "term": "Specific latent heat of vaporisation", "meaning": "The heat needed to change 1 kg of a liquid into vapour at its boiling point without any change of temperature. For water it is 2260 J per g, or 2.26 x 10^6 J per kg." },
+            { "term": "Latent heat", "meaning": "The heat taken in or given out when a substance changes its state at a constant temperature. The heat is Q = m L, where L is the specific latent heat." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The heat absorbed on melting is released again when the liquid freezes, and the heat absorbed on boiling is released when steam condenses.",
+            "Steam at 100 degrees C causes a worse burn than boiling water at 100 degrees C, because each gram of steam gives out 2260 J more as it condenses to water at the same temperature.",
+            "Ice at 0 degrees C cools a drink better than the same mass of water at 0 degrees C, because the ice also takes in 336 J per gram as it melts.",
+            "Evaporation cools a liquid because the faster molecules escape, taking their energy with them. This is why sweating cools the body.",
+            "Both fusion and vaporisation take place at a fixed temperature for a pure substance at a given pressure."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the heat needed to melt 50 g of ice at 0 degrees C. Take the specific latent heat of fusion of ice as 336 J per g.",
+              "note": "Q = m L = 50 x 336 = 16800 J."
+            },
+            {
+              "text": "100 g of ice at 0 degrees C is added to 500 g of water at 40 degrees C. Find the final temperature. Take the specific heat capacity of water as 4.2 J per g per degree C and the latent heat of fusion of ice as 336 J per g.",
+              "note": "Heat given out by the water in cooling to 0 degrees C = 500 x 4.2 x 40 = 84000 J. Melting the ice needs 100 x 336 = 33600 J, which is less, so all the ice melts. The remaining 84000 - 33600 = 50400 J warms the 600 g of water now present, so the rise is 50400 / (600 x 4.2) = 50400 / 2520 = 20 degrees C. The final temperature is 20 degrees C."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Heat is energy in transit because of a temperature difference; its SI unit is the joule.",
+    "Q = m c t gives the heat taken in or given out when the temperature changes by t.",
+    "Heat capacity C = m c, in J per degree C; specific heat capacity c is in J per kg per degree C.",
+    "Water has a high specific heat capacity, about 4200 J per kg per degree C.",
+    "Principle of calorimetry: heat lost by the hot body = heat gained by the cold body.",
+    "Latent heat is the heat absorbed or released at constant temperature during a change of state, Q = m L.",
+    "For ice L is 336 J per g, and for steam L is 2260 J per g.",
+    "Steam burns more than boiling water at the same temperature because of its latent heat."
+  ],
+  "examFocus": [
+    "Write the formula first and substitute with units; mixing numerical in J per g per degree C must use masses in grams, or all in kg with 4200.",
+    "In a mixing problem identify which body loses heat and which gains it, then equate the two expressions.",
+    "Remember that the temperature does not change while a change of state is in progress.",
+    "When ice and water are mixed, first check whether all the ice melts before working out the final temperature."
+  ],
+  "vocabulary": [
+    { "word": "Heat", "meaning": "The energy that flows from a hotter body to a colder body because of the difference in temperature." },
+    { "word": "Heat capacity", "meaning": "The heat needed to raise the temperature of a whole body by 1 degree C." },
+    { "word": "Specific heat capacity", "meaning": "The heat needed to raise the temperature of 1 kg of a substance by 1 degree C." },
+    { "word": "Calorimeter", "meaning": "A polished, lagged metal vessel used to measure heat with little loss to the surroundings." },
+    { "word": "Latent heat", "meaning": "The heat absorbed or released during a change of state at constant temperature." },
+    { "word": "Fusion", "meaning": "The change of a solid into a liquid at its melting point." },
+    { "word": "Vaporisation", "meaning": "The change of a liquid into a vapour at its boiling point." }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-cal-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of specific heat capacity is:",
+      "options": ["joule", "joule per kilogram per degree C", "joule per degree C", "watt"],
+      "correctIndex": 1,
+      "answer": "joule per kilogram per degree C",
+      "explanation": "Specific heat capacity is heat divided by mass and by the rise of temperature, so its unit is J per kg per degree C. Joule per degree C is the unit of heat capacity.",
+      "commonMistake": "Choosing joule per degree C, which is the unit of heat capacity of a whole body."
+    },
+    {
+      "id": "icse-10-phy-q-cal-02",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The heat needed to raise the temperature of 2 kg of water from 20 degrees C to 70 degrees C is, taking c as 4200 J per kg per degree C:",
+      "options": ["420000 J", "8400 J", "588000 J", "42000 J"],
+      "correctIndex": 0,
+      "answer": "420000 J",
+      "explanation": "Q = m c t = 2 x 4200 x 50 = 420000 J. The value 588000 J comes from using 70 instead of the rise of 50 degrees.",
+      "commonMistake": "Using the final temperature instead of the change in temperature."
+    },
+    {
+      "id": "icse-10-phy-q-cal-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "During the melting of ice at 0 degrees C, the heat supplied is used to:",
+      "options": [
+        "raise the temperature of the ice",
+        "change the state of the ice without a change of temperature",
+        "raise the temperature of the water formed",
+        "increase the mass of the ice"
+      ],
+      "correctIndex": 1,
+      "answer": "change the state of the ice without a change of temperature",
+      "explanation": "The temperature stays at 0 degrees C until all the ice has melted. The heat supplied is the latent heat of fusion.",
+      "commonMistake": "Thinking that heat must always raise the temperature."
+    },
+    {
+      "id": "icse-10-phy-q-cal-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Steam at 100 degrees C causes a more severe burn than boiling water at 100 degrees C because steam:",
+      "options": [
+        "is at a higher temperature",
+        "has a larger specific heat capacity",
+        "gives out latent heat as it condenses",
+        "is a better conductor of heat"
+      ],
+      "correctIndex": 2,
+      "answer": "gives out latent heat as it condenses",
+      "explanation": "Each gram of steam gives out 2260 J as it condenses into water at the same temperature, and this is in addition to the heat that the water formed gives out in cooling.",
+      "commonMistake": "Saying that steam is hotter, when both are at 100 degrees C."
+    },
+    {
+      "id": "icse-10-phy-q-cal-05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The specific latent heat of fusion of ice is 336 J per g. The heat needed to melt 50 g of ice at 0 degrees C is:",
+      "options": ["16800 J", "6.72 J", "336 J", "50 J"],
+      "correctIndex": 0,
+      "answer": "16800 J",
+      "explanation": "Q = m L = 50 x 336 = 16800 J. The value 6.72 comes from dividing 336 by 50.",
+      "commonMistake": "Dividing the latent heat by the mass instead of multiplying."
+    },
+    {
+      "id": "icse-10-phy-q-cal-06",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "According to the principle of calorimetry, the heat lost by the hot body is ______ to the heat gained by the cold body.",
+      "answer": "equal",
+      "explanation": "If no heat escapes, the energy lost by one body is gained by the other, which is conservation of energy.",
+      "commonMistake": "Writing greater, which would mean that heat is created."
+    },
+    {
+      "id": "icse-10-phy-q-cal-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The heat needed to raise the temperature of a whole body by 1 degree C is called its heat ______.",
+      "answer": "capacity",
+      "explanation": "Heat capacity is for the whole body, and specific heat capacity is for 1 kg of the substance.",
+      "commonMistake": "Writing specific heat, which is defined for unit mass."
+    },
+    {
+      "id": "icse-10-phy-q-cal-08",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Define the specific heat capacity of a substance and state its SI unit.",
+      "answer": "The specific heat capacity of a substance is the heat needed to raise the temperature of 1 kg of the substance by 1 degree C. Its SI unit is joule per kilogram per degree C.",
+      "explanation": "The definition needs the unit mass and the unit rise in temperature.",
+      "commonMistake": "Leaving out the mass of 1 kg."
+    },
+    {
+      "id": "icse-10-phy-q-cal-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Distinguish between heat capacity and specific heat capacity.",
+      "answer": "Heat capacity is the heat needed to raise the temperature of the whole body by 1 degree C, and it depends on the mass and the material of the body. Specific heat capacity is the heat needed to raise the temperature of 1 kg of a substance by 1 degree C, and it depends only on the material. Heat capacity equals mass multiplied by specific heat capacity.",
+      "explanation": "The difference is the mass: whole body against unit mass.",
+      "commonMistake": "Giving the same unit for both."
+    },
+    {
+      "id": "icse-10-phy-q-cal-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Why is water used as a coolant in a car radiator and as a heating liquid in a hot water bottle?",
+      "answer": "Water has a high specific heat capacity, about 4200 J per kg per degree C. A given mass of water can therefore take in a large amount of heat from the engine with only a small rise of temperature, which makes it a good coolant. In the same way it gives out a large amount of heat while cooling slowly, so it keeps a hot water bottle warm for a long time.",
+      "explanation": "Both uses depend on the large heat capacity of water.",
+      "commonMistake": "Saying that water is cheap and easily available, without the physics."
+    },
+    {
+      "id": "icse-10-phy-q-cal-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why is a calorimeter made of a thin polished copper vessel placed in a wooden or felt jacket?",
+      "answer": "Copper is a good conductor and has a small specific heat capacity, so the vessel quickly reaches the temperature of its contents and takes in little heat. Polishing reduces the loss of heat by radiation, and the insulating jacket reduces the loss of heat by conduction and convection.",
+      "explanation": "Name the three ways in which heat is lost, and how each is cut down.",
+      "commonMistake": "Saying only that copper does not rust."
+    },
+    {
+      "id": "icse-10-phy-q-cal-12",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Calculate the heat needed to raise the temperature of 2 kg of water from 20 degrees C to 70 degrees C. How long would a 500 W heater take to do this if there were no loss of heat? Take the specific heat capacity of water as 4200 J per kg per degree C.",
+      "answer": "Rise in temperature = 70 - 20 = 50 degrees C. Q = m c t = 2 x 4200 x 50 = 420000 J. A 500 W heater gives 500 J each second, so the time is 420000 / 500 = 840 s, which is 14 minutes.",
+      "explanation": "Power is energy per second, so time is energy divided by power.",
+      "commonMistake": "Forgetting to convert the final answer from seconds to minutes."
+    },
+    {
+      "id": "icse-10-phy-q-cal-13",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Find the heat capacity of 0.5 kg of water and the heat taken in by a copper block of mass 0.5 kg when its temperature rises by 30 degrees C. Take c as 4200 J per kg per degree C for water and 400 J per kg per degree C for copper.",
+      "answer": "Heat capacity of the water = m c = 0.5 x 4200 = 2100 J per degree C. Heat taken in by the copper = m c t = 0.5 x 400 x 30 = 6000 J.",
+      "explanation": "Heat capacity is the product of mass and specific heat capacity.",
+      "commonMistake": "Multiplying by the temperature rise when asked for the heat capacity."
+    },
+    {
+      "id": "icse-10-phy-q-cal-14",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "200 g of water at 80 degrees C is mixed with 300 g of water at 20 degrees C. Find the final temperature of the mixture, ignoring heat losses.",
+      "answer": "Let the final temperature be T. Heat lost by the hot water = 200 x 4.2 x (80 - T). Heat gained by the cold water = 300 x 4.2 x (T - 20). Equating them, 200 (80 - T) = 300 (T - 20), so 16000 - 200 T = 300 T - 6000. Hence 22000 = 500 T and T = 44 degrees C.",
+      "explanation": "The final temperature lies between 20 and 80 and is closer to the temperature of the larger mass.",
+      "commonMistake": "Taking the average of the two temperatures as 50 degrees C."
+    },
+    {
+      "id": "icse-10-phy-q-cal-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A metal piece of mass 200 g is heated to 100 degrees C and dropped into 100 g of water at 20 degrees C. The final temperature is 30 degrees C. Find the specific heat capacity of the metal in J per g per degree C and in J per kg per degree C. Take the specific heat capacity of water as 4.2 J per g per degree C and ignore the calorimeter.",
+      "answer": "Heat gained by the water = 100 x 4.2 x (30 - 20) = 4200 J. Heat lost by the metal = 200 x c x (100 - 30) = 14000 c. Equating, c = 4200 / 14000 = 0.3 J per g per degree C. In SI units this is 0.3 x 1000 = 300 J per kg per degree C.",
+      "explanation": "Use the principle of calorimetry and keep the masses in the same unit as the specific heat.",
+      "commonMistake": "Using the temperature rise of the metal in place of its fall."
+    },
+    {
+      "id": "icse-10-phy-q-cal-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "An immersion heater of power 500 W is used to heat 2 kg of water from 20 degrees C to 30 degrees C. How long does it take, if all the heat goes into the water? Take the specific heat capacity of water as 4200 J per kg per degree C.",
+      "answer": "Heat needed = m c t = 2 x 4200 x 10 = 84000 J. The heater gives 500 J per second, so the time is 84000 / 500 = 168 s.",
+      "explanation": "Heat supplied equals power multiplied by time.",
+      "commonMistake": "Using 30 degrees C as the temperature rise."
+    },
+    {
+      "id": "icse-10-phy-q-cal-17",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is meant by the latent heat of fusion of ice? State its value for ice in J per g.",
+      "answer": "The specific latent heat of fusion of ice is the heat needed to change 1 kg of ice at 0 degrees C into water at 0 degrees C without any change of temperature. Its value is 336 J per g, which is 3.36 x 10^5 J per kg.",
+      "explanation": "The definition must say that the temperature does not change.",
+      "commonMistake": "Leaving out the words without a change of temperature."
+    },
+    {
+      "id": "icse-10-phy-q-cal-18",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Find the heat needed to melt 50 g of ice at 0 degrees C, and the heat given out when 10 g of steam at 100 degrees C condenses to water at 100 degrees C. Take the latent heat of fusion of ice as 336 J per g and the latent heat of vaporisation of water as 2260 J per g.",
+      "answer": "Heat to melt the ice = m L = 50 x 336 = 16800 J. Heat given out by the steam = 10 x 2260 = 22600 J.",
+      "explanation": "In each case the heat is the mass multiplied by the specific latent heat.",
+      "commonMistake": "Including a change of temperature that does not occur during a change of state."
+    },
+    {
+      "id": "icse-10-phy-q-cal-19",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A 1 kW heater is used to melt 1 kg of ice at 0 degrees C. How long does it take, if all the heat goes into the ice? Take the latent heat of fusion of ice as 3.36 x 10^5 J per kg.",
+      "answer": "Heat needed = m L = 1 x 336000 = 336000 J. A 1 kW heater gives 1000 J each second, so the time is 336000 / 1000 = 336 s, which is 5 minutes 36 seconds.",
+      "explanation": "Convert the power to watt before dividing.",
+      "commonMistake": "Using 1 for the power in watt instead of 1000."
+    },
+    {
+      "id": "icse-10-phy-q-cal-20",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "100 g of ice at 0 degrees C is added to 500 g of water at 40 degrees C. Find the final temperature. Take the specific heat capacity of water as 4.2 J per g per degree C and the latent heat of fusion of ice as 336 J per g, and ignore the calorimeter.",
+      "answer": "Heat given out by the water in cooling to 0 degrees C = 500 x 4.2 x 40 = 84000 J. Heat needed to melt the ice = 100 x 336 = 33600 J, which is less, so all the ice melts. The remaining heat is 84000 - 33600 = 50400 J, and it warms 100 + 500 = 600 g of water. The rise in temperature is 50400 / (600 x 4.2) = 50400 / 2520 = 20 degrees C. The final temperature is 20 degrees C.",
+      "explanation": "Always check first that the water can supply enough heat to melt all the ice.",
+      "commonMistake": "Mixing the water and the ice as if the ice began as water at 0 degrees C."
+    },
+    {
+      "id": "icse-10-phy-q-cal-21",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why does a drink cool more with ice at 0 degrees C than with the same mass of water at 0 degrees C?",
+      "answer": "The ice takes in its latent heat of fusion, 336 J per gram, from the drink as it melts, and it does this without any rise of its own temperature. The water at 0 degrees C takes in heat only by warming up. The ice therefore removes much more heat from the drink.",
+      "explanation": "The extra heat is the latent heat of fusion.",
+      "commonMistake": "Saying that ice is colder than water at the same temperature."
+    },
+    {
+      "id": "icse-10-phy-q-cal-22",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain why steam at 100 degrees C causes a more serious burn than boiling water at 100 degrees C.",
+      "answer": "Both are at the same temperature, but steam also carries latent heat. When steam touches the skin it condenses into water at 100 degrees C and gives out 2260 J for every gram, and the water formed then cools and gives out more heat. Boiling water gives out only the second part. The steam therefore delivers much more heat to the skin.",
+      "explanation": "State the latent heat released on condensation.",
+      "commonMistake": "Saying that steam is at a higher temperature."
+    },
+    {
+      "id": "icse-10-phy-q-cal-23",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "1 g of steam at 100 degrees C and 1 g of boiling water at 100 degrees C each cool to water at 0 degrees C. Find the heat given out in each case. Take the specific heat capacity of water as 4.2 J per g per degree C and the latent heat of vaporisation as 2260 J per g.",
+      "answer": "Boiling water: Q = 1 x 4.2 x 100 = 420 J. Steam: first it condenses to water at 100 degrees C and gives out 1 x 2260 = 2260 J, then the water cools and gives out 420 J. The total for the steam is 2260 + 420 = 2680 J. The steam gives out 2680 - 420 = 2260 J more.",
+      "explanation": "The difference between the two cases is exactly the latent heat.",
+      "commonMistake": "Adding the latent heat to the boiling water as well."
+    },
+    {
+      "id": "icse-10-phy-q-cal-24",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Why does the temperature of boiling water remain at 100 degrees C although it keeps on taking heat from the burner?",
+      "answer": "At the boiling point the heat supplied is used as latent heat of vaporisation, which changes the state of the water into steam. It increases the energy of the molecules for escaping from the liquid and not their average kinetic energy, so the temperature stays constant until all the water has turned into steam.",
+      "explanation": "Temperature rises only when heat increases the average kinetic energy of the molecules.",
+      "commonMistake": "Saying that the burner stops giving heat."
+    }
+  ]
+}

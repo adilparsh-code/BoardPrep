@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-spectrum",
+  "title": "Spectrum",
+  "kind": "physics",
+  "tagline": "Dispersion by a prism, the electromagnetic spectrum and the scattering of light",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for the CISCE ICSE Class X Physics syllabus (official-verified baseline, examination year 2027). Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "White light looks plain, but a glass prism shows that it is a mixture of colours, and the splitting of white light into its colours is called dispersion. Visible light is only a narrow band of a much larger family of electromagnetic waves, which runs from radio waves of very long wavelength to gamma rays of extremely short wavelength. All of them travel at the same speed in vacuum and are linked by the relation speed = frequency x wavelength. The chapter ends with the scattering of light by the atmosphere, which explains why the sky is blue, why the sun looks red at sunrise and sunset, and why danger signals are red.",
+    "facts": [
+      { "label": "Syllabus unit", "value": "Spectrum" },
+      { "label": "Order of colours", "value": "Violet, indigo, blue, green, yellow, orange, red (VIBGYOR); violet is deviated most and red least" },
+      { "label": "Electromagnetic spectrum", "value": "Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays (increasing frequency)" },
+      { "label": "Wave relation", "value": "c = f x wavelength, with c = 3 x 10^8 metre per second in vacuum for every electromagnetic wave" },
+      { "label": "Scattering", "value": "Shorter wavelengths are scattered more, so blue is scattered more than red" }
+    ]
+  },
+  "learn": [
+    {
+      "id": "dispersion-of-light",
+      "title": "Dispersion of white light by a prism",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a narrow beam of white light passes through a glass prism it spreads out into a band of colours. The splitting of white light into its component colours is called dispersion, and the coloured band that is obtained on a screen is called the spectrum. The colours always appear in the same order from the base of the prism upwards: violet, indigo, blue, green, yellow, orange and red, remembered as VIBGYOR."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Dispersion", "meaning": "The splitting of white light into its component colours when it passes through a prism." },
+            { "term": "Spectrum", "meaning": "The band of colours, from violet to red, obtained when white light is dispersed." },
+            { "term": "Recombination", "meaning": "Bringing the dispersed colours together again so that they form white light." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Different colours have different wavelengths: violet has the shortest wavelength of visible light and red has the longest.",
+            "In vacuum, or in air for practical purposes, every colour travels at the same speed. In glass the speeds differ, with violet slowest and red fastest, so the refractive index of glass is largest for violet and smallest for red.",
+            "Because the refractive index is larger for violet, violet is deviated most by the prism and red is deviated least. This difference in bending is the cause of dispersion.",
+            "The colours can be recombined by placing a second identical prism, in an inverted position, close to the first. The emerging beam is white again. A disc painted in the seven colours (Newton's disc) looks whitish when it is spun fast.",
+            "An object has the colour of the light it reflects or transmits and absorbs the rest. A white object reflects all colours and a black object absorbs all colours.",
+            "The primary colours of light are red, green and blue. Red and green make yellow, green and blue make cyan, and red and blue make magenta, which are the secondary colours. All three primary colours together make white."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Red light has a wavelength of 8 x 10^-7 m and violet light has a wavelength of 4 x 10^-7 m. How many times longer is the red wavelength than the violet?",
+              "note": "Ratio = 8 x 10^-7 divided by 4 x 10^-7 = 2. The red wavelength is twice the violet wavelength, and red is the colour that the prism deviates least."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electromagnetic-spectrum",
+      "title": "The electromagnetic spectrum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Visible light is one member of a family of waves called electromagnetic waves. The whole family, arranged in order of wavelength or frequency, is called the electromagnetic spectrum. In order of increasing frequency, and so of decreasing wavelength, the waves are radio waves, microwaves, infrared rays, visible light, ultraviolet rays, X-rays and gamma rays. The visible region is very narrow, from about 4 x 10^-7 m for violet to about 7 x 10^-7 m for red."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Electromagnetic wave", "meaning": "A transverse wave made of changing electric and magnetic fields, which can travel through vacuum." },
+            { "term": "Wavelength", "meaning": "The distance between two successive crests of a wave, measured in metre." },
+            { "term": "Frequency", "meaning": "The number of complete waves passing a point in one second, measured in hertz." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "All electromagnetic waves are transverse and need no material medium, so they can travel through empty space, as sunlight does.",
+            "All of them travel at the same speed in vacuum, c = 3 x 10^8 m per second, whatever their frequency or wavelength.",
+            "For every wave, c = f x wavelength. Since c is fixed, a wave of higher frequency has a shorter wavelength.",
+            "Radio waves have the longest wavelength and lowest frequency; gamma rays have the shortest wavelength and highest frequency.",
+            "They carry energy from one place to another, and the energy carried increases with frequency, so gamma rays and X-rays are the most penetrating and the most dangerous."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Yellow light has a wavelength of 6 x 10^-7 m in vacuum. Find its frequency. Take c as 3 x 10^8 m per second.",
+              "note": "f = c divided by wavelength = 3 x 10^8 divided by 6 x 10^-7 = 5 x 10^14 Hz."
+            },
+            {
+              "text": "A radio station broadcasts on 1.5 x 10^6 Hz. Find the wavelength of its waves.",
+              "note": "Wavelength = c divided by f = 3 x 10^8 divided by 1.5 x 10^6 = 200 m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources-and-uses",
+      "title": "Sources and uses of electromagnetic waves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each region of the electromagnetic spectrum has its own sources and its own uses, which depend on its wavelength and on the energy it carries. Infrared and ultraviolet radiation are the two regions that lie just outside the visible band, and the syllabus asks for their properties, sources and uses in more detail than for the others."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Infrared radiation", "meaning": "Waves with wavelength longer than red light, given out by all hot bodies. They produce a heating effect and are often called heat rays." },
+            { "term": "Ultraviolet radiation", "meaning": "Waves with wavelength shorter than violet light, given out by the sun and by very hot bodies and special lamps. They are invisible and energetic enough to cause chemical changes." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Infrared: sources are the sun, a hot iron, heaters and glowing filaments. Uses include television and music-system remote controls, photography in the dark and in fog, and treatment of muscle pain.",
+            "Ultraviolet: sources are the sun, the mercury vapour lamp and the electric arc. Uses include killing germs in drinking water and on surgical instruments, detecting forged notes that glow under it, and the formation of vitamin D in the skin.",
+            "Too much ultraviolet radiation harms the skin and the eyes. The ozone layer in the upper atmosphere absorbs most of the ultraviolet radiation coming from the sun.",
+            "Radio waves are used for radio and television broadcasting, and microwaves for cooking in an oven, for radar and for satellite communication.",
+            "X-rays are used to photograph bones and to check baggage at airports, and gamma rays are used to treat cancer and to sterilise medical equipment."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "X-rays used in a hospital have a frequency of 3 x 10^18 Hz. Find their wavelength. Take c as 3 x 10^8 m per second.",
+              "note": "Wavelength = 3 x 10^8 divided by 3 x 10^18 = 10^-10 m, which is about a thousand times shorter than the wavelength of visible light."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scattering-of-light",
+      "title": "Scattering of light",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When light passes through a medium that contains very small particles, such as air molecules, dust, smoke or tiny water droplets, the particles take in a part of the light and send it out in all directions. This is scattering of light. Light of shorter wavelength is scattered much more than light of longer wavelength, so blue and violet are scattered far more than red."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Scattering", "meaning": "The spreading of light in all directions by small particles in its path." },
+            { "term": "Tyndall effect", "meaning": "The scattering of light by tiny particles in a colloid or in dusty air, which makes the path of a beam of light visible." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The sky is blue because the molecules of the air scatter the short blue wavelengths of sunlight much more than the long red wavelengths, and the scattered blue light reaches our eyes from every direction.",
+            "At sunrise and sunset the sun is low and its light has to pass through a much thicker layer of air. Most of the blue is scattered out of the beam, and the red light that remains reaches us, so the sun looks red or orange.",
+            "Danger signals are red because red has the longest visible wavelength, is scattered least by fog and dust, and so can be seen from a long distance.",
+            "To an astronaut at a great height the sky looks black, because there is almost no air to scatter the sunlight, so no light is sent sideways to the eye.",
+            "Clouds look white because the water droplets in them are large and scatter all the colours about equally."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A narrow beam of sunlight enters a dark and dusty room through a small hole. Why can the path of the beam be seen?",
+              "note": "The dust particles scatter the light in all directions, and some of it reaches the eye. This is the Tyndall effect. In clean air the beam would be invisible from the side."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Dispersion is the splitting of white light into its colours, and the band of colours is called the spectrum, in the order violet, indigo, blue, green, yellow, orange, red.",
+    "Violet is deviated most and red least because the refractive index of glass is largest for violet and smallest for red.",
+    "Colours can be recombined into white light by a second, inverted prism or by Newton's disc.",
+    "The electromagnetic spectrum, in order of increasing frequency, is radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.",
+    "All electromagnetic waves are transverse, need no medium and travel at 3 x 10^8 m per second in vacuum.",
+    "For any wave c = f x wavelength, so higher frequency means shorter wavelength.",
+    "Infrared is a heating radiation used in remote controls, and ultraviolet kills germs but harms the skin in excess.",
+    "Short wavelengths are scattered more, which makes the sky blue, the sun red at sunrise and sunset, and danger signals red."
+  ],
+  "examFocus": [
+    "Give the reason for the order of the colours in terms of refractive index and wavelength, not just the sequence VIBGYOR.",
+    "Say clearly that the speed is the same for all colours in vacuum and different only in a medium such as glass.",
+    "In frequency and wavelength questions write c = f x wavelength first, convert the wavelength into metre and give the answer in hertz or metre.",
+    "For scattering answers name the colour that is scattered more, the colour that reaches the eye, and why the path through the air is long or short."
+  ],
+  "vocabulary": [
+    { "word": "Dispersion", "meaning": "The splitting of white light into its component colours by a prism." },
+    { "word": "Spectrum", "meaning": "A band of colours or of radiation arranged in order of wavelength or frequency." },
+    { "word": "Electromagnetic wave", "meaning": "A transverse wave of electric and magnetic fields that needs no medium to travel." },
+    { "word": "Infrared radiation", "meaning": "Heating radiation of wavelength longer than that of red light." },
+    { "word": "Ultraviolet radiation", "meaning": "Radiation of wavelength shorter than that of violet light, able to kill germs and to harm the skin." },
+    { "word": "Scattering", "meaning": "The spreading of light in all directions by small particles in its path." },
+    { "word": "Tyndall effect", "meaning": "The visible path of a light beam caused by scattering from tiny particles." },
+    { "word": "Newton's disc", "meaning": "A disc with the seven colours of the spectrum painted on it, which looks whitish when spun quickly." }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-spec-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "When white light passes through a glass prism, the colour that is deviated least is:",
+      "options": ["violet", "blue", "green", "red"],
+      "correctIndex": 3,
+      "answer": "red",
+      "explanation": "Red has the smallest refractive index in glass, so it is bent the least. Violet has the largest refractive index and is bent the most.",
+      "commonMistake": "Choosing violet, which is the colour deviated most."
+    },
+    {
+      "id": "icse-10-phy-q-spec-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following electromagnetic waves has the longest wavelength?",
+      "options": ["Gamma rays", "Ultraviolet rays", "Radio waves", "Infrared rays"],
+      "correctIndex": 2,
+      "answer": "Radio waves",
+      "explanation": "In the electromagnetic spectrum wavelength decreases from radio waves to gamma rays, so radio waves have the longest wavelength and the lowest frequency.",
+      "commonMistake": "Choosing infrared because it is next to visible light, rather than recalling the full order of the spectrum."
+    },
+    {
+      "id": "icse-10-phy-q-spec-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The frequency of light of wavelength 6 x 10^-7 m in vacuum is (take c = 3 x 10^8 m per second):",
+      "options": ["5 x 10^14 Hz", "5 x 10^15 Hz", "2 x 10^-15 Hz", "180 Hz"],
+      "correctIndex": 0,
+      "answer": "5 x 10^14 Hz",
+      "explanation": "f = c divided by wavelength = 3 x 10^8 divided by 6 x 10^-7 = 5 x 10^14 Hz. The value 2 x 10^-15 comes from dividing the wavelength by c, and 180 comes from multiplying c by the wavelength.",
+      "commonMistake": "Multiplying c and the wavelength, or dividing the wrong way round, instead of using f = c divided by wavelength."
+    },
+    {
+      "id": "icse-10-phy-q-spec-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which electromagnetic radiation is used to kill germs in drinking water?",
+      "options": ["Infrared rays", "Ultraviolet rays", "Microwaves", "Radio waves"],
+      "correctIndex": 1,
+      "answer": "Ultraviolet rays",
+      "explanation": "Ultraviolet radiation carries enough energy to destroy germs, so it is used to sterilise water and surgical instruments. Infrared rays mainly produce heat.",
+      "commonMistake": "Choosing infrared because it heats things, forgetting that sterilising needs the chemical action of ultraviolet."
+    },
+    {
+      "id": "icse-10-phy-q-spec-05",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which statement about the speed of red and violet light is correct?",
+      "options": [
+        "In vacuum red travels faster than violet",
+        "In vacuum violet travels faster than red",
+        "In vacuum both travel at the same speed, but in glass red travels faster than violet",
+        "In glass both travel at the same speed"
+      ],
+      "correctIndex": 2,
+      "answer": "In vacuum both travel at the same speed, but in glass red travels faster than violet",
+      "explanation": "All electromagnetic waves have the same speed in vacuum. In glass the speed depends on the colour, with red fastest and violet slowest, which is why the refractive index is larger for violet.",
+      "commonMistake": "Believing that different colours travel at different speeds in vacuum as well."
+    },
+    {
+      "id": "icse-10-phy-q-spec-06",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The blue colour of the clear sky is due to:",
+      "options": ["scattering of light by air molecules", "dispersion of light by raindrops", "reflection of light by the sea", "total internal reflection in the atmosphere"],
+      "correctIndex": 0,
+      "answer": "scattering of light by air molecules",
+      "explanation": "Air molecules scatter the short blue wavelengths of sunlight far more than the long red wavelengths, and the scattered blue light reaches the eye from all directions.",
+      "commonMistake": "Saying that the sky reflects the blue colour of the sea, when in fact the sea is partly blue because of the sky."
+    },
+    {
+      "id": "icse-10-phy-q-spec-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The splitting of white light into its component colours by a prism is called ______.",
+      "answer": "dispersion",
+      "explanation": "Dispersion happens because the prism bends each colour by a different amount.",
+      "commonMistake": "Writing refraction, which is the bending of light and not the separation of colours."
+    },
+    {
+      "id": "icse-10-phy-q-spec-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The electromagnetic waves with the shortest wavelength and the highest frequency are ______ rays.",
+      "answer": "gamma",
+      "explanation": "Gamma rays lie at the end of the electromagnetic spectrum opposite to the radio waves.",
+      "commonMistake": "Writing X-rays, which have a longer wavelength than gamma rays."
+    },
+    {
+      "id": "icse-10-phy-q-spec-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is meant by dispersion of light? Write the colours of the spectrum in the order in which they appear from the base of the prism upwards.",
+      "answer": "Dispersion is the splitting of white light into its component colours when it passes through a prism. The colours from the base upwards are violet, indigo, blue, green, yellow, orange and red.",
+      "explanation": "The colour nearest the base is the one that has been deviated most, which is violet.",
+      "commonMistake": "Writing the colours in reverse, with red at the base."
+    },
+    {
+      "id": "icse-10-phy-q-spec-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why does a prism deviate violet light more than red light?",
+      "answer": "In glass the speed of violet light is less than the speed of red light, so the refractive index of glass is greater for violet than for red. The greater the refractive index, the more the light is bent on entering and leaving the prism, so violet is deviated most and red least.",
+      "explanation": "The cause of dispersion is that the refractive index of the glass depends on the colour of the light.",
+      "commonMistake": "Saying only that violet has the shortest wavelength without linking it to the refractive index."
+    },
+    {
+      "id": "icse-10-phy-q-spec-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Describe two ways in which the colours of the spectrum can be recombined to give white light.",
+      "answer": "First, a second identical prism can be placed in an inverted position close to the first one, so that the dispersed colours emerge together as a beam of white light. Second, a disc painted with the seven colours of the spectrum, called Newton's disc, appears whitish when it is spun rapidly because the colours blend in the eye.",
+      "explanation": "Both methods show that the colours are components of white light and are not created by the prism.",
+      "commonMistake": "Placing the second prism in the same position as the first, which would spread the colours even further."
+    },
+    {
+      "id": "icse-10-phy-q-spec-12",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Arrange the following in order of increasing frequency: ultraviolet rays, radio waves, gamma rays, visible light, microwaves, X-rays, infrared rays.",
+      "answer": "Radio waves, microwaves, infrared rays, visible light, ultraviolet rays, X-rays, gamma rays.",
+      "explanation": "Frequency increases and wavelength decreases from radio waves to gamma rays.",
+      "commonMistake": "Giving the order of increasing wavelength, which is exactly the reverse."
+    },
+    {
+      "id": "icse-10-phy-q-spec-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State three properties that are common to all electromagnetic waves.",
+      "answer": "All electromagnetic waves are transverse waves of electric and magnetic fields. They do not need a material medium and can travel through vacuum. They all travel with the same speed, 3 x 10^8 m per second, in vacuum, and they carry energy from one place to another.",
+      "explanation": "Any three of these properties earn the marks. The frequency and wavelength differ from wave to wave but the speed in vacuum does not.",
+      "commonMistake": "Giving frequency or wavelength as a common property, when these are the quantities that differ."
+    },
+    {
+      "id": "icse-10-phy-q-spec-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Name two sources and two uses of infrared radiation.",
+      "answer": "Sources of infrared radiation are the sun and any hot body such as an electric heater or a glowing filament. Uses are the remote control of a television or a music system, and photography in the dark or in fog. It is also used to treat muscle pain through its heating effect.",
+      "explanation": "Infrared radiation is given out by every hot body and is detected by the skin as warmth.",
+      "commonMistake": "Naming a mercury vapour lamp, which is a source of ultraviolet radiation."
+    },
+    {
+      "id": "icse-10-phy-q-spec-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Give two uses and one harmful effect of ultraviolet radiation.",
+      "answer": "Ultraviolet radiation is used to kill germs in drinking water and on surgical instruments, and to detect forged notes, which glow under it. Excess ultraviolet radiation can damage the skin and the eyes, and can cause skin cancer.",
+      "explanation": "The ozone layer absorbs most of the ultraviolet radiation from the sun, which protects living things.",
+      "commonMistake": "Listing heating as a use, which is the property of infrared radiation."
+    },
+    {
+      "id": "icse-10-phy-q-spec-16",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Why does the sun look red at sunrise and at sunset?",
+      "answer": "At sunrise and sunset the sun is near the horizon, so its light has to pass through a much greater thickness of the atmosphere to reach us. On the way the short wavelengths such as blue are scattered out of the beam, while the long wavelength red light is scattered least and reaches the eye, so the sun looks red.",
+      "explanation": "At noon the path through the air is short, so little blue is removed and the sun looks white or yellowish.",
+      "commonMistake": "Saying that the sun itself changes colour, when the change is caused by scattering in the atmosphere."
+    },
+    {
+      "id": "icse-10-phy-q-spec-17",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is the Tyndall effect? Give one example.",
+      "answer": "The Tyndall effect is the scattering of light by very small particles, which makes the path of a beam of light visible. An example is a beam of sunlight entering a dusty room through a small hole, or sunlight passing through the mist in a forest.",
+      "explanation": "Without particles to scatter it, a beam of light cannot be seen from the side.",
+      "commonMistake": "Describing it as the dispersion of light into colours."
+    },
+    {
+      "id": "icse-10-phy-q-spec-18",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why are danger signals and the tail lights of vehicles made red?",
+      "answer": "Red light has the longest wavelength of the visible colours, so it is scattered least by fog, smoke and dust. It therefore travels the longest distance through the air without being weakened and can be seen from far away.",
+      "explanation": "Scattering depends on wavelength, so the colour of least scattering is the best choice for a warning.",
+      "commonMistake": "Saying that red is chosen because it is a bright colour, without mentioning scattering."
+    },
+    {
+      "id": "icse-10-phy-q-spec-19",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The sky looks blue to us on the ground but black to an astronaut at a great height. Explain both observations.",
+      "answer": "On the ground the air molecules scatter sunlight, and the short wavelength blue light is scattered far more than the long wavelength red light. The scattered blue light reaches our eyes from every direction, so the sky looks blue. At a great height there is almost no air, so there is nothing to scatter the sunlight sideways, and no light reaches the astronaut's eyes from the sky around the sun. The sky therefore looks black.",
+      "explanation": "The blue colour needs scattering, and scattering needs particles to scatter the light.",
+      "commonMistake": "Thinking that the blue colour is present in the sky all the time, even where there is no air."
+    },
+    {
+      "id": "icse-10-phy-q-spec-20",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Yellow light has a wavelength of 6 x 10^-7 m in vacuum. Taking c as 3 x 10^8 m per second, find its frequency. What would be the wavelength in vacuum of light of double this frequency?",
+      "answer": "Frequency f = c divided by wavelength = 3 x 10^8 divided by 6 x 10^-7 = 5 x 10^14 Hz. Double this frequency is 2 x 5 x 10^14 = 10^15 Hz. The new wavelength = c divided by f = 3 x 10^8 divided by 10^15 = 3 x 10^-7 m, which is half the original wavelength.",
+      "explanation": "Since c is fixed in vacuum, doubling the frequency halves the wavelength.",
+      "commonMistake": "Keeping the wavelength unchanged, or doubling it, when the frequency is doubled."
+    },
+    {
+      "id": "icse-10-phy-q-spec-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A radio station transmits at a frequency of 1.5 x 10^6 Hz. Find the wavelength of its waves. Take c as 3 x 10^8 m per second.",
+      "answer": "Wavelength = c divided by f = 3 x 10^8 divided by 1.5 x 10^6 = 200 m.",
+      "explanation": "Radio waves have long wavelengths, which is why a result of the order of hundreds of metres is reasonable.",
+      "commonMistake": "Writing the frequency in megahertz and forgetting to convert it to hertz before dividing."
+    },
+    {
+      "id": "icse-10-phy-q-spec-22",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A microwave oven uses microwaves of wavelength 12 cm. Find their frequency. If a second oven used microwaves of double this frequency, what would be their wavelength? Take c as 3 x 10^8 m per second.",
+      "answer": "The wavelength is 12 cm = 0.12 m. Frequency = c divided by wavelength = 3 x 10^8 divided by 0.12 = 2.5 x 10^9 Hz. Double the frequency is 5 x 10^9 Hz, so the wavelength becomes 3 x 10^8 divided by 5 x 10^9 = 0.06 m = 6 cm, which is half of 12 cm.",
+      "explanation": "The wavelength must be converted from centimetre to metre before it is used with c in metre per second.",
+      "commonMistake": "Using 12 as the wavelength without converting to metre, which gives a frequency that is 100 times too small."
+    },
+    {
+      "id": "icse-10-phy-q-spec-23",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The sun is 1.5 x 10^11 m from the Earth. Find the time taken by sunlight to reach the Earth, in seconds and then in minutes and seconds. Take c as 3 x 10^8 m per second.",
+      "answer": "Time = distance divided by speed = 1.5 x 10^11 divided by 3 x 10^8 = 500 s. Since 8 minutes is 8 x 60 = 480 s, 500 s is 8 minutes and 20 seconds.",
+      "explanation": "Sunlight takes more than eight minutes to reach us, so we always see the sun as it was a little over eight minutes earlier.",
+      "commonMistake": "Dividing 500 by 100 to get minutes instead of by 60."
+    },
+    {
+      "id": "icse-10-phy-q-spec-24",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Name the electromagnetic radiation used (a) to photograph the bones of a patient, (b) in a television remote control, (c) to cook food in an oven, and (d) to treat cancer.",
+      "answer": "(a) X-rays. (b) Infrared radiation. (c) Microwaves. (d) Gamma rays.",
+      "explanation": "Each radiation is used for the purpose that suits its wavelength and the energy it carries.",
+      "commonMistake": "Using ultraviolet radiation for photographing bones, since ultraviolet does not pass through the body."
+    },
+    {
+      "id": "icse-10-phy-q-spec-25",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "A red rose looks red in white light. What colour will it appear when seen in pure green light? Give a reason.",
+      "answer": "It will appear black, or very dark. The red rose reflects only red light and absorbs the other colours, and pure green light has no red in it, so the rose reflects almost nothing and no light reaches the eye from it.",
+      "explanation": "The colour of an object depends on the light that falls on it as well as on the colours that it reflects.",
+      "commonMistake": "Saying that the rose will turn green, because the light falling on it is green."
+    },
+    {
+      "id": "icse-10-phy-q-spec-26",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "The sky looks blue but clouds look white. Why do the two differ?",
+      "answer": "The molecules of air are much smaller than the wavelength of light, and they scatter the short blue wavelengths far more than the long red wavelengths, so scattered skylight is blue. The water droplets in a cloud are much larger, and they scatter all the colours of sunlight almost equally. The mixture of all the colours reaching the eye looks white.",
+      "explanation": "The colour of scattered light depends on the size of the particles compared with the wavelength.",
+      "commonMistake": "Saying that clouds are white because water is white."
+    },
+    {
+      "id": "icse-10-phy-q-spec-27",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "X-rays from a machine have a frequency of 3 x 10^18 Hz. Find their wavelength in vacuum and say how it compares with the wavelength of visible light, which is of the order of 10^-7 m. Take c as 3 x 10^8 m per second.",
+      "answer": "Wavelength = c divided by f = 3 x 10^8 divided by 3 x 10^18 = 10^-10 m. Visible light has a wavelength of the order of 10^-7 m, so the X-ray wavelength is about a thousand times shorter.",
+      "explanation": "High frequency means short wavelength, which is why X-rays can pass through soft tissue.",
+      "commonMistake": "Multiplying the frequency by c instead of dividing."
+    }
+  ]
+}

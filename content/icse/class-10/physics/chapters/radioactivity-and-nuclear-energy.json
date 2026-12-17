@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-radioactivity",
+  "title": "Radioactivity and Nuclear Energy",
+  "kind": "physics",
+  "tagline": "Alpha, beta and gamma radiation, nuclear equations, fission, fusion, uses and hazards",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep as supplementary practice for ICSE Class X Physics. This topic is not listed in the unit list recorded in this repository's syllabus baseline; two secondary syllabus summaries list it for the 2027 examination, so it is included, but its place in the syllabus must be confirmed against the official CISCE document before it is treated as examinable. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "Some atoms have nuclei that are unstable and change by themselves, giving out radiation as they do so. This property is radioactivity, discovered by Becquerel in 1896. The chapter describes the three kinds of radiation, alpha, beta and gamma, compares their nature and penetrating power, and shows how to write a nuclear change as an equation in which the mass number and the atomic number are both conserved. It then turns to nuclear energy, which is obtained from the splitting of heavy nuclei in fission and the joining of light nuclei in fusion, and ends with the uses of radioactivity and the safety rules that must go with them.",
+    "facts": [
+      { "label": "Supplementary topic", "value": "Radioactivity and nuclear energy" },
+      { "label": "Alpha particle", "value": "Helium nucleus, charge +2, mass number 4; stopped by paper" },
+      { "label": "Beta particle", "value": "Fast electron, charge -1; stopped by a few millimetre of aluminium" },
+      { "label": "Gamma ray", "value": "Electromagnetic wave of very short wavelength, no charge; stopped only by thick lead" },
+      { "label": "Nuclear energy", "value": "Fission of heavy nuclei and fusion of light nuclei; energy comes from mass lost, E = m c squared" }
+    ]
+  },
+  "learn": [
+    {
+      "id": "radioactivity-and-radiations",
+      "title": "Radioactivity and the three radiations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The nucleus of an atom is made of protons and neutrons. The number of protons is the atomic number Z, and the total number of protons and neutrons is the mass number A. Most nuclei are stable, but the nuclei of some heavy elements such as uranium and radium are unstable. They change spontaneously into other nuclei and give out radiation. This is called radioactivity. It cannot be speeded up or slowed down by heating, by pressure or by a chemical reaction."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Radioactivity", "meaning": "The spontaneous emission of radiation from the nucleus of an unstable atom." },
+            { "term": "Alpha particle", "meaning": "A particle of two protons and two neutrons, the same as the nucleus of a helium atom. It has charge +2 and mass number 4." },
+            { "term": "Beta particle", "meaning": "A fast-moving electron coming from the nucleus, with charge -1 and almost no mass." },
+            { "term": "Gamma ray", "meaning": "An electromagnetic wave of very short wavelength and high energy, with no charge and no mass." },
+            { "term": "Isotopes", "meaning": "Atoms of the same element with the same atomic number but different mass numbers, so with different numbers of neutrons." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Alpha particles are positively charged and are deflected towards the negative plate in an electric field. They ionise the air strongly, travel only a few centimetre in air and are stopped by a sheet of paper or by the skin.",
+            "Beta particles are negatively charged and are deflected towards the positive plate, much more than alpha particles because they are lighter. They ionise weakly and are stopped by a few millimetre of aluminium.",
+            "Gamma rays are not deflected by electric or magnetic fields. They ionise very little but are the most penetrating, and are stopped only by thick lead or concrete.",
+            "In order of ionising power alpha is greatest and gamma is least; in order of penetrating power gamma is greatest and alpha is least.",
+            "Radioactive radiations affect a photographic plate, make some substances glow and ionise gases, which is how a Geiger counter detects them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuclear-changes",
+      "title": "Changes in the nucleus and nuclear equations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a nucleus gives out an alpha or a beta particle, it changes into the nucleus of a different element. In a nuclear equation both the total mass number and the total atomic number must be the same on the two sides. The nucleus that decays is the parent nucleus and the one formed is the daughter nucleus."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Alpha emission: the mass number decreases by 4 and the atomic number decreases by 2, so the daughter is two places earlier in the periodic table.",
+            "Beta emission: the mass number does not change and the atomic number increases by 1. A neutron in the nucleus changes into a proton and an electron, and the electron is thrown out as the beta particle.",
+            "Gamma emission: neither the mass number nor the atomic number changes. The nucleus only loses its extra energy, and gamma emission usually follows an alpha or a beta emission.",
+            "Uranium with mass number 238 and atomic number 92 emits an alpha particle and becomes thorium with mass number 234 and atomic number 90, because 238 - 4 = 234 and 92 - 2 = 90.",
+            "Thorium with mass number 234 and atomic number 90 emits a beta particle and becomes protactinium with mass number 234 and atomic number 91."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Radium has mass number 226 and atomic number 88. It emits an alpha particle. Find the mass number and the atomic number of the daughter nucleus.",
+              "note": "Mass number = 226 - 4 = 222. Atomic number = 88 - 2 = 86. The daughter is radon, with mass number 222 and atomic number 86."
+            },
+            {
+              "text": "Uranium with mass number 238 and atomic number 92 changes into lead with mass number 206 and atomic number 82 by emitting alpha and beta particles. How many of each are emitted?",
+              "note": "The mass number falls by 238 - 206 = 32, and each alpha particle removes 4, so there are 32 / 4 = 8 alpha particles. These lower the atomic number by 8 x 2 = 16, giving 92 - 16 = 76. The actual atomic number is 82, so 82 - 76 = 6 beta particles must be emitted, each raising it by 1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fission-and-fusion",
+      "title": "Nuclear fission and nuclear fusion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nuclear energy is released when the nuclei of atoms are changed. In nuclear fission a heavy nucleus, such as uranium-235, absorbs a slow neutron and splits into two medium-sized nuclei, with the release of a few more neutrons and a very large amount of energy. In nuclear fusion two light nuclei, such as those of hydrogen, join together to form a heavier nucleus, again with the release of energy."
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "term": "Nuclear fission", "meaning": "The splitting of a heavy nucleus into two lighter nuclei of comparable size, with the release of energy and of neutrons." },
+            { "term": "Chain reaction", "meaning": "A self-sustaining reaction in which the neutrons released by one fission cause further fissions, which release more neutrons and so on." },
+            { "term": "Nuclear fusion", "meaning": "The joining of two light nuclei to form a heavier nucleus with the release of energy. It needs a very high temperature of millions of degrees." },
+            { "term": "Mass defect", "meaning": "The small loss of mass in a nuclear reaction. The lost mass appears as energy according to Einstein's equation E = m c squared." }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "One fission reaction is uranium-235 plus a neutron giving barium-141, krypton-92 and three neutrons. The mass numbers balance, 235 + 1 = 141 + 92 + 3 = 236, and so do the atomic numbers, 92 = 56 + 36.",
+            "In a nuclear reactor the chain reaction is controlled. Control rods of boron or cadmium absorb neutrons, a moderator such as graphite or heavy water slows the neutrons down, and a coolant carries the heat away to make steam for a turbine. In an atom bomb the chain reaction is uncontrolled.",
+            "One fusion reaction is hydrogen-2 plus hydrogen-3 giving helium-4 and a neutron. The mass numbers balance, 2 + 3 = 4 + 1, and so do the atomic numbers, 1 + 1 = 2 + 0.",
+            "Fusion is the source of the energy of the Sun and the stars, and of the hydrogen bomb. It is difficult to control on the Earth because the temperature required is so high.",
+            "Fission uses heavy nuclei such as uranium and produces radioactive waste. Fusion uses light nuclei such as hydrogen and gives less radioactive waste, but it has not yet been made to work as a source of power on a large scale."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A mass of 1 g is completely changed into energy. Find the energy released. Take the speed of light as 3 x 10^8 m per second.",
+              "note": "m = 1 g = 0.001 kg. E = m c squared = 0.001 x (3 x 10^8) squared = 0.001 x 9 x 10^16 = 9 x 10^13 J."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uses-and-hazards",
+      "title": "Uses of radioactivity and safety precautions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "In medicine, gamma rays from cobalt-60 are used to treat cancer, and to sterilise surgical instruments and some food. Radioactive iodine is used as a tracer to study the thyroid gland.",
+            "In industry, radioactive tracers locate leaks in underground pipes, and a source placed on one side of a sheet with a detector on the other side measures the thickness of paper, plastic or metal sheets.",
+            "In archaeology, the carbon-14 content of an old object is used to find its age, and in agriculture radioactive tracers show how plants take up fertilisers.",
+            "Radioactive radiation damages living cells. A high dose causes burns, a low dose over a long time can cause cancer, and damage to the reproductive cells can affect later generations.",
+            "Safety precautions: handle sources with long tongs, never touch them, keep them in thick lead containers, limit the time of exposure, stay as far away as possible, wear film badges to record the dose, and bury the waste deep underground in sealed containers.",
+            "Nuclear power stations produce electricity without burning fuel and without the gases that cause air pollution, but they produce radioactive waste that must be stored safely for a very long time."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Radioactivity is the spontaneous emission of radiation from unstable nuclei.",
+    "Alpha particles are helium nuclei, beta particles are electrons and gamma rays are electromagnetic waves.",
+    "Ionising power: alpha greatest, gamma least. Penetrating power: gamma greatest, alpha least.",
+    "Alpha emission lowers the mass number by 4 and the atomic number by 2.",
+    "Beta emission leaves the mass number the same and raises the atomic number by 1.",
+    "Gamma emission changes neither the mass number nor the atomic number.",
+    "Fission splits a heavy nucleus; fusion joins light nuclei; both release energy because mass is lost, E = m c squared.",
+    "Radioactive substances must be handled with long tongs and kept in lead containers."
+  ],
+  "examFocus": [
+    "In nuclear equations check that the mass numbers add up to the same total on both sides, and so do the atomic numbers.",
+    "For a series of decays, find the number of alpha particles from the fall in mass number first, then the number of beta particles from the atomic number.",
+    "Compare the three radiations in a table of charge, nature, ionising power and penetrating power.",
+    "For fission and fusion give the process, the example, the conditions and one use or risk of each."
+  ],
+  "vocabulary": [
+    { "word": "Radioactivity", "meaning": "The spontaneous emission of radiation from the nuclei of unstable atoms." },
+    { "word": "Mass number", "meaning": "The total number of protons and neutrons in a nucleus." },
+    { "word": "Atomic number", "meaning": "The number of protons in a nucleus." },
+    { "word": "Isotopes", "meaning": "Atoms with the same atomic number and different mass numbers." },
+    { "word": "Chain reaction", "meaning": "A reaction in which the neutrons from each fission cause further fissions." },
+    { "word": "Moderator", "meaning": "A material in a reactor that slows neutrons down so that they can cause fission." },
+    { "word": "Control rod", "meaning": "A rod of boron or cadmium that absorbs neutrons to control a chain reaction." }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-rad-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "An alpha particle is the same as the nucleus of an atom of:",
+      "options": ["hydrogen", "helium", "lithium", "uranium"],
+      "correctIndex": 1,
+      "answer": "helium",
+      "explanation": "An alpha particle has two protons and two neutrons, which is the nucleus of helium with mass number 4 and atomic number 2.",
+      "commonMistake": "Choosing hydrogen, whose nucleus is a single proton."
+    },
+    {
+      "id": "icse-10-phy-q-rad-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the three radiations is not deflected by an electric or a magnetic field?",
+      "options": ["alpha particles", "beta particles", "gamma rays", "alpha and beta particles"],
+      "correctIndex": 2,
+      "answer": "gamma rays",
+      "explanation": "Gamma rays are electromagnetic waves and carry no charge, so the fields do not deflect them.",
+      "commonMistake": "Choosing beta particles because they are very light."
+    },
+    {
+      "id": "icse-10-phy-q-rad-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A nucleus of mass number 226 and atomic number 88 emits an alpha particle. The daughter nucleus has mass number and atomic number:",
+      "options": ["222 and 86", "226 and 89", "222 and 88", "230 and 90"],
+      "correctIndex": 0,
+      "answer": "222 and 86",
+      "explanation": "An alpha particle takes away 4 from the mass number and 2 from the atomic number, so 226 - 4 = 222 and 88 - 2 = 86. The value 226 and 89 is for beta emission.",
+      "commonMistake": "Using the rule for beta emission, in which the mass number is unchanged."
+    },
+    {
+      "id": "icse-10-phy-q-rad-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "When a nucleus emits a beta particle, its:",
+      "options": [
+        "mass number decreases by 4 and atomic number decreases by 2",
+        "mass number is unchanged and atomic number increases by 1",
+        "mass number increases by 1 and atomic number is unchanged",
+        "mass number and atomic number are both unchanged"
+      ],
+      "correctIndex": 1,
+      "answer": "mass number is unchanged and atomic number increases by 1",
+      "explanation": "A neutron changes into a proton and an electron, and the electron leaves as the beta particle. The total number of particles in the nucleus stays the same, but there is one more proton.",
+      "commonMistake": "Choosing the last option, which is the effect of gamma emission."
+    },
+    {
+      "id": "icse-10-phy-q-rad-05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The radiation that is stopped by a thin sheet of paper is:",
+      "options": ["gamma rays", "beta particles", "alpha particles", "X-rays"],
+      "correctIndex": 2,
+      "answer": "alpha particles",
+      "explanation": "Alpha particles are heavy and strongly ionising, so they lose their energy within a few centimetre of air and are stopped by paper.",
+      "commonMistake": "Choosing beta particles, which need a few millimetre of aluminium to stop them."
+    },
+    {
+      "id": "icse-10-phy-q-rad-06",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The nuclear reaction in which a heavy nucleus splits into two lighter nuclei is called nuclear ______.",
+      "answer": "fission",
+      "explanation": "Fission means splitting, and it is the reaction used in nuclear reactors.",
+      "commonMistake": "Writing fusion, which is the joining of light nuclei."
+    },
+    {
+      "id": "icse-10-phy-q-rad-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The energy of the Sun comes from nuclear ______.",
+      "answer": "fusion",
+      "explanation": "In the Sun hydrogen nuclei join to form helium at a very high temperature, and energy is released.",
+      "commonMistake": "Writing fission, which is not the process in the Sun."
+    },
+    {
+      "id": "icse-10-phy-q-rad-08",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is radioactivity? Name the scientist who discovered it.",
+      "answer": "Radioactivity is the spontaneous emission of radiation from the nucleus of an unstable atom, and it is not affected by heat, pressure or chemical changes. It was discovered by Henri Becquerel in 1896.",
+      "explanation": "The word spontaneous is the key idea.",
+      "commonMistake": "Saying that radioactivity is caused by heating the substance."
+    },
+    {
+      "id": "icse-10-phy-q-rad-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Compare alpha, beta and gamma radiations in terms of their nature, charge and penetrating power.",
+      "answer": "An alpha particle is a helium nucleus with charge +2, and it is stopped by a sheet of paper. A beta particle is a fast electron with charge -1, and it is stopped by a few millimetre of aluminium. A gamma ray is an electromagnetic wave with no charge, and it is stopped only by thick lead or concrete. The penetrating power increases in the order alpha, beta, gamma.",
+      "explanation": "Give the nature, the charge and the stopping material for each.",
+      "commonMistake": "Reversing the order of penetrating power."
+    },
+    {
+      "id": "icse-10-phy-q-rad-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why is an alpha particle deflected less than a beta particle in the same magnetic field, although its charge is larger?",
+      "answer": "An alpha particle is much heavier than a beta particle, about 7000 times the mass of an electron. The same force on a much greater mass gives a much smaller deflection, so the lighter beta particle is turned more.",
+      "explanation": "The deflection depends on the mass as well as on the charge.",
+      "commonMistake": "Saying that the alpha particle has no charge."
+    },
+    {
+      "id": "icse-10-phy-q-rad-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State what happens to the mass number and the atomic number of a nucleus when it emits an alpha particle, a beta particle and a gamma ray.",
+      "answer": "On alpha emission the mass number decreases by 4 and the atomic number decreases by 2. On beta emission the mass number is unchanged and the atomic number increases by 1. On gamma emission neither number changes, because the nucleus only loses energy.",
+      "explanation": "Remember that gamma rays carry away energy only.",
+      "commonMistake": "Saying that gamma emission changes the atomic number."
+    },
+    {
+      "id": "icse-10-phy-q-rad-12",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A radium nucleus of mass number 226 and atomic number 88 emits an alpha particle. Find the mass number and atomic number of the daughter nucleus and name it.",
+      "answer": "Mass number = 226 - 4 = 222. Atomic number = 88 - 2 = 86. The element with atomic number 86 is radon, so the daughter nucleus is radon with mass number 222. Check: 222 + 4 = 226 and 86 + 2 = 88, which are the numbers of the parent.",
+      "explanation": "Check that the totals of both numbers balance on the two sides of the equation.",
+      "commonMistake": "Subtracting 2 from the mass number instead of 4."
+    },
+    {
+      "id": "icse-10-phy-q-rad-13",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Uranium with mass number 238 and atomic number 92 emits an alpha particle and changes into thorium. Then thorium of mass number 234 and atomic number 90 emits a beta particle. Find the mass number and atomic number of the final nucleus.",
+      "answer": "After alpha emission, the mass number is 238 - 4 = 234 and the atomic number is 92 - 2 = 90, which is thorium. After beta emission the mass number stays at 234 and the atomic number becomes 90 + 1 = 91. The final nucleus has mass number 234 and atomic number 91, which is protactinium.",
+      "explanation": "The beta emission leaves the mass number unchanged and raises the atomic number by 1.",
+      "commonMistake": "Lowering the mass number again during the beta emission."
+    },
+    {
+      "id": "icse-10-phy-q-rad-14",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A uranium nucleus of mass number 238 and atomic number 92 finally changes into a lead nucleus of mass number 206 and atomic number 82 by emitting alpha and beta particles. Find the number of alpha particles and of beta particles emitted.",
+      "answer": "The fall in mass number is 238 - 206 = 32. Each alpha particle reduces the mass number by 4, so the number of alpha particles is 32 / 4 = 8. These 8 alpha particles lower the atomic number by 8 x 2 = 16, to 92 - 16 = 76. The final atomic number is 82, so it must have risen by 82 - 76 = 6, and each beta particle raises it by 1. Therefore 6 beta particles are emitted.",
+      "explanation": "Beta emission does not change the mass number, so the alpha particles are counted from the mass number alone.",
+      "commonMistake": "Counting the beta particles from the mass number."
+    },
+    {
+      "id": "icse-10-phy-q-rad-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is nuclear fission? Describe a chain reaction and say how it is controlled in a nuclear reactor.",
+      "answer": "Nuclear fission is the splitting of a heavy nucleus such as uranium-235, after it absorbs a neutron, into two lighter nuclei with the release of a large amount of energy and a few neutrons. In a chain reaction these neutrons cause further fissions, which release more neutrons, and so on. In a reactor control rods of boron or cadmium absorb the extra neutrons, so the reaction proceeds at a steady rate.",
+      "explanation": "Name the process, the chain and the control rods.",
+      "commonMistake": "Saying that the chain reaction is stopped by the moderator, which only slows the neutrons."
+    },
+    {
+      "id": "icse-10-phy-q-rad-16",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is nuclear fusion? Why is a very high temperature needed for it? Give one example of fusion.",
+      "answer": "Nuclear fusion is the joining of two light nuclei to form a heavier nucleus with the release of energy. A very high temperature of millions of degrees is needed because the nuclei are both positively charged and repel each other strongly, so they must move very fast to come close enough to join. Fusion of hydrogen nuclei into helium is the source of the energy of the Sun.",
+      "explanation": "The repulsion of the like charges is the reason for the high temperature.",
+      "commonMistake": "Giving the fission of uranium as an example."
+    },
+    {
+      "id": "icse-10-phy-q-rad-17",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "In one fission reaction a uranium nucleus of mass number 235 and atomic number 92 absorbs a neutron and splits into barium of mass number 141 and atomic number 56, krypton of atomic number 36, and three neutrons. Find the mass number of the krypton nucleus and check that the atomic numbers balance.",
+      "answer": "The total mass number before the reaction is 235 + 1 = 236. After the reaction, 141 + A + 3 x 1 = 236, so A = 236 - 144 = 92. The krypton nucleus has mass number 92. The atomic numbers before the reaction add up to 92 + 0 = 92, and after it 56 + 36 + 0 = 92, so they balance.",
+      "explanation": "Both the mass number and the atomic number must balance, and a neutron has mass number 1 and atomic number 0.",
+      "commonMistake": "Forgetting the mass number of the neutron that is absorbed."
+    },
+    {
+      "id": "icse-10-phy-q-rad-18",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Hydrogen-2 (mass number 2, atomic number 1) fuses with hydrogen-3 (mass number 3, atomic number 1) to form helium (mass number 4, atomic number 2) and one other particle. Find the mass number and atomic number of that particle and name it.",
+      "answer": "The total mass number before the reaction is 2 + 3 = 5, so the other particle has mass number 5 - 4 = 1. The total atomic number before is 1 + 1 = 2, so the other particle has atomic number 2 - 2 = 0. A particle of mass number 1 and atomic number 0 is a neutron.",
+      "explanation": "Balance the mass number and the atomic number separately.",
+      "commonMistake": "Naming a proton, which has atomic number 1."
+    },
+    {
+      "id": "icse-10-phy-q-rad-19",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A mass of 1 g is changed completely into energy. Find the energy released. Take the speed of light as 3 x 10^8 m per second. Compare it with the energy of a 1 kW heater used for 1 hour, which is 3.6 x 10^6 J.",
+      "answer": "The mass m = 1 g = 0.001 kg. E = m c squared = 0.001 x (3 x 10^8) squared = 0.001 x 9 x 10^16 = 9 x 10^13 J. The ratio to the energy of the heater is 9 x 10^13 / 3.6 x 10^6 = 2.5 x 10^7, so the energy from one gram of mass is about twenty-five million times that used by a 1 kW heater in an hour.",
+      "explanation": "Convert the mass to kilogram before using E = m c squared.",
+      "commonMistake": "Using the mass in gram and obtaining an answer that is 1000 times too large in joule."
+    },
+    {
+      "id": "icse-10-phy-q-rad-20",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between nuclear fission and nuclear fusion in terms of the nuclei used, the conditions and one use.",
+      "answer": "Fission uses heavy nuclei such as uranium-235, which split into lighter nuclei when they absorb a neutron, and it can be controlled in a reactor to produce electricity. Fusion uses light nuclei such as hydrogen, which join to form a heavier nucleus, and it needs a temperature of millions of degrees. Fusion is the source of the energy of the Sun and of the hydrogen bomb.",
+      "explanation": "Cover the nuclei, the conditions and a use for both.",
+      "commonMistake": "Giving the same condition for both."
+    },
+    {
+      "id": "icse-10-phy-q-rad-21",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State two uses of radioactive substances in medicine and one in industry.",
+      "answer": "In medicine, gamma rays from cobalt-60 are used to treat cancer and to sterilise surgical instruments, and radioactive iodine is used as a tracer to study the thyroid gland. In industry, radioactive tracers are used to locate leaks in underground pipes, or the radiation is used to measure the thickness of sheets of paper or metal.",
+      "explanation": "Give two uses in medicine and one in industry.",
+      "commonMistake": "Mentioning only uses that do not involve radioactive substances."
+    },
+    {
+      "id": "icse-10-phy-q-rad-22",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Why are radioactive substances dangerous? List three precautions needed when handling them.",
+      "answer": "The radiation ionises and damages the cells of the body, causing burns in a large dose and cancer or damage to the reproductive cells in smaller doses over a long time. The precautions are to handle the sources only with long tongs, to keep them in thick lead containers, to keep the time of exposure short, to wear film badges to record the dose and to stay as far away as possible.",
+      "explanation": "Give the harm to living cells and any three precautions.",
+      "commonMistake": "Saying that radioactive substances are dangerous only when they are hot."
+    },
+    {
+      "id": "icse-10-phy-q-rad-23",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A radioactive source gives out alpha, beta and gamma rays. A student wishes to stop all the alpha and beta particles but still obtain the gamma rays. What should be placed in the path of the rays? Explain.",
+      "answer": "A sheet of aluminium a few millimetre thick should be placed in the path. It stops the alpha particles, which are stopped even by paper, and the beta particles, which are stopped by a few millimetre of aluminium. The gamma rays are much more penetrating and pass through the aluminium with only a small loss.",
+      "explanation": "Choose a thickness that stops the first two radiations without stopping the third.",
+      "commonMistake": "Choosing a thick sheet of lead, which would stop the gamma rays as well."
+    },
+    {
+      "id": "icse-10-phy-q-rad-24",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Name the parts of a nuclear reactor that control the chain reaction and that slow the neutrons, with the materials used for each.",
+      "answer": "The control rods, made of boron or cadmium, absorb neutrons and so control the rate of the chain reaction. The moderator, made of graphite or heavy water, slows the neutrons down so that they can cause further fissions.",
+      "explanation": "The control rods absorb neutrons and the moderator slows them.",
+      "commonMistake": "Interchanging the functions of the control rods and the moderator."
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-phy-machines",
+  "title": "Machines",
+  "kind": "physics",
+  "tagline": "Levers, pulleys and the inclined plane: mechanical advantage, velocity ratio and efficiency",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for the CISCE ICSE Class X Physics syllabus (official-verified baseline, examination year 2027). Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "A machine is a device that lets us do a job more conveniently by changing the size of a force, its direction, or the speed at which it acts. It never gives out more work than is put into it. This chapter defines the load and the effort, and then measures how well a machine performs with three numbers: the mechanical advantage, the velocity ratio and the efficiency. It applies them to the three classes of lever, to the single fixed pulley, the single movable pulley and the block and tackle, and to the inclined plane, and it explains why every real machine wastes some of the work done on it.",
+    "facts": [
+      {
+        "label": "Syllabus unit",
+        "value": "Machines"
+      },
+      {
+        "label": "Mechanical advantage",
+        "value": "MA = load / effort, a ratio of forces with no unit"
+      },
+      {
+        "label": "Velocity ratio",
+        "value": "VR = distance moved by the effort / distance moved by the load"
+      },
+      {
+        "label": "Efficiency",
+        "value": "Efficiency = MA / VR x 100 percent = work output / work input x 100 percent"
+      },
+      {
+        "label": "Ideal machine",
+        "value": "No energy is wasted, so efficiency is 100 percent and MA equals VR"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "mechanical-advantage-vr-efficiency",
+      "title": "Machines, mechanical advantage, velocity ratio and efficiency",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a machine the force we supply is called the effort and the force it has to overcome is called the load. A crowbar prising up a stone, a pulley lifting a bucket and a ramp used to roll a drum onto a truck are all machines. A machine makes work easier in one or more of three ways: it may multiply the force so that a small effort overcomes a large load, it may change the direction of the force to a more convenient one, or it may make the load move faster or farther than the point where the effort is applied."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Mechanical advantage (MA)",
+              "meaning": "The ratio of the load to the effort, MA = load / effort. It compares two forces, so it has no unit."
+            },
+            {
+              "term": "Velocity ratio (VR)",
+              "meaning": "The ratio of the distance moved by the effort to the distance moved by the load in the same time. It also has no unit."
+            },
+            {
+              "term": "Efficiency",
+              "meaning": "The ratio of the useful work got out of a machine to the work put into it, usually written as a percentage."
+            },
+            {
+              "term": "Ideal machine",
+              "meaning": "An imaginary machine with no friction and with movable parts of no weight. It wastes no energy, so its MA equals its VR and its efficiency is 100 percent."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Work input = effort x distance moved by the effort. Work output = load x distance moved by the load.",
+            "Work input = work output + work wasted, so the work output can never be larger than the work input and the efficiency can never exceed 100 percent.",
+            "Efficiency = (MA / VR) x 100 percent. Rearranged, MA = efficiency x VR, with the efficiency written as a fraction.",
+            "In a real machine the effort must also overcome friction and lift the movable parts, so a real machine has MA less than VR and efficiency below 100 percent.",
+            "A machine that multiplies force has VR greater than 1, which means the effort moves farther than the load. What is gained in force is paid for in distance."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A machine overcomes a load of 600 N when an effort of 150 N moves through 2 m and the load rises 0.4 m. Find the MA, the VR and the efficiency.",
+              "note": "MA = 600 / 150 = 4. VR = 2 / 0.4 = 5. Efficiency = 4 / 5 x 100 = 80 percent. Check by work: input = 150 x 2 = 300 J, output = 600 x 0.4 = 240 J, and 240 / 300 = 4 / 5, which is 80 percent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "levers",
+      "title": "Levers and their three classes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A lever is a rigid bar that is free to turn about a fixed point called the fulcrum. The perpendicular distance from the fulcrum to the line of action of the effort is the effort arm, and the perpendicular distance from the fulcrum to the line of action of the load is the load arm. By the principle of moments, an ideal lever in balance has effort x effort arm = load x load arm. This gives MA = effort arm / load arm for an ideal lever, and for a lever the velocity ratio is also VR = effort arm / load arm."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Class I lever",
+              "meaning": "The fulcrum lies between the load and the effort. Examples: a see-saw, scissors, pliers, a crowbar and a claw hammer. The MA may be greater than, equal to or less than 1, depending on the lengths of the arms."
+            },
+            {
+              "term": "Class II lever",
+              "meaning": "The load lies between the fulcrum and the effort. Examples: a wheelbarrow, a nutcracker and a bottle opener. The effort arm is always longer than the load arm, so the MA is always greater than 1."
+            },
+            {
+              "term": "Class III lever",
+              "meaning": "The effort lies between the fulcrum and the load. Examples: forceps, tongs, a fishing rod and the forearm lifting a weight in the hand. The effort arm is always shorter than the load arm, so the MA is always less than 1."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A longer effort arm or a shorter load arm gives a larger MA, which is why a crowbar is long and is pivoted close to the load.",
+            "Class III levers give MA less than 1, so the effort is larger than the load. They are still useful because the load moves farther and faster than the hand, and they give fine control.",
+            "Class I levers are the only class that can change the direction of the force, as in a see-saw or a pair of scissors.",
+            "Remember the classes by the middle member: fulcrum in the middle is Class I, load in the middle is Class II, effort in the middle is Class III."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A Class I lever has an effort arm of 0.6 m and a load arm of 0.2 m. Find its VR and the effort an ideal lever would need to lift a load of 90 N.",
+              "note": "VR = 0.6 / 0.2 = 3. For an ideal lever, effort = load / VR = 90 / 3 = 30 N."
+            },
+            {
+              "text": "A crowbar 1.2 m long is pivoted 0.2 m from the end that touches the load. Find its VR and the ideal effort needed to move a load of 500 N.",
+              "note": "The load arm is 0.2 m and the effort arm is 1.2 - 0.2 = 1.0 m. VR = 1.0 / 0.2 = 5. Ideal effort = 500 / 5 = 100 N."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pulleys",
+      "title": "Pulleys and the block and tackle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A pulley is a wheel with a groove in its rim over which a string or rope passes. It is used to lift loads by pulling on the rope. A single fixed pulley is fixed to a support and only changes the direction of the effort. A single movable pulley moves up with the load and halves the effort needed. A block and tackle joins a fixed block and a movable block of several pulleys by one continuous rope, so that many strands share the load."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Single fixed pulley",
+              "meaning": "The pulley stays in place. The effort and load are equal in an ideal case, so the MA and the VR are both 1. Its use is to change the direction of the effort, for example to pull down in order to lift up."
+            },
+            {
+              "term": "Single movable pulley",
+              "meaning": "The pulley is attached to the load and moves with it, and two strands of rope support it. The VR is 2, so an ideal effort is half the load, but the effort moves through twice the distance."
+            },
+            {
+              "term": "Block and tackle",
+              "meaning": "A combination of a fixed block and a movable block. The VR equals the number of strands of the rope that support the movable block."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "For a pulley system, the VR equals the number of strands of rope that support the load. If the load rises by 1 m, each of those strands is shortened by 1 m, so the free end of the rope moves through a distance equal to the number of strands.",
+            "The more strands, the greater the VR and the smaller the ideal effort, but the longer the rope that must be pulled.",
+            "A single movable pulley is usually used together with a fixed pulley so that the effort can be applied downwards, which is more comfortable.",
+            "In a practical pulley system the weight of the movable block and the friction at the axles must be overcome, so the MA is less than the VR."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "An ideal single movable pulley lifts a load of 80 N. What is the effort?",
+              "note": "The VR is 2 and the MA equals the VR for an ideal pulley, so effort = 80 / 2 = 40 N."
+            },
+            {
+              "text": "An ideal block and tackle has 5 strands supporting the movable block and lifts a load of 500 N. Find the effort, and the rise of the load when the effort moves 10 m.",
+              "note": "VR = 5, so effort = 500 / 5 = 100 N. The load rises by 10 / 5 = 2 m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inclined-plane-and-work-wasted",
+      "title": "The inclined plane and the work wasted in a machine",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An inclined plane is a sloping surface, such as a ramp or a plank, used to raise a load to a height with a smaller effort than lifting it straight up. To raise a load through a height h the effort moves along the slope for a length l, so the velocity ratio of an inclined plane is VR = l / h. For an ideal plane, with no friction, MA = VR, and the effort is the load multiplied by h / l, which is smaller when the slope is gentler."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "VR of an inclined plane = length of the slope / height raised. A longer, gentler slope has a larger VR and needs a smaller effort, but the load has to be pushed along a longer path.",
+            "Friction between the load and the plane is the main source of wasted work, so the MA of a real plane is less than its VR.",
+            "Rolling the load, or using a smooth, lubricated surface, reduces the friction and raises the efficiency.",
+            "The wedge and the screw are applications of the inclined plane.",
+            "Whatever the machine, the work done by the effort is greater than or equal to the work done on the load. The difference is work wasted, mostly changed to heat by friction. No machine can create energy."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A plank 5 m long is used as a ramp to raise a load of 500 N to a height of 2 m. Find the VR and the effort needed if the plank is ideal.",
+              "note": "VR = 5 / 2. Ideal effort = load x h / l = 500 x 2 / 5 = 200 N."
+            },
+            {
+              "text": "A ramp is 6 m long and 1.5 m high. Find its velocity ratio.",
+              "note": "VR = 6 / 1.5 = 4, so an ideal effort is one quarter of the load."
+            },
+            {
+              "text": "An effort of 100 N moves 2 m and lifts a load of 200 N through 0.8 m. Find the work input, work output, work wasted and efficiency.",
+              "note": "Input = 100 x 2 = 200 J. Output = 200 x 0.8 = 160 J. Wasted = 200 - 160 = 40 J. Efficiency = 160 / 200 = 4 / 5, which is 80 percent."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A machine makes work easier by multiplying a force, changing its direction or changing the speed of the load. It cannot create energy.",
+    "Mechanical advantage = load / effort. Velocity ratio = distance moved by the effort / distance moved by the load. Neither has a unit.",
+    "Efficiency = (MA / VR) x 100 percent = (work output / work input) x 100 percent.",
+    "An ideal machine has MA = VR and efficiency 100 percent. A real machine has MA less than VR and efficiency below 100 percent because of friction and the weight of its movable parts.",
+    "Work input = work output + work wasted.",
+    "In a lever, MA = effort arm / load arm for an ideal lever. Class I has the fulcrum in the middle, Class II the load in the middle and Class III the effort in the middle.",
+    "A Class II lever always has MA greater than 1, and a Class III lever always has MA less than 1.",
+    "The VR of a single fixed pulley is 1, of a single movable pulley is 2, and of a block and tackle equals the number of strands supporting the load.",
+    "The VR of an inclined plane is the length of the slope divided by its height."
+  ],
+  "examFocus": [
+    "Define MA and VR as ratios and say clearly which quantity is in the numerator. Examiners award the mark for the order of the ratio.",
+    "In efficiency questions, write the working as MA, then VR, then efficiency = MA / VR x 100, and check with work output / work input.",
+    "For lever questions, always state the class from the position of the fulcrum, load and effort, and then say whether MA is greater or less than 1.",
+    "For a pulley, count only the strands that support the movable block, and draw the arrangement clearly with the direction of the effort marked."
+  ],
+  "vocabulary": [
+    {
+      "word": "Load",
+      "meaning": "The force that a machine has to overcome, such as the weight being lifted."
+    },
+    {
+      "word": "Effort",
+      "meaning": "The force applied to a machine in order to overcome the load."
+    },
+    {
+      "word": "Fulcrum",
+      "meaning": "The fixed point about which a lever turns."
+    },
+    {
+      "word": "Effort arm",
+      "meaning": "The perpendicular distance from the fulcrum to the line of action of the effort."
+    },
+    {
+      "word": "Load arm",
+      "meaning": "The perpendicular distance from the fulcrum to the line of action of the load."
+    },
+    {
+      "word": "Mechanical advantage",
+      "meaning": "The ratio of the load to the effort."
+    },
+    {
+      "word": "Velocity ratio",
+      "meaning": "The ratio of the distance moved by the effort to the distance moved by the load."
+    },
+    {
+      "word": "Efficiency",
+      "meaning": "The ratio of work output to work input, usually given as a percentage."
+    },
+    {
+      "word": "Strand",
+      "meaning": "One length of rope running between the fixed block and the movable block of a pulley system."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-phy-q-mac-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The mechanical advantage of a machine is defined as the ratio of:",
+      "options": [
+        "load to effort",
+        "effort to load",
+        "distance moved by the effort to distance moved by the load",
+        "work output to time taken"
+      ],
+      "correctIndex": 0,
+      "answer": "load to effort",
+      "explanation": "Mechanical advantage is the load divided by the effort. The ratio of the two distances is the velocity ratio, and work output divided by time is power.",
+      "commonMistake": "Writing the ratio upside down, as effort to load."
+    },
+    {
+      "id": "icse-10-phy-q-mac-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following is an example of a Class II lever?",
+      "options": [
+        "wheelbarrow",
+        "pair of scissors",
+        "see-saw",
+        "fishing rod"
+      ],
+      "correctIndex": 0,
+      "answer": "wheelbarrow",
+      "explanation": "In a wheelbarrow the load lies between the wheel, which acts as the fulcrum, and the hands, which apply the effort. Scissors and the see-saw are Class I levers, and the fishing rod is a Class III lever.",
+      "commonMistake": "Choosing the pair of scissors, which has the fulcrum between the load and the effort and so is a Class I lever."
+    },
+    {
+      "id": "icse-10-phy-q-mac-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A machine has a mechanical advantage of 3 and a velocity ratio of 4. Its efficiency is:",
+      "options": [
+        "75 percent",
+        "133 percent",
+        "12 percent",
+        "25 percent"
+      ],
+      "correctIndex": 0,
+      "answer": "75 percent",
+      "explanation": "Efficiency = MA / VR x 100 = 3 / 4 x 100 = 75 percent. The value 133 percent comes from dividing VR by MA, and 12 comes from multiplying them.",
+      "commonMistake": "Inverting the ratio and getting an efficiency above 100 percent, which no machine can have."
+    },
+    {
+      "id": "icse-10-phy-q-mac-04",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The velocity ratio of a single fixed pulley is:",
+      "options": [
+        "1",
+        "2",
+        "one half",
+        "zero"
+      ],
+      "correctIndex": 0,
+      "answer": "1, because the free end of the rope moves as far as the load",
+      "explanation": "In a single fixed pulley the effort end of the rope moves through the same distance as the load, so the velocity ratio is 1. The pulley only changes the direction of the effort.",
+      "commonMistake": "Giving 2, which is the velocity ratio of a single movable pulley."
+    },
+    {
+      "id": "icse-10-phy-q-mac-05",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The mechanical advantage of which type of lever is always less than 1?",
+      "options": [
+        "Class I lever only",
+        "Class II lever",
+        "Class III lever",
+        "a lever whose effort arm is longer than its load arm"
+      ],
+      "correctIndex": 2,
+      "answer": "Class III lever",
+      "explanation": "In a Class III lever the effort lies between the fulcrum and the load, so the effort arm is always shorter than the load arm and the effort is larger than the load. A Class I lever can have any value and a Class II lever always has MA greater than 1.",
+      "commonMistake": "Choosing the Class I lever, whose MA depends on where the fulcrum is placed and may be less than, equal to or more than 1."
+    },
+    {
+      "id": "icse-10-phy-q-mac-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In a block and tackle, 6 strands of the rope support the movable block. Its velocity ratio is:",
+      "options": [
+        "6",
+        "5",
+        "3",
+        "12"
+      ],
+      "correctIndex": 0,
+      "answer": "6, the number of supporting strands",
+      "explanation": "The velocity ratio of a pulley system equals the number of strands supporting the movable block. Each strand must shorten by the distance the load rises, so the free end moves 6 times as far as the load.",
+      "commonMistake": "Counting the pulleys instead of the supporting strands of rope."
+    },
+    {
+      "id": "icse-10-phy-q-mac-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The efficiency of a machine is the ratio of its mechanical advantage to its ______, expressed as a percentage.",
+      "answer": "velocity ratio",
+      "explanation": "Efficiency = MA / VR x 100 percent. For an ideal machine the two are equal and the efficiency is 100 percent.",
+      "commonMistake": "Writing the load, which is a force and not a ratio of distances."
+    },
+    {
+      "id": "icse-10-phy-q-mac-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The fixed point about which a lever turns is called the ______.",
+      "answer": "fulcrum",
+      "explanation": "The load arm and effort arm are both measured from the fulcrum to the line of action of the load and the effort.",
+      "commonMistake": "Writing pivot arm or axis, which do not name the fixed point of a lever."
+    },
+    {
+      "id": "icse-10-phy-q-mac-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Define the mechanical advantage and the velocity ratio of a machine.",
+      "answer": "The mechanical advantage is the ratio of the load to the effort, MA = load / effort. The velocity ratio is the ratio of the distance moved by the effort to the distance moved by the load, VR = distance moved by effort / distance moved by load.",
+      "explanation": "One definition is a ratio of forces and the other a ratio of distances, so neither has a unit.",
+      "commonMistake": "Defining the velocity ratio as a ratio of speeds in km per hour, or attaching a unit to either quantity."
+    },
+    {
+      "id": "icse-10-phy-q-mac-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why is the efficiency of a practical machine always less than 100 percent?",
+      "answer": "In a practical machine some of the work done by the effort is used to overcome friction between the moving parts and to lift the movable parts of the machine, such as the lower pulley block. This work is wasted, mostly as heat, so the work output is less than the work input and the efficiency is below 100 percent.",
+      "explanation": "Only an ideal machine, with no friction and weightless parts, would have an efficiency of 100 percent.",
+      "commonMistake": "Saying that energy is destroyed, when it is changed to heat and is not available as useful work."
+    },
+    {
+      "id": "icse-10-phy-q-mac-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the relation between the work done by the effort, the work done on the load and the work wasted in a machine. Why can no machine give out more work than is put into it?",
+      "answer": "Work done by the effort = work done on the load + work wasted against friction and in lifting the moving parts. The wasted work can never be negative, so the work done on the load is at most equal to the work done by the effort. A machine only changes the size or direction of a force, or the speed of the load, and it does not create energy.",
+      "explanation": "This is the law of conservation of energy applied to a machine.",
+      "commonMistake": "Thinking that a machine with MA greater than 1 gives out more work than it takes in."
+    },
+    {
+      "id": "icse-10-phy-q-mac-12",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Name the three classes of levers and give one example of each.",
+      "answer": "In a Class I lever the fulcrum is between the load and the effort, for example a see-saw. In a Class II lever the load is between the fulcrum and the effort, for example a nutcracker. In a Class III lever the effort is between the fulcrum and the load, for example a pair of tongs.",
+      "explanation": "The class is fixed by which of the three, fulcrum, load or effort, lies in the middle.",
+      "commonMistake": "Mixing up Class II and Class III, which differ only in whether the load or the effort is in the middle."
+    },
+    {
+      "id": "icse-10-phy-q-mac-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "In a Class II lever, state the order of the fulcrum, load and effort, and explain why its mechanical advantage is always greater than 1.",
+      "answer": "The order is fulcrum, then load, then effort, with the load in the middle. The effort is applied farther from the fulcrum than the load, so the effort arm is longer than the load arm. Since MA = effort arm / load arm, the mechanical advantage is greater than 1.",
+      "explanation": "The load lies between the fulcrum and the effort, so the effort arm must include the load arm and be longer than it.",
+      "commonMistake": "Stating that the effort is in the middle, which describes a Class III lever."
+    },
+    {
+      "id": "icse-10-phy-q-mac-14",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A single fixed pulley does not reduce the effort. State two reasons why it is still used.",
+      "answer": "A single fixed pulley changes the direction of the effort, so a person can pull downwards to raise a load upwards, which is more convenient. It also lets the person use their own body weight in the pull, and the pulley can be fixed at a convenient height so the load can be raised without climbing up to it.",
+      "explanation": "The MA of an ideal single fixed pulley is 1, so the benefit is in convenience and direction, not in a smaller force.",
+      "commonMistake": "Claiming that a fixed pulley halves the effort, which is true only of a single movable pulley."
+    },
+    {
+      "id": "icse-10-phy-q-mac-15",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "An effort of 250 N moves through 3 m and lifts a load of 900 N through 0.6 m using a machine. Find the mechanical advantage, the velocity ratio and the efficiency of the machine.",
+      "answer": "MA = load / effort = 900 / 250 = 3.6. VR = distance moved by effort / distance moved by load = 3 / 0.6 = 5. Efficiency = MA / VR x 100 = 3.6 / 5 x 100 = 72 percent. Check: work input = 250 x 3 = 750 J, work output = 900 x 0.6 = 540 J, and 540 / 750 x 100 = 72 percent.",
+      "explanation": "Working out the efficiency in two ways gives the same result and confirms the arithmetic.",
+      "commonMistake": "Using the effort as the numerator in the mechanical advantage and getting a value below 1."
+    },
+    {
+      "id": "icse-10-phy-q-mac-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A Class I lever has an effort arm of 1.5 m and a load arm of 0.3 m and lifts a load of 200 N. Find the velocity ratio, and the effort needed if the lever were ideal. If the actual effort needed is 50 N, find the mechanical advantage and the efficiency.",
+      "answer": "VR = effort arm / load arm = 1.5 / 0.3 = 5. For an ideal lever MA = VR = 5, so the effort = 200 / 5 = 40 N. With the actual effort of 50 N, MA = 200 / 50 = 4. Efficiency = MA / VR x 100 = 4 / 5 x 100 = 80 percent.",
+      "explanation": "The actual effort is greater than the ideal effort of 40 N, so the MA is less than the VR and the efficiency is below 100 percent.",
+      "commonMistake": "Using the ideal effort of 40 N when finding the actual mechanical advantage."
+    },
+    {
+      "id": "icse-10-phy-q-mac-17",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A block and tackle has 4 strands of rope supporting the movable block. A load of 400 N is raised by an effort of 125 N. Find its mechanical advantage, velocity ratio and efficiency.",
+      "answer": "MA = 400 / 125 = 3.2. VR = number of supporting strands = 4. Efficiency = MA / VR x 100 = 3.2 / 4 x 100 = 80 percent.",
+      "explanation": "An ideal system would need an effort of 400 / 4 = 100 N, and the extra 25 N overcomes friction and the weight of the movable block.",
+      "commonMistake": "Taking the velocity ratio as the effort divided by the load."
+    },
+    {
+      "id": "icse-10-phy-q-mac-18",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A single movable pulley raises a load of 90 N when an effort of 50 N is applied. Find the mechanical advantage and the efficiency of the pulley.",
+      "answer": "MA = 90 / 50 = 1.8. The velocity ratio of a single movable pulley is 2. Efficiency = MA / VR x 100 = 1.8 / 2 x 100 = 90 percent.",
+      "explanation": "The ideal effort would be 90 / 2 = 45 N. The extra 5 N is used against friction and the weight of the pulley.",
+      "commonMistake": "Taking the velocity ratio as 1, which is the value for a fixed pulley."
+    },
+    {
+      "id": "icse-10-phy-q-mac-19",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A drum of mass 50 kg is raised onto a truck bed 1 m high by rolling it up a plank 4 m long. Taking g as 10 m per second squared, find the load, the velocity ratio of the plank and the effort an ideal plank would need. If the actual effort is 200 N, find the mechanical advantage and the efficiency.",
+      "answer": "Load = weight of the drum = 50 x 10 = 500 N. VR = length / height = 4 / 1 = 4. Ideal effort = 500 / 4 = 125 N. With the actual effort of 200 N, MA = 500 / 200 = 2.5. Efficiency = MA / VR x 100 = 2.5 / 4 x 100 = 62.5 percent.",
+      "explanation": "Friction between the drum and the plank makes the actual effort larger than the ideal effort of 125 N.",
+      "commonMistake": "Using the mass of 50 as the load without converting it to a weight in newtons."
+    },
+    {
+      "id": "icse-10-phy-q-mac-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A machine has a velocity ratio of 5 and an efficiency of 60 percent. Find its mechanical advantage, and the effort needed to raise a load of 300 N with it.",
+      "answer": "Efficiency = MA / VR, so MA = 0.6 x 5 = 3. Effort = load / MA = 300 / 3 = 100 N.",
+      "explanation": "Use the efficiency as a fraction when working back to the mechanical advantage.",
+      "commonMistake": "Using 60 instead of 0.6 and obtaining an absurdly large mechanical advantage."
+    },
+    {
+      "id": "icse-10-phy-q-mac-21",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A machine of velocity ratio 6 has an efficiency of 80 percent. Taking g as 10 m per second squared, find the effort needed to lift a body of mass 48 kg, and the distance moved by the effort when the body rises 0.5 m.",
+      "answer": "Load = 48 x 10 = 480 N. MA = 0.8 x 6 = 4.8. Effort = load / MA = 480 / 4.8 = 100 N. Distance moved by the effort = VR x distance moved by the load = 6 x 0.5 = 3 m. Check: work input = 100 x 3 = 300 J, work output = 480 x 0.5 = 240 J, and 240 / 300 x 100 = 80 percent.",
+      "explanation": "The efficiency given matches the efficiency recomputed from the two work values, which confirms the effort and the distance.",
+      "commonMistake": "Using the mass of 48 as the load, or dividing the load by the velocity ratio, which would ignore the friction losses."
+    },
+    {
+      "id": "icse-10-phy-q-mac-22",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "With a machine, a man applies an effort of 40 N through 5 m to raise a load of 150 N through 1 m. Find the work input, the work output, the work wasted and the efficiency. Show that the efficiency also equals MA / VR x 100.",
+      "answer": "Work input = 40 x 5 = 200 J. Work output = 150 x 1 = 150 J. Work wasted = 200 - 150 = 50 J. Efficiency = 150 / 200 x 100 = 75 percent. MA = 150 / 40 = 3.75 and VR = 5 / 1 = 5, so MA / VR x 100 = 3.75 / 5 x 100 = 75 percent, which agrees.",
+      "explanation": "The two formulae for efficiency are equivalent, since MA / VR = (load / effort) x (distance of load / distance of effort) = work output / work input.",
+      "commonMistake": "Calculating the wasted work as the load multiplied by the effort distance."
+    },
+    {
+      "id": "icse-10-phy-q-mac-23",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Forceps and tongs have a mechanical advantage less than 1. Why are they still useful?",
+      "answer": "They are Class III levers, with the effort between the fulcrum and the load, so the load moves through a larger distance than the effort. They make it possible to pick up and hold small or hot objects gently, with fine control, and to reach for them without touching them.",
+      "explanation": "A mechanical advantage below 1 means a gain in distance and speed at the load, which is what these tools are designed to give.",
+      "commonMistake": "Saying that these tools reduce the effort, which is the opposite of what happens."
+    },
+    {
+      "id": "icse-10-phy-q-mac-24",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why does a long-handled spanner loosen a tight nut more easily than a short one?",
+      "answer": "The spanner is a lever whose effort arm is the length of its handle. Since MA = effort arm / load arm, a longer handle gives a larger mechanical advantage, so a smaller effort produces the moment needed to turn the nut.",
+      "explanation": "The turning effect needed is fixed by the nut, so the effort is inversely proportional to the length of the handle.",
+      "commonMistake": "Saying that the longer spanner exerts a larger force on the nut without mentioning the moment."
+    },
+    {
+      "id": "icse-10-phy-q-mac-25",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State two ways of increasing the efficiency of a pulley system.",
+      "answer": "Lubricating the axles of the pulleys reduces friction, and using light pulley blocks reduces the work spent in lifting the movable parts. Both lower the work wasted, so the efficiency rises.",
+      "explanation": "Friction and the weight of the movable block are the two causes of waste in a pulley system.",
+      "commonMistake": "Suggesting a heavier load, which does not change the work wasted by the machine in the same way."
+    },
+    {
+      "id": "icse-10-phy-q-mac-26",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A plank 3 m long is used as a ramp to a platform 0.6 m high. Find its velocity ratio. If a load of 300 N is pushed up the ramp by an effort of 80 N, find the mechanical advantage and the efficiency.",
+      "answer": "VR = length / height = 3 / 0.6 = 5. MA = 300 / 80 = 3.75. Efficiency = MA / VR x 100 = 3.75 / 5 x 100 = 75 percent.",
+      "explanation": "An ideal ramp of this slope would need an effort of 300 / 5 = 60 N, and the extra 20 N overcomes friction.",
+      "commonMistake": "Dividing the height by the length and getting a velocity ratio of 0.2."
+    }
+  ]
+}
