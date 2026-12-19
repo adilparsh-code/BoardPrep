@@ -1250,13 +1250,231 @@ const CHECKS = [
   ["radioactivity-and-nuclear-energy", "1 g gives 0.001 x (3 x 10^8) squared = 9 x 10^13 J, which is 2.5 x 10^7 times 3.6 x 10^6 J", () =>
     meq(3n * 10n ** 8n, 1n, 3n * 10n ** 8n, 1n, 9n * 10n ** 16n, 1n) && meq(1n, 1000n, 9n * 10n ** 16n, 1n, 9n * 10n ** 13n, 1n) &&
     deq(9n * 10n ** 13n, 1n, 36n * 10n ** 5n, 1n, 25n * 10n ** 6n, 1n), "physics", "class-10"],
+  /* ISC12:electric-charges-and-fields */
+  ["electric-charges-and-fields", "2.4e-19 C is 1.5 e, not a whole number; 3.2, 4.8 and 8.0 are 2e, 3e and 5e", () =>
+    deq(24n, 1n, 16n, 1n, 3n, 2n) && deq(32n, 1n, 16n, 1n, 2n, 1n) && deq(48n, 1n, 16n, 1n, 3n, 1n) && deq(80n, 1n, 16n, 1n, 5n, 1n), "physics", "isc/class-12"],
+  ["electric-charges-and-fields", "doubling the distance divides the force by 4", () =>
+    peq(1n, 2n, 2, 1n, 4n), "physics", "isc/class-12"],
+  ["electric-charges-and-fields", "2 uC and 3 uC at 30 cm: 9e9 x 6e-12 / 0.09 = 0.6 N; K = 4 gives 0.15 N; using 30 instead of 0.3 is 10^4 too small", () =>
+    feq(9n * 10n ** 9n * 2n * 3n * 100n, 10n ** 12n * 9n, 3n, 5n) && deq(3n, 5n, 4n, 1n, 3n, 20n) && deq(900n, 1n, 9n, 100n, 10000n, 1n), "physics", "isc/class-12"],
+  ["electric-charges-and-fields", "4 uC at 3 m gives E = 9e9 x 4e-6 / 9 = 4000 N/C; force on 5 uC is 0.02 N", () =>
+    feq(9n * 10n ** 9n * 4n, 10n ** 6n * 9n, 4000n, 1n) && feq(5n * 4000n, 10n ** 6n, 1n, 50n), "physics", "isc/class-12"],
+  ["electric-charges-and-fields", "p = 2e-6 x 0.02 = 4e-8 C m; torque at 30 degrees = 4e-8 x 3e4 x 0.5 = 6e-4 N m", () =>
+    feq(2n * 2n, 10n ** 6n * 100n, 4n, 10n ** 8n) && feq(4n * 3n * 1n, 10n ** 4n * 2n, 6n, 10n ** 4n), "physics", "isc/class-12"],
+  ["electric-charges-and-fields", "short dipole p = 4e-8 at 0.5 m: axial 720 / 0.125 = 5760, equatorial 360 / 0.125 = 2880, ratio 2", () =>
+    feq(2n * 9n * 4n * 10n, 1n, 720n, 1n) && deq(720n, 1n, 1n, 8n, 5760n, 1n) && feq(9n * 4n * 10n, 1n, 360n, 1n) && deq(360n, 1n, 1n, 8n, 2880n, 1n) && deq(5760n, 1n, 2880n, 1n, 2n, 1n), "physics", "isc/class-12"],
+  ["electric-charges-and-fields", "1 uC midway between 4 uC and 2 uC (0.1 m each): 3.6 N and 1.8 N opposite, net 1.8 N", () =>
+    feq(9n * 4n * 100n, 1000n, 36n, 10n) && feq(9n * 2n * 100n, 1000n, 18n, 10n) && sbeq(36n, 10n, 18n, 10n, 18n, 10n) && adeq(36n, 10n, 18n, 10n, 54n, 10n), "physics", "isc/class-12"],
+  ["electric-charges-and-fields", "neutral point for 4 uC and 1 uC, 0.3 m apart, is at x = 0.2 m: 2 x 0.1 = 0.2, and 4 / 0.2^2 = 1 / 0.1^2 = 100", () =>
+    meq(2n, 1n, 1n, 10n, 1n, 5n) && deq(4n, 1n, 4n, 100n, 100n, 1n) && deq(1n, 1n, 1n, 100n, 100n, 1n), "physics", "isc/class-12"],
+  ["electric-charges-and-fields", "8.85 uC gives flux 8.85e-6 / 8.85e-12 = 1e6; infinite sheet 8.85e-8 / (2 x 8.85e-12) = 5000; flux EA cos 60 = 200 x 0.5 x 0.5 = 50", () =>
+    deq(885n, 10n ** 8n, 885n, 10n ** 14n, 10n ** 6n, 1n) && deq(885n, 10n ** 10n, 1770n, 10n ** 14n, 5000n, 1n) && meq(200n, 1n, 1n, 2n, 100n, 1n) && meq(100n, 1n, 1n, 2n, 50n, 1n), "physics", "isc/class-12"],
+  ["electric-charges-and-fields", "1 uC needs 1e-6 / 1.6e-19 = 6.25e12 electrons", () =>
+    deq(1n, 10n ** 6n, 16n, 10n ** 20n, 625n * 10n ** 10n, 1n), "physics", "isc/class-12"],
+  /* ISC12:electrostatic-potential-and-capacitance */
+  ["electrostatic-potential-and-capacitance", "3 uF and 6 uF in series: 1/3 + 1/6 = 1/2, so 2 uF; 100 V over 2 mm is 5e4 V/m", () =>
+    adeq(1n, 3n, 1n, 6n, 1n, 2n) && feq(3n * 6n, 9n, 2n, 1n) && deq(100n, 1n, 2n, 1000n, 50000n, 1n), "physics", "isc/class-12"],
+  ["electrostatic-potential-and-capacitance", "4 uC at 3 m: V = 12000 V; 2 uC brought from infinity needs 2e-6 x 12000 = 0.024 J", () =>
+    feq(9n * 10n ** 9n * 4n, 10n ** 6n * 3n, 12000n, 1n) && feq(2n * 12000n, 10n ** 6n, 3n, 125n), "physics", "isc/class-12"],
+  ["electrostatic-potential-and-capacitance", "three 3 uC charges on a 0.3 m triangle: each pair 0.27 J, total 0.81 J", () =>
+    feq(9n * 10n ** 9n * 9n * 10n, 10n ** 12n * 3n, 27n, 100n) && meq(3n, 1n, 27n, 100n, 81n, 100n), "physics", "isc/class-12"],
+  ["electrostatic-potential-and-capacitance", "short dipole p = 4e-8 at 0.5 m on the axis: 360 / 0.25 = 1440 V", () =>
+    feq(9n * 4n * 10n, 1n, 360n, 1n) && deq(360n, 1n, 1n, 4n, 1440n, 1n), "physics", "isc/class-12"],
+  ["electrostatic-potential-and-capacitance", "A = 0.01 m2, d = 1 mm: C = 8.85e-12 x 0.01 / 0.001 = 8.85e-11 F; E = 100 / 0.001 = 1e5 V/m", () =>
+    feq(885n * 1000n, 10n ** 14n * 100n, 885n, 10n ** 13n) && deq(100n, 1n, 1n, 1000n, 100000n, 1n), "physics", "isc/class-12"],
+  ["electrostatic-potential-and-capacitance", "3 uF and 6 uF on 12 V: series 24 uC, 8 V and 4 V, energy 144 uJ; parallel 9 uF, energy 648 uJ", () =>
+    meq(2n, 1n, 12n, 1n, 24n, 1n) && deq(24n, 1n, 3n, 1n, 8n, 1n) && deq(24n, 1n, 6n, 1n, 4n, 1n) && adeq(8n, 1n, 4n, 1n, 12n, 1n) &&
+    deq(2n * 144n, 1n, 2n, 1n, 144n, 1n) && adeq(3n, 1n, 6n, 1n, 9n, 1n) && deq(9n * 144n, 1n, 2n, 1n, 648n, 1n), "physics", "isc/class-12"],
+  ["electrostatic-potential-and-capacitance", "2 uF at 100 V with K = 4: disconnected gives 25 V and 2.5e-3 J, a quarter of 0.01 J; connected gives 800 uC and 0.04 J, four times", () =>
+    deq(2n * 100n, 1n, 2n, 1n, 100n, 1n) && deq(100n, 1n, 4n, 1n, 25n, 1n) && deq(2n * 25n, 1n, 2n, 1n, 25n, 1n) && deq(25n, 1n, 100n, 1n, 1n, 4n) &&
+    meq(8n, 1n, 100n, 1n, 800n, 1n) && deq(8n * 100n, 1n, 2n, 1n, 400n, 1n) && deq(400n, 1n, 100n, 1n, 4n, 1n), "physics", "isc/class-12"],
+  ["electrostatic-potential-and-capacitance", "slab 3 mm of K = 3 in a 6 mm gap: effective gap 6 - 3 + 1 = 4 mm, ratio 6/4 = 1.5", () =>
+    sbeq(6n, 1n, 3n, 1n, 3n, 1n) && adeq(3n, 1n, 1n, 1n, 4n, 1n) && deq(6n, 1n, 4n, 1n, 3n, 2n), "physics", "isc/class-12"],
+  ["electrostatic-potential-and-capacitance", "dipole p = 4e-8 in E = 3e4: pE = 1.2e-3 J, turning through 180 degrees needs 2pE = 2.4e-3 J", () =>
+    meq(4n, 10n ** 8n, 3n * 10n ** 4n, 1n, 12n, 10n ** 4n) && adeq(12n, 10n ** 4n, 12n, 10n ** 4n, 24n, 10n ** 4n), "physics", "isc/class-12"],
+  /* ISC12:current-electricity */
+  ["current-electricity", "v_d = 2 / (8.5e28 x 1.6e-19 x 1e-6) = 2 / 13600 = 1/6800 m/s, which rounds to 1.47e-4; 8.5 x 1.6 = 13.6", () =>
+    meq(85n, 10n, 16n, 10n, 136n, 10n) && feq(136n * 1000n, 10n, 13600n, 1n) && feq(2n, 13600n, 1n, 6800n) && 147n * 6800n <= 1000000n && 148n * 6800n > 1000000n, "physics", "isc/class-12"],
+  ["current-electricity", "wire 2 m, 1 mm2, rho 1.7e-8: R = 0.034 ohm; stretched to double length the resistance is 4 times, 0.136 ohm", () =>
+    feq(17n * 2n * 10n ** 6n, 10n ** 9n, 34n, 1000n) && meq(4n, 1n, 34n, 1000n, 136n, 1000n) && peq(2n, 1n, 2, 4n, 1n), "physics", "isc/class-12"],
+  ["current-electricity", "220 V bulbs: 100 W is 484 ohm, 25 W is 1936 ohm; series total 2420, I = 1/11 A; powers 4 W and 16 W", () =>
+    deq(48400n, 1n, 100n, 1n, 484n, 1n) && deq(48400n, 1n, 25n, 1n, 1936n, 1n) && adeq(484n, 1n, 1936n, 1n, 2420n, 1n) && deq(220n, 1n, 2420n, 1n, 1n, 11n) &&
+    meq(1n, 121n, 484n, 1n, 4n, 1n) && meq(1n, 121n, 1936n, 1n, 16n, 1n), "physics", "isc/class-12"],
+  ["current-electricity", "2 kW for 3 h is 6 kWh = 21.6e6 J = 2.16e7 J, costing 36 rupees at 6 per unit", () =>
+    meq(2n, 1n, 3n, 1n, 6n, 1n) && meq(6n, 1n, 36n, 10n, 216n, 10n) && meq(6n, 1n, 6n, 1n, 36n, 1n), "physics", "isc/class-12"],
+  ["current-electricity", "R = 10 (1 + 4e-3 x 50) = 12 ohm", () =>
+    meq(4n, 1000n, 50n, 1n, 1n, 5n) && meq(10n, 1n, 6n, 5n, 12n, 1n), "physics", "isc/class-12"],
+  ["current-electricity", "1.5 V, 0.5 ohm cell on 2.5 ohm: I = 0.5 A, V = 1.25 V = 1.5 - 0.25, short-circuit current 3 A", () =>
+    deq(3n, 2n, 3n, 1n, 1n, 2n) && meq(1n, 2n, 5n, 2n, 5n, 4n) && sbeq(3n, 2n, 1n, 4n, 5n, 4n) && deq(3n, 2n, 1n, 2n, 3n, 1n), "physics", "isc/class-12"],
+  ["current-electricity", "4 cells of 1.5 V, 0.2 ohm: 6 V, 0.8 ohm, I = 6/6 = 1 A; unequal parallel: (2 x 0.5 + 1.5 x 1)/1.5 = 5/3 V and 0.5/1.5 = 1/3 ohm", () =>
+    meq(4n, 1n, 3n, 2n, 6n, 1n) && meq(4n, 1n, 1n, 5n, 4n, 5n) && adeq(26n, 5n, 4n, 5n, 6n, 1n) && deq(6n, 1n, 6n, 1n, 1n, 1n) &&
+    deq(5n, 2n, 3n, 2n, 5n, 3n) && deq(1n, 2n, 3n, 2n, 1n, 3n) && adeq(1n, 1n, 3n, 2n, 5n, 2n), "physics", "isc/class-12"],
+  ["current-electricity", "9 V, 1 ohm in series with 6 || 3: parallel 2 ohm, total 3 ohm, I = 3 A, 6 V across the pair, 1 A and 2 A; loop 9 - 3 - 6 = 0", () =>
+    deq(18n, 9n, 1n, 1n, 2n, 1n) && adeq(1n, 1n, 2n, 1n, 3n, 1n) && deq(9n, 1n, 3n, 1n, 3n, 1n) && meq(3n, 1n, 2n, 1n, 6n, 1n) &&
+    deq(6n, 1n, 6n, 1n, 1n, 1n) && deq(6n, 1n, 3n, 1n, 2n, 1n) && adeq(1n, 1n, 2n, 1n, 3n, 1n) && sbeq(9n, 1n, 3n, 1n, 6n, 1n) && sbeq(6n, 1n, 6n, 1n, 0n, 1n), "physics", "isc/class-12"],
+  ["current-electricity", "Wheatstone P:Q = R:S gives S = 20 x 30/10 = 60; metre bridge X/12 = 40/60 gives 8 ohm", () =>
+    deq(20n * 30n, 1n, 10n, 1n, 60n, 1n) && feq(10n, 20n, 30n, 60n) && deq(40n, 1n, 60n, 1n, 2n, 3n) && meq(12n, 1n, 2n, 3n, 8n, 1n), "physics", "isc/class-12"],
+  ["current-electricity", "potentiometer wire 8 ohm with 3 V and 4 ohm: I = 0.25 A, 2 V over 4 m gives 0.5 V/m; r = 9 x (75 - 60)/60 = 2.25 ohm", () =>
+    deq(3n, 1n, 12n, 1n, 1n, 4n) && meq(1n, 4n, 8n, 1n, 2n, 1n) && deq(2n, 1n, 4n, 1n, 1n, 2n) && sbeq(75n, 1n, 60n, 1n, 15n, 1n) && meq(9n, 1n, 15n, 1n, 135n, 1n) && deq(135n, 1n, 60n, 1n, 9n, 4n), "physics", "isc/class-12"],
+  /* ISC12:moving-charges-and-magnetism */
+  ["moving-charges-and-magnetism", "5-turn 10 cm coil at 2 A: B = 4e-7 x 5 x 2 / 0.2 = 2e-5 x pi T", () =>
+    meq(4n, 10n ** 7n, 10n, 1n, 40n, 10n ** 7n) && deq(40n, 10n ** 7n, 1n, 5n, 2n, 10n ** 5n), "physics", "isc/class-12"],
+  ["moving-charges-and-magnetism", "long wire at 10 cm, 10 A: 2e-7 x 10 / 0.1 = 2e-5 T; solenoid 4e-7 x 1000 x 2 = 8e-4 times pi", () =>
+    deq(20n, 10n ** 7n, 1n, 10n, 2n, 10n ** 5n) && meq(4n, 10n ** 7n, 2000n, 1n, 8n, 10n ** 4n), "physics", "isc/class-12"],
+  ["moving-charges-and-magnetism", "wires 5 A and 10 A, 0.1 m apart: 2e-7 x 50 / 0.1 = 1e-4 N/m", () =>
+    meq(2n, 10n ** 7n, 50n, 1n, 100n, 10n ** 7n) && deq(100n, 10n ** 7n, 1n, 10n, 1n, 10n ** 4n), "physics", "isc/class-12"],
+  ["moving-charges-and-magnetism", "electron at 2e6 m/s in 0.1 T: F = 3.2e-14 N; r = 1.82e-24 / 1.6e-20 = 1.1375e-4 m", () =>
+    meq(16n, 10n ** 20n, 2n * 10n ** 6n, 1n, 32n, 10n ** 14n) && meq(32n, 10n ** 14n, 1n, 10n, 32n, 10n ** 15n) &&
+    meq(91n, 10n ** 32n, 2n * 10n ** 6n, 1n, 182n, 10n ** 26n) && meq(16n, 10n ** 20n, 1n, 10n, 16n, 10n ** 21n) && deq(182n, 10n ** 26n, 16n, 10n ** 21n, 11375n, 10n ** 8n), "physics", "isc/class-12"],
+  ["moving-charges-and-magnetism", "0.5 m wire, 4 A, 0.2 T at 30 degrees: 0.2 x 4 x 0.5 x 0.5 = 0.2 N", () =>
+    meq(1n, 5n, 4n, 1n, 4n, 5n) && meq(4n, 5n, 1n, 2n, 2n, 5n) && meq(2n, 5n, 1n, 2n, 1n, 5n), "physics", "isc/class-12"],
+  ["moving-charges-and-magnetism", "100 turns, 0.02 m2, 0.5 A: m = 1 A m2; torque 0.4 N m at 90 degrees, 0.2 N m at 30 degrees", () =>
+    meq(100n, 1n, 1n, 2n, 50n, 1n) && meq(50n, 1n, 2n, 100n, 1n, 1n) && meq(1n, 1n, 2n, 5n, 2n, 5n) && meq(2n, 5n, 1n, 2n, 1n, 5n), "physics", "isc/class-12"],
+  ["moving-charges-and-magnetism", "50 ohm, 10 mA galvanometer: shunt 0.5/0.99 = 50/99 = 0.505 ohm for 1 A; series 500 - 50 = 450 ohm for 5 V", () =>
+    deq(1n, 2n, 99n, 100n, 50n, 99n) && 505n * 99n <= 50000n && 506n * 99n > 50000n && deq(5n, 1n, 1n, 100n, 500n, 1n) && sbeq(500n, 1n, 50n, 1n, 450n, 1n), "physics", "isc/class-12"],
+  ["moving-charges-and-magnetism", "velocity selector B = 3000 / 3e4 = 0.1 T; loop axis ratio 27/125 = 0.216 since 9 + 16 = 25 and 5^3 = 125", () =>
+    deq(3000n, 1n, 30000n, 1n, 1n, 10n) && peq(3n, 1n, 3, 27n, 1n) && peq(5n, 1n, 3, 125n, 1n) && adeq(9n, 1n, 16n, 1n, 25n, 1n) && feq(27n, 125n, 216n, 1000n), "physics", "isc/class-12"],
+  /* ISC12:magnetism-and-matter */
+  ["magnetism-and-matter", "50 turns, 4 cm2, 2 A: m = 0.04 A m2; torque at 30 degrees in 0.5 T is 0.01 N m; work 0 to 90 degrees is mB = 0.02 J", () =>
+    meq(50n, 1n, 2n, 1n, 100n, 1n) && meq(100n, 1n, 4n, 10000n, 1n, 25n) && meq(1n, 25n, 1n, 2n, 1n, 50n) && meq(1n, 50n, 1n, 2n, 1n, 100n) && meq(1n, 25n, 1n, 2n, 1n, 50n) && adeq(1n, 100n, 1n, 100n, 1n, 50n), "physics", "isc/class-12"],
+  ["magnetism-and-matter", "0.2 T at 60 degrees to the normal of 0.05 m2: flux 0.2 x 0.05 x 0.5 = 5e-3 Wb; 0.2 T = 2000 gauss", () =>
+    meq(1n, 5n, 1n, 20n, 1n, 100n) && meq(1n, 100n, 1n, 2n, 1n, 200n) && meq(1n, 5n, 10000n, 1n, 2000n, 1n), "physics", "isc/class-12"],
+  ["magnetism-and-matter", "chi = 2.4e-5: mu_r = 1.000024; M = 2.4e-5 x 1.5e4 = 0.36 A/m; at 200 K chi = 2.4e-5 x 300/200 = 3.6e-5", () =>
+    adeq(1n, 1n, 24n, 10n ** 6n, 1000024n, 10n ** 6n) && meq(24n, 10n ** 6n, 15000n, 1n, 36n, 100n) && meq(24n, 10n ** 6n, 300n, 200n, 36n, 10n ** 6n), "physics", "isc/class-12"],
+  ["magnetism-and-matter", "n = 1000/m, I = 0.5 A: mu0 n I = 4e-7 x 500 = 2e-4 pi T; with mu_r = 400 it is 0.08 pi T", () =>
+    meq(4n, 10n ** 7n, 500n, 1n, 2n, 10n ** 4n) && meq(2n, 10n ** 4n, 400n, 1n, 8n, 100n), "physics", "isc/class-12"],
+  ["magnetism-and-matter", "electron orbit: 1.6e-19 x 2.2e6 x 5.3e-11 = 1.8656e-23, half is 9.328e-24 A m2", () =>
+    meq(16n, 10n ** 20n, 22n * 10n ** 5n, 1n, 352n, 10n ** 15n) && meq(352n, 10n ** 15n, 53n, 10n ** 12n, 18656n, 10n ** 27n) && meq(18656n, 10n ** 27n, 1n, 2n, 9328n, 10n ** 27n), "physics", "isc/class-12"],
+  /* ISC12:electromagnetic-induction */
+  ["electromagnetic-induction", "100 turns, flux 0.05 to 0.01 Wb in 0.2 s: 20 V; 10 ohm gives 2 A; charge 2 x 0.2 = 0.4 C = N x d_phi / R", () =>
+    sbeq(5n, 100n, 1n, 100n, 4n, 100n) && meq(100n, 1n, 4n, 100n, 4n, 1n) && deq(4n, 1n, 1n, 5n, 20n, 1n) && deq(20n, 1n, 10n, 1n, 2n, 1n) && meq(2n, 1n, 1n, 5n, 2n, 5n) && deq(4n, 1n, 10n, 1n, 2n, 5n), "physics", "isc/class-12"],
+  ["electromagnetic-induction", "rod 0.5 m at 4 m/s in 0.2 T: 0.4 V; 2 ohm gives 0.2 A; F = 0.02 N; P = Fv = 0.08 W = e^2/R", () =>
+    meq(1n, 5n, 1n, 2n, 1n, 10n) && meq(1n, 10n, 4n, 1n, 2n, 5n) && deq(2n, 5n, 2n, 1n, 1n, 5n) && meq(1n, 5n, 1n, 5n, 1n, 25n) && meq(1n, 25n, 1n, 2n, 1n, 50n) &&
+    meq(1n, 50n, 4n, 1n, 2n, 25n) && peq(2n, 5n, 2, 4n, 25n) && deq(4n, 25n, 2n, 1n, 2n, 25n), "physics", "isc/class-12"],
+  ["electromagnetic-induction", "solenoid 500 turns, 0.5 m, 4e-4 m2: L = 4e-7 x 200 = 8e-5 pi H; 2 H with 2 A in 0.1 s gives 40 V", () =>
+    peq(500n, 1n, 2, 250000n, 1n) && meq(250000n, 1n, 4n, 10000n, 100n, 1n) && deq(100n, 1n, 1n, 2n, 200n, 1n) && meq(200n, 1n, 4n, 10n ** 7n, 8n, 10n ** 5n) &&
+    sbeq(3n, 1n, 1n, 1n, 2n, 1n) && deq(4n, 1n, 1n, 10n, 40n, 1n), "physics", "isc/class-12"],
+  ["electromagnetic-induction", "coaxial solenoids 200 and 100 turns, 1e-3 m2, 0.5 m: M = 4e-7 x 40 = 1.6e-5 pi H; at 100 A/s emf 1.6e-3 pi V", () =>
+    meq(200n, 1n, 100n, 1000n, 20n, 1n) && deq(20n, 1n, 1n, 2n, 40n, 1n) && meq(40n, 1n, 4n, 10n ** 7n, 16n, 10n ** 6n) && meq(16n, 10n ** 6n, 100n, 1n, 16n, 10n ** 4n), "physics", "isc/class-12"],
+  ["electromagnetic-induction", "1000 turns, 2200 V to 220 V: 100 secondary turns; 5 A gives 0.5 A ideal; actual 1210 W in, 1100 W out, efficiency 10/11 = 90.9 percent", () =>
+    meq(1000n, 1n, 220n, 2200n, 100n, 1n) && meq(5n, 1n, 220n, 2200n, 1n, 2n) && meq(2200n, 1n, 55n, 100n, 1210n, 1n) && meq(220n, 1n, 5n, 1n, 1100n, 1n) && deq(1100n, 1n, 1210n, 1n, 10n, 11n) && 909n * 11n <= 10000n && 910n * 11n > 10000n, "physics", "isc/class-12"],
+  ["electromagnetic-induction", "100 kW at 2000 V: 50 A and 5000 W lost; at 20000 V: 5 A and 50 W, a factor of 100", () =>
+    deq(100000n, 1n, 2000n, 1n, 50n, 1n) && prod3(50n, 50n, 2n, 5000n) && deq(100000n, 1n, 20000n, 1n, 5n, 1n) && prod3(5n, 5n, 2n, 50n) && deq(5000n, 1n, 50n, 1n, 100n, 1n), "physics", "isc/class-12"],
+  /* ISC12:alternating-current */
+  ["alternating-current", "I = 10 root 2 sin 100 pi t: I0 squared 200, rms squared 100 so 10 A; f = 100/2 = 50 Hz; T = 0.02 s", () =>
+    meq(10n, 1n, 10n, 1n, 100n, 1n) && deq(200n, 1n, 2n, 1n, 100n, 1n) && deq(100n, 1n, 2n, 1n, 50n, 1n) && feq(1n, 50n, 2n, 100n), "physics", "isc/class-12"],
+  ["alternating-current", "220 V, 1100 W: R = 48400/1100 = 44 ohm, I = 5 A, peak current root 50 = 7.07, peak voltage 311", () =>
+    peq(220n, 1n, 2, 48400n, 1n) && deq(48400n, 1n, 1100n, 1n, 44n, 1n) && deq(1100n, 1n, 220n, 1n, 5n, 1n) && 707n * 707n <= 500000n && 708n * 708n > 500000n && 311n * 311n <= 96800n && 312n * 312n > 96800n, "physics", "isc/class-12"],
+  ["alternating-current", "R 30, L 0.12 H, C 12.5 uF at 1000 rad/s: XL 120, XC 80, Z = 50, I = 2 A, cos = 0.6, P = 120 W, VR 60, VL 240, VC 160, sum check 100 V", () =>
+    meq(1000n, 1n, 12n, 100n, 120n, 1n) && meq(1000n, 1n, 125n, 10n ** 7n, 1n, 80n) && sbeq(120n, 1n, 80n, 1n, 40n, 1n) &&
+    peq(30n, 1n, 2, 900n, 1n) && peq(40n, 1n, 2, 1600n, 1n) && adeq(900n, 1n, 1600n, 1n, 2500n, 1n) && peq(50n, 1n, 2, 2500n, 1n) &&
+    deq(100n, 1n, 50n, 1n, 2n, 1n) && feq(30n, 50n, 3n, 5n) && meq(200n, 1n, 3n, 5n, 120n, 1n) && prod3(2n, 2n, 30n, 120n) &&
+    meq(2n, 1n, 30n, 1n, 60n, 1n) && meq(2n, 1n, 120n, 1n, 240n, 1n) && meq(2n, 1n, 80n, 1n, 160n, 1n) && sbeq(240n, 1n, 160n, 1n, 80n, 1n) &&
+    adeq(3600n, 1n, 6400n, 1n, 10000n, 1n) && peq(100n, 1n, 2, 10000n, 1n), "physics", "isc/class-12"],
+  ["alternating-current", "L = 0.1 H, C = 10 uF: LC = 1e-6 so omega0 = 1000; XL = XC = 100 ohm; I = 100/30 = 10/3 A", () =>
+    meq(1n, 10n, 1n, 10n ** 5n, 1n, 10n ** 6n) && peq(1000n, 1n, 2, 10n ** 6n, 1n) && meq(1000n, 1n, 1n, 10n, 100n, 1n) && meq(1000n, 1n, 1n, 10n ** 5n, 1n, 100n) && deq(100n, 1n, 30n, 1n, 10n, 3n), "physics", "isc/class-12"],
+  ["alternating-current", "generator N = 100, A = 0.05, B = 0.2: NBA = 1 Wb, so e0 = omega = 100 pi", () =>
+    meq(100n, 1n, 1n, 5n, 20n, 1n) && meq(20n, 1n, 1n, 20n, 1n, 1n), "physics", "isc/class-12"],
+  ["alternating-current", "LC = 0.01 x 25e-6 = 2.5e-7, root is 5e-4, omega0 = 2000 rad/s", () =>
+    meq(1n, 100n, 25n, 10n ** 6n, 1n, 4n * 10n ** 6n) && peq(5n, 10000n, 2, 1n, 4000000n) && deq(1n, 1n, 5n, 10000n, 2000n, 1n), "physics", "isc/class-12"],
+  /* ISC12:electromagnetic-waves */
+  ["electromagnetic-waves", "c / f: 100 MHz gives 3 m; 6e14 Hz gives 5e-7 m = 500 nm; 3e18 Hz gives 1e-10 m", () =>
+    deq(3n * 10n ** 8n, 1n, 10n ** 8n, 1n, 3n, 1n) && deq(3n * 10n ** 8n, 1n, 6n * 10n ** 14n, 1n, 5n, 10n ** 7n) && meq(5n, 10n ** 7n, 10n ** 9n, 1n, 500n, 1n) && deq(3n * 10n ** 8n, 1n, 3n * 10n ** 18n, 1n, 1n, 10n ** 10n), "physics", "isc/class-12"],
+  ["electromagnetic-waves", "E0 = 60 V/m gives B0 = 60 / 3e8 = 2e-7 T", () =>
+    deq(60n, 1n, 3n * 10n ** 8n, 1n, 2n, 10n ** 7n), "physics", "isc/class-12"],
+  ["electromagnetic-waves", "5 uF with dV/dt = 1000 V/s: displacement current 5e-3 A", () =>
+    meq(5n, 10n ** 6n, 1000n, 1n, 5n, 1000n), "physics", "isc/class-12"],
+  ["electromagnetic-waves", "radar at 30 km: path 60 km, time 6e4 / 3e8 = 2e-4 s", () =>
+    meq(2n, 1n, 30000n, 1n, 60000n, 1n) && deq(60000n, 1n, 3n * 10n ** 8n, 1n, 2n, 10n ** 4n), "physics", "isc/class-12"],
+  ["electromagnetic-waves", "sunlight 1.5e11 / 3e8 = 500 s = 25/3 min; 2.45 GHz microwaves have wavelength 6/49 m = 12.2 cm", () =>
+    deq(15n * 10n ** 10n, 1n, 3n * 10n ** 8n, 1n, 500n, 1n) && deq(500n, 1n, 60n, 1n, 25n, 3n) && deq(3n * 10n ** 8n, 1n, 245n * 10n ** 7n, 1n, 6n, 49n) && 122n * 49n <= 6000n && 123n * 49n > 6000n, "physics", "isc/class-12"],
+  /* ISC12:ray-optics-and-optical-instruments */
+  ["ray-optics-and-optical-instruments", "concave mirror f = -15, u = -20: 1/v = 1/20 - 1/15 = -1/60, m = -3; convex f = 20, u = -30: 1/v = 1/12, m = +0.4", () =>
+    sbeq(1n, 20n, 1n, 15n, -1n, 60n) && deq(60n, 1n, -20n, 1n, -3n, 1n) && adeq(1n, 20n, 1n, 30n, 1n, 12n) && deq(12n, 1n, -30n, 1n, -2n, 5n), "physics", "isc/class-12"],
+  ["ray-optics-and-optical-instruments", "glass n = 1.5: sin r = 0.5/1.5 = 1/3, sin C = 2/3; apparent depth 12 / (4/3) = 9 cm; slab shift 6 x (1 - 2/3) = 2 cm", () =>
+    deq(1n, 2n, 3n, 2n, 1n, 3n) && deq(1n, 1n, 3n, 2n, 2n, 3n) && deq(12n, 1n, 4n, 3n, 9n, 1n) && sbeq(1n, 1n, 2n, 3n, 1n, 3n) && meq(6n, 1n, 1n, 3n, 2n, 1n), "physics", "isc/class-12"],
+  ["ray-optics-and-optical-instruments", "prism A = 60, dm = 30: n squared = (1/2)/(1/4) = 2, i = 45; thin prism 3 degrees; dispersive power 0.016/0.524 = 4/131 = 0.0305", () =>
+    deq(1n, 2n, 1n, 4n, 2n, 1n) && deq(90n, 1n, 2n, 1n, 45n, 1n) && meq(1n, 2n, 6n, 1n, 3n, 1n) && sbeq(1532n, 1000n, 1516n, 1000n, 16n, 1000n) && sbeq(1524n, 1000n, 1n, 1n, 524n, 1000n) &&
+    deq(16n, 1000n, 524n, 1000n, 4n, 131n) && 305n * 131n <= 40000n && 306n * 131n > 40000n, "physics", "isc/class-12"],
+  ["ray-optics-and-optical-instruments", "biconvex n = 1.5, R = 20: f = 20 cm in air, 80 cm in water (n = 9/8), -160 cm in n = 1.6 liquid (15/16)", () =>
+    meq(1n, 2n, 1n, 10n, 1n, 20n) && adeq(1n, 20n, 1n, 20n, 1n, 10n) && deq(3n, 2n, 4n, 3n, 9n, 8n) && sbeq(9n, 8n, 1n, 1n, 1n, 8n) && meq(1n, 8n, 1n, 10n, 1n, 80n) && deq(80n, 1n, 20n, 1n, 4n, 1n) &&
+    deq(3n, 2n, 8n, 5n, 15n, 16n) && sbeq(15n, 16n, 1n, 1n, -1n, 16n) && meq(-1n, 16n, 1n, 10n, -1n, 160n), "physics", "isc/class-12"],
+  ["ray-optics-and-optical-instruments", "convex f 20, u -30: v 60, m -2; concave f -15, u -30: v -10, m 1/3; 5 D plus -4 D is +1 D", () =>
+    sbeq(1n, 20n, 1n, 30n, 1n, 60n) && deq(60n, 1n, -30n, 1n, -2n, 1n) && sbeq(-1n, 15n, 1n, 30n, -1n, 10n) && deq(-10n, 1n, -30n, 1n, 1n, 3n) &&
+    deq(100n, 1n, 20n, 1n, 5n, 1n) && deq(-100n, 1n, 25n, 1n, -4n, 1n) && adeq(5n, 1n, -4n, 1n, 1n, 1n), "physics", "isc/class-12"],
+  ["ray-optics-and-optical-instruments", "simple microscope f = 5: M = 1 + 25/5 = 6 and 5; compound: 20 x 6 = 120 and (20/1)(25/5) = 100", () =>
+    adeq(1n, 1n, 25n, 5n, 6n, 1n) && deq(25n, 1n, 5n, 1n, 5n, 1n) && meq(20n, 1n, 6n, 1n, 120n, 1n) && meq(20n, 1n, 5n, 1n, 100n, 1n), "physics", "isc/class-12"],
+  ["ray-optics-and-optical-instruments", "telescope f_o 100, f_e 4: M = 25, length 104, M at 25 cm = 25 x (1 + 4/25) = 29", () =>
+    deq(100n, 1n, 4n, 1n, 25n, 1n) && adeq(100n, 1n, 4n, 1n, 104n, 1n) && adeq(1n, 1n, 4n, 25n, 29n, 25n) && meq(25n, 1n, 29n, 25n, 29n, 1n), "physics", "isc/class-12"],
+  /* ISC12:wave-optics */
+  ["wave-optics", "d = 0.5 mm, D = 1 m, 600 nm: beta = 1.2 mm; third bright at 3.6 mm; second dark at 1.5 beta = 1.8 mm", () =>
+    deq(6n, 10n ** 7n, 5n, 10n ** 4n, 12n, 10n ** 4n) && meq(3n, 1n, 12n, 10n ** 4n, 36n, 10n ** 4n) && meq(3n, 2n, 12n, 10n ** 4n, 18n, 10n ** 4n), "physics", "isc/class-12"],
+  ["wave-optics", "d = 1 mm, D = 2 m, beta = 1.2 mm gives 600 nm; in water beta = 1.2 / (4/3) = 0.9 mm and wavelength 450 nm", () =>
+    meq(12n, 10n ** 4n, 1n, 1000n, 12n, 10n ** 7n) && deq(12n, 10n ** 7n, 2n, 1n, 6n, 10n ** 7n) && deq(12n, 10n, 4n, 3n, 9n, 10n) && meq(600n, 1n, 3n, 4n, 450n, 1n), "physics", "isc/class-12"],
+  ["wave-optics", "3 lambda / 2 is a phase of 3 pi; 2 um / 500 nm = 4 so 8 pi; two waves of 2 W/m2 at pi/2 give 4 W/m2", () =>
+    meq(2n, 1n, 3n, 2n, 3n, 1n) && deq(2000n, 1n, 500n, 1n, 4n, 1n) && meq(2n, 1n, 4n, 1n, 8n, 1n) && meq(8n, 1n, 1n, 2n, 4n, 1n), "physics", "isc/class-12"],
+  ["wave-optics", "slit 0.2 mm, 600 nm, 1 m: first minimum 3 mm, central width 6 mm, angular width 6e-3 rad, first secondary maximum 4.5 mm", () =>
+    deq(6n, 10n ** 7n, 2n, 10n ** 4n, 3n, 1000n) && meq(2n, 1n, 3n, 1000n, 6n, 1000n) && deq(12n, 10n ** 7n, 2n, 10n ** 4n, 6n, 1000n) && meq(3n, 2n, 3n, 1000n, 45n, 10000n), "physics", "isc/class-12"],
+  ["wave-optics", "600 nm in glass n = 1.5: speed 2e8 m/s, wavelength 400 nm, frequency 5e14 Hz from either medium", () =>
+    deq(3n * 10n ** 8n, 1n, 3n, 2n, 2n * 10n ** 8n, 1n) && deq(600n, 1n, 3n, 2n, 400n, 1n) && deq(3n * 10n ** 8n, 1n, 6n, 10n ** 7n, 5n * 10n ** 14n, 1n) && deq(2n * 10n ** 8n, 1n, 4n, 10n ** 7n, 5n * 10n ** 14n, 1n), "physics", "isc/class-12"],
+  /* ISC12:dual-nature-of-radiation-and-matter */
+  ["dual-nature-of-radiation-and-matter", "hc = 1240 eV nm: 400 nm gives 3.1 eV; minus W0 2.48 gives 0.62 eV; threshold wavelength 1240/2.48 = 500 nm", () =>
+    feq(1240n, 400n, 31n, 10n) && sbeq(31n, 10n, 248n, 100n, 62n, 100n) && feq(1240n * 100n, 248n, 500n, 1n), "physics", "isc/class-12"],
+  ["dual-nature-of-radiation-and-matter", "h = 6.63e-34, nu - nu0 = 3e14: K = 1.989e-19 J; divided by 1.6e-19 lies strictly between 1.24 and 1.25 eV", () =>
+    meq(663n, 10n ** 36n, 3n * 10n ** 14n, 1n, 1989n, 10n ** 22n) && (1989n * 100n > 124n * 1600n) && (1989n * 100n < 125n * 1600n), "physics", "isc/class-12"],
+  ["dual-nature-of-radiation-and-matter", "V0-nu slope 1.2 V over 3e14 Hz = 4e-15 V s; h = 4e-15 x 1.6e-19 = 6.4e-34; W0 = 4e-15 x 5e14 = 2.0 eV", () =>
+    deq(12n, 10n, 3n * 10n ** 14n, 1n, 4n, 10n ** 15n) && meq(4n, 10n ** 15n, 16n, 10n ** 20n, 64n, 10n ** 35n) && meq(4n, 10n ** 15n, 5n * 10n ** 14n, 1n, 2n, 1n), "physics", "isc/class-12"],
+  ["dual-nature-of-radiation-and-matter", "100 V electron: 12.27 / sqrt(100) = 1.227 A; ball 0.1 kg x 10 m/s = 1 kg m/s so lambda = 6.63e-34 m", () =>
+    deq(1227n, 100n, 10n, 1n, 1227n, 1000n) && meq(1n, 10n, 10n, 1n, 1n, 1n) && deq(663n, 10n ** 36n, 1n, 1n, 663n, 10n ** 36n), "physics", "isc/class-12"],
+  ["dual-nature-of-radiation-and-matter", "6.63 W at 600 nm: E = hc/lambda = 3.315e-19 J; p = 1.105e-27; n = 6.63/3.315e-19 = 2e19; I = 5e14 x 1.6e-19 = 80 microamp", () =>
+    deq(1989n, 10n ** 28n, 6n, 10n ** 7n, 3315n, 10n ** 22n) && deq(663n, 10n ** 36n, 6n, 10n ** 7n, 1105n, 10n ** 30n) && deq(663n, 100n, 3315n, 10n ** 22n, 2n * 10n ** 19n, 1n) && meq(5n * 10n ** 14n, 1n, 16n, 10n ** 20n, 8n, 10n ** 5n), "physics", "isc/class-12"],
+  /* ISC12:atoms */
+  ["atoms", "alpha 5 MeV on gold: r0 = 9e9 x 2 x 79 x (1.6e-19)^2 / (5 x 1.6e-13) = 4.5504e-14 m", () =>
+    deq(364032n, 10n ** 31n, 8n, 10n ** 13n, 45504n, 10n ** 18n), "physics", "isc/class-12"],
+  ["atoms", "H-alpha: photon 13.6 x 5/36 = 17/9 eV; lambda = 36/(5R) with R = 1.097e7 lies between 656 and 657 nm", () =>
+    meq(136n, 10n, 5n, 36n, 17n, 9n) && (656n * 54850000n < 36n * 10n ** 9n) && (657n * 54850000n > 36n * 10n ** 9n), "physics", "isc/class-12"],
+  ["atoms", "Lyman first line 4/(3R) between 121.5 and 121.6 nm; Lyman limit 1/R between 91.15 and 91.25 nm; Balmer limit 4/R between 364.6 and 364.7 nm", () =>
+    (1215n * 3291n * 10n ** 4n < 4n * 10n ** 10n) && (1216n * 3291n * 10n ** 4n > 4n * 10n ** 10n) && (9115n * 10970000n < 10n ** 11n) && (9125n * 10970000n > 10n ** 11n) && (3646n * 10970000n < 4n * 10n ** 10n) && (3647n * 10970000n > 4n * 10n ** 10n), "physics", "isc/class-12"],
+  ["atoms", "r3 = 0.529 x 9 = 4.761 A; v2 = 2.19e6 / 2 = 1.095e6 m/s", () =>
+    meq(529n, 1000n, 9n, 1n, 4761n, 1000n) && deq(219n * 10n ** 4n, 1n, 2n, 1n, 1095n * 10n ** 3n, 1n), "physics", "isc/class-12"],
+  ["atoms", "13.6 - 12.75 = 0.85 eV = 13.6/16 so n = 4; 4 x 3 / 2 = 6 lines", () =>
+    sbeq(136n, 10n, 1275n, 100n, 85n, 100n) && deq(136n, 10n, 16n, 1n, 85n, 100n) && feq(4n * 3n, 2n, 6n, 1n), "physics", "isc/class-12"],
+  /* ISC12:nuclei */
+  ["nuclei", "R = 1.2 x 4 = 4.8 fm since 4^3 = 64; radii of A = 8 and 64 are in the ratio 2 : 4 = 1 : 2", () =>
+    peq(4n, 1n, 3, 64n, 1n) && meq(12n, 10n, 4n, 1n, 48n, 10n) && peq(2n, 1n, 3, 8n, 1n) && deq(2n, 1n, 4n, 1n, 1n, 2n), "physics", "isc/class-12"],
+  ["nuclei", "He-4: mass defect 2(1.0073) + 2(1.0087) - 4.0015 = 0.0305 u; x 931.5 = 28.41075 MeV; per nucleon 7.1027 MeV", () =>
+    sbeq(20146n + 20174n, 10000n, 40015n, 10000n, 305n, 10000n) && meq(305n, 10000n, 9315n, 10n, 2841075n, 100000n) && deq(2841075n, 100000n, 4n, 1n, 2841075n, 400000n), "physics", "isc/class-12"],
+  ["nuclei", "T = 69.3 s gives lambda = 0.693/69.3 = 0.01 per s, mean life 100 s; 207.9 s is 3 half-lives, 1/8 left, 87.5% decayed", () =>
+    deq(693n, 1000n, 693n, 10n, 1n, 100n) && deq(1n, 1n, 1n, 100n, 100n, 1n) && deq(2079n, 10n, 693n, 10n, 3n, 1n) && peq(1n, 2n, 3, 1n, 8n) && sbeq(1n, 1n, 1n, 8n, 875n, 1000n), "physics", "isc/class-12"],
+  ["nuclei", "80 g after 3 half-lives is 10 g; 5 mCi x 3.7e10 = 1.85e8 Bq", () =>
+    deq(80n, 1n, 8n, 1n, 10n, 1n) && meq(5n, 1000n, 37n * 10n ** 9n, 1n, 185n * 10n ** 6n, 1n), "physics", "isc/class-12"],
+  ["nuclei", "1000 MW over 200 MeV x 1.6e-13 = 3.2e-11 J gives 3.125e19 fissions per s; D-T masses 5.0301 - 5.0113 = 0.0188 u; Q = 17.5122 MeV; 3.5 per nucleon", () =>
+    meq(200n, 1n, 16n, 10n ** 14n, 32n, 10n ** 12n) && deq(10n ** 9n, 1n, 32n, 10n ** 12n, 3125n * 10n ** 16n, 1n) && sbeq(50301n, 10000n, 50113n, 10000n, 188n, 10000n) && meq(188n, 10000n, 9315n, 10n, 175122n, 10000n) && deq(175n, 10n, 5n, 1n, 35n, 10n), "physics", "isc/class-12"],
+  ["nuclei", "nuclear density 1.66e-27 / (4/3 pi (1.2e-15)^3) lies between 2.28e17 and 2.30e17 kg/m3 for 3.14 < pi < 3.15", () =>
+    (498n * 10000n * 100n < 158976n * 314n * 10n) && (498n * 100000n * 100n > 1575936n * 315n * 10n), "physics", "isc/class-12"],
+  /* ISC12:electronic-devices */
+  ["electronic-devices", "n_h = (1.5e16)^2 / 4.5e21 = 5e10 per m3", () =>
+    deq(225n * 10n ** 30n, 1n, 45n * 10n ** 20n, 1n, 5n * 10n ** 10n, 1n), "physics", "isc/class-12"],
+  ["electronic-devices", "Si diode in series with 430 ohm on 5 V: (5 - 0.7)/430 = 10 mA", () =>
+    sbeq(5n, 1n, 7n, 10n, 43n, 10n) && deq(43n, 10n, 430n, 1n, 1n, 100n), "physics", "isc/class-12"],
+  ["electronic-devices", "Zener 9 V from 15 V with 300 ohm: 20 mA; load 9/900 = 10 mA; Zener current 10 mA", () =>
+    deq(15n - 9n, 300n, 1n, 1n, 1n, 50n) && deq(9n, 900n, 1n, 1n, 1n, 100n) && sbeq(1n, 50n, 1n, 100n, 1n, 100n), "physics", "isc/class-12"],
+  ["electronic-devices", "LED 620 nm: 1240/620 = 2.0 eV; resistor (5 - 2)/0.02 = 150 ohm", () =>
+    feq(1240n, 620n, 2n, 1n) && deq(3n, 1n, 2n, 100n, 150n, 1n), "physics", "isc/class-12"],
+  ["electronic-devices", "half-wave peak output 10 - 0.7 = 9.3 V; ripple 50 Hz half-wave and 2 x 50 = 100 Hz full-wave", () =>
+    sbeq(10n, 1n, 7n, 10n, 93n, 10n) && meq(2n, 1n, 50n, 1n, 100n, 1n), "physics", "isc/class-12"],
 ];
 
 /* ---------- run ---------- */
 
 const base = process.argv[2] ? path.dirname(process.argv[2]) : path.join(process.cwd(), "content", "icse", "class-9");
+// cls is a class directory under the same board ("class-10"), or "board/class" ("isc/class-12").
 const rootFor = (subject, cls) =>
-  cls ? path.join(path.dirname(base), cls, subject) : path.join(base, subject);
+  !cls
+    ? path.join(base, subject)
+    : cls.includes("/")
+      ? path.join(path.dirname(path.dirname(base)), cls, subject)
+      : path.join(path.dirname(base), cls, subject);
 let pass = 0;
 const failures = [];
 

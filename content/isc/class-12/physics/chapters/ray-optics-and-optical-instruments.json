@@ -1,0 +1,572 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-ray-optics-and-optical-instruments",
+  "title": "Ray Optics and Optical Instruments",
+  "kind": "physics",
+  "tagline": "Mirrors, refraction, total internal reflection, prisms, lenses, microscopes and telescopes",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers reflection by spherical mirrors, refraction at a plane interface with total internal reflection and its uses, real and apparent depth, refraction through a prism with dispersion, refraction at a single spherical surface, thin lenses with the lens maker's formula and combinations of lenses, and the optical instruments: the simple and compound microscope, the refracting telescope and the reflecting telescope.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Optics, 18 marks together with Wave Optics"
+      },
+      {
+        "label": "Mirror",
+        "value": "1/v + 1/u = 1/f, f = R/2"
+      },
+      {
+        "label": "Lens",
+        "value": "1/f = (n − 1)(1/R₁ − 1/R₂)"
+      },
+      {
+        "label": "Prism",
+        "value": "n = sin[(A + δ_m)/2] / sin(A/2)"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "reflection",
+      "title": "Spherical mirrors and refraction at a plane surface",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a spherical mirror 1 divided by v + 1 divided by u = 1 divided by f, with f = R divided by 2 and m = −v divided by u (the new Cartesian convention). A ray passing from a denser to a rarer medium is totally reflected when its angle of incidence exceeds the critical angle C, sin C = 1 divided by n. An object seen from the rarer medium at normal view appears at an apparent depth d divided by n."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Snell's law: n₁ sin i = n₂ sin r, and ₁n₂ × ₂n₃ × ₃n₁ = 1 for a series of media.",
+            "A slab of thickness t shifts the image by t(1 − 1 divided by n).",
+            "Total reflecting prisms (45°–45°–90°) turn a ray through 90° or 180°, and optical fibres guide light by repeated total internal reflection."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A concave mirror of f = 15 cm has an object at 20 cm. Find the image.",
+              "note": "1 divided by v = −1/15 + 1/20, v = −60 cm, m = −3."
+            },
+            {
+              "text": "Find the apparent depth of an object 12 cm deep in water.",
+              "note": "12 divided by (4/3) = 9 cm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prism",
+      "title": "Refraction through a prism and dispersion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a prism δ = i + e − A and r₁ + r₂ = A. At minimum deviation i = e and r₁ = r₂ = A divided by 2, which gives n = sin[(A + δ_m) divided by 2] divided by sin(A divided by 2). For a thin prism δ = (n − 1)A. The dispersive power is ω = (n_v − n_r) divided by (n_y − 1)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The i–δ graph has a single minimum.",
+            "A rainbow is formed by refraction, dispersion and internal reflection in raindrops."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find n for A = 60° and δ_m = 30°.",
+              "note": "n = sin 45° divided by sin 30° = √2."
+            },
+            {
+              "text": "Find δ for A = 6° and n = 1.5.",
+              "note": "δ = 0.5 × 6° = 3°."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "title": "Spherical surfaces and thin lenses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For refraction at a spherical surface n₂ divided by v − n₁ divided by u = (n₂ − n₁) divided by R. For a thin lens 1 divided by f = (n − 1)(1 divided by R₁ − 1 divided by R₂) and 1 divided by v − 1 divided by u = 1 divided by f, where n is the refractive index of the lens relative to its surroundings. Power P = 1 divided by f in dioptre. For lenses in contact 1 divided by F = 1 divided by f₁ + 1 divided by f₂ and P = P₁ + P₂."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A glass lens in water has about four times its focal length in air; in a liquid of higher index it behaves as the opposite kind of lens.",
+            "Magnification of a lens is m = v divided by u, and for a combination m = m₁ × m₂."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find f of a biconvex lens of n = 1.5, R = 20 cm both, in air and in water.",
+              "note": "20 cm and 80 cm."
+            },
+            {
+              "text": "Find P of a 20 cm convex lens in contact with a 25 cm concave lens.",
+              "note": "+5 D − 4 D = +1 D."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "instruments",
+      "title": "Optical instruments",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A simple microscope gives M = 1 + D divided by f (image at D) or D divided by f (image at infinity). A compound microscope gives M = (v_o divided by u_o)(1 + D divided by f_e) or approximately (L divided by f_o)(D divided by f_e). A refracting telescope in normal adjustment has M = f_o divided by f_e and a length f_o + f_e; with the image at D, M = (f_o divided by f_e)(1 + f_e divided by D). A reflecting telescope uses a concave mirror as the objective, which avoids chromatic aberration. The limit of resolution of a microscope is d = 1.22λ divided by (2 n sin β)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The resolving power is improved by a shorter wavelength, a medium of higher refractive index and a larger aperture.",
+            "A reflecting telescope can have a large aperture and gives brighter images."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find M of a telescope with f_o = 100 cm and f_e = 4 cm.",
+              "note": "M = 25 and L = 104 cm."
+            },
+            {
+              "text": "Find M of a simple microscope with f = 5 cm and the image at 25 cm.",
+              "note": "M = 6."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Mirror formula 1/v + 1/u = 1/f, R = 2f, m = −v/u in the Cartesian convention.",
+    "TIR needs a denser to a rarer medium and an angle of incidence greater than C, with sin C = 1/n.",
+    "Apparent depth = real depth / n; the shift through a slab is t(1 − 1/n).",
+    "Prism: δ = i + e − A; n = sin[(A + δ_m)/2] / sin(A/2); thin prism δ = (n − 1)A.",
+    "Dispersive power ω = (n_v − n_r)/(n_y − 1).",
+    "Spherical surface: n₂/v − n₁/u = (n₂ − n₁)/R; thin lens: 1/f = (n − 1)(1/R₁ − 1/R₂).",
+    "Lenses in contact: P = P₁ + P₂ and m = m₁ m₂.",
+    "Microscopes and telescopes: M = 1 + D/f, (L/f_o)(D/f_e), and f_o/f_e."
+  ],
+  "examFocus": [
+    "Derivations of the mirror formula, the spherical surface formula, the lens maker's formula, the prism formula and the magnifying powers are standard long answers.",
+    "State the sign convention and draw the ray diagram before the numerical.",
+    "Know the conditions of total internal reflection and its applications.",
+    "Distinguish the magnifying power from the resolving power."
+  ],
+  "vocabulary": [
+    {
+      "word": "Critical angle",
+      "meaning": "The angle of incidence in the denser medium for which the angle of refraction is 90°."
+    },
+    {
+      "word": "Dispersion",
+      "meaning": "The splitting of white light into its colours by refraction."
+    },
+    {
+      "word": "Power of a lens",
+      "meaning": "The reciprocal of the focal length in metre, in dioptre."
+    },
+    {
+      "word": "Magnifying power",
+      "meaning": "The ratio of the angle subtended by the image to that of the object."
+    },
+    {
+      "word": "Resolving power",
+      "meaning": "The ability of an instrument to separate two close objects."
+    },
+    {
+      "word": "Normal adjustment",
+      "meaning": "The setting of a telescope for the final image at infinity."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-roi-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The image formed by a convex mirror of a real object is always:",
+      "options": [
+        "real, inverted and magnified",
+        "virtual, erect and diminished",
+        "real, inverted and diminished",
+        "virtual, erect and magnified"
+      ],
+      "correctIndex": 1,
+      "answer": "virtual, erect and diminished",
+      "explanation": "A convex mirror diverges the rays, and for every position of a real object the reflected rays only appear to come from a point behind the mirror, so the image is virtual, erect and smaller than the object.",
+      "commonMistake": "Choosing virtual, erect and magnified, which is possible for a concave mirror with the object inside its focus."
+    },
+    {
+      "id": "isc-12-phy-q-roi-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Total internal reflection takes place when a ray of light goes from:",
+      "options": [
+        "a rarer to a denser medium at any angle",
+        "a denser to a rarer medium at an angle greater than the critical angle",
+        "a denser to a rarer medium at an angle less than the critical angle",
+        "a rarer to a denser medium at the critical angle"
+      ],
+      "correctIndex": 1,
+      "answer": "a denser to a rarer medium at an angle greater than the critical angle",
+      "explanation": "Total internal reflection needs the ray to travel from the denser medium towards the rarer medium, with the angle of incidence larger than the critical angle C, where sin C = 1 divided by n.",
+      "commonMistake": "Choosing a rarer to a denser medium, where the ray bends towards the normal and no total reflection occurs."
+    },
+    {
+      "id": "isc-12-phy-q-roi-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The critical angle for glass of refractive index 1.5 in air is:",
+      "options": [
+        "the angle whose sine is two thirds",
+        "the angle whose sine is three halves",
+        "exactly 45 degrees",
+        "exactly 90 degrees"
+      ],
+      "correctIndex": 0,
+      "answer": "the angle whose sine is two thirds",
+      "explanation": "sin C = 1 divided by n = 1 divided by 1.5 = 2/3, which gives C ≈ 41.8°. A sine cannot be 3/2, as it cannot exceed 1.",
+      "commonMistake": "Writing sin C = n, which is impossible for n greater than 1."
+    },
+    {
+      "id": "isc-12-phy-q-roi-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A thin prism of refracting angle 6° is made of glass of refractive index 1.5. Its angle of deviation is:",
+      "options": [
+        "3 degrees",
+        "6 degrees",
+        "9 degrees",
+        "12 degrees"
+      ],
+      "correctIndex": 0,
+      "answer": "3 degrees",
+      "explanation": "For a thin prism δ = (n − 1)A = 0.5 × 6° = 3°.",
+      "commonMistake": "Taking the deviation as equal to the angle of the prism."
+    },
+    {
+      "id": "isc-12-phy-q-roi-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A convex glass lens is immersed in water. Its focal length compared with that in air:",
+      "options": [
+        "increases",
+        "decreases",
+        "stays the same",
+        "becomes negative"
+      ],
+      "correctIndex": 0,
+      "answer": "increases",
+      "explanation": "In water the relative refractive index of the glass falls from 1.5 to about 1.125, so (n − 1) is smaller and the focal length increases (here about four times). The lens becomes weaker.",
+      "commonMistake": "Thinking that the focal length is a property of the lens alone and does not depend on the medium."
+    },
+    {
+      "id": "isc-12-phy-q-roi-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "An astronomical telescope in normal adjustment has an objective of focal length 100 cm and an eyepiece of focal length 4 cm. Its magnifying power is:",
+      "options": [
+        "25 times",
+        "104 times",
+        "0.04 times",
+        "400 times"
+      ],
+      "correctIndex": 0,
+      "answer": "25 times",
+      "explanation": "In normal adjustment (final image at infinity) the magnifying power is f_o divided by f_e = 100 divided by 4 = 25. The length of the telescope is f_o + f_e = 104 cm.",
+      "commonMistake": "Giving the length of the tube, 104 cm, as the magnifying power."
+    },
+    {
+      "id": "isc-12-phy-q-roi-07",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "For a ray passing through an equilateral prism at the position of minimum deviation, the ray inside the prism is ______ to the base of the prism.",
+      "answer": "parallel",
+      "explanation": "At minimum deviation r₁ = r₂ = A/2 and the path inside is symmetrical, so for an equilateral prism the refracted ray is parallel to the base.",
+      "commonMistake": "Writing perpendicular."
+    },
+    {
+      "id": "isc-12-phy-q-roi-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The power of a convex lens of focal length 25 cm is ______.",
+      "answer": "4 dioptre",
+      "explanation": "P = 1 divided by f in metre = 1 divided by 0.25 = 4 dioptre, positive for a converging lens.",
+      "commonMistake": "Using 25 for the focal length in cm, which gives 0.04."
+    },
+    {
+      "id": "isc-12-phy-q-roi-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is total internal reflection? State the conditions and write the relation between the critical angle and the refractive index.",
+      "answer": "Total internal reflection is the complete reflection of a ray of light back into the denser medium at the boundary with a rarer medium. Conditions: (1) the ray must travel from the denser to the rarer medium; (2) the angle of incidence must be greater than the critical angle. The critical angle C is the angle of incidence in the denser medium for which the angle of refraction is 90°. By Snell's law n sin C = 1 × sin 90°, so sin C = 1 divided by n, where n is the refractive index of the denser medium relative to the rarer one.",
+      "explanation": "The angle must be larger than the critical angle, which happens for rays at large incidence.",
+      "commonMistake": "Writing sin C = n."
+    },
+    {
+      "id": "isc-12-phy-q-roi-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Describe the principle of an optical fibre and state two uses. Why is cladding of lower refractive index used?",
+      "answer": "An optical fibre is a thin strand of glass or plastic, with a core of higher refractive index surrounded by a cladding of lower refractive index. A ray entering at one end strikes the core–cladding boundary at an angle greater than the critical angle and is totally internally reflected again and again, so it is guided along the fibre even if it is bent. Uses: communication signals (telephone and internet) and endoscopy. The cladding must have a lower refractive index so that total internal reflection can occur, and it protects the core surface from scratches.",
+      "explanation": "Light is trapped in the core by repeated total internal reflection.",
+      "commonMistake": "Saying that the light is guided by refraction in the cladding."
+    },
+    {
+      "id": "isc-12-phy-q-roi-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define angular dispersion and dispersive power of a prism. Write the expression for the dispersive power. Explain briefly how a rainbow is formed.",
+      "answer": "The angular dispersion is the difference between the deviations of the extreme colours, δ_v − δ_r = (n_v − n_r)A for a thin prism. The dispersive power is the angular dispersion per unit mean deviation, ω = (n_v − n_r) divided by (n_y − 1). A rainbow is formed by the refraction, dispersion and internal reflection of sunlight in raindrops. Sunlight is refracted and split into colours on entering a drop, reflected once from the back of the drop and refracted again on leaving. Violet is deviated more than red, so the observer, with his back to the Sun, sees red at the outer edge and violet at the inner edge of the primary rainbow.",
+      "explanation": "A material with a larger dispersive power gives a wider spectrum.",
+      "commonMistake": "Saying that the dispersive power depends on the angle of the prism."
+    },
+    {
+      "id": "isc-12-phy-q-roi-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the lens maker's formula and the sign convention used. How does the focal length of a glass lens change when it is placed in a liquid of a higher refractive index than the glass?",
+      "answer": "The lens maker's formula is 1 divided by f = (n − 1)(1 divided by R₁ − 1 divided by R₂), where n is the refractive index of the lens material relative to the surrounding medium. In the new Cartesian convention, distances are measured from the pole or optical centre, with the direction of the incident light as positive. For a biconvex lens R₁ is positive and R₂ is negative. If the lens is placed in a liquid of a higher refractive index than the glass, n = n_g divided by n_m is less than 1, (n − 1) becomes negative and the convex lens behaves as a diverging lens with negative focal length.",
+      "explanation": "n in the formula is the ratio of the refractive index of the lens to that of the surrounding medium.",
+      "commonMistake": "Using the absolute refractive index of the glass whatever the surroundings."
+    },
+    {
+      "id": "isc-12-phy-q-roi-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the advantages and disadvantages of a reflecting telescope over a refracting telescope.",
+      "answer": "Advantages: a mirror objective has no chromatic aberration, and it can be given a large aperture, since a mirror can be supported from behind, so it collects more light, gives brighter images, and has a better resolving power; a parabolic mirror also removes the spherical aberration. Disadvantages: the secondary mirror or the observer's equipment blocks a part of the incident light, and the mirrors may tarnish and need to be re-coated, which needs maintenance.",
+      "explanation": "Large lenses sag under their own weight and are heavy, but a mirror is supported over its whole back.",
+      "commonMistake": "Saying that a mirror objective gives a larger magnifying power for the same focal lengths."
+    },
+    {
+      "id": "isc-12-phy-q-roi-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is the resolving power of a compound microscope? State the factors on which it depends.",
+      "answer": "The resolving power is the ability of the microscope to show two close objects as separate. The smallest separation that can be resolved is d = 1.22λ divided by (2 n sin β), where λ is the wavelength of the light, n is the refractive index of the medium between the object and the objective, and β is the half-angle of the cone of light from the object that enters the objective. The resolving power, which is the reciprocal of d, is increased by using a shorter wavelength, by using a medium of higher refractive index (oil immersion) and by increasing the angle β of the objective. It is not increased by increasing the magnification alone.",
+      "explanation": "The resolving power and the magnifying power are different: a larger image does not necessarily show more detail.",
+      "commonMistake": "Saying that the resolving power depends on the focal length of the eyepiece."
+    },
+    {
+      "id": "isc-12-phy-q-roi-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the mirror formula for a concave mirror forming a real image. Show that f = R divided by 2, and write the expression for the magnification.",
+      "answer": "Let an object AB stand on the principal axis in front of a concave mirror of pole P, focus F and centre of curvature C, and let A′B′ be its real image. Distances are measured from P. Triangles ABP and A′B′P are similar (the ray from B to P obeys the law of reflection), so A′B′ divided by AB = PB′ divided by PB = v divided by u. Triangles A′B′F and MPF are similar (PM = AB), so A′B′ divided by AB = B′F divided by PF = (v − f) divided by f. Equating, v divided by u = (v − f) divided by f, so vf = uv − uf. Dividing by uvf, 1 divided by u + 1 divided by v = 1 divided by f (with real distances; in the Cartesian convention 1 divided by v + 1 divided by u = 1 divided by f). For a ray parallel to the axis meeting the mirror at M, with normal MC, the angle of incidence is θ = ∠MCP and the reflected ray makes ∠MFP = 2θ. For a small aperture MP = Rθ = f × 2θ, so f = R divided by 2. Magnification m = h′ divided by h = −v divided by u.",
+      "explanation": "The mirror formula applies to paraxial rays, from a small aperture.",
+      "commonMistake": "Using R = f instead of R = 2f."
+    },
+    {
+      "id": "isc-12-phy-q-roi-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the relation n₂ divided by v − n₁ divided by u = (n₂ − n₁) divided by R for refraction at a single spherical surface, for a point object on the axis in a rarer medium n₁ and a convex surface towards the rarer medium, giving a real image.",
+      "answer": "Let O be the object on the axis, M a point on the surface of radius R with pole P and centre of curvature C, and I the real image in the medium n₂. Let the ray OM make angle α with the axis, the refracted ray MI make angle β, and the normal MC angle γ. In triangle OMC the exterior angle gives i = α + γ. In triangle MCI, γ = r + β, so r = γ − β. For paraxial rays the angles are small, so α = h divided by PO, β = h divided by PI, γ = h divided by PC, with h the height of M above the axis. Snell's law for small angles is n₁i = n₂r. So n₁(h divided by PO + h divided by PC) = n₂(h divided by PC − h divided by PI), that is n₁ divided by PO + n₂ divided by PI = (n₂ − n₁) divided by PC. With PO = −u, PI = +v and PC = +R in the Cartesian convention, n₂ divided by v − n₁ divided by u = (n₂ − n₁) divided by R.",
+      "explanation": "The ratio h divided by distance is the angle, since the angles are small.",
+      "commonMistake": "Mixing up the signs of u and v."
+    },
+    {
+      "id": "isc-12-phy-q-roi-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the lens maker's formula and the lens formula for a thin biconvex lens. State how the results are extended to other lenses and to a lens immersed in a liquid.",
+      "answer": "Let the lens of refractive index n₂ be in a medium of index n₁, with radii R₁ (for the first surface) and R₂, and let the object be at O on the axis at a distance u. The first surface forms an image at I₁ at distance v₁: n₂ divided by v₁ − n₁ divided by u = (n₂ − n₁) divided by R₁. This image is the object for the second surface, which gives n₁ divided by v − n₂ divided by v₁ = (n₁ − n₂) divided by R₂. Adding, n₁ divided by v − n₁ divided by u = (n₂ − n₁)(1 divided by R₁ − 1 divided by R₂). Dividing by n₁ and putting n = n₂ divided by n₁: 1 divided by v − 1 divided by u = (n − 1)(1 divided by R₁ − 1 divided by R₂). For an object at infinity (u = −∞) the image is at the focus, v = f, so 1 divided by f = (n − 1)(1 divided by R₁ − 1 divided by R₂), the lens maker's formula, and then 1 divided by v − 1 divided by u = 1 divided by f is the lens formula. The same results hold for a biconcave lens or a plano-convex lens, with the proper signs of the radii (a flat face has R = ∞), and for a lens in a liquid with n = n_g divided by n_m.",
+      "explanation": "A thin lens is treated as two refracting surfaces very close together.",
+      "commonMistake": "Forgetting that n is the relative refractive index when the lens is in a medium other than air."
+    },
+    {
+      "id": "isc-12-phy-q-roi-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Derive the formula for the focal length of two thin lenses in contact. Hence write the combined power.",
+      "answer": "Let lenses of focal lengths f₁ and f₂ be placed in contact and an object O be placed at distance u. The first lens forms an image at I₁ at distance v₁: 1 divided by v₁ − 1 divided by u = 1 divided by f₁. This image acts as the object for the second lens, which forms the final image at distance v: 1 divided by v − 1 divided by v₁ = 1 divided by f₂. Adding, 1 divided by v − 1 divided by u = 1 divided by f₁ + 1 divided by f₂. For a single equivalent lens of focal length F, 1 divided by v − 1 divided by u = 1 divided by F, so 1 divided by F = 1 divided by f₁ + 1 divided by f₂. The power P = 1 divided by F gives P = P₁ + P₂. The magnification is m = m₁ × m₂.",
+      "explanation": "Powers add for lenses in contact; this is how the powers of spectacle lenses combine.",
+      "commonMistake": "Adding focal lengths instead of their reciprocals."
+    },
+    {
+      "id": "isc-12-phy-q-roi-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the relation between the refractive index of the material of a prism, its angle A and the angle of minimum deviation δ_m. Describe the graph of the angle of deviation against the angle of incidence. Obtain the deviation for a thin prism.",
+      "answer": "A ray enters at incidence i, is refracted at an angle r₁, falls on the second face at r₂ and emerges at an angle e. The deviation is δ = (i − r₁) + (e − r₂) = i + e − A, because r₁ + r₂ = A. In the i–δ graph, δ falls to a minimum value δ_m and then rises; there are two values of i for the same δ, which are i and e, by the reversibility of the path. At the minimum the path is symmetrical, i = e and r₁ = r₂ = A divided by 2, and δ_m = 2i − A, so i = (A + δ_m) divided by 2. Then n = sin i divided by sin r₁ = sin[(A + δ_m) divided by 2] divided by sin(A divided by 2). For a thin prism all the angles are small, so i = nr₁ and e = nr₂, i + e = n(r₁ + r₂) = nA and δ = i + e − A = (n − 1)A.",
+      "explanation": "At minimum deviation the ray passes symmetrically through the prism.",
+      "commonMistake": "Writing the deviation as i + e + A."
+    },
+    {
+      "id": "isc-12-phy-q-roi-20",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Draw the ray diagram of a simple microscope and derive its magnifying power when the final image is formed (a) at the least distance of distinct vision D and (b) at infinity.",
+      "answer": "A simple microscope is a convex lens of small focal length f, with the object placed between the lens and its focus, so that a virtual, erect and magnified image is formed. The magnifying power is M = β divided by α, where β is the angle subtended by the image at the eye and α is the angle subtended by the object at D. (a) For the image at D, v = −D, and the lens formula gives 1 divided by u = 1 divided by v − 1 divided by f = −(1 divided by D + 1 divided by f). The linear magnification is m = v divided by u = D(1 divided by D + 1 divided by f) = 1 + D divided by f, which is also the angular magnification, M = 1 + D divided by f. (b) For the image at infinity the object is at the focus, u = −f, so β = h divided by f and α = h divided by D, and M = D divided by f.",
+      "explanation": "The magnifying power is larger if the focal length is smaller.",
+      "commonMistake": "Using D = 25 m instead of 25 cm."
+    },
+    {
+      "id": "isc-12-phy-q-roi-21",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Draw the ray diagram of a compound microscope with the final image at D. Derive its magnifying power with the image at D and obtain the approximate expression when the final image is at infinity.",
+      "answer": "The objective, of a short focal length f_o, forms a real, inverted and magnified image A′B′ of the object AB placed just beyond its focus. The image acts as the object for the eyepiece, of focal length f_e, placed so that A′B′ is within its focus, and the final image A″B″ is virtual, inverted and much larger. The magnification is M = m_o × m_e, where m_o = v_o divided by u_o is the magnification due to the objective. With the final image at D, m_e = 1 + D divided by f_e, so M = (v_o divided by u_o)(1 + D divided by f_e). For the final image at infinity the intermediate image is at the first focus of the eyepiece; with the object near the first focus of the objective, u_o ≈ f_o and v_o ≈ L, where L is the distance between the second focus of the objective and the first focus of the eyepiece (the tube length). M = m_o × (D divided by f_e) = (L divided by f_o)(D divided by f_e). A high magnification needs small f_o and f_e and a long tube.",
+      "explanation": "The overall magnification is the product of the magnifications of the two lenses.",
+      "commonMistake": "Adding m_o and m_e instead of multiplying."
+    },
+    {
+      "id": "isc-12-phy-q-roi-22",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Draw the ray diagram of an astronomical refracting telescope with the final image at infinity. Derive its magnifying power and length. What is the magnifying power if the final image is at the least distance of distinct vision? Describe a reflecting telescope briefly.",
+      "answer": "The objective has a large focal length f_o and aperture and forms a real, inverted image of a distant object at its focal plane. The eyepiece, of small focal length f_e, is adjusted so that this image is at its focus and the final image is at infinity, which is normal adjustment. The magnifying power is M = β divided by α, where α is the angle subtended by the object at the objective and β the angle subtended by the final image at the eye, so α = h divided by f_o and β = h divided by f_e, and M = f_o divided by f_e. The distance between the lenses is L = f_o + f_e. For the final image at D, M = (f_o divided by f_e)(1 + f_e divided by D). In a reflecting telescope the objective is a large concave parabolic mirror; in the Cassegrain design a small convex secondary mirror reflects the light through a hole in the primary to the eyepiece.",
+      "explanation": "A large f_o and a small f_e give a high magnifying power.",
+      "commonMistake": "Using f_o + f_e as the magnifying power."
+    },
+    {
+      "id": "isc-12-phy-q-roi-23",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Derive the relation between the real depth and the apparent depth of an object in a medium of refractive index n for rays viewed nearly normally. Find the shift in the position of an object viewed through a parallel slab.",
+      "answer": "Let the object O be at a real depth d below the surface of a medium of index n, and let a ray from O make an angle i with the normal at the surface and refract into air at an angle r. The image I appears at an apparent depth d′. For a small angle, sin i ≈ tan i = x divided by d and sin r ≈ tan r = x divided by d′, where x is the horizontal distance of the point of emergence. Since n = sin r divided by sin i = d divided by d′, the apparent depth is d′ = d divided by n. Thus the object appears raised through d − d′ = d(1 − 1 divided by n). For a slab of thickness t, the object seems shifted towards the observer by t(1 − 1 divided by n).",
+      "explanation": "The object always appears closer to the surface when seen from the rarer medium.",
+      "commonMistake": "Writing apparent depth as nd."
+    },
+    {
+      "id": "isc-12-phy-q-roi-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A concave mirror of focal length 15 cm forms an image of an object 20 cm in front of it. Find the position and magnification of the image. A convex mirror of focal length 20 cm forms the image of an object 30 cm in front of it; find the position and nature of the image.",
+      "answer": "Concave mirror: f = −15 cm, u = −20 cm. 1 divided by v = 1 divided by f − 1 divided by u = −1/15 + 1/20 = −1/60, so v = −60 cm, in front of the mirror. m = −v divided by u = −(−60) divided by (−20) = −3, real, inverted and magnified three times. Convex mirror: f = +20 cm, u = −30 cm. 1 divided by v = 1/20 + 1/30 = 5/60, so v = +12 cm, behind the mirror. m = −v divided by u = +0.4, virtual, erect and diminished.",
+      "explanation": "Check the signs: f is negative for a concave mirror and positive for a convex mirror.",
+      "commonMistake": "Using the focal length of a convex mirror as negative."
+    },
+    {
+      "id": "isc-12-phy-q-roi-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Light enters glass of refractive index 1.5 from air at an angle of incidence of 30°. Find the sine of the angle of refraction and of the critical angle. A coin lies at the bottom of water (n = 4/3) 12 cm deep, and a slab of glass 6 cm thick is placed over a mark. Find the apparent depth of the coin and the shift of the mark.",
+      "answer": "sin r = sin 30° divided by 1.5 = 0.5 divided by 1.5 = 1/3, so r = 19.5°. sin C = 1 divided by 1.5 = 2/3, so C = 41.8°. The apparent depth of the coin = 12 divided by (4/3) = 9 cm. The shift of the mark seen through the slab = t(1 − 1 divided by n) = 6 × (1 − 2/3) = 2 cm.",
+      "explanation": "Apparent depth = real depth divided by the refractive index.",
+      "commonMistake": "Multiplying the real depth by the refractive index."
+    },
+    {
+      "id": "isc-12-phy-q-roi-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A prism of angle 60° has a minimum deviation of 30°. Find its refractive index and the angle of incidence at minimum deviation. A thin prism of angle 6° and index 1.5 is used; find its deviation. For a glass with n_v = 1.532, n_r = 1.516 and n_y = 1.524, find the dispersive power.",
+      "answer": "n = sin[(A + δ_m) divided by 2] divided by sin(A divided by 2) = sin 45° divided by sin 30° = 0.7071 divided by 0.5 = 1.414 = √2. The angle of incidence is i = (A + δ_m) divided by 2 = 45°. For the thin prism δ = (n − 1)A = 0.5 × 6° = 3°. The dispersive power is ω = (n_v − n_r) divided by (n_y − 1) = 0.016 divided by 0.524 = 0.0305.",
+      "explanation": "At minimum deviation the incidence angle is (A + δ_m) divided by 2.",
+      "commonMistake": "Using the average of n_v and n_r in the numerator."
+    },
+    {
+      "id": "isc-12-phy-q-roi-27",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A biconvex lens of glass of refractive index 1.5 has both radii of curvature 20 cm. Find its focal length in air, in water (n = 4/3) and in a liquid of refractive index 1.6.",
+      "answer": "In air, 1 divided by f = (1.5 − 1)(1/20 + 1/20) = 0.5 × 1/10 = 1/20, so f = 20 cm. In water n = 1.5 divided by (4/3) = 9/8, so 1 divided by f = (9/8 − 1)(1/10) = 1/80 and f = 80 cm, which is four times that in air. In the liquid of index 1.6, n = 1.5/1.6 = 15/16, so 1 divided by f = (15/16 − 1)(1/10) = −1/160, so f = −160 cm, and the lens diverges.",
+      "explanation": "The lens formula with R₁ = +20 cm and R₂ = −20 cm gives 1/R₁ − 1/R₂ = 1/10.",
+      "commonMistake": "Using the absolute refractive index 1.5 inside water."
+    },
+    {
+      "id": "isc-12-phy-q-roi-28",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A convex lens of focal length 20 cm forms an image of an object 30 cm from it; find the image distance and magnification. Repeat for a concave lens of focal length 15 cm with an object 30 cm away. Find the power and focal length of a combination in contact of a convex lens of 20 cm focal length and a concave lens of 25 cm focal length.",
+      "answer": "Convex lens: f = +20 cm, u = −30 cm, 1 divided by v = 1/20 − 1/30 = 1/60, v = +60 cm, m = v divided by u = −2, real and inverted. Concave lens: f = −15 cm, 1 divided by v = −1/15 − 1/30 = −1/10, v = −10 cm, m = v divided by u = (−10) divided by (−30) = 1/3, virtual, erect and diminished. Combination: P₁ = 100 divided by 20 = +5 D, P₂ = −100 divided by 25 = −4 D. P = 5 − 4 = +1 D, and F = 100 cm.",
+      "explanation": "Powers are algebraic sums, with a negative sign for a concave lens.",
+      "commonMistake": "Adding the focal lengths 20 and −25."
+    },
+    {
+      "id": "isc-12-phy-q-roi-29",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A simple microscope has a lens of focal length 5 cm. Find its magnifying power with the image at 25 cm and at infinity. A compound microscope has an objective that magnifies 20 times and an eyepiece of focal length 5 cm. Find its magnifying power with the final image at 25 cm, and with the tube length 20 cm, an objective of focal length 1 cm and the image at infinity.",
+      "answer": "Simple microscope: M = 1 + D divided by f = 1 + 25/5 = 6 with the image at D, and M = D divided by f = 5 at infinity. Compound microscope with the image at D: M = m_o(1 + D divided by f_e) = 20 × (1 + 25/5) = 120. With the image at infinity: M = (L divided by f_o)(D divided by f_e) = (20/1) × (25/5) = 100.",
+      "explanation": "The overall magnification of a compound microscope is the product of the two.",
+      "commonMistake": "Using the focal length in metres in one factor and in cm in another."
+    },
+    {
+      "id": "isc-12-phy-q-roi-30",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 4 cm. Find its magnifying power and its length in normal adjustment. What is its magnifying power when the final image is at 25 cm?",
+      "answer": "In normal adjustment M = f_o divided by f_e = 100/4 = 25 and the length L = f_o + f_e = 104 cm. With the final image at D = 25 cm, M = (f_o divided by f_e)(1 + f_e divided by D) = 25 × (1 + 4/25) = 25 × 1.16 = 29.",
+      "explanation": "With the image at the near point the magnifying power is slightly larger.",
+      "commonMistake": "Using the focal length of the eyepiece as large."
+    }
+  ]
+}

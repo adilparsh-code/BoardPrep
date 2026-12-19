@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-electric-charges-and-fields",
+  "title": "Electric Charges and Fields",
+  "kind": "physics",
+  "tagline": "Coulomb's law, electric field, dipoles, flux and Gauss's theorem",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "Electrostatics begins with charge. This chapter covers charge conservation and quantisation, Coulomb's law and the superposition principle, the electric field and its lines, the electric dipole in axial and equatorial positions and in a uniform field, electric flux, and Gauss's theorem with its applications to an infinite line, an infinite plane sheet and a thin spherical shell.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Electrostatics, 14 marks together with Current Electricity"
+      },
+      {
+        "label": "Coulomb's law",
+        "value": "F = k q₁q₂ divided by r², with k = 9 × 10⁹ N m² per C²"
+      },
+      {
+        "label": "Dipole fields",
+        "value": "Axial 2kp divided by r³; equatorial kp divided by r³"
+      },
+      {
+        "label": "Gauss's theorem",
+        "value": "Flux = enclosed charge divided by ε₀"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "charge-coulomb",
+      "title": "Electric charge and Coulomb's law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electric charge is a basic property of matter. It is of two kinds, positive and negative: like charges repel and unlike charges attract. Charge is conserved, since the total charge of an isolated system never changes, and it is quantised, since any charge is a whole-number multiple of the charge of the electron, q = ne with e = 1.6 × 10⁻¹⁹ C. Conductors let charge move through them and insulators do not."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Coulomb's law",
+              "meaning": "The force between two stationary point charges is proportional to the product of the charges and inversely proportional to the square of the distance between them: F = k q₁q₂ divided by r², where k = 1 divided by 4πε₀ = 9 × 10⁹ N m² per C²."
+            },
+            {
+              "term": "Permittivity of free space",
+              "meaning": "ε₀ = 8.85 × 10⁻¹² C² per N m². In a medium of dielectric constant K the force becomes F = (1 divided by 4πε₀K) q₁q₂ divided by r²."
+            },
+            {
+              "term": "Superposition principle",
+              "meaning": "The force on a charge due to a group of charges is the vector sum of the forces due to each of the other charges taken alone: F = F₁₂ + F₁₃ + F₁₄ + …"
+            },
+            {
+              "term": "Continuous charge distribution",
+              "meaning": "Charge spread along a line (linear density λ), over a surface (surface density σ) or through a volume (volume density ρ). The field is found by adding the contributions of small elements."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The unit of charge is the coulomb, and one coulomb is the charge of about 6.25 × 10¹⁸ electrons.",
+            "The force is along the line joining the charges, and the two forces form an equal and opposite pair.",
+            "In vector form the force on charge 2 due to charge 1 is F = (1 divided by 4πε₀)(q₁q₂ divided by r²) r̂, with r̂ the unit vector from 1 to 2.",
+            "Coulomb's force and gravitation are both inverse-square laws, but the electric force can attract or repel, depends on the medium, and is about 10³⁶ times stronger between two protons."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Two charges of 2 μC and 3 μC are 30 cm apart in air. Find the force.",
+              "note": "F = 9 × 10⁹ × 2 × 10⁻⁶ × 3 × 10⁻⁶ divided by 0.3² = 0.6 N. In a medium of K = 4 it is 0.15 N."
+            },
+            {
+              "text": "How many electrons carry a charge of 1 μC?",
+              "note": "n = 10⁻⁶ divided by 1.6 × 10⁻¹⁹ = 6.25 × 10¹²."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electric-field",
+      "title": "Electric field and lines of force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The electric field intensity E at a point is the force per unit positive test charge placed there, E = F divided by q₀ (with q₀ small enough not to disturb the source). Its SI unit is newton per coulomb, or volt per metre. A point charge q produces a radial field E = kq divided by r². For a group of charges the field is the vector sum of the fields due to each charge. A charge q placed in a field E experiences a force F = qE."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Lines of force start on positive charges and end on negative charges, never cross, and give the direction of E by their tangent; they are closer together where E is stronger.",
+            "They never form closed loops, meet a conductor's surface at right angles, contract along their length and repel each other sideways.",
+            "For an isolated positive charge the lines are radial and outward; for a negative charge they are radial and inward.",
+            "For two similar charges at a small distance the lines repel each other and there is a neutral point where the field is zero midway between equal charges.",
+            "Between two oppositely charged parallel plates the lines are parallel and equally spaced, which shows a uniform field away from the edges."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the field at 3 m from a 4 μC charge, and the force on a 5 μC charge there.",
+              "note": "E = 9 × 10⁹ × 4 × 10⁻⁶ divided by 9 = 4000 N per C. F = qE = 5 × 10⁻⁶ × 4000 = 0.02 N."
+            },
+            {
+              "text": "Where is the field zero for 4 μC and 1 μC charges 30 cm apart?",
+              "note": "On the line between them, 20 cm from the 4 μC charge: 4 divided by x² = 1 divided by (0.3 − x)² gives x = 0.2 m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dipole",
+      "title": "Electric dipole",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An electric dipole is a pair of equal and opposite charges +q and −q separated by a small distance 2l. Its dipole moment is p = q × 2l, a vector from −q to +q, measured in C m. A dipole is described fully by p when the distance from it is much greater than its length, which is a short dipole."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "On the axial line of a short dipole, E = 2kp divided by r³ = p divided by 2πε₀r³, along p. The general result is E = 2kpr divided by (r² − l²)².",
+            "On the equatorial line of a short dipole, E = kp divided by r³ = p divided by 4πε₀r³, opposite to p. The general result is E = kp divided by (r² + l²)^(3/2).",
+            "At the same distance the axial field is twice the equatorial field for a short dipole.",
+            "In a uniform field the net force on a dipole is zero, but it experiences a torque τ = pE sin θ, or τ = p × E, that turns it towards the field.",
+            "The dipole is in stable equilibrium when p is along E and in unstable equilibrium when p is opposite to E."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A short dipole has p = 4 × 10⁻⁸ C m. Find E at 0.5 m on the axial line and on the equatorial line.",
+              "note": "Axial: 2 × 9 × 10⁹ × 4 × 10⁻⁸ divided by 0.125 = 5760 N per C. Equatorial: 9 × 10⁹ × 4 × 10⁻⁸ divided by 0.125 = 2880 N per C."
+            },
+            {
+              "text": "Find the torque on a dipole of p = 4 × 10⁻⁸ C m at 30° to a field of 3 × 10⁴ N per C.",
+              "note": "τ = pE sin θ = 4 × 10⁻⁸ × 3 × 10⁴ × 0.5 = 6 × 10⁻⁴ N m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gauss",
+      "title": "Electric flux and Gauss's theorem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electric flux through a surface measures the field passing through it. For a uniform field, φ = E·A = EA cos θ, where θ is the angle between E and the area vector A (the normal to the surface). For a non-uniform field φ = ∫E·dA. Its unit is N m² per C. Gauss's theorem states that the net flux through a closed surface is φ = ∮E·dA = q divided by ε₀, where q is the net charge enclosed."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The flux is a maximum for θ = 0°, equal to zero for θ = 90° and negative (inward) for θ = 180°.",
+            "A Gaussian surface is an imaginary closed surface through the point of interest which has the same symmetry as the charge distribution and does not pass through any discrete charge.",
+            "Infinite line charge: E = λ divided by 2πε₀r. Infinite plane sheet: E = σ divided by 2ε₀, independent of distance. Two oppositely charged plates: E = σ divided by ε₀ between them and zero outside.",
+            "Thin spherical shell of charge q and radius R: E = 0 for r less than R, E = q divided by 4πε₀R² = σ divided by ε₀ at r = R, and E = q divided by 4πε₀r² for r greater than R.",
+            "In the graph of E against r for a shell, E is zero inside, jumps to its largest value at the surface and then falls as 1 divided by r²."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the flux through a closed surface enclosing 8.85 μC.",
+              "note": "φ = 8.85 × 10⁻⁶ divided by 8.85 × 10⁻¹² = 10⁶ N m² per C."
+            },
+            {
+              "text": "Find the field near a large sheet with σ = 8.85 × 10⁻⁸ C per m².",
+              "note": "E = σ divided by 2ε₀ = 5000 N per C."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Charge is conserved and quantised: q = ne, with e = 1.6 × 10⁻¹⁹ C.",
+    "Coulomb's force F = k q₁q₂ divided by r² acts along the line joining the charges; in a medium it is divided by K.",
+    "Electric field E = F divided by q₀; for a point charge E = kq divided by r²; fields add as vectors.",
+    "Field lines begin on positive charges, end on negative charges and never cross.",
+    "A dipole has p = q × 2l; torque in a uniform field is pE sin θ, and the net force is zero.",
+    "Gauss's theorem: flux through a closed surface = net enclosed charge divided by ε₀.",
+    "E for a line charge is λ divided by 2πε₀r, for a plane sheet σ divided by 2ε₀, and inside a shell it is zero."
+  ],
+  "examFocus": [
+    "Derivations of the dipole fields, the torque and the three Gauss's theorem applications are standard long-answer questions.",
+    "Convert μC and cm to SI units before substituting, and keep track of the direction of each force when adding.",
+    "State the Gaussian surface and the symmetry argument at the start of every Gauss's theorem derivation.",
+    "Know the graph of E against r for a thin spherical shell."
+  ],
+  "vocabulary": [
+    {
+      "word": "Electric charge",
+      "meaning": "A basic property of matter that is of two kinds, positive and negative."
+    },
+    {
+      "word": "Quantisation of charge",
+      "meaning": "The fact that charge exists only in whole-number multiples of e."
+    },
+    {
+      "word": "Electric field",
+      "meaning": "The force per unit positive test charge at a point."
+    },
+    {
+      "word": "Electric dipole",
+      "meaning": "Two equal and opposite charges separated by a small distance."
+    },
+    {
+      "word": "Electric flux",
+      "meaning": "The measure of field passing through a surface, φ = EA cos θ."
+    },
+    {
+      "word": "Gaussian surface",
+      "meaning": "An imaginary closed surface used to apply Gauss's theorem."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-ecf-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following can NOT be the charge on a body? (e = 1.6 × 10⁻¹⁹ C)",
+      "options": [
+        "3.2 × 10⁻¹⁹ C",
+        "4.8 × 10⁻¹⁹ C",
+        "2.4 × 10⁻¹⁹ C",
+        "8.0 × 10⁻¹⁹ C"
+      ],
+      "correctIndex": 2,
+      "answer": "2.4 × 10⁻¹⁹ C",
+      "explanation": "Charge is quantised, so it must be a whole-number multiple of e. 3.2, 4.8 and 8.0 are 2e, 3e and 5e. 2.4 divided by 1.6 is 1.5, which is not a whole number, so 2.4 × 10⁻¹⁹ C is impossible.",
+      "commonMistake": "Choosing the smallest number, when the test is whether the charge is a whole-number multiple of e."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The distance between two point charges is doubled and nothing else changes. The force between them becomes:",
+      "options": [
+        "twice",
+        "half",
+        "one-quarter",
+        "four times"
+      ],
+      "correctIndex": 2,
+      "answer": "one-quarter",
+      "explanation": "Coulomb's force varies as 1 divided by the square of the distance. Doubling the distance makes the denominator 4 times larger, so the force falls to one-quarter.",
+      "commonMistake": "Saying half, which treats the force as inversely proportional to the distance instead of its square."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "For a short electric dipole, the electric field at a point on its equatorial line is directed:",
+      "options": [
+        "along the dipole moment",
+        "opposite to the dipole moment",
+        "perpendicular to the dipole moment",
+        "along the line joining the point to the centre"
+      ],
+      "correctIndex": 1,
+      "answer": "opposite to the dipole moment",
+      "explanation": "On the equatorial line the components of the two fields perpendicular to the axis cancel. The parallel components add and point from the positive charge towards the negative charge, which is opposite to the direction of the dipole moment.",
+      "commonMistake": "Choosing along the dipole moment. That is the direction on the axial line, not on the equatorial line."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A closed surface encloses no charge, but a charge Q lies just outside it. The net electric flux through the surface is:",
+      "options": [
+        "Q divided by ε₀",
+        "zero",
+        "2Q divided by ε₀",
+        "infinite"
+      ],
+      "correctIndex": 1,
+      "answer": "zero",
+      "explanation": "Gauss's theorem counts only the charge enclosed by the surface. Every field line from the outside charge that enters the surface also leaves it, so the net flux is zero even though the field itself is not zero on the surface.",
+      "commonMistake": "Thinking that a field which is not zero on the surface must give a non-zero net flux."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The electric field due to a large uniformly charged plane sheet, at a point near the sheet:",
+      "options": [
+        "increases as the distance from the sheet increases",
+        "decreases as the distance from the sheet increases",
+        "is independent of the distance from the sheet",
+        "is zero everywhere"
+      ],
+      "correctIndex": 2,
+      "answer": "is independent of the distance from the sheet",
+      "explanation": "For an infinite plane sheet E = σ divided by 2ε₀, with no distance in the formula, because the field lines are parallel and equally spaced on each side of the sheet.",
+      "commonMistake": "Applying the point-charge idea that the field always falls with distance."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-06",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The same two charges are placed at the same distance in a medium of dielectric constant 4 instead of in air. The force between them becomes:",
+      "options": [
+        "4 times",
+        "2 times",
+        "one-quarter",
+        "unchanged"
+      ],
+      "correctIndex": 2,
+      "answer": "one-quarter",
+      "explanation": "In a medium the force is F = (1 divided by 4πε₀K) × q₁q₂ divided by r². The dielectric constant K appears in the denominator, so a medium with K = 4 divides the force by 4.",
+      "commonMistake": "Multiplying by K instead of dividing, which would make the force larger in the medium."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of electric flux is ______.",
+      "answer": "N m² per C (equivalently V m)",
+      "explanation": "Flux is the product of electric field (N per C) and area (m²), so its unit is N m² per C, which is the same as volt metre.",
+      "commonMistake": "Writing N per C, which is the unit of electric field."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The electric field at any point inside a uniformly charged thin spherical shell is ______.",
+      "answer": "zero",
+      "explanation": "A spherical Gaussian surface inside the shell encloses no charge, so by symmetry and Gauss's theorem the field there is zero.",
+      "commonMistake": "Thinking the field inside is the same as the field at the surface."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State Coulomb's law. Write it in vector form for the force on charge q₂ due to charge q₁.",
+      "answer": "Coulomb's law: the force of attraction or repulsion between two stationary point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them, and acts along the line joining them. In vector form the force on q₂ due to q₁ is F₂₁ = (1 divided by 4πε₀)(q₁q₂ divided by r²) r̂₂₁, where r̂₂₁ is the unit vector pointing from q₁ to q₂. Also F₁₂ = −F₂₁.",
+      "explanation": "The vector form shows that like charges repel (the force on q₂ points away from q₁) and unlike charges attract, because the sign of q₁q₂ fixes the direction.",
+      "commonMistake": "Writing the law without saying that the charges are stationary point charges, or leaving out the direction along the line joining them."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-10",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Define the electric dipole moment. State its SI unit and its direction.",
+      "answer": "The electric dipole moment is the product of the magnitude of either charge and the distance between the two charges: p = q × 2l. Its SI unit is coulomb metre (C m). It is a vector pointing from the negative charge to the positive charge.",
+      "explanation": "Dipole moment depends on the size of each charge and on their separation.",
+      "commonMistake": "Giving the direction as positive to negative, which is the wrong way round."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any four properties of electric lines of force.",
+      "answer": "(1) Field lines start from positive charges and end on negative charges. (2) The tangent to a field line at a point gives the direction of the electric field there. (3) Two field lines never cross. (4) Where the lines are closer together the field is stronger. Other properties: they never form closed loops, they meet a conductor's surface at right angles, and they tend to contract along their length and repel each other sideways.",
+      "explanation": "Each property follows from the field being a single-valued vector at every point.",
+      "commonMistake": "Saying that field lines are closed loops. That is true for magnetic field lines, not electric ones."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why can two electric lines of force never intersect?",
+      "answer": "If two lines crossed, there would be two tangents, and so two different directions of the electric field, at the point of intersection. The electric field at a point has only one direction, so the lines cannot cross.",
+      "explanation": "The tangent to a line gives the field direction, so a crossing would give two directions at one point.",
+      "commonMistake": "Saying that the lines would repel each other, which is not the reason."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Give two similarities and two differences between Coulomb's law of electrostatics and Newton's law of gravitation.",
+      "answer": "Similarities: both forces vary inversely as the square of the distance, and both act along the line joining the two bodies and are conservative. Differences: the electric force can be attractive or repulsive but the gravitational force is always attractive; the electric force depends on the medium between the charges but the gravitational force does not. The electric force is also enormously stronger: between two protons it is about 10³⁶ times the gravitational force.",
+      "explanation": "Both are inverse-square central forces, but charge can be of two kinds and mass of only one.",
+      "commonMistake": "Saying that gravitation depends on charge, or forgetting that the electric force depends on the medium."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Gauss's theorem in electrostatics. What is a Gaussian surface and which properties should it have?",
+      "answer": "Gauss's theorem: the total electric flux through any closed surface is equal to the net charge enclosed by the surface divided by ε₀, that is φ = ∮E·dA = q divided by ε₀. A Gaussian surface is an imaginary closed surface chosen to calculate the field. It should pass through the point where the field is wanted, have the same symmetry as the charge distribution so that E has the same magnitude (and is either parallel or perpendicular to dA) over each part of it, and it must not pass through any discrete charge.",
+      "explanation": "The surface is chosen to make E constant over it so that the integral becomes a simple product.",
+      "commonMistake": "Using the charge outside the surface in q, or choosing a surface which does not match the symmetry."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive an expression for the electric field at a point on the axis (end-on position) of an electric dipole. Deduce the result for a short dipole.",
+      "answer": "Let the dipole have charges −q at A and +q at B, separated by 2l, with centre O. Let P be on the axis at distance r from O on the side of +q. The field due to +q is kq divided by (r − l)² along OP; the field due to −q is kq divided by (r + l)² towards O, opposite to OP. The resultant is E = kq [1 divided by (r − l)² − 1 divided by (r + l)²] = kq × 4rl divided by (r² − l²)². With p = q × 2l, E = 2kpr divided by (r² − l²)², along the direction of p. For a short dipole r is much larger than l, so r² − l² is about r² and E = 2kp divided by r³ = p divided by 2πε₀r³, directed along p.",
+      "explanation": "The nearer charge gives the larger field, so the net field points the way the dipole moment does.",
+      "commonMistake": "Adding the two fields instead of subtracting them, which ignores that they point in opposite directions."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive an expression for the electric field at a point on the equatorial line (broadside-on position) of an electric dipole. Deduce the result for a short dipole.",
+      "answer": "Let P be at distance r from the centre O on the perpendicular bisector of the dipole of length 2l. Each charge is at distance √(r² + l²) from P, so each produces a field of magnitude kq divided by (r² + l²). The components of the two fields along OP are equal and opposite and cancel. The components parallel to the axis are equal and add, both pointing from +q towards −q. Each has the factor cos θ = l divided by √(r² + l²). So E = 2 × kq divided by (r² + l²) × l divided by √(r² + l²) = kp divided by (r² + l²)^(3/2), with p = q × 2l, directed opposite to p. For a short dipole (r much larger than l), E = kp divided by r³ = p divided by 4πε₀r³.",
+      "explanation": "The perpendicular components cancel; only the components parallel to the axis survive.",
+      "commonMistake": "Forgetting the cos θ factor, which leaves the answer wrong by the ratio l divided by √(r² + l²)."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Obtain the torque acting on an electric dipole placed in a uniform electric field. Show that the net force on it is zero. State when the dipole is in stable equilibrium.",
+      "answer": "Let a dipole of charges +q and −q and length 2l make an angle θ with a uniform field E. The force on +q is qE along E and the force on −q is qE opposite to E. They are equal and opposite, so the net force is zero. They form a couple whose arm is the perpendicular distance between the lines of action, 2l sin θ. Torque τ = qE × 2l sin θ = pE sin θ, or in vector form τ = p × E. The torque is zero at θ = 0° and θ = 180°. At θ = 0° (p parallel to E) a small turn gives a torque that restores it, so the equilibrium is stable; at θ = 180° it is unstable.",
+      "explanation": "The torque tends to rotate the dipole until it lines up with the field.",
+      "commonMistake": "Saying that the dipole is pulled bodily towards the field. In a uniform field there is no net force, only a torque."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Using Gauss's theorem, derive the electric field at a distance r from an infinitely long straight wire with uniform linear charge density λ.",
+      "answer": "Take a coaxial cylinder of radius r and length L as the Gaussian surface. By symmetry E is radial and has the same magnitude all over the curved surface, so the flux through the curved surface is E × 2πrL. The field is parallel to the end faces, so no flux passes through them. The charge enclosed is λL. By Gauss's theorem E × 2πrL = λL divided by ε₀, so E = λ divided by 2πε₀r = 2kλ divided by r, directed radially outward for positive λ. The field falls off as 1 divided by r.",
+      "explanation": "The cylinder length L cancels, so the answer does not depend on it.",
+      "commonMistake": "Using a spherical Gaussian surface, which does not have the cylindrical symmetry of a line charge."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Using Gauss's theorem, derive the electric field near a uniformly charged infinite plane sheet of surface charge density σ. How does it vary with distance?",
+      "answer": "Take a cylindrical Gaussian pillbox of cross-section A that cuts the sheet, with its two flat faces at equal distances on either side. By symmetry E is perpendicular to the sheet, equal in magnitude on both sides and pointing away from it (for positive σ). The flux through the curved side is zero. The flux through the two flat faces is EA + EA = 2EA. The charge enclosed is σA. Gauss's theorem gives 2EA = σA divided by ε₀, so E = σ divided by 2ε₀. The result does not contain the distance, so the field is the same at all distances and is uniform on each side of the sheet.",
+      "explanation": "For two parallel sheets with equal and opposite charge, the fields add between the plates to give σ divided by ε₀ and cancel outside.",
+      "commonMistake": "Writing σ divided by ε₀ for a single sheet. That value is for the space between two oppositely charged plates."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-20",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Use Gauss's theorem to find the electric field due to a uniformly charged thin spherical shell of radius R and charge q at points (a) outside, (b) on the surface and (c) inside the shell. Describe the graph of E against r.",
+      "answer": "(a) Outside: take a concentric sphere of radius r larger than R. E is radial and the same all over it, so E × 4πr² = q divided by ε₀ and E = q divided by 4πε₀r². The shell acts like a point charge q at its centre. (b) On the surface, r = R and E = q divided by 4πε₀R² = σ divided by ε₀. (c) Inside: a concentric sphere of radius less than R encloses no charge, so E × 4πr² = 0 and E = 0. Graph: E is zero from r = 0 to r = R, rises abruptly to the maximum value q divided by 4πε₀R² at r = R, and then falls as 1 divided by r² for r greater than R.",
+      "explanation": "The graph has a jump at the surface and then follows the inverse-square curve of a point charge.",
+      "commonMistake": "Writing that the field inside the shell is the same as on the surface, or that it is infinite at the centre."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Two point charges of 2 μC and 3 μC are 30 cm apart in air. Find the force between them. What would it be if they were in a medium of dielectric constant 4? Take 1 divided by 4πε₀ = 9 × 10⁹ N m² per C².",
+      "answer": "F = 9 × 10⁹ × (2 × 10⁻⁶) × (3 × 10⁻⁶) divided by (0.3)² = 9 × 10⁹ × 6 × 10⁻¹² divided by 0.09 = 0.054 divided by 0.09 = 0.6 N. In the medium of K = 4 the force is 0.6 divided by 4 = 0.15 N.",
+      "explanation": "Convert μC to C and cm to m before substituting. Dividing by K gives the force in the medium.",
+      "commonMistake": "Using 30 instead of 0.3 for the distance, which makes the force 10⁴ times too small."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A point charge of 4 μC is placed in air. Find the electric field at a distance of 3 m from it, and the force on a 5 μC charge placed there.",
+      "answer": "E = kq divided by r² = 9 × 10⁹ × 4 × 10⁻⁶ divided by 9 = 4000 N per C. Force F = qE = 5 × 10⁻⁶ × 4000 = 0.02 N.",
+      "explanation": "The field is found first from the source charge, and the force on a test charge is then qE.",
+      "commonMistake": "Using the 5 μC charge in the field formula, when the field is produced by the 4 μC charge."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-23",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "An electric dipole has charges ±2 μC separated by 2 cm. Find its dipole moment and the torque on it when it makes 30° with a uniform field of 3 × 10⁴ N per C.",
+      "answer": "p = q × 2l = 2 × 10⁻⁶ × 0.02 = 4 × 10⁻⁸ C m. Torque τ = pE sin θ = 4 × 10⁻⁸ × 3 × 10⁴ × sin 30° = 1.2 × 10⁻³ × 0.5 = 6 × 10⁻⁴ N m.",
+      "explanation": "Use the full separation 2l in p, and sin 30° = 0.5.",
+      "commonMistake": "Using cos 30° in place of sin 30°, which would give the torque at the wrong angle."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-24",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A short dipole has dipole moment 4 × 10⁻⁸ C m. Find the electric field at a point 0.5 m from its centre on (a) the axial line and (b) the equatorial line. Take 1 divided by 4πε₀ = 9 × 10⁹.",
+      "answer": "(a) E axial = 2kp divided by r³ = 2 × 9 × 10⁹ × 4 × 10⁻⁸ divided by 0.125 = 720 divided by 0.125 = 5760 N per C. (b) E equatorial = kp divided by r³ = 9 × 10⁹ × 4 × 10⁻⁸ divided by 0.125 = 360 divided by 0.125 = 2880 N per C, which is half the axial value, and directed opposite to p.",
+      "explanation": "At the same distance the axial field of a short dipole is twice the equatorial field.",
+      "commonMistake": "Using the same formula for both positions."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-25",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A charge of 1 μC is placed at the midpoint of a line joining a 4 μC and a 2 μC charge that are 20 cm apart. Find the net force on the 1 μC charge. Take k = 9 × 10⁹.",
+      "answer": "Each distance is 0.1 m. Force due to the 4 μC charge = 9 × 10⁹ × 4 × 10⁻⁶ × 1 × 10⁻⁶ divided by 0.01 = 3.6 N, directed away from it. Force due to the 2 μC charge = 1.8 N, directed away from it, which is the opposite direction. The net force = 3.6 − 1.8 = 1.8 N, directed towards the 2 μC charge.",
+      "explanation": "Both forces are repulsive, so they act in opposite directions and must be subtracted.",
+      "commonMistake": "Adding the two magnitudes to get 5.4 N."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Two positive point charges of 4 μC and 1 μC are 30 cm apart in air. Find the point on the line joining them where the net electric field is zero.",
+      "answer": "The field can be zero only between the charges, where the two fields are opposite. Let the point be x from the 4 μC charge. Then k × 4 divided by x² = k × 1 divided by (0.3 − x)², so 2 (0.3 − x) = x, which gives 0.6 = 3x and x = 0.2 m. The point is 20 cm from the 4 μC charge and 10 cm from the 1 μC charge.",
+      "explanation": "Take the square root of both sides of the equation before solving for x.",
+      "commonMistake": "Placing the point nearer to the larger charge, where its field would be stronger."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-27",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A charge of 8.85 μC is enclosed in a closed surface. Find the total electric flux through the surface. Take ε₀ = 8.85 × 10⁻¹² C² per N m². What is the flux if the surface encloses the charge and a second charge of −8.85 μC?",
+      "answer": "φ = q divided by ε₀ = 8.85 × 10⁻⁶ divided by 8.85 × 10⁻¹² = 10⁶ N m² per C. With the second charge of −8.85 μC the net enclosed charge is zero, so the net flux is zero.",
+      "explanation": "Gauss's theorem uses the net (algebraic sum) of the enclosed charges.",
+      "commonMistake": "Adding the magnitudes of the two charges."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-28",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A large plane sheet carries a uniform surface charge density of 8.85 × 10⁻⁸ C per m². Find the electric field near it. Take ε₀ = 8.85 × 10⁻¹². Also find the flux through a plane of area 0.5 m² placed in a uniform field of 200 N per C, with the normal of the plane at 60° to the field.",
+      "answer": "E = σ divided by 2ε₀ = 8.85 × 10⁻⁸ divided by (2 × 8.85 × 10⁻¹²) = 5000 N per C. Flux φ = EA cos θ = 200 × 0.5 × cos 60° = 100 × 0.5 = 50 N m² per C.",
+      "explanation": "The angle in the flux formula is between the field and the normal to the surface.",
+      "commonMistake": "Using the angle with the surface instead of with its normal, which would use sin 60° and give the wrong flux."
+    },
+    {
+      "id": "isc-12-phy-q-ecf-29",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How many electrons must be transferred to a body to give it a charge of 1 μC? Take e = 1.6 × 10⁻¹⁹ C. Is this charge quantised?",
+      "answer": "n = q divided by e = 1 × 10⁻⁶ divided by 1.6 × 10⁻¹⁹ = 6.25 × 10¹² electrons. Yes, the charge is quantised: q = ne with n a whole number, and it changes only in steps of e. Because e is so small, a charge of 1 μC appears to vary continuously.",
+      "explanation": "Divide the total charge by the charge on one electron.",
+      "commonMistake": "Multiplying by e instead of dividing."
+    }
+  ]
+}

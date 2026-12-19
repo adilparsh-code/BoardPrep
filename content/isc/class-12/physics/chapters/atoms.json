@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-atoms",
+  "title": "Atoms",
+  "kind": "physics",
+  "tagline": "Rutherford's model, Bohr's model of the hydrogen atom and the hydrogen spectrum",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers the alpha particle scattering experiment and Rutherford's nuclear model with the impact parameter and the distance of closest approach, the limitations of the model, Bohr's postulates for the hydrogen atom, the radius, speed and energy of the electron in the nth orbit, the de Broglie explanation of quantisation, the energy level diagram, the series of the hydrogen spectrum with the Rydberg formula, and the limitations of the Bohr model.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Atoms and Nuclei, 6 marks together with Nuclei"
+      },
+      {
+        "label": "Energy levels",
+        "value": "E_n = −13.6 divided by n² eV"
+      },
+      {
+        "label": "Bohr radius",
+        "value": "a₀ = 0.529 Å"
+      },
+      {
+        "label": "Rydberg formula",
+        "value": "1 divided by λ = R(1 divided by n₁² − 1 divided by n₂²)"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "rutherford",
+      "title": "Rutherford's model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the alpha particle scattering experiment, most alpha particles go straight through a thin gold foil but about one in 8000 turns back. So the positive charge and the mass of an atom are concentrated in a nucleus of size about 10⁻¹⁵ m, with the electrons revolving around it. The distance of closest approach in a head on collision is r₀ = (1 divided by 4πε₀)(2Ze²) divided by K. The model fails to explain the stability of the atom and the line spectra."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A smaller impact parameter gives a larger angle of scattering.",
+            "For K = 5 MeV on gold, r₀ is about 4.55 × 10⁻¹⁴ m."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Why can Rutherford's atom not be stable?",
+              "note": "The orbiting electron would radiate and spiral into the nucleus in about 10⁻⁸ s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bohr",
+      "title": "Bohr model of hydrogen",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bohr's postulates give stationary orbits with mvr = nh divided by 2π and a photon hν = E₂ − E₁ emitted in a jump. Then r_n = 0.529n² Å, v_n = 2.19 × 10⁶ divided by n m per s and E_n = −13.6 divided by n² eV. De Broglie explained the quantisation as a standing wave condition, 2πr = nλ."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The speed decreases and the radius and the energy increase with n.",
+            "The ionisation energy of the ground state is 13.6 eV."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find r₃ and v₂.",
+              "note": "r₃ = 4.761 Å and v₂ = 1.095 × 10⁶ m per s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spectrum",
+      "title": "Hydrogen spectrum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The wavelength of a line is given by 1 divided by λ = R(1 divided by n₁² − 1 divided by n₂²), R = 1.097 × 10⁷ per m. The series are the Lyman (n₁ = 1, ultraviolet), Balmer (n₁ = 2, visible), Paschen (3), Brackett (4) and Pfund (5), all infrared. From the level n, n(n − 1) divided by 2 different lines are possible."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The series limit is for n₂ = ∞ and is the shortest wavelength of the series.",
+            "Bohr's model fails for atoms with more than one electron."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the H-alpha wavelength.",
+              "note": "λ = 36 divided by 5R ≈ 656 nm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Rutherford: the atom has a tiny, dense nucleus of size about 10⁻¹⁵ m, but his model cannot explain stability or line spectra.",
+    "Bohr's postulates: stationary orbits, mvr = nh divided by 2π and hν = E₂ − E₁.",
+    "r_n = 0.529n² Å, v_n = 2.19 × 10⁶ divided by n m per s, E_n = −13.6 divided by n² eV.",
+    "Series: Lyman (UV), Balmer (visible), Paschen, Brackett, Pfund (infrared).",
+    "From the level n the number of lines is n(n − 1) divided by 2."
+  ],
+  "examFocus": [
+    "Derive r_n and E_n step by step from the two conditions.",
+    "In the spectrum numericals, identify n₁ and n₂ first and then use the Rydberg formula.",
+    "Explain the limitations of the Rutherford and of the Bohr model in separate points.",
+    "The first line of a series has the longest wavelength and the series limit the shortest."
+  ],
+  "vocabulary": [
+    {
+      "word": "Impact parameter",
+      "meaning": "The perpendicular distance of the initial path of the particle from the nucleus."
+    },
+    {
+      "word": "Stationary orbit",
+      "meaning": "An orbit in which the electron does not radiate energy."
+    },
+    {
+      "word": "Ionisation energy",
+      "meaning": "The energy needed to remove the electron from the atom."
+    },
+    {
+      "word": "Series limit",
+      "meaning": "The shortest wavelength of a series, for n₂ = ∞."
+    },
+    {
+      "word": "Rydberg constant",
+      "meaning": "R = 1.097 × 10⁷ per m."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-at-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In the alpha particle scattering experiment most of the alpha particles passed through the gold foil undeflected. This showed that:",
+      "options": [
+        "the atom is mostly empty space",
+        "the nucleus is negatively charged",
+        "electrons are heavier than alpha particles",
+        "atoms are all of the same size"
+      ],
+      "correctIndex": 0,
+      "answer": "the atom is mostly empty space",
+      "explanation": "If the positive charge and mass were spread throughout the atom, all the alpha particles would be deflected a little. Most going straight through shows that most of the atom is empty space, and the few large deflections show a small, dense, positively charged nucleus.",
+      "commonMistake": "Choosing a negatively charged nucleus, which would attract and not repel the alpha particles."
+    },
+    {
+      "id": "isc-12-phy-q-at-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The energy of the electron in the ground state of the hydrogen atom is:",
+      "options": [
+        "−13.6 eV",
+        "+13.6 eV",
+        "−3.4 eV",
+        "zero"
+      ],
+      "correctIndex": 0,
+      "answer": "−13.6 eV",
+      "explanation": "E_n = −13.6 divided by n² eV, so for n = 1 the energy is −13.6 eV. The negative sign shows that the electron is bound, and 13.6 eV is the energy needed to ionise the atom from the ground state.",
+      "commonMistake": "Writing +13.6 eV, forgetting that the energy of a bound electron is negative."
+    },
+    {
+      "id": "isc-12-phy-q-at-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The radius of the second Bohr orbit of hydrogen is how many times the radius of the first orbit?",
+      "options": [
+        "two times",
+        "four times",
+        "eight times",
+        "one half"
+      ],
+      "correctIndex": 1,
+      "answer": "four times",
+      "explanation": "r_n is proportional to n², so r₂ divided by r₁ = 2² = 4. The radius is 0.529 × 4 = 2.12 Å.",
+      "commonMistake": "Choosing two times, as if the radius were proportional to n."
+    },
+    {
+      "id": "isc-12-phy-q-at-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Balmer series of the hydrogen spectrum is the set of lines for transitions to:",
+      "options": [
+        "n = 1 from higher levels",
+        "n = 2 from higher levels",
+        "n = 3 from higher levels",
+        "n = 4 from higher levels"
+      ],
+      "correctIndex": 1,
+      "answer": "n = 2 from higher levels",
+      "explanation": "The Balmer lines are due to the transitions to n = 2 and fall mainly in the visible region. Transitions to n = 1 form the Lyman series in the ultraviolet.",
+      "commonMistake": "Choosing the transitions to n = 1, which is the Lyman series."
+    },
+    {
+      "id": "isc-12-phy-q-at-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The number of different spectral lines which can be emitted when the electrons of hydrogen atoms excited to n = 4 return to the ground state is:",
+      "options": [
+        "three",
+        "four",
+        "six",
+        "ten"
+      ],
+      "correctIndex": 2,
+      "answer": "six",
+      "explanation": "With atoms present in all the possible ways, the electron can fall from n = 4 to 3, 2 and 1, from n = 3 to 2 and 1, and from n = 2 to 1, which is 4 × 3 divided by 2 = 6 lines.",
+      "commonMistake": "Counting only the transitions from n = 4, which gives three lines."
+    },
+    {
+      "id": "isc-12-phy-q-at-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "As the principal quantum number n of the electron in the hydrogen atom increases, the speed of the electron in the orbit:",
+      "options": [
+        "increases",
+        "decreases",
+        "remains the same",
+        "first increases and then decreases"
+      ],
+      "correctIndex": 1,
+      "answer": "decreases",
+      "explanation": "v_n is proportional to 1 divided by n (v_n = 2.19 × 10⁶ divided by n m per s), so a higher orbit means a lower speed, even though the total energy, which is −13.6 divided by n² eV, increases (becomes less negative).",
+      "commonMistake": "Thinking that the electron in a higher orbit has a higher energy and so a higher speed."
+    },
+    {
+      "id": "isc-12-phy-q-at-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "According to Bohr's postulate, the angular momentum of the electron in a stationary orbit is an integral multiple of ______.",
+      "answer": "h divided by 2π",
+      "explanation": "L = mvr = nh divided by 2π, with n = 1, 2, 3, …; the electron does not radiate energy while in such an orbit.",
+      "commonMistake": "Writing h alone."
+    },
+    {
+      "id": "isc-12-phy-q-at-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Rydberg formula for the wavelength of the lines of hydrogen is 1 divided by λ = ______, where R is the Rydberg constant.",
+      "answer": "R(1 divided by n₁² − 1 divided by n₂²)",
+      "explanation": "Here n₂ is greater than n₁. For the Lyman series n₁ = 1, for the Balmer series n₁ = 2 and so on. The value of R is 1.097 × 10⁷ per metre.",
+      "commonMistake": "Writing the formula with the squares in the wrong place, as 1 divided by n."
+    },
+    {
+      "id": "isc-12-phy-q-at-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Describe the observations of the alpha particle scattering experiment of Geiger and Marsden. What conclusions did Rutherford draw?",
+      "answer": "A narrow beam of alpha particles was directed on a thin gold foil and the scattered particles were counted at different angles with a zinc sulphide screen. Most passed straight through, a small number were deflected through small angles and about one in 8000 was deflected through more than 90°, some back nearly 180°. Rutherford concluded that the whole of the positive charge and nearly all of the mass of an atom is concentrated in a very small nucleus of size about 10⁻¹⁵ m, while the electrons revolve around it, and most of the atom is empty space.",
+      "explanation": "The atom has a size of about 10⁻¹⁰ m, so the nucleus is about 10⁵ times smaller.",
+      "commonMistake": "Saying that the electrons caused the large deflections."
+    },
+    {
+      "id": "isc-12-phy-q-at-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is meant by the impact parameter? How does the angle of scattering vary with the impact parameter in Rutherford's experiment?",
+      "answer": "The impact parameter is the perpendicular distance of the initial velocity vector of the alpha particle from the centre of the nucleus. For a head on collision it is zero and the alpha particle is scattered through 180°; the closer the alpha particle is to the nucleus, the stronger the repulsion and the larger the angle of scattering. For large impact parameters the particle is deflected only a little, which is why most pass nearly straight.",
+      "explanation": "A small impact parameter gives a large angle of scattering.",
+      "commonMistake": "Saying that a larger impact parameter gives a larger angle."
+    },
+    {
+      "id": "isc-12-phy-q-at-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the limitations of Rutherford's atomic model.",
+      "answer": "(1) An electron in a circular orbit has a centripetal acceleration and, according to classical electromagnetism, should radiate energy continuously and spiral into the nucleus in about 10⁻⁸ s, so the atom would be unstable. (2) The continuous change of the frequency of the radiated light should give a continuous spectrum, whereas atoms give line spectra of definite frequencies.",
+      "explanation": "These two failures are what Bohr's postulates were designed to remove.",
+      "commonMistake": "Saying that the model could not explain the existence of the nucleus."
+    },
+    {
+      "id": "isc-12-phy-q-at-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Bohr's postulates for the hydrogen atom.",
+      "answer": "(1) The electron revolves in certain circular stationary orbits around the nucleus without radiating energy, the necessary centripetal force being the electrostatic attraction. (2) The angular momentum of the electron in such an orbit is an integral multiple of h divided by 2π, L = nh divided by 2π. (3) The electron can jump from one stationary orbit to another; a photon is emitted if the electron falls from an orbit of energy E₂ to a lower one E₁, with hν = E₂ − E₁, and absorbed when the electron jumps upward.",
+      "explanation": "The second postulate gives the allowed orbits and the third gives the frequency of the line.",
+      "commonMistake": "Saying that the electron radiates while moving in a stationary orbit."
+    },
+    {
+      "id": "isc-12-phy-q-at-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Name the series of lines of the hydrogen spectrum with the region of the spectrum for each. Which has the shortest wavelength line?",
+      "answer": "Lyman series: transitions to n = 1, ultraviolet. Balmer series: to n = 2, visible. Paschen series: to n = 3, infrared. Brackett series: to n = 4, infrared. Pfund series: to n = 5, infrared. The Lyman series has the shortest wavelengths; its series limit at n₂ = ∞ is 1 divided by R = 91.2 nm.",
+      "explanation": "Each series has a series limit, the shortest wavelength of the series, for n₂ = ∞.",
+      "commonMistake": "Saying that the Balmer series has the shortest wavelengths."
+    },
+    {
+      "id": "isc-12-phy-q-at-14",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain, with the de Broglie hypothesis, why the angular momentum of the electron in the hydrogen atom is quantised.",
+      "answer": "De Broglie suggested that the electron in a circular orbit is a standing wave, which needs the circumference of the orbit to hold a whole number of wavelengths, 2πr = nλ. With λ = h divided by mv this gives 2πr = nh divided by mv, i.e. mvr = nh divided by 2π, which is Bohr's quantisation condition, now explained and not assumed.",
+      "explanation": "A standing wave on the orbit is possible only for the orbits which fit a whole number of wavelengths.",
+      "commonMistake": "Saying that the orbit holds a fractional number of wavelengths."
+    },
+    {
+      "id": "isc-12-phy-q-at-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Using Bohr's postulates, derive the expressions for the radius of the nth orbit and the energy of the electron in the nth orbit of the hydrogen atom. Hence find the energy in the first orbit in eV.",
+      "answer": "For the electron of mass m and charge e in an orbit of radius r with speed v, the electrostatic force provides the centripetal force: mv² divided by r = e² divided by 4πε₀r². Bohr's condition gives mvr = nh divided by 2π, so v = nh divided by 2πmr. Substituting, r_n = n²h²ε₀ divided by πme². For n = 1 this is the Bohr radius a₀ = 0.529 Å, so r_n = 0.529n² Å. The kinetic energy is K = ½mv² = e² divided by 8πε₀r, the potential energy is U = −e² divided by 4πε₀r, so the total energy is E = K + U = −e² divided by 8πε₀r. Putting r_n, E_n = −me⁴ divided by 8ε₀²h²n² = −13.6 divided by n² eV, and in the first orbit E₁ = −13.6 eV.",
+      "explanation": "The total energy is half of the potential energy, and equal in magnitude to the kinetic energy but negative.",
+      "commonMistake": "Forgetting the negative sign of the total energy, or writing it as K plus the magnitude of U."
+    },
+    {
+      "id": "isc-12-phy-q-at-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Obtain the Rydberg formula for the wavelength of the radiation emitted in a transition of the hydrogen atom from the level n₂ to the level n₁. Find the wavelengths of the first line and the series limit of the Lyman series, given R = 1.097 × 10⁷ per m.",
+      "answer": "From the third postulate, hν = E₂ − E₁ = 13.6(1 divided by n₁² − 1 divided by n₂²) eV, and with ν = c divided by λ, 1 divided by λ = R(1 divided by n₁² − 1 divided by n₂²), where R = me⁴ divided by 8ε₀²h³c = 1.097 × 10⁷ per m. For the first line of the Lyman series, n₁ = 1 and n₂ = 2: 1 divided by λ = R × 3 divided by 4, so λ = 4 divided by 3R = 121.5 nm. For the series limit n₂ = ∞, λ = 1 divided by R = 91.2 nm.",
+      "explanation": "The first line has the longest wavelength of a series and the series limit the shortest.",
+      "commonMistake": "Interchanging n₁ and n₂ and getting a negative wavelength."
+    },
+    {
+      "id": "isc-12-phy-q-at-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Draw the energy level diagram of hydrogen and indicate the transitions which give the Lyman, Balmer and Paschen series. Find the energy of the levels for n = 1, 2, 3, 4 and ∞.",
+      "answer": "The levels are E_n = −13.6 divided by n² eV: n = 1, −13.6 eV; n = 2, −3.4 eV; n = 3, −1.51 eV; n = 4, −0.85 eV; and n = ∞, 0. The levels get closer together as n increases. In the diagram, the downward arrows to n = 1 are the Lyman series (ultraviolet, with the energies 10.2 eV and more), to n = 2 the Balmer series (visible, 1.89 eV and more) and to n = 3 the Paschen series (infrared). The energy 13.6 eV is the ionisation energy from the ground state; 0 is the level where the electron is free.",
+      "explanation": "The energy gaps between the levels get smaller at higher n.",
+      "commonMistake": "Drawing the levels equally spaced."
+    },
+    {
+      "id": "isc-12-phy-q-at-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "State the limitations of the Bohr model of the hydrogen atom.",
+      "answer": "(1) It works for the hydrogen atom and for the hydrogen-like ions (He⁺, Li²⁺) with a single electron, but not for atoms with two or more electrons, even helium. (2) It does not give the relative intensities of the spectral lines. (3) It cannot explain the fine structure of the lines or their splitting in a magnetic field (Zeeman effect) or an electric field. (4) It cannot explain why the electron does not radiate in a stationary orbit and why only the orbits obeying the angular momentum rule are allowed, other than by assuming it. (5) It treats the electron as a particle moving in a definite orbit with definite position and momentum, which is against the uncertainty principle.",
+      "explanation": "Quantum mechanics gives the full explanation, with orbitals in place of orbits.",
+      "commonMistake": "Saying that the Bohr model fails for the line spectrum of hydrogen."
+    },
+    {
+      "id": "isc-12-phy-q-at-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Describe how a line emission spectrum and a line absorption spectrum of an atom are produced, and how they are related.",
+      "answer": "In an emission spectrum, atoms excited by heat or an electric discharge return to lower levels and emit photons of the energies E₂ − E₁, which are seen as bright lines on a dark background. In an absorption spectrum, white light is passed through a cool gas; the atoms absorb photons only of the energies equal to the differences between their levels, and these wavelengths appear as dark lines on the continuous background. The dark lines of the absorption spectrum occur at the same wavelengths as the bright lines of the emission spectrum of the same element, as both are due to the same energy differences.",
+      "explanation": "The Fraunhofer lines in the Sun's spectrum are absorption lines of the elements in its outer layers.",
+      "commonMistake": "Saying that the absorption lines are at different wavelengths from the emission lines."
+    },
+    {
+      "id": "isc-12-phy-q-at-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "An alpha particle of kinetic energy 5 MeV approaches a gold nucleus (Z = 79) head on. Find its distance of closest approach. Take 1 divided by 4πε₀ = 9 × 10⁹ N m² per C², e = 1.6 × 10⁻¹⁹ C and 1 MeV = 1.6 × 10⁻¹³ J.",
+      "answer": "At the closest approach all of the kinetic energy has become potential energy: K = (1 divided by 4πε₀)(2e)(Ze) divided by r₀. So r₀ = 9 × 10⁹ × 2 × 79 × (1.6 × 10⁻¹⁹)² divided by (5 × 1.6 × 10⁻¹³) = 4.55 × 10⁻¹⁴ m, about 45 fm, which is an upper limit for the size of the gold nucleus.",
+      "explanation": "The charge of the alpha particle is 2e and that of the nucleus is Ze.",
+      "commonMistake": "Using e in place of 2e for the alpha particle."
+    },
+    {
+      "id": "isc-12-phy-q-at-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the wavelength of the first line (H-alpha) of the Balmer series of hydrogen, and the energy of the photon in eV. Take R = 1.097 × 10⁷ per m.",
+      "answer": "For the Balmer series n₁ = 2 and the first line is n₂ = 3. 1 divided by λ = R(1 divided by 4 − 1 divided by 9) = 5R divided by 36, so λ = 36 divided by 5R = 36 divided by (5 × 1.097 × 10⁷) = 6.563 × 10⁻⁷ m ≈ 656 nm, which is red. The photon energy is 13.6 × (5 divided by 36) = 1.89 eV.",
+      "explanation": "The first line of a series is the longest wavelength line.",
+      "commonMistake": "Using n₂ = 4 for the first line."
+    },
+    {
+      "id": "isc-12-phy-q-at-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the radius of the third Bohr orbit of hydrogen and the speed of the electron in the second orbit. Take a₀ = 0.529 Å and v₁ = 2.19 × 10⁶ m per s.",
+      "answer": "r₃ = 0.529 × 3² = 4.761 Å. v₂ = v₁ divided by 2 = 2.19 × 10⁶ divided by 2 = 1.095 × 10⁶ m per s.",
+      "explanation": "r_n = a₀n² and v_n = v₁ divided by n.",
+      "commonMistake": "Using n instead of n² for the radius."
+    },
+    {
+      "id": "isc-12-phy-q-at-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A hydrogen atom in the ground state absorbs a photon of energy 12.75 eV. To which level is the electron excited? How many different spectral lines can then be emitted, and what is the energy needed to ionise the atom from the excited level?",
+      "answer": "The energy of the level is E = −13.6 + 12.75 = −0.85 eV, and −13.6 divided by n² = −0.85 gives n² = 16, n = 4. From n = 4, 4 × 3 divided by 2 = 6 lines can be emitted. The ionisation energy from this level is 0.85 eV.",
+      "explanation": "Add the photon energy to the ground state energy, which is negative.",
+      "commonMistake": "Adding 12.75 to 13.6 and getting a positive energy level."
+    },
+    {
+      "id": "isc-12-phy-q-at-24",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Find the shortest and the longest wavelengths of the Balmer series. Is the first line of the Lyman series in the visible region? Take R = 1.097 × 10⁷ per m.",
+      "answer": "The longest wavelength (first line) is 36 divided by 5R = 656 nm. The shortest is the series limit with n₂ = ∞: 1 divided by λ = R divided by 4, so λ = 4 divided by R = 4 divided by 1.097 × 10⁷ = 364.6 nm. The first Lyman line has λ = 4 divided by 3R = 121.5 nm, which is below 400 nm, so it is in the ultraviolet and not in the visible region.",
+      "explanation": "Visible light has wavelengths from about 400 nm to 700 nm.",
+      "commonMistake": "Taking the shortest wavelength as that of the first line."
+    }
+  ]
+}

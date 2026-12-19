@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-electromagnetic-waves",
+  "title": "Electromagnetic Waves",
+  "kind": "physics",
+  "tagline": "Displacement current, the nature of electromagnetic waves and the spectrum",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers the displacement current and the Ampere–Maxwell law, the characteristics and the transverse nature of electromagnetic waves, and the complete electromagnetic spectrum from radio waves to gamma rays, with the approximate wavelength ranges, sources, detection and uses of each region.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Electromagnetic Waves, 2 marks"
+      },
+      {
+        "label": "Speed",
+        "value": "c = 1 divided by √(μ₀ε₀) = 3 × 10⁸ m per s"
+      },
+      {
+        "label": "Fields",
+        "value": "E₀ divided by B₀ = c"
+      },
+      {
+        "label": "Displacement current",
+        "value": "I_d = ε₀ dΦ_E divided by dt"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "maxwell",
+      "title": "Displacement current and the nature of electromagnetic waves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A changing electric flux acts like a current, the displacement current I_d = ε₀ dΦ_E divided by dt. Ampere's law with this term, ∮B·dl = μ₀(I_c + I_d), is consistent for a charging capacitor. Maxwell's equations predict electromagnetic waves, transverse waves in which E and B are perpendicular to each other and to the direction of travel, which travel in vacuum at c = 1 divided by √(μ₀ε₀) = 3 × 10⁸ m per s, with E₀ divided by B₀ = c."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The waves are produced by accelerated charges, need no medium, are not deflected by fields and carry energy and momentum.",
+            "They show reflection, refraction, interference, diffraction and polarisation.",
+            "The displacement current in the gap of a charging capacitor equals the conduction current in the wires."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find B₀ for E₀ = 60 V per m.",
+              "note": "B₀ = 60 divided by 3 × 10⁸ = 2 × 10⁻⁷ T."
+            },
+            {
+              "text": "Find I_d for a 5 μF capacitor whose voltage rises at 1000 V per s.",
+              "note": "I_d = 5 × 10⁻⁶ × 1000 = 5 mA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spectrum",
+      "title": "The electromagnetic spectrum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electromagnetic radiation is classified by its frequency or wavelength, in increasing order of frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. All have the same speed c in vacuum and the relation c = fλ."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Radio waves",
+              "meaning": "Wavelength above 0.1 m; accelerated charges in circuits; communication."
+            },
+            {
+              "term": "Microwaves",
+              "meaning": "0.1 m to 1 mm; klystron and magnetron; radar and ovens."
+            },
+            {
+              "term": "Infrared",
+              "meaning": "1 mm to 700 nm; hot bodies; physiotherapy and remote controls; the greenhouse effect."
+            },
+            {
+              "term": "Visible light",
+              "meaning": "700 nm to 400 nm; atoms and hot bodies; vision."
+            },
+            {
+              "term": "Ultraviolet",
+              "meaning": "400 nm to 1 nm; the Sun and arcs; sterilisation; absorbed by the ozone layer."
+            },
+            {
+              "term": "X-rays",
+              "meaning": "1 nm to 10⁻³ nm; sudden deceleration of fast electrons; medical imaging."
+            },
+            {
+              "term": "Gamma rays",
+              "meaning": "Below 10⁻³ nm; radioactive nuclei; cancer treatment."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A radar echo takes t = 2d divided by c.",
+            "Detection: thermopile for infrared, photocell or the eye for visible light, photographic plate for X-rays, Geiger counter for gamma rays."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find λ for 100 MHz.",
+              "note": "λ = 3 × 10⁸ divided by 10⁸ = 3 m."
+            },
+            {
+              "text": "Find λ for 6 × 10¹⁴ Hz.",
+              "note": "λ = 5 × 10⁻⁷ m = 500 nm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Displacement current I_d = ε₀ dΦ_E divided by dt; Ampere–Maxwell law ∮B·dl = μ₀(I_c + I_d).",
+    "Electromagnetic waves are transverse, with E and B perpendicular to each other and to the direction of travel.",
+    "In vacuum c = 1 divided by √(μ₀ε₀) = 3 × 10⁸ m per s and E₀ divided by B₀ = c.",
+    "The waves carry energy and momentum, need no medium and are not deflected by fields.",
+    "The spectrum in increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
+    "Know a source, a detector and a use for each region of the spectrum."
+  ],
+  "examFocus": [
+    "This unit carries only 2 marks, so questions are short: displacement current, characteristics, order of the spectrum and uses.",
+    "Know the approximate wavelength ranges and the proper order of increasing frequency.",
+    "Use c = fλ for the numericals and keep the units consistent."
+  ],
+  "vocabulary": [
+    {
+      "word": "Displacement current",
+      "meaning": "The effect of a changing electric flux that is equivalent to a current."
+    },
+    {
+      "word": "Electromagnetic wave",
+      "meaning": "A transverse wave of oscillating electric and magnetic fields."
+    },
+    {
+      "word": "Electromagnetic spectrum",
+      "meaning": "The whole range of electromagnetic radiation in order of frequency."
+    },
+    {
+      "word": "Greenhouse effect",
+      "meaning": "The trapping of infrared radiation by gases in the atmosphere."
+    },
+    {
+      "word": "Radar",
+      "meaning": "A system that uses the echo of microwave pulses to locate objects."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-emw-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Electromagnetic waves are:",
+      "options": [
+        "longitudinal waves needing a medium",
+        "transverse waves in which E and B are perpendicular to each other and to the direction of travel",
+        "transverse waves in which E and B are parallel",
+        "longitudinal waves with E along the direction of travel"
+      ],
+      "correctIndex": 1,
+      "answer": "transverse waves in which E and B are perpendicular to each other and to the direction of travel",
+      "explanation": "In an electromagnetic wave the electric and magnetic fields oscillate at right angles to each other, and both are perpendicular to the direction in which the wave travels, so the wave is transverse. It needs no medium.",
+      "commonMistake": "Treating electromagnetic waves like sound waves, which are longitudinal and need a medium."
+    },
+    {
+      "id": "isc-12-phy-q-emw-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following radiations has the highest frequency?",
+      "options": [
+        "microwaves",
+        "ultraviolet rays",
+        "X-rays",
+        "infrared rays"
+      ],
+      "correctIndex": 2,
+      "answer": "X-rays",
+      "explanation": "In increasing order of frequency the spectrum runs radio waves, microwaves, infrared, visible, ultraviolet, X-rays and gamma rays. Of the four options X-rays have the highest frequency.",
+      "commonMistake": "Choosing ultraviolet rays, which have a lower frequency than X-rays."
+    },
+    {
+      "id": "isc-12-phy-q-emw-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The displacement current in a region arises due to:",
+      "options": [
+        "moving charges",
+        "a time-varying electric field",
+        "a steady magnetic field",
+        "a changing magnetic field"
+      ],
+      "correctIndex": 1,
+      "answer": "a time-varying electric field",
+      "explanation": "Maxwell showed that a changing electric flux acts like a current, I_d = ε₀ dΦ_E divided by dt, and produces a magnetic field just as a conduction current does.",
+      "commonMistake": "Choosing a changing magnetic field, which produces an induced electric field (Faraday's law), not a displacement current."
+    },
+    {
+      "id": "isc-12-phy-q-emw-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "X-rays are produced when:",
+      "options": [
+        "fast electrons are suddenly stopped by a heavy metal target",
+        "a nucleus emits a particle",
+        "a gas is heated to a high temperature",
+        "a magnetron oscillates"
+      ],
+      "correctIndex": 0,
+      "answer": "fast electrons are suddenly stopped by a heavy metal target",
+      "explanation": "In an X-ray tube electrons accelerated through a large potential difference strike a metal target and are decelerated suddenly, which gives X-rays.",
+      "commonMistake": "Choosing the emission from a nucleus, which gives gamma rays."
+    },
+    {
+      "id": "isc-12-phy-q-emw-05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The speed of all electromagnetic waves in vacuum is:",
+      "options": [
+        "3 × 10⁸ m per s, the same for all",
+        "greater for the shorter wavelengths",
+        "greater for the longer wavelengths",
+        "dependent on the intensity"
+      ],
+      "correctIndex": 0,
+      "answer": "3 × 10⁸ m per s, the same for all",
+      "explanation": "All electromagnetic waves travel with the same speed c = 1 divided by √(μ₀ε₀) = 3 × 10⁸ m per s in vacuum, whatever their frequency.",
+      "commonMistake": "Thinking that X-rays travel faster than radio waves."
+    },
+    {
+      "id": "isc-12-phy-q-emw-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Microwaves are used in a microwave oven because:",
+      "options": [
+        "water molecules in the food absorb them strongly",
+        "they pass through the food without being absorbed",
+        "they are the only waves that heat",
+        "they ionise the food"
+      ],
+      "correctIndex": 0,
+      "answer": "water molecules in the food absorb them strongly",
+      "explanation": "Microwaves of frequency about 2.45 GHz are absorbed by the water molecules in food, which then rotate and vibrate and heat the food from within.",
+      "commonMistake": "Saying that microwaves pass through food, which they would do if they were not absorbed."
+    },
+    {
+      "id": "isc-12-phy-q-emw-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In an electromagnetic wave in vacuum the ratio of the amplitudes E₀ divided by B₀ equals ______.",
+      "answer": "the speed of light",
+      "explanation": "For a plane wave E₀ divided by B₀ = c = 3 × 10⁸ m per s, so the magnetic field amplitude is much smaller than the electric field amplitude in SI units.",
+      "commonMistake": "Writing the ratio as unity."
+    },
+    {
+      "id": "isc-12-phy-q-emw-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The harmful ultraviolet radiation from the Sun is absorbed in the upper atmosphere by the ______ layer.",
+      "answer": "ozone",
+      "explanation": "The ozone layer in the stratosphere absorbs most of the ultraviolet rays, which would otherwise harm living cells.",
+      "commonMistake": "Writing the ionosphere, which reflects radio waves."
+    },
+    {
+      "id": "isc-12-phy-q-emw-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is displacement current? Write the Ampere–Maxwell law and state why the displacement current was introduced.",
+      "answer": "The displacement current is the current that arises from a changing electric flux, I_d = ε₀ dΦ_E divided by dt. The Ampere–Maxwell law is ∮B·dl = μ₀(I_c + I_d) = μ₀I_c + μ₀ε₀ dΦ_E divided by dt. Ampere's law in its original form failed for a charging capacitor: a loop through the gap between the plates encloses no conduction current and gives zero, whereas a loop through the wire gives μ₀I for the same loop. The displacement current in the gap makes the law consistent.",
+      "explanation": "The displacement current is not a flow of charge; it is the effect of a changing electric field.",
+      "commonMistake": "Calling the displacement current a current of moving electrons across the gap."
+    },
+    {
+      "id": "isc-12-phy-q-emw-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any four characteristics of electromagnetic waves.",
+      "answer": "(1) They are transverse waves, with E and B perpendicular to each other and to the direction of travel. (2) They need no material medium and travel in vacuum with the speed c = 3 × 10⁸ m per s. (3) They are not deflected by electric or magnetic fields, since they carry no charge. (4) They carry energy and momentum. They can show reflection, refraction, interference, diffraction and polarisation, and E₀ divided by B₀ = c.",
+      "explanation": "All electromagnetic waves are produced by accelerated charges.",
+      "commonMistake": "Saying that electromagnetic waves are deflected in a magnetic field."
+    },
+    {
+      "id": "isc-12-phy-q-emw-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Arrange the following in the order of increasing frequency: microwaves, X-rays, radio waves, visible light, gamma rays, infrared, ultraviolet. Give the approximate wavelength range of the visible region.",
+      "answer": "In order of increasing frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. The wavelength falls in the same order. The visible region extends from about 400 nm (violet) to about 700 nm (red).",
+      "explanation": "Wavelength is inversely proportional to frequency, c = fλ.",
+      "commonMistake": "Reversing the order, so that the radio waves come last."
+    },
+    {
+      "id": "isc-12-phy-q-emw-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Name the source and one use of each of the following: (a) microwaves, (b) infrared radiation, (c) ultraviolet radiation.",
+      "answer": "(a) Microwaves are produced by special electronic devices such as the klystron and the magnetron; they are used in radar and in microwave ovens. (b) Infrared radiation is emitted by hot bodies and molecules; it is used in physiotherapy, in remote controls and in night vision devices. (c) Ultraviolet radiation is emitted by the Sun and by special lamps; it is used in water purifiers to kill germs, and in LASIK eye surgery.",
+      "explanation": "Infrared is the heat radiation of a hot body.",
+      "commonMistake": "Mixing up the uses of infrared and ultraviolet rays."
+    },
+    {
+      "id": "isc-12-phy-q-emw-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How are X-rays produced and detected? State two uses of X-rays and one of gamma rays.",
+      "answer": "X-rays are produced when fast electrons are decelerated suddenly on striking a metal target of a high atomic number in an X-ray tube, and also by transitions of electrons in inner shells. They are detected by a photographic plate, by fluorescent screens, and by an ionisation chamber or Geiger counter. Uses of X-rays: the diagnosis of fractures and other medical problems, and the inspection of luggage at airports. Gamma rays are emitted by radioactive nuclei and are used in the treatment of cancer.",
+      "explanation": "X-rays come from electrons and the electron shells, gamma rays from the nucleus.",
+      "commonMistake": "Saying that X-rays come from the nucleus."
+    },
+    {
+      "id": "isc-12-phy-q-emw-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Describe the greenhouse effect in terms of the infrared radiation of the Earth.",
+      "answer": "The Sun's radiation, mostly visible, reaches the ground and warms it. The warm ground emits infrared radiation of longer wavelength. Carbon dioxide, water vapour and some other gases in the atmosphere absorb much of this infrared and send some of it back to the Earth, which keeps the surface warmer than it would otherwise be. An increase of these gases traps more heat, which results in global warming.",
+      "explanation": "The atmosphere is largely transparent to the incoming visible light but not to the outgoing infrared.",
+      "commonMistake": "Attributing the greenhouse effect to the absorption of ultraviolet rays."
+    },
+    {
+      "id": "isc-12-phy-q-emw-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the need for the displacement current. For a parallel plate capacitor being charged, show that the displacement current in the gap equals the conduction current in the wires.",
+      "answer": "Take Ampere's law for a loop around the wire leading to one plate. A flat surface bounded by the loop and cutting the wire gives ∮B·dl = μ₀I. A bulging surface that passes through the gap between the plates is crossed by no conduction current, and gives zero for the same loop. The contradiction is removed by the displacement current. During charging, the field between the plates is E = q divided by ε₀A, so the electric flux is Φ_E = EA = q divided by ε₀. Then ε₀ dΦ_E divided by dt = dq divided by dt = I, the conduction current. So I_d = I_c in the gap, and the current is continuous. The modified law is ∮B·dl = μ₀(I_c + I_d).",
+      "explanation": "The conduction current stops at the plates and the displacement current takes over in the gap.",
+      "commonMistake": "Assuming that the same charges cross the gap."
+    },
+    {
+      "id": "isc-12-phy-q-emw-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Describe the electromagnetic spectrum. For each region give the approximate range of wavelength, its source, detection and a use.",
+      "answer": "Radio waves (wavelength above 0.1 m): produced by accelerated charges in oscillating circuits; detected by a receiving antenna circuit; used in radio and television communication. Microwaves (0.1 m to 1 mm): produced by the klystron and magnetron; detected by point-contact diodes; used in radar and ovens. Infrared (1 mm to 700 nm): emitted by hot bodies; detected by a thermopile, a bolometer or special photographic film; used in physiotherapy and remote controls. Visible light (700 nm to 400 nm): emitted by atoms and hot bodies; detected by the eye and photocells; used for vision. Ultraviolet (400 nm to 1 nm): emitted by the Sun and by arcs; detected by photocells and photographic plates; used to kill germs. X-rays (1 nm to 10⁻³ nm): emitted by an X-ray tube; detected by photographic plates; used in medicine. Gamma rays (below 10⁻³ nm): emitted by radioactive nuclei; detected by a Geiger counter; used in cancer treatment.",
+      "explanation": "The regions overlap at their edges, with no sharp boundary between them.",
+      "commonMistake": "Mixing up the source of X-rays and gamma rays."
+    },
+    {
+      "id": "isc-12-phy-q-emw-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Show that the speed of electromagnetic waves in vacuum is c = 1 divided by √(μ₀ε₀) and describe the nature of the waves. What is the relation between the amplitudes of the fields?",
+      "answer": "Maxwell's equations show that a changing electric field produces a changing magnetic field and vice versa, so they can propagate through space as a wave. The speed that follows from the equations is c = 1 divided by √(μ₀ε₀) = 1 divided by √(4π × 10⁻⁷ × 8.85 × 10⁻¹²) ≈ 3 × 10⁸ m per s, which is the measured speed of light, and which showed that light is an electromagnetic wave. The wave is transverse, with E and B perpendicular to each other and to the direction of propagation, in phase, and with E₀ divided by B₀ = c. The wave carries energy and momentum, and the energy is shared equally between the electric and magnetic fields.",
+      "explanation": "The agreement of the calculated speed with the measured speed of light was the first proof of the electromagnetic nature of light.",
+      "commonMistake": "Writing c = √(μ₀ε₀)."
+    },
+    {
+      "id": "isc-12-phy-q-emw-18",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Find the wavelength of (a) an FM radio wave of frequency 100 MHz, (b) green light of frequency 6 × 10¹⁴ Hz and (c) an X-ray of frequency 3 × 10¹⁸ Hz. Take c = 3 × 10⁸ m per s.",
+      "answer": "λ = c divided by f. (a) λ = 3 × 10⁸ divided by 10⁸ = 3 m. (b) λ = 3 × 10⁸ divided by 6 × 10¹⁴ = 5 × 10⁻⁷ m = 500 nm. (c) λ = 3 × 10⁸ divided by 3 × 10¹⁸ = 10⁻¹⁰ m = 0.1 nm.",
+      "explanation": "Convert MHz to Hz before dividing.",
+      "commonMistake": "Using f in MHz without conversion."
+    },
+    {
+      "id": "isc-12-phy-q-emw-19",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "The electric field of an electromagnetic wave in vacuum has an amplitude of 60 V per m. Find the amplitude of the magnetic field.",
+      "answer": "B₀ = E₀ divided by c = 60 divided by (3 × 10⁸) = 2 × 10⁻⁷ T.",
+      "explanation": "The magnetic field amplitude is tiny in SI units, because c is large.",
+      "commonMistake": "Multiplying by c instead of dividing."
+    },
+    {
+      "id": "isc-12-phy-q-emw-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A parallel plate capacitor of 5 μF is charged so that the voltage across it rises at 1000 V per s. Find the displacement current between the plates.",
+      "answer": "The charge is q = CV, so the conduction current in the wire is I = C dV divided by dt = 5 × 10⁻⁶ × 1000 = 5 × 10⁻³ A. The displacement current between the plates equals this, I_d = 5 mA.",
+      "explanation": "The displacement current in the gap equals the conduction current in the wires.",
+      "commonMistake": "Saying that the displacement current is zero as no charge crosses the gap."
+    },
+    {
+      "id": "isc-12-phy-q-emw-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A radar sends a pulse towards an aircraft 30 km away. Find the time taken for the echo to return. Take c = 3 × 10⁸ m per s.",
+      "answer": "The pulse travels to the aircraft and back, a distance of 2 × 30 km = 60 km = 6 × 10⁴ m. t = 6 × 10⁴ divided by 3 × 10⁸ = 2 × 10⁻⁴ s = 200 μs.",
+      "explanation": "The echo must travel twice the distance to the target.",
+      "commonMistake": "Using the distance one way only."
+    },
+    {
+      "id": "isc-12-phy-q-emw-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How long does sunlight take to reach the Earth, if the distance is 1.5 × 10¹¹ m? What is the wavelength of the microwaves of a frequency of 2.45 GHz used in an oven?",
+      "answer": "t = 1.5 × 10¹¹ divided by 3 × 10⁸ = 500 s, about 8.3 minutes. λ = c divided by f = 3 × 10⁸ divided by 2.45 × 10⁹ = 0.122 m = 12.2 cm.",
+      "explanation": "1 GHz = 10⁹ Hz.",
+      "commonMistake": "Using 10⁶ for the giga prefix."
+    }
+  ]
+}

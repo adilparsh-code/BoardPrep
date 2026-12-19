@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-electrostatic-potential-and-capacitance",
+  "title": "Electrostatic Potential and Capacitance",
+  "kind": "physics",
+  "tagline": "Potential, potential energy, equipotential surfaces, capacitors and dielectrics",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers electric potential and potential difference, the potential of a point charge, a dipole and a system of charges, equipotential surfaces, the potential energy of charges and of a dipole in a field, conductors and dielectrics with polarisation, capacitance, series and parallel combinations of capacitors, the parallel plate capacitor with and without a dielectric slab, the energy stored in a capacitor and the energy density of the field.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Electrostatics, 14 marks together with Current Electricity"
+      },
+      {
+        "label": "Potential",
+        "value": "V = kq divided by r for a point charge"
+      },
+      {
+        "label": "Capacitor",
+        "value": "C = ε₀A divided by d; energy ½CV²"
+      },
+      {
+        "label": "Dielectric",
+        "value": "K = C′ divided by C; C′ = KC"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "potential",
+      "title": "Electric potential and potential energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electric potential at a point is the work done per unit positive charge in bringing a test charge from infinity to that point. It is a scalar, with the SI unit volt (J per C). A point charge q produces V = kq divided by r. For a group of charges, V is the algebraic sum of the potentials of the individual charges. The potential difference between A and B is V_A − V_B = W divided by q, where W is the work done by an external agent in carrying the charge q from B to A."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Equipotential surface",
+              "meaning": "A surface on which the potential is the same everywhere. No work is done in moving a charge on it, and the field is perpendicular to it."
+            },
+            {
+              "term": "Potential of a short dipole",
+              "meaning": "On the axial line V = kp divided by r²; on the equatorial line V = 0; in general V = kp cos θ divided by r²."
+            },
+            {
+              "term": "Potential energy of a system",
+              "meaning": "The work done in assembling the charges from infinity, U = k Σ q_i q_j divided by r_ij summed over each pair."
+            },
+            {
+              "term": "Potential energy of a dipole in a field",
+              "meaning": "U = −p·E = −pE cos θ, with U = 0 at θ = 90°."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The field is the negative gradient of the potential: E = −dV divided by dr, and in a uniform field E = V divided by d.",
+            "For a point charge E falls as 1 divided by r² while V falls as 1 divided by r.",
+            "The work done by the field in moving a charge q from A to B is q(V_A − V_B)."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the potential at 3 m from a 4 μC charge, and the work to bring 2 μC there.",
+              "note": "V = 9 × 10⁹ × 4 × 10⁻⁶ divided by 3 = 12000 V; W = 2 × 10⁻⁶ × 12000 = 0.024 J."
+            },
+            {
+              "text": "Find the potential energy of three 3 μC charges at the corners of a 0.3 m equilateral triangle.",
+              "note": "Each pair gives 9 × 10⁹ × 9 × 10⁻¹² divided by 0.3 = 0.27 J; with 3 pairs U = 0.81 J."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capacitors",
+      "title": "Capacitors and their combinations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A capacitor is a pair of conductors separated by an insulator that stores charge and energy. Its capacitance is C = Q divided by V, in farad. For a parallel plate capacitor with vacuum or air C = ε₀A divided by d. Conductors have free charges that move through the metal; in a dielectric the charges are bound to atoms or molecules and can only shift slightly."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Series: 1 divided by C = 1 divided by C₁ + 1 divided by C₂ + …, the same charge on each and voltages that add; the equivalent capacitance is smaller than the smallest.",
+            "Parallel: C = C₁ + C₂ + …, the same voltage across each and charges that add.",
+            "Energy stored: U = ½CV² = ½QV = Q² divided by 2C. Energy density in the field: u = ½ε₀E².",
+            "Dielectric constant K = C′ divided by C = ε_r = ε divided by ε₀. Field and potential difference fall by the factor K at constant charge, so C′ = KC = Kε₀A divided by d.",
+            "Battery disconnected: Q constant, V′ = V divided by K, U′ = U divided by K. Battery connected: V constant, Q′ = KQ, U′ = KU.",
+            "A slab of thickness t in a gap d gives C′ = ε₀A divided by (d − t + t divided by K)."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A capacitor of 3 μF and one of 6 μF are in series across 12 V. Find the capacitance and the energy.",
+              "note": "C = 2 μF; U = ½ × 2 × 10⁻⁶ × 144 = 1.44 × 10⁻⁴ J."
+            },
+            {
+              "text": "A 2 μF capacitor at 100 V has a K = 4 dielectric inserted with the battery disconnected. Find the new voltage.",
+              "note": "The charge is constant and C becomes 8 μF, so V′ = 100 divided by 4 = 25 V."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Potential is work per unit charge; V = kq divided by r and potentials add algebraically.",
+    "An equipotential surface is perpendicular to the field and no work is done on it.",
+    "Potential of a short dipole: kp cos θ divided by r², zero on the equatorial line.",
+    "U for three charges is the sum over pairs; for a dipole U = −pE cos θ.",
+    "C = Q divided by V; for parallel plates C = ε₀A divided by d, and with a dielectric C′ = KC.",
+    "Series: 1 divided by C adds. Parallel: C adds.",
+    "U = ½CV² = ½QV = Q² divided by 2C; energy density ½ε₀E².",
+    "With the battery disconnected, V′ = V divided by K; with it connected, Q′ = KQ."
+  ],
+  "examFocus": [
+    "Derivations of the capacitor formulae, the energy stored and the dipole potential are standard long-answer questions.",
+    "Convert μF, pF, mm and cm to SI units before substituting.",
+    "In dielectric problems say whether the battery is connected or disconnected, as this decides what stays constant.",
+    "Know the formula for a partly filled capacitor, C′ = ε₀A divided by (d − t + t divided by K)."
+  ],
+  "vocabulary": [
+    {
+      "word": "Electric potential",
+      "meaning": "Work done per unit positive charge in bringing it from infinity to the point."
+    },
+    {
+      "word": "Equipotential surface",
+      "meaning": "A surface with the same potential at every point."
+    },
+    {
+      "word": "Capacitance",
+      "meaning": "The ratio of the charge on a conductor to its potential, C = Q divided by V."
+    },
+    {
+      "word": "Dielectric constant",
+      "meaning": "The ratio of the capacitance with a dielectric to the capacitance with vacuum."
+    },
+    {
+      "word": "Polarisation",
+      "meaning": "The alignment or induction of dipole moments in a dielectric by an electric field."
+    },
+    {
+      "word": "Energy density",
+      "meaning": "The energy stored per unit volume of the electric field."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-epc-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The work done in moving a charge between two points on the same equipotential surface is:",
+      "options": [
+        "positive",
+        "negative",
+        "zero",
+        "dependent on the path"
+      ],
+      "correctIndex": 2,
+      "answer": "zero",
+      "explanation": "All points on an equipotential surface are at the same potential, so the potential difference is zero and the work W = q times the potential difference is zero for any path between them.",
+      "commonMistake": "Thinking that the work depends on the path. The electrostatic force is conservative, so the work depends only on the end points."
+    },
+    {
+      "id": "isc-12-phy-q-epc-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following does NOT affect the capacitance of a parallel plate capacitor?",
+      "options": [
+        "area of the plates",
+        "distance between the plates",
+        "medium between the plates",
+        "charge on the plates"
+      ],
+      "correctIndex": 3,
+      "answer": "charge on the plates",
+      "explanation": "C = Kε₀A divided by d depends on the plate area, the separation and the medium. The charge and the potential difference change together, so Q divided by V stays the same.",
+      "commonMistake": "Choosing the area, because capacitance is often misread as proportional to the charge."
+    },
+    {
+      "id": "isc-12-phy-q-epc-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Two capacitors of 3 μF and 6 μF are connected in series. The equivalent capacitance is:",
+      "options": [
+        "9 μF",
+        "4.5 μF",
+        "2 μF",
+        "18 μF"
+      ],
+      "correctIndex": 2,
+      "answer": "2 μF",
+      "explanation": "For capacitors in series 1 divided by C = 1/3 + 1/6 = 1/2, so C = 2 μF, which is smaller than the smaller capacitor.",
+      "commonMistake": "Adding the capacitances, which is the rule for a parallel combination."
+    },
+    {
+      "id": "isc-12-phy-q-epc-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A parallel plate capacitor is charged and the battery is then disconnected. A dielectric slab of constant K fills the space between the plates. The potential difference between the plates:",
+      "options": [
+        "becomes K times",
+        "becomes V divided by K",
+        "remains the same",
+        "becomes zero"
+      ],
+      "correctIndex": 1,
+      "answer": "becomes V divided by K",
+      "explanation": "With the battery disconnected, the charge Q cannot change. The capacitance becomes KC, so V′ = Q divided by KC = V divided by K.",
+      "commonMistake": "Keeping V constant, which is the situation only when the battery stays connected."
+    },
+    {
+      "id": "isc-12-phy-q-epc-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The energy stored per unit volume in an electric field E in free space is:",
+      "options": [
+        "ε₀E²",
+        "half of ε₀E²",
+        "twice ε₀E²",
+        "ε₀ divided by 2E²"
+      ],
+      "correctIndex": 1,
+      "answer": "half of ε₀E²",
+      "explanation": "The energy of a capacitor ½CV² with C = ε₀A divided by d and V = Ed gives ½ε₀E²Ad, and dividing by the volume Ad leaves ½ε₀E².",
+      "commonMistake": "Leaving out the factor ½."
+    },
+    {
+      "id": "isc-12-phy-q-epc-06",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A potential difference of 100 V is applied across the plates of a parallel plate capacitor 2 mm apart. The electric field between the plates is:",
+      "options": [
+        "200 V per m",
+        "5 × 10⁴ V per m",
+        "0.02 V per m",
+        "2 × 10⁵ V per m"
+      ],
+      "correctIndex": 1,
+      "answer": "5 × 10⁴ V per m",
+      "explanation": "For a uniform field E = V divided by d = 100 divided by 0.002 = 5 × 10⁴ V per m.",
+      "commonMistake": "Using 2 instead of 0.002 for the distance in metres."
+    },
+    {
+      "id": "isc-12-phy-q-epc-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "An equipotential surface is always ______ to the electric field lines at every point.",
+      "answer": "perpendicular",
+      "explanation": "If the field had a component along the surface, work would be done in moving a charge along it, and the surface would not be at one potential.",
+      "commonMistake": "Writing parallel."
+    },
+    {
+      "id": "isc-12-phy-q-epc-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The electric potential at any point on the equatorial line of an electric dipole is ______.",
+      "answer": "zero",
+      "explanation": "Every point on the equatorial line is equidistant from +q and −q, so the potentials kq divided by r and −kq divided by r cancel.",
+      "commonMistake": "Writing kp divided by r², which is the value on the axial line."
+    },
+    {
+      "id": "isc-12-phy-q-epc-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Define electric potential at a point. State its SI unit and define one volt.",
+      "answer": "The electric potential at a point is the work done in bringing a unit positive test charge from infinity to that point without acceleration, V = W divided by q₀. Its SI unit is the volt, equal to one joule per coulomb. The potential at a point is 1 volt if 1 joule of work is done in bringing 1 coulomb of positive charge from infinity to that point.",
+      "explanation": "Potential is work per unit charge, and a reference point at infinity fixes its zero.",
+      "commonMistake": "Defining it as the force on a unit charge, which is the electric field."
+    },
+    {
+      "id": "isc-12-phy-q-epc-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is an equipotential surface? State any three of its properties and give one example for a point charge.",
+      "answer": "An equipotential surface is a surface on which the potential has the same value at every point. (1) No work is done in moving a charge over it. (2) The electric field is always perpendicular to it. (3) No two equipotential surfaces intersect, and they are closer together where the field is stronger. For an isolated point charge the equipotential surfaces are concentric spheres centred on the charge. For a uniform field they are parallel planes perpendicular to the field.",
+      "explanation": "The field points from higher to lower potential and is perpendicular to the surface.",
+      "commonMistake": "Saying that the field is zero on an equipotential surface. It is the field's component along the surface that is zero."
+    },
+    {
+      "id": "isc-12-phy-q-epc-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain what is meant by the polarisation of a dielectric. How does it reduce the electric field inside the dielectric?",
+      "answer": "When a dielectric is placed in an electric field, its molecules acquire (or already having, align) dipole moments in the direction of the field. This is polarisation. Inside the material the opposite charges of neighbouring dipoles cancel, but the faces of the slab are left with induced surface charges: negative on the face towards the positive plate and positive on the face towards the negative plate. These induced charges produce a field opposite to the applied field, so the net field in the dielectric is reduced to E = E₀ divided by K.",
+      "explanation": "Bound charges in a dielectric cannot move freely, so the field is reduced but not made zero, unlike a conductor.",
+      "commonMistake": "Saying that free charges move through the dielectric. In a dielectric the charges are bound."
+    },
+    {
+      "id": "isc-12-phy-q-epc-12",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Define the capacitance of a conductor. State its SI unit and the factors on which the capacitance of a parallel plate capacitor depends.",
+      "answer": "The capacitance of a conductor is the ratio of the charge given to it to the potential it acquires, C = Q divided by V. Its SI unit is the farad (coulomb per volt). For a parallel plate capacitor, C = Kε₀A divided by d, so it depends on the area of the plates, the distance between them and the dielectric constant of the medium.",
+      "explanation": "The capacitance depends on geometry and medium, not on Q or V.",
+      "commonMistake": "Saying that capacitance depends on the charge and the potential difference."
+    },
+    {
+      "id": "isc-12-phy-q-epc-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the dielectric constant of a medium. What happens to the charge, the potential difference and the energy of a charged capacitor when a dielectric slab of constant K is introduced (a) with the battery disconnected and (b) with the battery connected?",
+      "answer": "The dielectric constant is K = C′ divided by C, the ratio of the capacitance with the dielectric to the capacitance with vacuum between the plates; it equals the relative permittivity ε/ε₀. (a) Battery disconnected: Q stays the same, C becomes KC, V becomes V divided by K and the energy becomes U divided by K. (b) Battery connected: V stays the same, C becomes KC, Q becomes KQ and the energy becomes KU.",
+      "explanation": "Keep fixed whichever of Q or V the battery or its removal fixes, and change the other.",
+      "commonMistake": "Mixing up the two cases, usually by keeping V fixed after the battery is disconnected."
+    },
+    {
+      "id": "isc-12-phy-q-epc-14",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Write the expressions for the potential energy of (a) a system of three point charges and (b) an electric dipole in a uniform electric field. What does the sign of each result tell you?",
+      "answer": "(a) U = k [q₁q₂ divided by r₁₂ + q₁q₃ divided by r₁₃ + q₂q₃ divided by r₂₃], the work done in assembling the charges from infinity. A negative total means the system is bound, with work needed to separate it. (b) U = −p·E = −pE cos θ. It is a minimum, −pE, at θ = 0° (stable) and a maximum, +pE, at θ = 180° (unstable). It is zero at θ = 90°.",
+      "explanation": "Each pair of charges is counted once.",
+      "commonMistake": "Counting each pair twice in the three-charge sum."
+    },
+    {
+      "id": "isc-12-phy-q-epc-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive an expression for the electric potential at a point due to a point charge. Describe the graphs of E and V against r.",
+      "answer": "Let a charge q be at O. The potential at a point P at distance r is the work done in bringing a unit positive charge from infinity to P. The field at distance x is kq divided by x², directed away from q. The work done against it is V = −∫ from ∞ to r of (kq divided by x²) dx = kq divided by r. So V = q divided by 4πε₀r. For q positive V is positive and falls as 1 divided by r, and for q negative V is negative. Graphs: E = kq divided by r² falls as 1 divided by r², more steeply than V = kq divided by r, and both are infinite at r = 0 and tend to zero as r tends to infinity.",
+      "explanation": "The potential is a scalar, so for a group of charges the potentials add algebraically.",
+      "commonMistake": "Using r² in the potential formula, which is the formula for the field."
+    },
+    {
+      "id": "isc-12-phy-q-epc-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Obtain the expressions for the electric potential due to an electric dipole at a point on (a) its axial line and (b) its equatorial line. Deduce the results for a short dipole.",
+      "answer": "Let the dipole have charges −q and +q a distance 2l apart. (a) A point P on the axis at distance r from the centre, on the side of +q, is at distance r − l from +q and r + l from −q. V = kq divided by (r − l) − kq divided by (r + l) = kq × 2l divided by (r² − l²) = kp divided by (r² − l²). For a short dipole V = kp divided by r² = p divided by 4πε₀r². (b) A point on the equatorial line is equidistant from both charges, so the two potentials kq divided by d and −kq divided by d cancel and V = 0 at every point on the line. For any point at an angle θ to the dipole axis, a short dipole gives V = kp cos θ divided by r².",
+      "explanation": "The dipole potential falls as 1 divided by r², faster than that of a single charge.",
+      "commonMistake": "Giving a non-zero value for the potential on the equatorial line."
+    },
+    {
+      "id": "isc-12-phy-q-epc-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the expression for the potential energy of a system of two point charges. Hence write the expression for three charges. Also obtain the potential energy of a dipole in a uniform electric field and give the special cases for θ = 0°, 90° and 180°.",
+      "answer": "Bring q₁ from infinity to a point A; no work is done as there is no field. The potential at B due to q₁ at distance r₁₂ is kq₁ divided by r₁₂, so the work in bringing q₂ to B is W = kq₁q₂ divided by r₁₂. This is the potential energy U₁₂. For three charges U = k [q₁q₂ divided by r₁₂ + q₁q₃ divided by r₁₃ + q₂q₃ divided by r₂₃]. For a dipole in a uniform field the work done in rotating it from θ₀ = 90° to θ is W = ∫ pE sin θ dθ = −pE cos θ. Taking U = 0 at 90°, U = −pE cos θ = −p·E. At θ = 0°, U = −pE (minimum, stable); at 90°, U = 0; at 180°, U = +pE (maximum, unstable).",
+      "explanation": "The potential energy of a dipole is taken as zero when it is perpendicular to the field.",
+      "commonMistake": "Forgetting the minus sign, so that the aligned position seems to have the highest energy."
+    },
+    {
+      "id": "isc-12-phy-q-epc-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive an expression for the capacitance of a parallel plate capacitor with vacuum between the plates. How is the capacitance changed when a slab of dielectric constant K fills the space between the plates?",
+      "answer": "Let the plates have area A, charges +Q and −Q, and separation d. The surface charge density is σ = Q divided by A. The field between the plates is E = σ divided by ε₀ = Q divided by ε₀A and is zero outside. The potential difference is V = Ed = Qd divided by ε₀A. So C = Q divided by V = ε₀A divided by d. When a dielectric of constant K fills the space, the field is reduced to E divided by K, so V′ = V divided by K for the same charge, and C′ = Q divided by V′ = KC = Kε₀A divided by d.",
+      "explanation": "Both the plate area and the gap are needed: large area and small separation give a large capacitance.",
+      "commonMistake": "Using the field of a single plate, σ divided by 2ε₀, between the plates."
+    },
+    {
+      "id": "isc-12-phy-q-epc-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the formulae for the equivalent capacitance of capacitors C₁ and C₂ connected (a) in series and (b) in parallel.",
+      "answer": "(a) Series: the same charge Q is on each capacitor, since only the outer plates are connected to the source. The potential differences are V₁ = Q divided by C₁ and V₂ = Q divided by C₂, and V = V₁ + V₂. Then V divided by Q = 1 divided by C = 1 divided by C₁ + 1 divided by C₂. The equivalent capacitance is smaller than the smallest. (b) Parallel: the potential difference V is the same across each capacitor. The charges are Q₁ = C₁V and Q₂ = C₂V, and the total Q = Q₁ + Q₂ = (C₁ + C₂)V. So C = C₁ + C₂, which is larger than the largest.",
+      "explanation": "In series the charge is common and the voltages add; in parallel the voltage is common and the charges add.",
+      "commonMistake": "Using the parallel rule for a series arrangement."
+    },
+    {
+      "id": "isc-12-phy-q-epc-20",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive an expression for the energy stored in a charged capacitor. Hence obtain the energy density of the electric field between the plates.",
+      "answer": "Let the capacitor be charged slowly. When the charge is q, the potential difference is q divided by C, and the work done in adding a further charge dq is dW = (q divided by C) dq. The total work done in charging it to Q is W = ∫ from 0 to Q of (q divided by C) dq = Q² divided by 2C. So the energy stored is U = Q² divided by 2C = ½CV² = ½QV. For a parallel plate capacitor C = ε₀A divided by d and V = Ed, so U = ½ε₀(A divided by d)E²d² = ½ε₀E² × Ad. The volume between the plates is Ad, so the energy density is u = ½ε₀E².",
+      "explanation": "The energy is stored in the electric field between the plates.",
+      "commonMistake": "Using W = QV, which forgets that the potential difference rises from zero while charging."
+    },
+    {
+      "id": "isc-12-phy-q-epc-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A point charge of 4 μC is placed in air. Find the electric potential at a distance of 3 m from it, and the work done in bringing a 2 μC charge from infinity to that point. Take k = 9 × 10⁹.",
+      "answer": "V = kq divided by r = 9 × 10⁹ × 4 × 10⁻⁶ divided by 3 = 12000 V. Work W = q′V = 2 × 10⁻⁶ × 12000 = 0.024 J.",
+      "explanation": "Potential is found from the source charge; the work uses the charge being moved.",
+      "commonMistake": "Using r² in the denominator."
+    },
+    {
+      "id": "isc-12-phy-q-epc-22",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Three charges of 3 μC each are placed at the corners of an equilateral triangle of side 0.3 m in air. Find the potential energy of the system. Take k = 9 × 10⁹.",
+      "answer": "There are three pairs, each at 0.3 m. Each pair contributes kq² divided by r = 9 × 10⁹ × 9 × 10⁻¹² divided by 0.3 = 0.27 J. U = 3 × 0.27 = 0.81 J.",
+      "explanation": "Count each pair once, and all three pairs are equal here.",
+      "commonMistake": "Counting only one pair, or six pairs."
+    },
+    {
+      "id": "isc-12-phy-q-epc-23",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A short dipole has a dipole moment of 4 × 10⁻⁸ C m. Find the potential at a point 0.5 m from its centre on (a) the axial line and (b) the equatorial line. Take k = 9 × 10⁹.",
+      "answer": "(a) V = kp divided by r² = 9 × 10⁹ × 4 × 10⁻⁸ divided by 0.25 = 360 divided by 0.25 = 1440 V. (b) On the equatorial line the potential is zero.",
+      "explanation": "The axial point is on the side of the positive charge, so V is positive.",
+      "commonMistake": "Giving a non-zero potential on the equatorial line."
+    },
+    {
+      "id": "isc-12-phy-q-epc-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A parallel plate capacitor has plates of area 0.01 m² separated by 1 mm in air. Find its capacitance. Take ε₀ = 8.85 × 10⁻¹² C² per N m². What is the field between the plates when the capacitor is connected to a 100 V battery?",
+      "answer": "C = ε₀A divided by d = 8.85 × 10⁻¹² × 0.01 divided by 0.001 = 8.85 × 10⁻¹¹ F = 88.5 pF. Field E = V divided by d = 100 divided by 0.001 = 10⁵ V per m.",
+      "explanation": "Convert the separation 1 mm to 0.001 m.",
+      "commonMistake": "Using the separation in millimetres in the formula."
+    },
+    {
+      "id": "isc-12-phy-q-epc-25",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Capacitors of 3 μF and 6 μF are connected across a 12 V battery (a) in series and (b) in parallel. Find the equivalent capacitance and the total energy stored in each case.",
+      "answer": "(a) Series: C = 3 × 6 divided by (3 + 6) = 2 μF. Energy = ½CV² = ½ × 2 × 10⁻⁶ × 144 = 1.44 × 10⁻⁴ J. The charge on each is 24 μC, so the voltages are 8 V and 4 V, which add to 12 V. (b) Parallel: C = 3 + 6 = 9 μF. Energy = ½ × 9 × 10⁻⁶ × 144 = 6.48 × 10⁻⁴ J.",
+      "explanation": "The parallel combination stores more energy at the same voltage.",
+      "commonMistake": "Using the parallel formula for the series circuit."
+    },
+    {
+      "id": "isc-12-phy-q-epc-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A 2 μF capacitor is charged to 100 V. A dielectric slab with K = 4 is then inserted between its plates, completely filling the gap. Find the new capacitance, charge, potential difference and stored energy (a) if the battery was disconnected before insertion and (b) if the battery remains connected.",
+      "answer": "Initially Q = CV = 2 × 10⁻⁶ × 100 = 2 × 10⁻⁴ C and U = ½CV² = 0.01 J. The new capacitance is C′ = KC = 8 μF in both cases. (a) Battery disconnected: Q = 2 × 10⁻⁴ C, V′ = 100 divided by 4 = 25 V, U′ = ½QV′ = 2.5 × 10⁻³ J, which is one quarter of U. (b) Battery connected: V = 100 V, Q′ = 8 × 10⁻⁶ × 100 = 8 × 10⁻⁴ C, U′ = ½ × 8 × 10⁻⁶ × 10⁴ = 0.04 J, which is 4 times U.",
+      "explanation": "In (a) the energy decreases because the field does work in pulling the slab in; in (b) the battery supplies extra energy.",
+      "commonMistake": "Using the original voltage of 100 V for case (a)."
+    },
+    {
+      "id": "isc-12-phy-q-epc-27",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The plates of a parallel plate capacitor are 6 mm apart. A slab of dielectric constant 3 and thickness 3 mm is placed between them. Find the ratio of the new capacitance to the original capacitance in air.",
+      "answer": "C′ = ε₀A divided by (d − t + t divided by K) = ε₀A divided by (6 − 3 + 1) mm = ε₀A divided by 4 mm. The original C = ε₀A divided by 6 mm. The ratio C′ divided by C = 6 divided by 4 = 1.5.",
+      "explanation": "The air gap remains d − t and the slab behaves like a gap of t divided by K.",
+      "commonMistake": "Using the full thickness d divided by K, as if the slab filled the whole gap, which would give a ratio of 3."
+    },
+    {
+      "id": "isc-12-phy-q-epc-28",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A dipole of dipole moment 4 × 10⁻⁸ C m lies along a uniform field of 3 × 10⁴ N per C. Find its potential energy in this position and the work needed to turn it through 180°.",
+      "answer": "At θ = 0°, U = −pE cos 0° = −4 × 10⁻⁸ × 3 × 10⁴ = −1.2 × 10⁻³ J. At θ = 180°, U = +1.2 × 10⁻³ J. The work needed is the difference in potential energy, 1.2 × 10⁻³ − (−1.2 × 10⁻³) = 2.4 × 10⁻³ J.",
+      "explanation": "The work done is 2pE, the change in potential energy.",
+      "commonMistake": "Giving the work as pE, which is only the change from 0° to 90°."
+    }
+  ]
+}

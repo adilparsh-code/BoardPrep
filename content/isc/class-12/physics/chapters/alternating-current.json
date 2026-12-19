@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-alternating-current",
+  "title": "Alternating Current",
+  "kind": "physics",
+  "tagline": "Reactance, impedance, the LCR circuit, resonance, power and the a.c. generator",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter treats alternating voltage and current with the peak, mean and rms values, the response of a resistor, an inductor and a capacitor with the phasor diagram, the series LCR circuit with its impedance and phase angle, resonance, the power in an a.c. circuit and the wattless current, LC oscillations, and the a.c. generator with the differences between a.c. and d.c.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Electromagnetic Induction and Alternating Currents, 16 marks with Magnetic Effects"
+      },
+      {
+        "label": "rms",
+        "value": "I_rms = I₀ divided by √2"
+      },
+      {
+        "label": "Impedance",
+        "value": "Z = √[R² + (X_L − X_C)²]"
+      },
+      {
+        "label": "Resonance",
+        "value": "f₀ = 1 divided by 2π√(LC)"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "values",
+      "title": "Alternating voltage, current and the simple circuits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An alternating voltage V = V₀ sin ωt has the period T = 2π divided by ω and the frequency f = 1 divided by T. The mean value over a half cycle is 2I₀ divided by π and the rms value is I₀ divided by √2. Ohm's law holds for the rms and peak values. In a resistor the current is in phase with the voltage; in an inductor the current lags by 90° with X_L = ωL; in a capacitor the current leads by 90° with X_C = 1 divided by ωC."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "X_L is proportional to the frequency; X_C is inversely proportional to it; both are in ohm.",
+            "The mains voltage of 220 V is the rms value, with a peak value of 311 V.",
+            "A pure inductor or capacitor consumes no average power."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find I_rms and f for I = 10√2 sin 100πt.",
+              "note": "I_rms = 10 A, f = 50 Hz."
+            },
+            {
+              "text": "Find R and I for a 220 V, 1100 W heater.",
+              "note": "R = 44 ohm, I = 5 A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcr",
+      "title": "Series LCR circuit, resonance and power",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a series LCR circuit the impedance is Z = √[R² + (X_L − X_C)²] and tan φ = (X_L − X_C) divided by R. Resonance occurs when X_L = X_C, at f₀ = 1 divided by 2π√(LC), where Z = R is minimum and the current is maximum. The average power is P̄ = V_rms I_rms cos φ with the power factor cos φ = R divided by Z. The wattless current is the component I sin φ. LC oscillations have the frequency 1 divided by 2π√(LC)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "X_L greater than X_C: the voltage leads and the circuit is inductive. X_C greater than X_L: the voltage lags.",
+            "P̄ = I_rms² R, so only the resistance consumes power.",
+            "The graph of Z against f has a minimum at f₀, and that of I against f has a peak there."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find Z, I and P for R = 30, X_L = 120 and X_C = 80 ohm on 100 V.",
+              "note": "Z = 50 ohm, I = 2 A, cos φ = 0.6, P = 120 W."
+            },
+            {
+              "text": "Find ω₀ for L = 0.1 H and C = 10 μF.",
+              "note": "ω₀ = 1000 rad per s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generator",
+      "title": "The a.c. generator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An a.c. generator turns mechanical energy into electrical energy by rotating a coil in a magnetic field. For a coil of N turns and area A rotating with the angular speed ω in a field B the emf is ε = NBAω sin ωt, so the peak emf is ε₀ = NBAω and the frequency is f = ω divided by 2π. The output is taken through slip rings and brushes. A d.c. generator uses a split-ring commutator."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The emf reverses twice per revolution.",
+            "The emf is the greatest when the plane of the coil is parallel to the field and zero when it is perpendicular."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find ε₀ for N = 100, A = 0.05 m², B = 0.2 T, f = 50 Hz.",
+              "note": "ε₀ = NBAω = 1 × 100π = 314 V."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I_rms = I₀ divided by √2 and the mean value over a half cycle is 2I₀ divided by π.",
+    "X_L = ωL and X_C = 1 divided by ωC; the current lags in L and leads in C by 90°.",
+    "Z = √[R² + (X_L − X_C)²], tan φ = (X_L − X_C) divided by R.",
+    "Resonance at f₀ = 1 divided by 2π√(LC): Z is minimum (R) and I is maximum.",
+    "P̄ = V_rms I_rms cos φ with cos φ = R divided by Z; a pure L or C uses no power.",
+    "The wattless current is the component I sin φ.",
+    "An LC circuit oscillates at f = 1 divided by 2π√(LC).",
+    "An a.c. generator gives ε = NBAω sin ωt."
+  ],
+  "examFocus": [
+    "Derivations of the current in L and C, the impedance with the phasor diagram and the power are standard long answers.",
+    "Sketch the phasor diagram neatly and label the angles.",
+    "Give answers with units, and use rms values for power.",
+    "Know how Z and I vary with f in the graph of a series LCR circuit."
+  ],
+  "vocabulary": [
+    {
+      "word": "Peak value",
+      "meaning": "The maximum value of an alternating quantity."
+    },
+    {
+      "word": "rms value",
+      "meaning": "The square root of the mean of the square over a cycle."
+    },
+    {
+      "word": "Reactance",
+      "meaning": "The opposition of an inductor or a capacitor to alternating current."
+    },
+    {
+      "word": "Impedance",
+      "meaning": "The total opposition of a circuit to alternating current."
+    },
+    {
+      "word": "Resonance",
+      "meaning": "The condition X_L = X_C in a series LCR circuit."
+    },
+    {
+      "word": "Power factor",
+      "meaning": "cos φ, the ratio R divided by Z."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-ac-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The rms value of an alternating current of peak value I₀ is:",
+      "options": [
+        "I₀ itself",
+        "I₀ divided by root 2",
+        "I₀ divided by 2",
+        "two I₀ divided by pi"
+      ],
+      "correctIndex": 1,
+      "answer": "I₀ divided by root 2",
+      "explanation": "The rms value is the square root of the mean of the square of the current over a cycle. For a sinusoidal current this is I₀ divided by √2, which is about 0.707 I₀.",
+      "commonMistake": "Choosing two I₀ divided by pi, which is the mean value over half a cycle."
+    },
+    {
+      "id": "isc-12-phy-q-ac-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In an a.c. circuit containing only a capacitor, the current:",
+      "options": [
+        "lags the voltage by 90°",
+        "leads the voltage by 90°",
+        "is in phase with the voltage",
+        "lags the voltage by 180°"
+      ],
+      "correctIndex": 1,
+      "answer": "leads the voltage by 90°",
+      "explanation": "For a pure capacitor the current is I = I₀ sin(ωt + π/2), so it leads the voltage by 90°. The memory aid is that in a capacitor the current leads.",
+      "commonMistake": "Choosing lags, which is the behaviour of a pure inductor."
+    },
+    {
+      "id": "isc-12-phy-q-ac-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The resonant frequency of a series LCR circuit is:",
+      "options": [
+        "2π√(LC)",
+        "1 divided by 2π√(LC)",
+        "√(LC) divided by 2π",
+        "1 divided by √(LC)"
+      ],
+      "correctIndex": 1,
+      "answer": "1 divided by 2π√(LC)",
+      "explanation": "At resonance X_L = X_C, so ω₀L = 1 divided by ω₀C, ω₀ = 1 divided by √(LC) and f₀ = ω₀ divided by 2π = 1 divided by 2π√(LC).",
+      "commonMistake": "Giving the angular frequency 1 divided by √(LC) as if it were the frequency f₀."
+    },
+    {
+      "id": "isc-12-phy-q-ac-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The power factor of an a.c. circuit containing only a pure inductor is:",
+      "options": [
+        "unity",
+        "one half",
+        "zero",
+        "infinite"
+      ],
+      "correctIndex": 2,
+      "answer": "zero",
+      "explanation": "The phase difference between the current and the voltage is 90°, so cos φ = 0, and the average power V_rms I_rms cos φ is zero. The current is a wattless current.",
+      "commonMistake": "Choosing unity, which applies to a purely resistive circuit."
+    },
+    {
+      "id": "isc-12-phy-q-ac-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "At resonance in a series LCR circuit:",
+      "options": [
+        "Z is maximum and the current is minimum",
+        "Z is minimum and the current is maximum",
+        "Z equals X_L only",
+        "the phase angle is 90°"
+      ],
+      "correctIndex": 1,
+      "answer": "Z is minimum and the current is maximum",
+      "explanation": "At resonance X_L = X_C, so Z = R, its minimum value, and the current V divided by R is a maximum. The current and voltage are in phase.",
+      "commonMistake": "Choosing maximum impedance, which happens far from resonance."
+    },
+    {
+      "id": "isc-12-phy-q-ac-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "As the frequency of the supply to a capacitor is increased, its reactance:",
+      "options": [
+        "increases",
+        "decreases",
+        "stays constant",
+        "becomes infinite"
+      ],
+      "correctIndex": 1,
+      "answer": "decreases",
+      "explanation": "X_C = 1 divided by ωC = 1 divided by 2πfC, which falls as the frequency rises. A capacitor blocks direct current (f = 0) and passes high frequencies easily.",
+      "commonMistake": "Choosing increases, which is the behaviour of the reactance of an inductor."
+    },
+    {
+      "id": "isc-12-phy-q-ac-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of reactance and of impedance is the ______.",
+      "answer": "ohm",
+      "explanation": "Both are ratios of voltage to current, V divided by I, as resistance is, so the unit is the ohm.",
+      "commonMistake": "Writing the henry, which is the unit of inductance."
+    },
+    {
+      "id": "isc-12-phy-q-ac-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The component of the current that does not give any net power in an a.c. circuit is called the ______ current.",
+      "answer": "wattless",
+      "explanation": "The component I sin φ is 90° out of phase with the voltage, so its average power is zero. It is called the wattless (idle) current.",
+      "commonMistake": "Writing eddy, which is a different effect."
+    },
+    {
+      "id": "isc-12-phy-q-ac-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the peak value, the mean (average) value over a half cycle and the rms value of an alternating current. Write the relations of the last two to the peak value for a sinusoidal current.",
+      "answer": "The peak value I₀ is the maximum value of the current in a cycle. The mean value over a half cycle is the average of the current over half a period, I_m = 2I₀ divided by π = 0.637 I₀; over a full cycle it is zero. The rms value is the square root of the mean of the square of the current over a cycle, I_rms = I₀ divided by √2 = 0.707 I₀. It is the steady direct current that produces the same heat in a resistor in the same time.",
+      "explanation": "The rms value is used for power because the heat depends on the square of the current.",
+      "commonMistake": "Saying that the mean value over a full cycle is 0.637 I₀."
+    },
+    {
+      "id": "isc-12-phy-q-ac-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define impedance and reactance. State the formulae for inductive and capacitive reactance and how each depends on the frequency.",
+      "answer": "The reactance is the opposition offered by an inductor or a capacitor to alternating current; the impedance Z is the total opposition of a circuit, Z = V divided by I. Inductive reactance X_L = ωL = 2πfL is directly proportional to the frequency, and it is zero for direct current. Capacitive reactance X_C = 1 divided by ωC = 1 divided by 2πfC is inversely proportional to the frequency and infinite for direct current. Both are in ohm. The graph of X_L against f is a straight line through the origin and that of X_C is a falling curve.",
+      "explanation": "An inductor passes low frequencies and a capacitor passes high frequencies.",
+      "commonMistake": "Giving X_L as inversely proportional to the frequency."
+    },
+    {
+      "id": "isc-12-phy-q-ac-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the phase relation between the current and the voltage for (a) a pure resistor, (b) a pure inductor and (c) a pure capacitor connected to an alternating voltage V = V₀ sin ωt.",
+      "answer": "(a) Resistor: I = I₀ sin ωt, the current is in phase with the voltage. (b) Inductor: I = I₀ sin(ωt − π/2), the current lags the voltage by 90°. (c) Capacitor: I = I₀ sin(ωt + π/2), the current leads the voltage by 90°. In each case I₀ = V₀ divided by R, V₀ divided by X_L and V₀ divided by X_C respectively.",
+      "explanation": "ELI the ICE man: in an inductor (L) the emf (E) leads the current (I), and in a capacitor (C) the current leads the emf.",
+      "commonMistake": "Interchanging the phase behaviour of the inductor and the capacitor."
+    },
+    {
+      "id": "isc-12-phy-q-ac-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is resonance in a series LCR circuit? State the condition, the resonant frequency and the effect on the impedance and the current.",
+      "answer": "Resonance occurs when the frequency of the supply equals the natural frequency of the circuit, so that the inductive and capacitive reactances are equal, X_L = X_C. The resonant frequency is f₀ = 1 divided by 2π√(LC). At resonance the impedance is a minimum, Z = R, the current is a maximum, I = V divided by R, the current is in phase with the voltage, and the power delivered by the source is a maximum.",
+      "explanation": "Resonance is used in tuning a radio receiver to one station.",
+      "commonMistake": "Saying that the impedance is greatest at resonance."
+    },
+    {
+      "id": "isc-12-phy-q-ac-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is a wattless current? Why does a pure inductor or capacitor in an a.c. circuit not consume power?",
+      "answer": "The wattless current is the component I sin φ of the current which is 90° out of phase with the voltage, and which does no work on the average. For a pure inductor or a pure capacitor, φ = 90°, so the average power P = V_rms I_rms cos φ = 0. During one quarter of a cycle the inductor stores energy in its magnetic field and in the next quarter returns it to the source; a capacitor does the same with its electric field.",
+      "explanation": "No net energy is dissipated, but energy goes back and forth.",
+      "commonMistake": "Saying that no current flows in the circuit."
+    },
+    {
+      "id": "isc-12-phy-q-ac-14",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State three differences between alternating current and direct current.",
+      "answer": "(1) An alternating current reverses its direction periodically, but a direct current always flows in one direction. (2) The magnitude of an a.c. varies sinusoidally with time, but a d.c. is constant (or at least does not change sign). (3) An a.c. can be stepped up or down by a transformer and can be transmitted over long distances with little loss, but a d.c. cannot be changed in this way. A capacitor passes a.c. but blocks d.c., and an inductor opposes a.c. but not d.c.",
+      "explanation": "The mean value of an a.c. over a full cycle is zero.",
+      "commonMistake": "Saying that the frequency of a d.c. is 50 Hz."
+    },
+    {
+      "id": "isc-12-phy-q-ac-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "An alternating voltage V = V₀ sin ωt is applied to a pure inductor of inductance L. Obtain the expression for the current, the inductive reactance and the phase relation between the current and the voltage. Describe the phasor diagram.",
+      "answer": "By Kirchhoff's loop rule, V₀ sin ωt − L dI divided by dt = 0, so dI divided by dt = (V₀ divided by L) sin ωt. Integrating, I = −(V₀ divided by ωL) cos ωt = I₀ sin(ωt − π/2), where I₀ = V₀ divided by ωL. The ratio V₀ divided by I₀ = ωL is the inductive reactance X_L. The current lags the voltage by π/2. In the phasor diagram the voltage phasor is drawn a quarter of a turn ahead of the current phasor, both rotating anticlockwise at the same angular speed ω. The average power over a cycle is zero.",
+      "explanation": "The negative cosine is the same as a sine shifted back by 90°.",
+      "commonMistake": "Giving the reactance as 1 divided by ωL."
+    },
+    {
+      "id": "isc-12-phy-q-ac-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "An alternating voltage V = V₀ sin ωt is applied across a capacitor of capacitance C. Derive the expression for the current, the capacitive reactance and the phase relation. Draw the graph of X_C against f.",
+      "answer": "The charge on the capacitor is q = CV = CV₀ sin ωt. The current is I = dq divided by dt = ωCV₀ cos ωt = I₀ sin(ωt + π/2), where I₀ = ωCV₀ = V₀ divided by (1 divided by ωC). The ratio V₀ divided by I₀ = 1 divided by ωC is the capacitive reactance X_C. The current leads the voltage by π/2. In the phasor diagram the current phasor is a quarter of a turn ahead of the voltage phasor. The average power is zero. The graph of X_C against f is a rectangular hyperbola: it falls from infinity at f = 0 towards zero at high frequencies.",
+      "explanation": "The current in a capacitor is largest when the voltage across it is changing most quickly, which is at V = 0.",
+      "commonMistake": "Writing X_C = ωC."
+    },
+    {
+      "id": "isc-12-phy-q-ac-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Using the phasor diagram method, derive the expressions for the impedance of a series LCR circuit and the phase angle between the voltage and the current.",
+      "answer": "In a series circuit the same current I = I₀ sin(ωt − φ) flows through R, L and C. The voltage V_R = IR is in phase with I; V_L = IX_L leads I by 90°; V_C = IX_C lags I by 90°. V_L and V_C are in opposite phase, so they combine to (V_L − V_C) at 90° to V_R. The phasor sum gives V₀² = V_R² + (V_L − V_C)² = I₀² [R² + (X_L − X_C)²]. So the impedance is Z = V₀ divided by I₀ = √[R² + (X_L − X_C)²]. The phase angle satisfies tan φ = (V_L − V_C) divided by V_R = (X_L − X_C) divided by R. If X_L is greater than X_C, the voltage leads the current and the circuit is inductive; if X_C is greater than X_L, the voltage lags the current and the circuit is capacitive.",
+      "explanation": "The phasors add like vectors, and V_L and V_C lie on the same line in opposite directions.",
+      "commonMistake": "Adding V_R, V_L and V_C as plain numbers."
+    },
+    {
+      "id": "isc-12-phy-q-ac-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Obtain the expression for the average power in an a.c. circuit. Define the power factor and discuss the cases of a resistor only, an inductor or capacitor only, and a series LCR circuit at resonance.",
+      "answer": "With V = V₀ sin ωt and I = I₀ sin(ωt − φ), the instantaneous power is VI = V₀I₀ sin ωt sin(ωt − φ). Its average over a cycle is P̄ = ½V₀I₀ cos φ = V_rms I_rms cos φ. The factor cos φ = R divided by Z is the power factor. For a resistor only, φ = 0, cos φ = 1 and P̄ = V_rms I_rms, the maximum. For a pure inductor or capacitor, φ = 90°, cos φ = 0 and P̄ = 0, the current being wattless. For a series LCR circuit at resonance, X_L = X_C, so φ = 0, cos φ = 1 and the power is the greatest at the given voltage.",
+      "explanation": "Only the resistance dissipates energy, so P̄ = I_rms² R.",
+      "commonMistake": "Using the peak values instead of rms values in the power formula."
+    },
+    {
+      "id": "isc-12-phy-q-ac-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Describe the principle, construction and working of a simple a.c. generator. Derive the expression for the induced emf and state how it varies with time. How does it differ from a d.c. generator?",
+      "answer": "Principle: electromagnetic induction, an emf is induced in a coil rotated in a magnetic field. Construction: an armature of a rectangular coil of N turns and area A, rotating between the poles of a strong magnet, with its ends joined to two slip rings which rub against carbon brushes connected to the external circuit. Working and theory: if the coil turns with angular speed ω, the flux through it at time t is φ = NBA cos ωt, so ε = −dφ divided by dt = NBAω sin ωt = ε₀ sin ωt. The emf is sinusoidal, with peak ε₀ = NBAω, frequency f = ω divided by 2π, and it reverses its direction twice in each rotation. In a d.c. generator the slip rings are replaced by a split-ring commutator, which keeps the current in the external circuit in the same direction.",
+      "explanation": "The emf is the greatest when the plane of the coil is parallel to the field, since the flux is changing most quickly then.",
+      "commonMistake": "Using cos ωt for the emf, which is the expression for the flux."
+    },
+    {
+      "id": "isc-12-phy-q-ac-20",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain how electrical oscillations are produced in an LC circuit. Obtain the frequency of the oscillations.",
+      "answer": "A charged capacitor is connected across an inductor. The capacitor discharges, and the current rises, storing energy in the magnetic field of the inductor. When the capacitor is fully discharged, the energy is entirely magnetic. The current, kept going by the induced emf of the coil, charges the capacitor in the opposite sense, until the energy is entirely electric again, and the cycle then repeats in the opposite direction. The energy oscillates between ½q²/C and ½LI². Kirchhoff's law gives L dI divided by dt + q divided by C = 0, that is, d²q divided by dt² + q divided by LC = 0, which is the equation of simple harmonic motion with ω₀ = 1 divided by √(LC). The frequency is f = 1 divided by 2π√(LC). In a real circuit the oscillations die out since the resistance dissipates energy.",
+      "explanation": "The inductor behaves like inertia and the capacitor like the spring in the mechanical analogy.",
+      "commonMistake": "Saying that the oscillations continue for ever in a real circuit."
+    },
+    {
+      "id": "isc-12-phy-q-ac-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A current I = 10√2 sin(100πt) ampere flows in a circuit. Find the peak value, the rms value, the frequency and the time period.",
+      "answer": "The peak value is I₀ = 10√2 = 14.1 A. I_rms = I₀ divided by √2 = 10 A. ω = 100π rad per s, so f = ω divided by 2π = 50 Hz and T = 1 divided by f = 0.02 s.",
+      "explanation": "Read ω from the coefficient of t in the sine.",
+      "commonMistake": "Taking 100π as the frequency."
+    },
+    {
+      "id": "isc-12-phy-q-ac-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A heater is rated 220 V, 1100 W and works on the mains of rms voltage 220 V. Find its resistance, the rms current, the peak current and the peak voltage.",
+      "answer": "R = V² divided by P = 48400 divided by 1100 = 44 ohm. I_rms = P divided by V = 1100 divided by 220 = 5 A. Peak current = 5√2 = 7.07 A. Peak voltage = 220√2 = 311 V.",
+      "explanation": "The 220 V of the mains is the rms value, and the peak value is 311 V.",
+      "commonMistake": "Taking 220 V as the peak voltage."
+    },
+    {
+      "id": "isc-12-phy-q-ac-23",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "A series circuit has a resistor of 30 ohm, an inductor of 0.12 H and a capacitor of 12.5 μF across a 100 V (rms) supply of angular frequency 1000 rad per s. Find X_L, X_C, the impedance, the current, the power factor, the average power and the potential differences across R, L and C.",
+      "answer": "X_L = ωL = 1000 × 0.12 = 120 ohm. X_C = 1 divided by ωC = 1 divided by (1000 × 12.5 × 10⁻⁶) = 80 ohm. Z = √[30² + (120 − 80)²] = √(900 + 1600) = 50 ohm. I = 100 divided by 50 = 2 A. cos φ = R divided by Z = 30 divided by 50 = 0.6. P = V I cos φ = 100 × 2 × 0.6 = 120 W, which equals I²R = 4 × 30 = 120 W. V_R = 2 × 30 = 60 V, V_L = 2 × 120 = 240 V and V_C = 2 × 80 = 160 V. The voltage leads the current since X_L is greater than X_C. Check: √[60² + (240 − 160)²] = √(3600 + 6400) = 100 V.",
+      "explanation": "The voltages across L and C can be greater than the supply voltage, since they are 180° out of phase.",
+      "commonMistake": "Adding V_R, V_L and V_C arithmetically."
+    },
+    {
+      "id": "isc-12-phy-q-ac-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A series LCR circuit has R = 30 ohm, L = 0.1 H and C = 10 μF. Find the resonant angular frequency and the current at resonance for a 100 V rms supply.",
+      "answer": "ω₀ = 1 divided by √(LC) = 1 divided by √(0.1 × 10 × 10⁻⁶) = 1 divided by √(10⁻⁶) = 1000 rad per s, so f₀ = 1000 divided by 2π = 159 Hz. At resonance Z = R = 30 ohm, so I = 100 divided by 30 = 3.33 A. At 1000 rad per s, X_L = 100 ohm and X_C = 100 ohm, which are equal, as they must be.",
+      "explanation": "At resonance only the resistance limits the current.",
+      "commonMistake": "Using Z = √(L divided by C) at resonance."
+    },
+    {
+      "id": "isc-12-phy-q-ac-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A rectangular coil of 100 turns and area 0.05 m² rotates at 50 Hz in a uniform field of 0.2 T about an axis perpendicular to the field. Write the expression for the emf, and find the peak and the rms emf.",
+      "answer": "ω = 2πf = 100π rad per s. ε₀ = NBAω = 100 × 0.2 × 0.05 × 100π = 100π = 314 V. So ε = 100π sin(100πt) volt. The rms emf is 314 divided by √2 = 222 V.",
+      "explanation": "The product NBA = 100 × 0.2 × 0.05 = 1 weber, so ε₀ = ω.",
+      "commonMistake": "Using f instead of ω in the formula."
+    },
+    {
+      "id": "isc-12-phy-q-ac-26",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "An LC circuit has an inductance of 0.01 H and a capacitance of 25 μF. Find the angular frequency and the frequency of the oscillations.",
+      "answer": "ω₀ = 1 divided by √(LC) = 1 divided by √(0.01 × 25 × 10⁻⁶) = 1 divided by √(2.5 × 10⁻⁷) = 1 divided by (5 × 10⁻⁴) = 2000 rad per s. f₀ = ω₀ divided by 2π = 2000 divided by 6.28 = 318 Hz.",
+      "explanation": "Convert μF to F before multiplying.",
+      "commonMistake": "Forgetting to divide by 2π to obtain the frequency."
+    }
+  ]
+}

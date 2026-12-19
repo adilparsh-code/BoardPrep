@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-electromagnetic-induction",
+  "title": "Electromagnetic Induction",
+  "kind": "physics",
+  "tagline": "Faraday's and Lenz's laws, motional emf, inductance and the transformer",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers magnetic flux and electromagnetic induction through Faraday's laws and Lenz's law, motional emf, eddy currents, self-induction and mutual induction with the inductance of solenoids, and the transformer as an ideal device together with its efficiency, its losses and its use in the transmission of power.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Electromagnetic Induction and Alternating Currents, 16 marks with Magnetic Effects"
+      },
+      {
+        "label": "Faraday",
+        "value": "ε = −N dφ divided by dt"
+      },
+      {
+        "label": "Motional emf",
+        "value": "ε = Blv"
+      },
+      {
+        "label": "Inductance",
+        "value": "L = μ₀N²A divided by l; M = μ₀N₁N₂A divided by l"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "induction",
+      "title": "Faraday's laws, Lenz's law and motional emf",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Magnetic flux through a surface is φ = BA cos θ. A change of flux through a circuit induces an emf ε = −N dφ divided by dt (Faraday's laws), and the minus sign states Lenz's law: the induced current opposes the change producing it, which is a consequence of conservation of energy. A rod of length l moving at speed v across a field B develops a motional emf ε = Blv, and the power needed to move it uniformly through a circuit of resistance R is (Blv)² divided by R."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The induced charge is q = NΔφ divided by R, independent of the time taken.",
+            "Eddy currents are induced in bulk conductors; they are used in induction furnaces and magnetic braking, and they are reduced by laminating the core.",
+            "The force on a moving rod in the circuit is F = B²l²v divided by R, opposing the motion."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A 100-turn coil has its flux changed from 0.05 Wb to 0.01 Wb in 0.2 s. Find the emf.",
+              "note": "ε = 100 × 0.04 divided by 0.2 = 20 V."
+            },
+            {
+              "text": "A 0.5 m rod moves at 4 m per s in 0.2 T. Find the emf.",
+              "note": "ε = 0.2 × 0.5 × 4 = 0.4 V."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inductance",
+      "title": "Self-induction and mutual induction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A changing current in a coil induces an emf in the same coil, ε = −L dI divided by dt, where L is the self-inductance (φ = LI). A changing current in one coil induces an emf in a neighbouring coil, ε₂ = −M dI₁ divided by dt, where M is the mutual inductance (φ₂ = MI₁). Both are measured in henry."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Long solenoid: L = μ₀N²A divided by l = μ₀n²Al.",
+            "Two coaxial solenoids: M = μ₀N₁N₂A divided by l = μ₀n₁N₂A.",
+            "Back emf: the induced emf opposes the change in the current."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find L for a solenoid of 500 turns, 0.5 m and 4 × 10⁻⁴ m².",
+              "note": "L = 4π × 10⁻⁷ × 500² × 4 × 10⁻⁴ divided by 0.5 = 8π × 10⁻⁵ H."
+            },
+            {
+              "text": "An inductor of 2 H has its current changed by 2 A in 0.1 s. Find the emf.",
+              "note": "ε = 2 × 2 divided by 0.1 = 40 V."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transformer",
+      "title": "The transformer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A transformer, based on mutual induction, changes the voltage of an alternating supply. For an ideal transformer V_s divided by V_p = N_s divided by N_p = I_p divided by I_s, and the input power equals the output power. The efficiency is η = output power divided by input power. The losses are copper loss, eddy current loss, hysteresis loss and flux leakage."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A step-up transformer has N_s greater than N_p, and a step-down transformer has N_s less than N_p.",
+            "Power is transmitted at a high voltage because the line loss I²R falls as the voltage rises.",
+            "A transformer does not work with a steady direct current, since there is no changing flux."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A step-down transformer has 1000 primary turns on 2200 V and gives 220 V. Find the secondary turns.",
+              "note": "N_s = 1000 × 220 divided by 2200 = 100."
+            },
+            {
+              "text": "Compare the losses for 100 kW sent through 2 ohm at 2000 V and at 20000 V.",
+              "note": "5000 W against 50 W, a factor of 100."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A change in flux induces an emf ε = −N dφ divided by dt; Lenz's law gives its direction and follows from conservation of energy.",
+    "Motional emf ε = Blv; the power to move the rod is (Blv)² divided by R.",
+    "Induced charge is NΔφ divided by R.",
+    "Eddy currents are induced in bulk conductors and are reduced by laminations.",
+    "Self-inductance φ = LI, ε = −L dI divided by dt; L = μ₀N²A divided by l for a solenoid.",
+    "Mutual inductance φ₂ = MI₁; M = μ₀N₁N₂A divided by l for coaxial solenoids.",
+    "An ideal transformer has V_s divided by V_p = N_s divided by N_p = I_p divided by I_s.",
+    "Transmission at a high voltage reduces the I²R loss."
+  ],
+  "examFocus": [
+    "Derivations of motional emf, the inductance of a solenoid and the transformer relations are standard long answers.",
+    "Always state the direction of the induced current by Lenz's law.",
+    "In transformer problems compare the ideal and the actual currents to find the efficiency.",
+    "Know the four losses in a transformer and how each is reduced."
+  ],
+  "vocabulary": [
+    {
+      "word": "Magnetic flux",
+      "meaning": "The product BA cos θ for a surface in a field."
+    },
+    {
+      "word": "Lenz's law",
+      "meaning": "The induced current opposes the change that produces it."
+    },
+    {
+      "word": "Motional emf",
+      "meaning": "The emf induced in a conductor moving in a magnetic field."
+    },
+    {
+      "word": "Self-inductance",
+      "meaning": "The flux linked per unit current in a coil, φ = LI."
+    },
+    {
+      "word": "Mutual inductance",
+      "meaning": "The flux linked with one coil per unit current in another."
+    },
+    {
+      "word": "Eddy currents",
+      "meaning": "Currents induced in a bulk conductor by a changing flux."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-emi-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Lenz's law is a consequence of the law of conservation of:",
+      "options": [
+        "charge",
+        "momentum",
+        "energy",
+        "mass"
+      ],
+      "correctIndex": 2,
+      "answer": "energy",
+      "explanation": "The induced current flows in the direction which opposes the change that produces it, so work must be done against this opposition, and that work appears as electrical energy. If the induced current helped the change, energy would be created from nothing.",
+      "commonMistake": "Choosing charge, which is the basis of Kirchhoff's junction rule."
+    },
+    {
+      "id": "isc-12-phy-q-emi-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A conducting rod of length l moves with speed v perpendicular to a uniform field B. If its speed is doubled, the induced emf:",
+      "options": [
+        "is halved",
+        "remains the same",
+        "is doubled",
+        "becomes four times"
+      ],
+      "correctIndex": 2,
+      "answer": "is doubled",
+      "explanation": "The motional emf is ε = Blv, which is proportional to v, so doubling the speed doubles the emf.",
+      "commonMistake": "Choosing four times, by applying the square from the power formula."
+    },
+    {
+      "id": "isc-12-phy-q-emi-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of self-inductance, the henry, is equal to:",
+      "options": [
+        "volt second per ampere",
+        "volt per ampere second",
+        "ampere second per volt",
+        "weber per second"
+      ],
+      "correctIndex": 0,
+      "answer": "volt second per ampere",
+      "explanation": "From ε = L dI/dt the unit of L is volt per (ampere per second) = volt second per ampere; it is also weber per ampere.",
+      "commonMistake": "Inverting the dimensions of the unit."
+    },
+    {
+      "id": "isc-12-phy-q-emi-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The number of turns of a long solenoid is doubled, while its length and area remain the same. Its self-inductance becomes:",
+      "options": [
+        "half",
+        "the same",
+        "twice",
+        "four times"
+      ],
+      "correctIndex": 3,
+      "answer": "four times",
+      "explanation": "L = μ₀N²A divided by l, so L is proportional to the square of the number of turns. Doubling N makes L four times as large.",
+      "commonMistake": "Choosing twice, forgetting that N appears twice, once for the flux and once for the number of linked turns."
+    },
+    {
+      "id": "isc-12-phy-q-emi-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Eddy currents in the core of a transformer are reduced by:",
+      "options": [
+        "using a thicker core",
+        "using a laminated core",
+        "using a copper core",
+        "increasing the current"
+      ],
+      "correctIndex": 1,
+      "answer": "using a laminated core",
+      "explanation": "A core made of thin insulated laminations breaks up the paths available to the induced currents, which reduces eddy currents and the heat they produce.",
+      "commonMistake": "Choosing a copper core, which conducts well and so has larger eddy currents."
+    },
+    {
+      "id": "isc-12-phy-q-emi-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A transformer cannot be used to change the voltage of a steady direct current, because:",
+      "options": [
+        "there is no change of flux in the core",
+        "the core is not magnetised",
+        "the current is too large",
+        "the coils have too high a resistance"
+      ],
+      "correctIndex": 0,
+      "answer": "there is no change of flux in the core",
+      "explanation": "A transformer works by mutual induction, which needs a changing flux. A steady direct current gives a constant flux, so no emf is induced in the secondary.",
+      "commonMistake": "Saying that the core cannot be magnetised by direct current."
+    },
+    {
+      "id": "isc-12-phy-q-emi-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of mutual inductance is the ______.",
+      "answer": "henry",
+      "explanation": "Mutual inductance is defined by ε₂ = M dI₁ divided by dt, which gives the same unit as self-inductance, the henry.",
+      "commonMistake": "Writing the weber, which is the unit of flux."
+    },
+    {
+      "id": "isc-12-phy-q-emi-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In an ideal transformer the power in the primary is equal to the power in the ______.",
+      "answer": "secondary",
+      "explanation": "An ideal transformer has no losses, so the whole of the input power appears at the output: V_pI_p = V_sI_s.",
+      "commonMistake": "Writing the core, which is not a power output."
+    },
+    {
+      "id": "isc-12-phy-q-emi-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Faraday's laws of electromagnetic induction and Lenz's law.",
+      "answer": "Faraday's first law: an emf is induced in a circuit whenever the magnetic flux linked with it changes. Faraday's second law: the magnitude of the induced emf is equal to the rate of change of the magnetic flux linked, ε = −N dφ divided by dt for a coil of N turns. Lenz's law: the direction of the induced emf and current is such that it opposes the change in flux that produces it; this is the meaning of the minus sign.",
+      "explanation": "The induced emf depends on the rate of change of flux and not on the flux itself.",
+      "commonMistake": "Saying that the induced emf depends on the amount of flux."
+    },
+    {
+      "id": "isc-12-phy-q-emi-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How does Lenz's law illustrate the conservation of energy? Explain with a magnet moved towards a coil.",
+      "answer": "When the north pole of a magnet moves towards a closed coil, the induced current flows in the direction that makes the near face of the coil a north pole, which repels the magnet. Work must be done against this repulsion to push the magnet in, and that mechanical work is converted into electrical energy, which is dissipated as heat in the coil. If the induced current had the opposite direction, the magnet would be attracted and accelerate without any work being done, and energy would be created from nothing.",
+      "explanation": "The opposition to the change is the cause of the energy conversion.",
+      "commonMistake": "Saying that the induced pole attracts the approaching magnet."
+    },
+    {
+      "id": "isc-12-phy-q-emi-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What are eddy currents? State two uses and one way of reducing them.",
+      "answer": "Eddy currents are the circulating currents induced in a bulk piece of conductor when the magnetic flux through it changes. Uses: in the induction furnace, where the heat produced melts metals, and in electromagnetic damping, as in the dead-beat galvanometer and magnetic brakes. They are reduced by building a core out of thin laminations insulated from each other, which cuts the area available for the loops and the heat produced.",
+      "explanation": "Eddy currents also obey Lenz's law, so they oppose the motion that creates them.",
+      "commonMistake": "Saying that eddy currents are useful in a transformer core, where they only waste energy."
+    },
+    {
+      "id": "isc-12-phy-q-emi-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define self-inductance. State its SI unit and define one henry.",
+      "answer": "When the current in a coil changes, the flux linked with it changes, and an emf is induced in the same coil. This is self-induction. The flux linked is proportional to the current, φ = LI, and the induced emf is ε = −L dI divided by dt. The constant L is the self-inductance, with the SI unit henry (H). The self-inductance of a coil is 1 henry if an emf of 1 volt is induced in it when the current changes at the rate of 1 ampere per second.",
+      "explanation": "A larger L opposes a change of current more strongly, as if the circuit had inertia.",
+      "commonMistake": "Saying that the induced emf helps the growth of the current."
+    },
+    {
+      "id": "isc-12-phy-q-emi-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define mutual inductance. On what factors does the mutual inductance of two coaxial solenoids depend?",
+      "answer": "When the current in one coil changes, an emf is induced in a neighbouring coil. The flux linked with the second coil is φ₂ = MI₁, and the induced emf is ε₂ = −M dI₁ divided by dt. The constant M is the mutual inductance. It is equal to the emf induced in the second coil when the current in the first changes at 1 A per second; the unit is the henry. For coaxial solenoids M = μ₀N₁N₂A divided by l, so it depends on the number of turns of each, the area, the length and the medium of the core.",
+      "explanation": "M is the same whichever coil is taken as the primary.",
+      "commonMistake": "Writing the dependence on the currents in the two coils."
+    },
+    {
+      "id": "isc-12-phy-q-emi-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the principle of a transformer. What are the energy losses in a real transformer and how are they reduced?",
+      "answer": "A transformer works on the principle of mutual induction: a changing current in the primary produces a changing flux, which links with the secondary and induces an emf in it. Losses: (1) copper loss, the heat I²R in the windings, reduced by thick wires; (2) eddy current loss in the core, reduced by laminating it; (3) hysteresis loss, reduced by using a soft iron core; (4) flux leakage, reduced by winding the coils over one another on a closed core.",
+      "explanation": "Each loss has a different cause and a different remedy.",
+      "commonMistake": "Saying that a transformer can be used with steady direct current."
+    },
+    {
+      "id": "isc-12-phy-q-emi-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive an expression for the motional emf in a conducting rod of length l moving with a velocity v at right angles to a uniform magnetic field B. Show that the mechanical power needed to move the rod at a constant speed along rails of resistance R equals the electrical power, (Blv)² divided by R.",
+      "answer": "Let the rod PQ slide on rails with a closed circuit of resistance R, at a distance x from the far end. The flux through the circuit is φ = Blx. As x changes at the rate v, ε = dφ divided by dt = Blv. The current is I = Blv divided by R. The force on the rod is F = BIl = B²l²v divided by R, and by Lenz's law it opposes the motion. To keep the rod moving at constant speed an external force of the same size is needed, and the power supplied is P = Fv = B²l²v² divided by R = (Blv)² divided by R. The electrical power dissipated is I²R = (Blv)² divided by R, the same. Energy is therefore conserved.",
+      "explanation": "The motional emf comes from the magnetic force on the free electrons in the moving rod.",
+      "commonMistake": "Forgetting that the rod's motion is opposed by a force."
+    },
+    {
+      "id": "isc-12-phy-q-emi-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive an expression for the self-inductance of a long solenoid. Also derive the mutual inductance of two coaxial solenoids.",
+      "answer": "Self-inductance: for a long solenoid of N turns, length l and area A carrying a current I, the field inside is B = μ₀NI divided by l. The flux linked with all the turns is Nφ = N × BA = μ₀N²AI divided by l. Since this equals LI, L = μ₀N²A divided by l = μ₀n²Al, where n = N divided by l. Mutual inductance: let solenoid 1 (N₁ turns, length l) be surrounded by a coil of N₂ turns, both with the same area A. The field in solenoid 1 for a current I₁ is B₁ = μ₀N₁I₁ divided by l. The flux linked with solenoid 2 is φ₂ = N₂B₁A = μ₀N₁N₂AI₁ divided by l = MI₁. So M = μ₀N₁N₂A divided by l = μ₀n₁N₂A.",
+      "explanation": "Self-inductance depends on N² because N turns each link with N turns' worth of flux.",
+      "commonMistake": "Using N instead of N² in the formula for L."
+    },
+    {
+      "id": "isc-12-phy-q-emi-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Describe the principle, construction and working of a transformer. Derive the relation between the voltages, currents and numbers of turns for an ideal transformer, and define its efficiency.",
+      "answer": "A transformer consists of two coils, the primary of N_p turns and the secondary of N_s turns, wound on a laminated soft iron core. An alternating voltage V_p applied to the primary produces an alternating flux in the core, which links with the secondary and induces an emf in it by mutual induction. In an ideal transformer there is no flux leakage and no loss, so the emf per turn is the same in both coils, V_s divided by V_p = N_s divided by N_p = k. For no loss, V_pI_p = V_sI_s, so I_p divided by I_s = N_s divided by N_p. If N_s is greater than N_p, it is a step-up transformer (voltage raised, current lowered), and if N_s is less than N_p it is a step-down transformer. Efficiency η = (output power divided by input power) × 100 per cent, which is nearly 100 per cent for a good transformer.",
+      "explanation": "A step-up transformer gives a higher voltage and a smaller current, so energy is not increased.",
+      "commonMistake": "Saying that a step-up transformer gives more power."
+    },
+    {
+      "id": "isc-12-phy-q-emi-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Why is electrical power transmitted at a high voltage over long distances? Illustrate this by an example and state the part played by transformers.",
+      "answer": "The power loss in the transmission lines is I²R, where I is the current. For a given power P = VI, raising the voltage lowers the current in the lines to P divided by V, and so lowers the loss by the square of the factor. For example, 100 kW sent through a line of resistance 2 ohm at 2000 V needs 50 A, and the loss is 50² × 2 = 5000 W; at 20000 V the current is 5 A and the loss is 5² × 2 = 50 W, which is 100 times smaller. A step-up transformer at the power station raises the voltage for transmission, and step-down transformers at substations and in localities lower it again to the safe voltage of 220 V for use.",
+      "explanation": "The loss depends on the current squared, so raising the voltage tenfold cuts the loss a hundredfold.",
+      "commonMistake": "Assuming that a higher voltage makes the line current higher."
+    },
+    {
+      "id": "isc-12-phy-q-emi-19",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A coil of 100 turns has a flux which changes from 0.05 Wb to 0.01 Wb in 0.2 s. Find the induced emf. If the coil has a resistance of 10 ohm, find the induced current and the charge that flows.",
+      "answer": "ε = N Δφ divided by Δt = 100 × (0.05 − 0.01) divided by 0.2 = 100 × 0.04 divided by 0.2 = 20 V. I = ε divided by R = 20 divided by 10 = 2 A. Charge q = I Δt = 2 × 0.2 = 0.4 C, which is also NΔφ divided by R = 4 divided by 10 = 0.4 C.",
+      "explanation": "The charge depends on the total change of flux and not on the time.",
+      "commonMistake": "Leaving out the number of turns."
+    },
+    {
+      "id": "isc-12-phy-q-emi-20",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A rod of length 0.5 m moves at 4 m per s perpendicular to a magnetic field of 0.2 T on rails that complete a circuit of resistance 2 ohm. Find the emf, the current, the force needed to keep the rod moving uniformly and the power supplied.",
+      "answer": "ε = Blv = 0.2 × 0.5 × 4 = 0.4 V. I = 0.4 divided by 2 = 0.2 A. F = BIl = 0.2 × 0.2 × 0.5 = 0.02 N. Power P = Fv = 0.02 × 4 = 0.08 W, which equals ε² divided by R = 0.16 divided by 2 = 0.08 W.",
+      "explanation": "The external force equals the magnetic force on the rod at constant speed.",
+      "commonMistake": "Using the emf as the voltage across the rod without dividing by R to get the current."
+    },
+    {
+      "id": "isc-12-phy-q-emi-21",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A solenoid has 500 turns, length 0.5 m and cross-sectional area 4 × 10⁻⁴ m². Find its self-inductance. Take μ₀ = 4π × 10⁻⁷. What emf is induced in it when the current falls from 3 A to 1 A in 0.1 s, if the inductance is 2 H?",
+      "answer": "L = μ₀N²A divided by l = 4π × 10⁻⁷ × 250000 × 4 × 10⁻⁴ divided by 0.5 = 4π × 10⁻⁷ × 200 = 8π × 10⁻⁵ H = 2.5 × 10⁻⁴ H. For L = 2 H, ε = L ΔI divided by Δt = 2 × 2 divided by 0.1 = 40 V.",
+      "explanation": "The magnitude of the induced emf is L times the rate of change of current.",
+      "commonMistake": "Using the final current instead of the change of current."
+    },
+    {
+      "id": "isc-12-phy-q-emi-22",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Two coaxial solenoids of length 0.5 m and area 10⁻³ m² have 200 and 100 turns respectively, one wound over the other. Find the mutual inductance. What emf is induced in the second when the current in the first changes at the rate of 100 A per s? Take μ₀ = 4π × 10⁻⁷.",
+      "answer": "M = μ₀N₁N₂A divided by l = 4π × 10⁻⁷ × 200 × 100 × 10⁻³ divided by 0.5 = 4π × 10⁻⁷ × 40 = 1.6π × 10⁻⁵ H = 5.0 × 10⁻⁵ H. The induced emf is ε₂ = M dI₁ divided by dt = 1.6π × 10⁻⁵ × 100 = 1.6π × 10⁻³ V = 5.0 mV.",
+      "explanation": "M uses the product of the numbers of turns of both coils.",
+      "commonMistake": "Using only one of the numbers of turns."
+    },
+    {
+      "id": "isc-12-phy-q-emi-23",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A step-down transformer has 1000 turns in its primary coil and is connected to a 2200 V supply. The secondary gives 220 V and carries a current of 5 A. Find the number of turns in the secondary and the primary current. What is the efficiency if the actual primary current is 0.55 A?",
+      "answer": "N_s = N_p V_s divided by V_p = 1000 × 220 divided by 2200 = 100 turns. For an ideal transformer I_p = I_s V_s divided by V_p = 5 × 220 divided by 2200 = 0.5 A. For the actual current 0.55 A, the input is 2200 × 0.55 = 1210 W and the output is 220 × 5 = 1100 W, so η = 1100 divided by 1210 × 100 = 90.9 per cent.",
+      "explanation": "The primary current is smaller than the secondary current in a step-down transformer.",
+      "commonMistake": "Working out the efficiency from the currents alone."
+    },
+    {
+      "id": "isc-12-phy-q-emi-24",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A power plant sends 100 kW along a line of total resistance 2 ohm. Find the power lost when it is sent at 2000 V and when it is sent at 20000 V. By what factor does the loss fall?",
+      "answer": "At 2000 V the current is 100000 divided by 2000 = 50 A, and the loss is 50² × 2 = 5000 W. At 20000 V the current is 5 A, and the loss is 5² × 2 = 50 W. The loss falls by a factor 5000 divided by 50 = 100, which is the square of the factor 10 by which the voltage was raised.",
+      "explanation": "Loss in the line is I²R with I = P divided by V.",
+      "commonMistake": "Using V squared divided by R with the transmission voltage across the line."
+    }
+  ]
+}

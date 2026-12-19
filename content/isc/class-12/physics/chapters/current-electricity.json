@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-current-electricity",
+  "title": "Current Electricity",
+  "kind": "physics",
+  "tagline": "Drift velocity, Ohm's law, cells, Kirchhoff's laws, bridges and the potentiometer",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter explains how current flows in a conductor through drift velocity, mobility and relaxation time, derives Ohm's law and the expressions for resistivity and conductivity, treats the dependence of resistance on temperature, electrical energy and power, and then studies cells with internal resistance, their combinations, Kirchhoff's laws, the Wheatstone bridge, the metre bridge and the potentiometer.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Current Electricity, 14 marks together with Electrostatics"
+      },
+      {
+        "label": "Current",
+        "value": "I = neAv_d"
+      },
+      {
+        "label": "Resistivity",
+        "value": "ρ = m divided by ne²τ"
+      },
+      {
+        "label": "Cell",
+        "value": "V = ε − Ir; I = ε divided by (R + r)"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "flow",
+      "title": "Flow of current in conductors",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a metal the free electrons move randomly at high thermal speeds. An electric field adds a small average velocity in the direction opposite to the field, the drift velocity v_d. The current is I = neAv_d, where n is the number density of free electrons. The mean time between collisions is the relaxation time τ, and v_d = eEτ divided by m. Mobility is μ = v_d divided by E = eτ divided by m."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Ohm's law",
+              "meaning": "At constant temperature V = IR. The resistance is R = ρl divided by A, where ρ is the resistivity, m divided by ne²τ."
+            },
+            {
+              "term": "Conductivity",
+              "meaning": "σ = 1 divided by ρ = ne²τ divided by m. In vector form the current density is J = σE."
+            },
+            {
+              "term": "Temperature dependence",
+              "meaning": "For metals ρ increases with T because τ falls; for semiconductors ρ falls with T because n rises; alloys such as manganin have almost constant ρ."
+            },
+            {
+              "term": "Power and energy",
+              "meaning": "P = VI = I²R = V² divided by R and E = Pt. One commercial unit is 1 kWh = 3.6 × 10⁶ J."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "V–I graph of an ohmic conductor is a straight line through the origin; a diode or a filament lamp gives a curve.",
+            "On stretching a wire to n times its length at constant volume, the resistance becomes n² times.",
+            "R_t = R₀(1 + αt) for the variation of resistance with temperature."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the drift velocity for 2 A through a 1 mm² copper wire (n = 8.5 × 10²⁸).",
+              "note": "v_d = 2 divided by (8.5 × 10²⁸ × 1.6 × 10⁻¹⁹ × 10⁻⁶) = 1.47 × 10⁻⁴ m per s."
+            },
+            {
+              "text": "A 100 W and a 25 W bulb (220 V rated) are in series on 220 V. Find the power in each.",
+              "note": "R₁ = 484 ohm, R₂ = 1936 ohm, I = 1/11 A, so 4 W and 16 W; the 25 W bulb glows brighter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cells",
+      "title": "Cells and Kirchhoff's laws",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A cell has an emf ε, the potential difference across its terminals on open circuit, and an internal resistance r. With a current I the terminal potential difference is V = ε − Ir and I = ε divided by (R + r). Kirchhoff's junction rule (charge conservation) states that ΣI = 0 at a junction, and the loop rule (energy conservation) states that the sum of the potential changes around a closed loop is zero."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "n identical cells in series: ε_eq = nε, r_eq = nr, I = nε divided by (R + nr).",
+            "m identical cells in parallel: ε_eq = ε, r_eq = r divided by m.",
+            "Mixed grouping (m rows of n cells): I = mnε divided by (mR + nr), maximum when R = nr divided by m.",
+            "Two cells in parallel: ε_eq = (ε₁r₂ + ε₂r₁) divided by (r₁ + r₂) and r_eq = r₁r₂ divided by (r₁ + r₂).",
+            "Going across a resistor in the direction of the current is a fall of IR; going from the negative to the positive terminal of a cell is a rise of ε."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A 1.5 V cell of internal resistance 0.5 ohm drives a 2.5 ohm resistor. Find I and V.",
+              "note": "I = 1.5 divided by 3 = 0.5 A and V = 1.25 V."
+            },
+            {
+              "text": "A 9 V battery drives 1 ohm in series with 6 ohm and 3 ohm in parallel. Find the branch currents.",
+              "note": "Total 3 ohm, I = 3 A; the branch currents are 1 A and 2 A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bridges",
+      "title": "Wheatstone bridge, metre bridge and potentiometer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Wheatstone bridge is balanced when P divided by Q = R divided by S, so that no current flows in the galvanometer. The metre bridge is a Wheatstone bridge with a uniform 100 cm wire for two arms, so X divided by S = l divided by (100 − l). The potentiometer uses the potential drop along a uniform wire, which is proportional to the length, to measure potential differences without drawing current at balance."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Potential gradient k = (potential difference across the wire) divided by (length of the wire), in V per m.",
+            "Comparison of emfs: ε₁ divided by ε₂ = l₁ divided by l₂.",
+            "Internal resistance of a cell: r = R (l₁ − l₂) divided by l₂, where l₁ is the open-circuit balance length and l₂ is the balance length with R across the cell.",
+            "The sensitivity of a potentiometer is raised by reducing the potential gradient, for example by using a longer wire or a smaller current."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find S when P = 10, Q = 20, R = 30 ohm in a balanced bridge.",
+              "note": "S = QR divided by P = 60 ohm."
+            },
+            {
+              "text": "A cell balances at 75 cm and at 60 cm with a 9 ohm resistance across it. Find r.",
+              "note": "r = 9 × 15 divided by 60 = 2.25 ohm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I = neAv_d, with v_d = eEτ divided by m and mobility μ = eτ divided by m.",
+    "Ohm's law V = IR follows from the free electron theory; ρ = m divided by ne²τ and σ = 1 divided by ρ.",
+    "Resistance of metals rises with temperature, of semiconductors falls, of manganin hardly changes.",
+    "P = VI = I²R = V² divided by R; 1 kWh = 3.6 × 10⁶ J.",
+    "V = ε − Ir; I = ε divided by (R + r); the cell's short-circuit current is ε divided by r.",
+    "Kirchhoff's junction rule is charge conservation and the loop rule is energy conservation.",
+    "Wheatstone bridge balance P divided by Q = R divided by S; metre bridge X = S l divided by (100 − l).",
+    "Potentiometer: ε₁ divided by ε₂ = l₁ divided by l₂ and r = R (l₁ − l₂) divided by l₂."
+  ],
+  "examFocus": [
+    "The derivations of Ohm's law from free electron theory and of I = ε divided by (R + r) from energy conservation are standard questions.",
+    "Show the loop equations with signs in every Kirchhoff's law problem.",
+    "For bridge problems measure the length from the end of the wire next to the unknown resistance.",
+    "State why the potentiometer draws no current at balance and how its sensitivity is raised."
+  ],
+  "vocabulary": [
+    {
+      "word": "Drift velocity",
+      "meaning": "The small average velocity of free electrons under an electric field."
+    },
+    {
+      "word": "Relaxation time",
+      "meaning": "The average time between successive collisions of an electron."
+    },
+    {
+      "word": "Resistivity",
+      "meaning": "The resistance of a conductor of unit length and unit cross-section."
+    },
+    {
+      "word": "Internal resistance",
+      "meaning": "The resistance of the electrolyte and electrodes inside a cell."
+    },
+    {
+      "word": "Terminal potential difference",
+      "meaning": "The potential difference between a cell's terminals while it delivers current."
+    },
+    {
+      "word": "Potential gradient",
+      "meaning": "The fall of potential per unit length along a potentiometer wire."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-ce-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A current flows through a copper wire. If the cross-section of the wire is doubled for the same current, the drift velocity of the electrons:",
+      "options": [
+        "is doubled",
+        "is halved",
+        "remains the same",
+        "becomes four times"
+      ],
+      "correctIndex": 1,
+      "answer": "is halved",
+      "explanation": "I = nAev_d. For the same current and the same material, v_d is inversely proportional to the area A, so doubling the area halves the drift velocity.",
+      "commonMistake": "Saying that the speed increases with area, forgetting that the same current is spread over a larger area."
+    },
+    {
+      "id": "isc-12-phy-q-ce-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "As the temperature of a metallic conductor rises, its resistivity:",
+      "options": [
+        "decreases",
+        "increases",
+        "remains constant",
+        "becomes zero"
+      ],
+      "correctIndex": 1,
+      "answer": "increases",
+      "explanation": "A higher temperature makes the ions vibrate more, so the electrons collide more often and the relaxation time τ falls. Since ρ = m divided by ne²τ, the resistivity increases.",
+      "commonMistake": "Choosing decreases, which is the behaviour of a semiconductor."
+    },
+    {
+      "id": "isc-12-phy-q-ce-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A wire of resistance R is uniformly stretched to twice its length. Its new resistance is:",
+      "options": [
+        "half of R",
+        "R itself",
+        "twice R",
+        "four times R"
+      ],
+      "correctIndex": 3,
+      "answer": "four times R",
+      "explanation": "The volume stays constant, so doubling the length halves the area. R = ρl divided by A becomes ρ(2l) divided by (A divided by 2) = 4R.",
+      "commonMistake": "Choosing twice R, which allows for the longer length but not for the thinner area."
+    },
+    {
+      "id": "isc-12-phy-q-ce-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A cell of emf ε and internal resistance r is connected to an external resistance R. The terminal potential difference is:",
+      "options": [
+        "ε plus Ir",
+        "ε minus Ir",
+        "ε alone",
+        "Ir alone"
+      ],
+      "correctIndex": 1,
+      "answer": "ε minus Ir",
+      "explanation": "The potential drop across the internal resistance is Ir, so the terminal potential difference V = ε − Ir when the cell is delivering current.",
+      "commonMistake": "Writing ε + Ir, which would apply while the cell is being charged."
+    },
+    {
+      "id": "isc-12-phy-q-ce-05",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Wheatstone bridge with arms P, Q, R and S is balanced when:",
+      "options": [
+        "PQ = RS",
+        "P divided by Q = R divided by S",
+        "P + Q = R + S",
+        "P divided by R = S divided by Q"
+      ],
+      "correctIndex": 1,
+      "answer": "P divided by Q = R divided by S",
+      "explanation": "At balance no current passes through the galvanometer, and the potentials of the two middle points are equal, which gives P divided by Q = R divided by S.",
+      "commonMistake": "Choosing the cross-product PQ = RS."
+    },
+    {
+      "id": "isc-12-phy-q-ce-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A potentiometer is preferred to a voltmeter for measuring the emf of a cell because at balance the potentiometer:",
+      "options": [
+        "has a larger range",
+        "draws no current from the cell",
+        "has a lower resistance",
+        "gives the terminal potential difference"
+      ],
+      "correctIndex": 1,
+      "answer": "draws no current from the cell",
+      "explanation": "At the null point no current flows through the cell, so there is no potential drop across its internal resistance and the potentiometer measures the true emf.",
+      "commonMistake": "Saying that the potentiometer has a low resistance. A voltmeter of any finite resistance draws some current."
+    },
+    {
+      "id": "isc-12-phy-q-ce-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of mobility of charge carriers is ______.",
+      "answer": "m² per V s",
+      "explanation": "Mobility is drift velocity per unit electric field, μ = v_d divided by E, so its unit is (m per s) divided by (V per m) = m² per V s.",
+      "commonMistake": "Writing m per s, which is the unit of speed."
+    },
+    {
+      "id": "isc-12-phy-q-ce-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In a balanced Wheatstone bridge the current through the galvanometer is ______.",
+      "answer": "zero",
+      "explanation": "Balance means that the two middle points are at the same potential, so no current flows through the galvanometer between them.",
+      "commonMistake": "Writing a maximum."
+    },
+    {
+      "id": "isc-12-phy-q-ce-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State Ohm's law. Name one ohmic and one non-ohmic conductor and describe the V–I graph of each.",
+      "answer": "Ohm's law: at constant temperature the current through a conductor is directly proportional to the potential difference across it, V = IR. A metallic wire is ohmic and its V–I graph is a straight line through the origin, whose slope gives the resistance. A junction diode (or a filament lamp) is non-ohmic, and its V–I graph is a curve, not a straight line.",
+      "explanation": "Ohm's law is true only if the temperature and the physical conditions stay constant.",
+      "commonMistake": "Saying that Ohm's law is true for every conductor."
+    },
+    {
+      "id": "isc-12-phy-q-ce-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define drift velocity, relaxation time and mobility. How are drift velocity and mobility related?",
+      "answer": "Drift velocity is the average velocity with which free electrons move in a conductor under an electric field. Relaxation time τ is the average time between two successive collisions of an electron. Mobility is the drift velocity per unit electric field, μ = v_d divided by E. Since v_d = (eE divided by m)τ, μ = eτ divided by m.",
+      "explanation": "Drift velocity is very small, of the order of 10⁻⁴ m per s, even though the current appears at once.",
+      "commonMistake": "Confusing drift velocity with the random thermal velocity of the electrons."
+    },
+    {
+      "id": "isc-12-phy-q-ce-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How does the resistance of (a) a metal, (b) a semiconductor and (c) an alloy such as manganin vary with temperature? Give the reason in each case.",
+      "answer": "(a) A metal: resistance increases with temperature, because the more violent vibration of the ions shortens the relaxation time. (b) A semiconductor: resistance decreases as temperature rises, because more electrons are freed and the number density n increases much faster than τ decreases. (c) An alloy such as manganin or constantan: the resistance changes very little, since its temperature coefficient is very small, so it is used in standard resistors and resistance boxes.",
+      "explanation": "In a semiconductor the number of carriers rises with temperature, while in a metal it stays almost constant.",
+      "commonMistake": "Giving the semiconductor the metal's behaviour."
+    },
+    {
+      "id": "isc-12-phy-q-ce-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between the emf and the terminal potential difference of a cell. Write the relation between them.",
+      "answer": "The emf is the potential difference between the terminals of the cell when no current is drawn (open circuit); it is the work done per unit charge by the cell in moving charge through the whole circuit. The terminal potential difference is the potential difference between the terminals when the cell delivers current. It is less than the emf by the drop across the internal resistance, V = ε − Ir. When the cell is short-circuited V = 0 and the current is ε divided by r.",
+      "explanation": "The emf is not a force. It is energy per unit charge supplied by the cell.",
+      "commonMistake": "Saying that the terminal potential difference can exceed the emf of a discharging cell."
+    },
+    {
+      "id": "isc-12-phy-q-ce-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Kirchhoff's laws. State the conservation law on which each is based.",
+      "answer": "Junction rule: the algebraic sum of the currents at a junction is zero, which means that the total current entering a junction equals the total current leaving it. It is based on the conservation of charge. Loop rule: the algebraic sum of the changes in potential around any closed loop is zero, ΣIR + Σε = 0 with signs taken in the direction of travel. It is based on the conservation of energy.",
+      "explanation": "Going down with the current across a resistor is a fall in potential, ΔV = −IR; going from the negative to the positive terminal of a cell is a rise, +ε.",
+      "commonMistake": "Interchanging the two laws, or missing signs in the loop equation."
+    },
+    {
+      "id": "isc-12-phy-q-ce-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Why is a potentiometer preferred to a voltmeter? How can the sensitivity of a potentiometer be increased?",
+      "answer": "At balance, a potentiometer draws no current from the cell being tested, so it measures the emf itself; a voltmeter draws some current and reads less than the emf. The sensitivity is increased by reducing the potential gradient along the wire, which is done by increasing the length of the wire or by reducing the current in it with a rheostat. A smaller gradient gives a larger balancing length for the same emf, which is more precise.",
+      "explanation": "The current in the main wire must be kept constant, or the potential gradient would change.",
+      "commonMistake": "Increasing the current in the potentiometer wire, which makes the gradient steeper and the balance length shorter."
+    },
+    {
+      "id": "isc-12-phy-q-ce-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Using the free electron theory of conduction, obtain the relation I = n e A v_d. Hence derive Ohm's law and obtain expressions for the conductivity σ and the resistivity ρ of a conductor.",
+      "answer": "Let a conductor of area A have n free electrons per unit volume, each of charge e. In time t the electrons that cross a section are in a length v_d t, so the charge crossing is neAv_d t and I = neAv_d. Between collisions an electron in a field E has acceleration a = eE divided by m, and with average time τ between collisions its drift velocity is v_d = aτ = eEτ divided by m. Then I = (ne²τ divided by m) A E. For a length l, E = V divided by l, so V = (ml divided by ne²τA) I. Since the quantity in brackets is constant at a given temperature, V ∝ I, which is Ohm's law, with R = (m divided by ne²τ)(l divided by A). Hence ρ = m divided by ne²τ and σ = 1 divided by ρ = ne²τ divided by m. The current density J = I divided by A = σE.",
+      "explanation": "The resistivity depends on the material and temperature through n and τ, and not on the dimensions.",
+      "commonMistake": "Writing the drift velocity as the product of the acceleration and the time for which the electron has been moving since the field was switched on."
+    },
+    {
+      "id": "isc-12-phy-q-ce-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the relation I = ε divided by (R + r) for a cell of emf ε and internal resistance r connected to an external resistance R, using the conservation of energy. Deduce V = ε − Ir.",
+      "answer": "In a time dt the cell moves a charge dq = I dt through the circuit. The work done by the cell is ε dq = εI dt. The energy dissipated as heat is I²R dt in the external resistor and I²r dt in the internal resistance. By conservation of energy εI dt = I²R dt + I²r dt, so ε = I(R + r) and I = ε divided by (R + r). The terminal potential difference is the potential difference across R: V = IR = ε − Ir. The term Ir is the back emf, the drop across the internal resistance, which acts against ε.",
+      "explanation": "The external work and the internal heat together use up the cell's energy.",
+      "commonMistake": "Leaving out the internal resistance in the denominator."
+    },
+    {
+      "id": "isc-12-phy-q-ce-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the formulae for the current in a circuit when n identical cells, each of emf ε and internal resistance r, are connected to an external resistance R (a) in series, (b) in parallel, and (c) in a mixed grouping of m rows with n cells in each row.",
+      "answer": "(a) Series: the emfs add and so do the internal resistances, ε_eq = nε and r_eq = nr, so I = nε divided by (R + nr). (b) Parallel (m cells): the emf stays ε, and the internal resistances are in parallel, r_eq = r divided by m, so I = ε divided by (R + r divided by m) = mε divided by (mR + r). (c) Mixed grouping: each row has emf nε and resistance nr, and the m rows are in parallel, so ε_eq = nε and r_eq = nr divided by m. I = nε divided by (R + nr divided by m) = mnε divided by (mR + nr). The current is greatest when R = nr divided by m, that is, when the external resistance equals the equivalent internal resistance.",
+      "explanation": "A series grouping suits a large external resistance and a parallel grouping suits a small one.",
+      "commonMistake": "Adding the emfs of cells that are connected in parallel."
+    },
+    {
+      "id": "isc-12-phy-q-ce-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Using Kirchhoff's laws, obtain the condition of balance of a Wheatstone bridge. Describe how a metre bridge is a modified form of it and obtain the expression for an unknown resistance.",
+      "answer": "In a bridge with arms P, Q, R and S, a battery between the junctions A and C and a galvanometer between B and D, a current I₁ flows through P and Q, and I₂ through R and S when the galvanometer shows no deflection. Then the potentials of B and D are equal, so I₁P = I₂R and I₁Q = I₂S. Dividing, P divided by Q = R divided by S. In a metre bridge, P and Q are replaced by the two parts of a uniform 100 cm wire. An unknown resistance X is in one gap and a known resistance S in the other, and the jockey is moved to find the null point at a distance l from the end near X. The resistances of the wire parts are proportional to their lengths, so X divided by S = l divided by (100 − l), and X = S l divided by (100 − l).",
+      "explanation": "A wire of uniform cross-section makes the resistance proportional to length.",
+      "commonMistake": "Measuring the lengths from the wrong end of the wire, which inverts the ratio."
+    },
+    {
+      "id": "isc-12-phy-q-ce-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "State the principle of a potentiometer. Explain how it can be used (a) to compare the emfs of two cells and (b) to determine the internal resistance of a cell.",
+      "answer": "Principle: when a steady current flows through a uniform wire, the potential difference between two points is proportional to the length of wire between them, V = k l, where k is the potential gradient. (a) Comparing emfs: connect each cell in turn so that its positive terminal is at the end of the wire connected to the driver cell's positive terminal and find the balance lengths l₁ and l₂. Then ε₁ divided by ε₂ = l₁ divided by l₂. (b) Internal resistance: find the balance length l₁ for the cell on open circuit, so ε = kl₁. Connect a known resistance R across the cell and find the balance length l₂, so V = kl₂. Since ε divided by V = (R + r) divided by R, we get r = R (l₁ − l₂) divided by l₂.",
+      "explanation": "The emf of the driving cell must be greater than the emfs being measured.",
+      "commonMistake": "Interchanging l₁ and l₂ in the expression for r."
+    },
+    {
+      "id": "isc-12-phy-q-ce-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A copper wire of cross-section 1 mm² carries a current of 2 A. Find the drift velocity of the electrons, given that copper has 8.5 × 10²⁸ free electrons per m³ and e = 1.6 × 10⁻¹⁹ C.",
+      "answer": "v_d = I divided by neA = 2 divided by (8.5 × 10²⁸ × 1.6 × 10⁻¹⁹ × 10⁻⁶) = 2 divided by 13600 = 1.47 × 10⁻⁴ m per s.",
+      "explanation": "Convert 1 mm² to 10⁻⁶ m² before substituting.",
+      "commonMistake": "Using 1 for the area, which gives a wrong power of ten."
+    },
+    {
+      "id": "isc-12-phy-q-ce-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Find the resistance of a copper wire 2 m long and of cross-section 1 mm². The resistivity of copper is 1.7 × 10⁻⁸ ohm m. What is its resistance if the wire is uniformly stretched to twice its length?",
+      "answer": "R = ρl divided by A = 1.7 × 10⁻⁸ × 2 divided by 10⁻⁶ = 0.034 ohm. When the length is doubled the area halves, so the resistance becomes 4 times, 4 × 0.034 = 0.136 ohm.",
+      "explanation": "Volume constant means that length and area change in opposite ways.",
+      "commonMistake": "Doubling the resistance only."
+    },
+    {
+      "id": "isc-12-phy-q-ce-22",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A 100 W bulb and a 25 W bulb, both rated at 220 V, are connected in series across a 220 V supply. Find the power dissipated in each. Which glows brighter?",
+      "answer": "R₁ = V² divided by P = 220² divided by 100 = 484 ohm; R₂ = 220² divided by 25 = 1936 ohm. Total = 2420 ohm, so I = 220 divided by 2420 = 1/11 A. Power in the 100 W bulb = I²R₁ = 484 divided by 121 = 4 W. Power in the 25 W bulb = 1936 divided by 121 = 16 W. The 25 W bulb glows brighter, because in a series circuit the same current gives more power in the larger resistance.",
+      "explanation": "In series the bulb with the higher resistance (the lower rating) glows brighter.",
+      "commonMistake": "Assuming that the higher-rated bulb always glows brighter."
+    },
+    {
+      "id": "isc-12-phy-q-ce-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "An electric heater of 2 kW is used for 3 hours every day. Find the energy consumed in a day in kWh and in joule, and the cost if one unit costs ₹ 6.",
+      "answer": "Energy = 2 kW × 3 h = 6 kWh. In joule, 6 × 3.6 × 10⁶ = 2.16 × 10⁷ J. Cost = 6 × 6 = ₹ 36.",
+      "explanation": "One kWh is one commercial unit and equals 3.6 × 10⁶ J.",
+      "commonMistake": "Using watts instead of kilowatts for the power."
+    },
+    {
+      "id": "isc-12-phy-q-ce-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "The resistance of a coil is 10 ohm at 0 °C. Find its resistance at 50 °C if the temperature coefficient of resistance is 4 × 10⁻³ per °C.",
+      "answer": "R_t = R₀(1 + αt) = 10 × (1 + 4 × 10⁻³ × 50) = 10 × 1.2 = 12 ohm.",
+      "explanation": "The coefficient α is the fractional change of resistance per degree.",
+      "commonMistake": "Forgetting to add 1 inside the bracket, which gives 2 ohm."
+    },
+    {
+      "id": "isc-12-phy-q-ce-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A cell of emf 1.5 V and internal resistance 0.5 ohm is connected to a resistor of 2.5 ohm. Find the current, the terminal potential difference and the current if the cell is short-circuited.",
+      "answer": "I = ε divided by (R + r) = 1.5 divided by 3 = 0.5 A. V = IR = 0.5 × 2.5 = 1.25 V, which is 1.5 − 0.5 × 0.5. The short-circuit current is ε divided by r = 1.5 divided by 0.5 = 3 A.",
+      "explanation": "The terminal potential difference is less than the emf by Ir = 0.25 V.",
+      "commonMistake": "Using R alone in the denominator."
+    },
+    {
+      "id": "isc-12-phy-q-ce-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Four identical cells, each of emf 1.5 V and internal resistance 0.2 ohm, are connected in series to a resistor of 5.2 ohm. Find the current. Also find the emf and internal resistance of a parallel combination of two cells, one of emf 2 V and internal resistance 1 ohm and another of emf 1.5 V and internal resistance 0.5 ohm.",
+      "answer": "Series: ε = 4 × 1.5 = 6 V and r = 4 × 0.2 = 0.8 ohm, so I = 6 divided by (5.2 + 0.8) = 1 A. For two unequal cells in parallel with the same polarity, ε_eq = (ε₁r₂ + ε₂r₁) divided by (r₁ + r₂) = (2 × 0.5 + 1.5 × 1) divided by 1.5 = 5/3 V, and r_eq = r₁r₂ divided by (r₁ + r₂) = 0.5 divided by 1.5 = 1/3 ohm.",
+      "explanation": "The parallel formula for unequal cells weights each emf by the other cell's internal resistance.",
+      "commonMistake": "Taking the average of the two emfs, which gives 1.75 V."
+    },
+    {
+      "id": "isc-12-phy-q-ce-27",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A battery of emf 9 V and negligible internal resistance is connected to a resistor of 1 ohm in series with a parallel combination of 6 ohm and 3 ohm. Use Kirchhoff's laws to find the current in each resistor.",
+      "answer": "The parallel combination is 6 × 3 divided by 9 = 2 ohm, so the total resistance is 1 + 2 = 3 ohm and the main current is I = 9 divided by 3 = 3 A. The potential difference across the parallel part is 3 × 2 = 6 V. So the current in 6 ohm = 6 divided by 6 = 1 A and in 3 ohm = 6 divided by 3 = 2 A. Junction rule: 1 + 2 = 3 A. Loop rule: 9 − 3 × 1 − 1 × 6 = 0.",
+      "explanation": "Check the answer with both rules: currents add at the junction and the potential drops add up to the emf.",
+      "commonMistake": "Dividing the main current equally between the two parallel resistors."
+    },
+    {
+      "id": "isc-12-phy-q-ce-28",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "In a Wheatstone bridge P = 10 ohm, Q = 20 ohm and R = 30 ohm, and the bridge is balanced. Find S. In a metre bridge an unknown resistance X in the left gap is balanced at 40 cm from the left end against a 12 ohm resistance in the right gap. Find X.",
+      "answer": "Balance condition P divided by Q = R divided by S, so S = QR divided by P = 20 × 30 divided by 10 = 60 ohm. For the metre bridge, X divided by 12 = 40 divided by (100 − 40) = 40 divided by 60, so X = 12 × 2/3 = 8 ohm.",
+      "explanation": "In the metre bridge the unknown resistance goes with the length measured from its own end.",
+      "commonMistake": "Using 40 divided by 100 instead of 40 divided by 60."
+    },
+    {
+      "id": "isc-12-phy-q-ce-29",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A potentiometer wire of length 4 m and resistance 8 ohm is connected in series with a 3 V cell of negligible resistance and a 4 ohm resistor. Find the potential gradient. A cell balances at 75 cm on open circuit and at 60 cm when a 9 ohm resistance is connected across it. Find its internal resistance.",
+      "answer": "Current I = 3 divided by (8 + 4) = 0.25 A. The potential difference across the wire is 0.25 × 8 = 2 V, so the gradient is 2 divided by 4 = 0.5 V per m. Internal resistance r = R (l₁ − l₂) divided by l₂ = 9 × (75 − 60) divided by 60 = 135 divided by 60 = 2.25 ohm.",
+      "explanation": "Only the part of the circuit's resistance that is in series with the wire decides the current.",
+      "commonMistake": "Using 3 V as the potential difference across the wire."
+    }
+  ]
+}

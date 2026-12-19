@@ -6,8 +6,8 @@ Figures below are measured from the content tree, not estimated. Regenerate with
 The point of this file is that "a subject page exists" is **not** the same as "a subject is
 ready to study". Only Tier 1 has content a student can actually use.
 
-Current totals: **3 boards · 6 classes · 75 registered subjects · 63 published chapters ·
-135 planned chapters · 59 subjects awaiting syllabus verification · 1232 questions · 0 errors.**
+Current totals: **3 boards · 6 classes · 75 registered subjects · 77 published chapters ·
+135 planned chapters · 58 subjects awaiting syllabus verification · 1589 questions · 0 errors.**
 (Every Tier 1 chapter is published, so no Tier 1 subject has a planned chapter left; the table
 below covers all 135 remaining planned chapters.)
 
@@ -20,11 +20,14 @@ below covers all 135 remaining planned chapters.)
 | ICSE | IX | History & Civics | 14 | 168 |
 | ICSE | IX | Physics | 9 | 234 |
 | ICSE | X | Physics | 11 (8 baseline + 3 supplementary) | 285 |
+| ISC | XII | Physics | 14 | 357 |
 
 All of the above carry recorded syllabus baselines in their `subject.json`. The History & Civics,
 Mathematics and Physics baselines are `official-verified` (CISCE ICSE Examination Year 2027).
 The English baseline is `repository-baseline`, taken from the repository's own data file — see
 `docs/LEGACY_CONTENT_REVIEW.md`.
+
+**ISC XII Physics is a draft built from screenshots.** All 14 chapters have `reviewStatus: "draft"`. The syllabus baseline (theory 70 marks, 9 units) was read from screenshots of pages 12-23 of the CISCE ISC Physics XI/XII PDF supplied by the BoardPrep owner, which was opened from a third-party mirror and not from cisce.org; a few lines at page edges were cut off, the exam year 2027 is carried over from the existing manifest and was not visible in the screenshots, and the practical work is not covered. The Electronic Devices chapter follows the manifest blurb (semiconductors, p-n junction, rectifiers, LED, Zener diode); logic gates and transistors are not included because they could not be confirmed. Questions are original practice (`origin: "practice"`); arithmetic is checked by `npm run verify:math`, physics concepts need a teacher's read-through.
 
 **ICSE X Physics is a draft.** All 11 chapters have `reviewStatus: "draft"` and need a teacher's
 read-through; the scripts check arithmetic and structure, not physics concepts or exam wording.

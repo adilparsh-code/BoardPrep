@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-electronic-devices",
+  "title": "Electronic Devices",
+  "kind": "physics",
+  "tagline": "Semiconductors, the p-n junction, rectifiers, the Zener diode and the LED",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers the energy bands in solids and the classification of conductors, insulators and semiconductors, intrinsic and extrinsic semiconductors with n-type and p-type doping, the p-n junction with the depletion region and barrier potential, the forward and reverse bias characteristics, the half wave and full wave rectifiers with the capacitor filter, the Zener diode as a voltage regulator and the light emitting diode.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Electronic Devices, 7 marks"
+      },
+      {
+        "label": "Mass action law",
+        "value": "n_e n_h = n_i²"
+      },
+      {
+        "label": "Barrier potential",
+        "value": "Si 0.7 V, Ge 0.3 V"
+      },
+      {
+        "label": "Ripple frequency",
+        "value": "Full wave rectifier: twice the input frequency"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "bands",
+      "title": "Semiconductors and doping",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In terms of energy bands, conductors have overlapping bands, insulators have a gap above about 3 eV and semiconductors have a gap below about 3 eV (Si 1.1 eV, Ge 0.67 eV). In an intrinsic semiconductor n_e = n_h = n_i and the conductivity rises with temperature. Doping with a pentavalent donor gives an n-type semiconductor and with a trivalent acceptor a p-type semiconductor, with n_e n_h = n_i²."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The majority carriers are electrons in n-type and holes in p-type.",
+            "Both types are electrically neutral."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find n_h for n_i = 1.5 × 10¹⁶ and n_e = 4.5 × 10²¹ per m³.",
+              "note": "n_h = n_i² divided by n_e = 5 × 10¹⁰ per m³."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "junction",
+      "title": "p-n junction diode",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At a p-n junction the diffusion of the carriers makes a depletion region and a barrier potential, about 0.7 V for Si and 0.3 V for Ge. In forward bias the region narrows and a large current flows beyond the knee voltage; in reverse bias it widens and only a small minority carrier current flows."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Forward current is due to the majority carriers and reverse current to the minority carriers.",
+            "The characteristic of the diode is not linear."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A Si diode is in series with 430 Ω and 5 V. Find I.",
+              "note": "I = (5 − 0.7) divided by 430 = 10 mA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devices",
+      "title": "Rectifier, Zener diode and LED",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A half wave rectifier gives a ripple of the same frequency as the input and a full wave rectifier gives twice that frequency; a capacitor smooths the output. A Zener diode in reverse breakdown holds the voltage steady and is used as a regulator with a series resistor. An LED is a forward biased p-n junction of a direct gap semiconductor which emits light of energy equal to the band gap."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The ripple frequency is 50 Hz for a half wave and 100 Hz for a full wave rectifier at 50 Hz mains.",
+            "In a Zener regulator the series current is the sum of the Zener and the load currents."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the band gap for an LED of 620 nm.",
+              "note": "1240 divided by 620 = 2.0 eV."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Band gap: conductor zero or overlapping, semiconductor below about 3 eV, insulator above about 3 eV.",
+    "Donor impurities give n-type and acceptor impurities give p-type semiconductors; both are neutral.",
+    "Forward bias narrows the depletion region, reverse bias widens it.",
+    "The full wave rectifier gives a ripple of twice the input frequency.",
+    "The Zener diode works in reverse breakdown; the LED works in forward bias."
+  ],
+  "examFocus": [
+    "Draw clear circuit diagrams with the waveforms for the half wave and the full wave rectifiers.",
+    "Explain the depletion region in the steps: diffusion, recombination, ions, field and barrier potential.",
+    "In numericals with diodes, subtract the diode drop before applying Ohm's law.",
+    "The scope here follows the syllabus blurb: semiconductors, p-n junction, rectifiers, LED and Zener diode."
+  ],
+  "vocabulary": [
+    {
+      "word": "Depletion region",
+      "meaning": "The region near the junction without mobile charge carriers."
+    },
+    {
+      "word": "Doping",
+      "meaning": "Adding a small amount of impurity to a semiconductor."
+    },
+    {
+      "word": "Barrier potential",
+      "meaning": "The potential difference across the depletion region."
+    },
+    {
+      "word": "Ripple",
+      "meaning": "The variation of the output of a rectifier from a steady value."
+    },
+    {
+      "word": "Zener breakdown",
+      "meaning": "The sharp rise in the reverse current at the Zener voltage."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-ed-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The energy gap between the valence band and the conduction band of a good insulator is:",
+      "options": [
+        "zero",
+        "about 1 eV",
+        "greater than about 3 eV",
+        "about 0.1 eV"
+      ],
+      "correctIndex": 2,
+      "answer": "greater than about 3 eV",
+      "explanation": "In an insulator the gap is large, greater than about 3 eV, so at room temperature almost no electron can be excited to the conduction band. In a semiconductor it is less than about 3 eV (1.1 eV for silicon) and in a conductor the bands overlap or there is no gap.",
+      "commonMistake": "Choosing about 1 eV, which is the gap of a semiconductor like silicon."
+    },
+    {
+      "id": "isc-12-phy-q-ed-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "With an increase of temperature, the resistance of a pure semiconductor:",
+      "options": [
+        "increases",
+        "decreases",
+        "remains the same",
+        "first increases and then decreases"
+      ],
+      "correctIndex": 1,
+      "answer": "decreases",
+      "explanation": "At a higher temperature more electrons are excited to the conduction band, leaving holes in the valence band, so the number of charge carriers increases rapidly and the resistance decreases, which is opposite to that of a metal.",
+      "commonMistake": "Giving the behaviour of a metal, whose resistance increases because of more frequent collisions."
+    },
+    {
+      "id": "isc-12-phy-q-ed-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A semiconductor doped with a pentavalent impurity such as phosphorus is:",
+      "options": [
+        "an n-type semiconductor",
+        "a p-type semiconductor",
+        "an intrinsic semiconductor",
+        "an insulator"
+      ],
+      "correctIndex": 0,
+      "answer": "an n-type semiconductor",
+      "explanation": "Phosphorus has five valence electrons; four form bonds with the silicon atoms and the fifth is almost free. The majority carriers are electrons, so it is an n-type semiconductor, and the impurity is a donor.",
+      "commonMistake": "Confusing the pentavalent donor with the trivalent acceptor which gives a p-type semiconductor."
+    },
+    {
+      "id": "isc-12-phy-q-ed-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The depletion region of a p-n junction diode becomes narrower when the diode is:",
+      "options": [
+        "forward biased",
+        "reverse biased",
+        "unbiased",
+        "connected to an a.c. supply only"
+      ],
+      "correctIndex": 0,
+      "answer": "forward biased",
+      "explanation": "In forward bias, the external field opposes the junction field, the majority carriers are pushed towards the junction and the depletion region becomes thinner, so a large current flows. In reverse bias it becomes wider.",
+      "commonMistake": "Choosing reverse bias, where the region widens."
+    },
+    {
+      "id": "isc-12-phy-q-ed-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The frequency of the ripple in the output of a full wave rectifier for an input frequency of 50 Hz is:",
+      "options": [
+        "25 Hz",
+        "50 Hz",
+        "100 Hz",
+        "200 Hz"
+      ],
+      "correctIndex": 2,
+      "answer": "100 Hz",
+      "explanation": "A full wave rectifier makes both halves of each cycle of the input give an output pulse in the same direction, so the output has two pulses per input cycle and the ripple frequency is twice the input frequency, 100 Hz. For a half wave rectifier it is 50 Hz.",
+      "commonMistake": "Choosing 50 Hz, which is the ripple frequency of a half wave rectifier."
+    },
+    {
+      "id": "isc-12-phy-q-ed-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A Zener diode is used as a voltage regulator when it is:",
+      "options": [
+        "forward biased",
+        "reverse biased and operated in the breakdown region",
+        "unbiased",
+        "operated in the saturation region"
+      ],
+      "correctIndex": 1,
+      "answer": "reverse biased and operated in the breakdown region",
+      "explanation": "In the reverse breakdown region the voltage across a Zener diode remains almost constant at the Zener voltage while the current changes over a wide range, and this is used to keep the output voltage steady.",
+      "commonMistake": "Choosing forward bias, in which the diode behaves like an ordinary one."
+    },
+    {
+      "id": "isc-12-phy-q-ed-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In an intrinsic semiconductor the number of free electrons is ______ the number of holes.",
+      "answer": "equal to",
+      "explanation": "Every electron excited to the conduction band leaves one hole behind, so n_e = n_h = n_i. In extrinsic semiconductors n_e n_h = n_i².",
+      "commonMistake": "Writing greater than, which is true only for the n-type."
+    },
+    {
+      "id": "isc-12-phy-q-ed-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The barrier potential across the depletion region of a silicon p-n junction is about ______ volt.",
+      "answer": "0.7",
+      "explanation": "The barrier potential is about 0.7 V for silicon and about 0.3 V for germanium.",
+      "commonMistake": "Writing 0.3 V, which is for germanium."
+    },
+    {
+      "id": "isc-12-phy-q-ed-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between conductors, semiconductors and insulators on the basis of their energy bands.",
+      "answer": "In a conductor the valence band and the conduction band overlap, or the conduction band is partly filled, so electrons move freely and the resistivity is very low (10⁻² to 10⁻⁸ Ω m). In an insulator the forbidden gap is large, greater than about 3 eV, so the conduction band is empty at room temperature and the resistivity is very high (10¹¹ to 10¹⁹ Ω m). In a semiconductor the gap is small, less than about 3 eV (1.1 eV for Si and 0.67 eV for Ge), so some electrons are excited to the conduction band at room temperature, with the resistivity in between.",
+      "explanation": "A semiconductor behaves like an insulator at 0 K.",
+      "commonMistake": "Saying that the gap of a conductor is the largest."
+    },
+    {
+      "id": "isc-12-phy-q-ed-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is doping? Distinguish between an n-type and a p-type semiconductor.",
+      "answer": "Doping is the addition of a small amount of a suitable impurity to a pure semiconductor to increase its conductivity. In an n-type semiconductor a pentavalent impurity (P, As, Sb) gives free electrons: electrons are the majority carriers and holes the minority carriers. In a p-type semiconductor a trivalent impurity (B, Al, In) accepts electrons from the lattice and creates holes: holes are the majority carriers and electrons the minority carriers. Both types are electrically neutral.",
+      "explanation": "The doped crystal is neutral, because the impurity atoms are neutral as well.",
+      "commonMistake": "Saying that an n-type crystal is negatively charged."
+    },
+    {
+      "id": "isc-12-phy-q-ed-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain the formation of the depletion region and the barrier potential in an unbiased p-n junction.",
+      "answer": "Electrons from the n side diffuse to the p side and holes from the p side to the n side, because of the difference in the concentrations. The electrons and holes combine near the junction, leaving behind immobile positive donor ions on the n side and negative acceptor ions on the p side. This region with no mobile carriers is the depletion region. The ions set up an electric field, directed from the n side to the p side, and a potential difference called the barrier potential, which opposes the diffusion of more carriers, and an equilibrium is reached.",
+      "explanation": "The drift current due to the field is balanced by the diffusion current.",
+      "commonMistake": "Saying that the depletion region contains many free carriers."
+    },
+    {
+      "id": "isc-12-phy-q-ed-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Draw the I–V characteristics of a p-n junction diode and describe them.",
+      "answer": "In forward bias the current is very small until the applied voltage exceeds a threshold (knee) voltage of about 0.7 V for Si and 0.3 V for Ge, and then rises steeply, so the diode has a low forward resistance. In reverse bias a very small current of the order of microamperes (the reverse saturation current, due to the minority carriers) flows, nearly independent of the voltage until the breakdown voltage, after which the current increases suddenly. The diode thus conducts in one direction mainly, and the characteristic is not linear.",
+      "explanation": "The characteristics are not a straight line, so the diode does not obey Ohm's law.",
+      "commonMistake": "Saying that a large current flows in reverse bias."
+    },
+    {
+      "id": "isc-12-phy-q-ed-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How does an LED work? Name the conditions for its operation and state two advantages over an incandescent lamp.",
+      "answer": "An LED is a heavily doped p-n junction diode made of a direct band gap semiconductor such as GaAs, GaAsP or GaP, which is forward biased. Electrons and holes cross the junction, and recombination of the electrons in the conduction band with holes releases energy equal to the band gap as a photon, E = hν. The colour is decided by the band gap, λ = 1240 divided by E_g(eV) nm. Advantages: it works at a low voltage and a small current and uses little power, it responds quickly, has a long life and gives little heat.",
+      "explanation": "An LED emits light only under forward bias.",
+      "commonMistake": "Saying that an LED emits light when reverse biased."
+    },
+    {
+      "id": "isc-12-phy-q-ed-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain how a Zener diode is used as a voltage regulator.",
+      "answer": "A Zener diode of Zener voltage V_z is connected in reverse bias in parallel with the load, with a series resistor R to the unregulated supply. If the input voltage rises, more current flows through R and the Zener diode, and the extra voltage appears across R, keeping the output V_z. If the load current rises or the input falls, the Zener current falls so that the output stays almost constant. The Zener diode has to be in the breakdown region for the whole range of the input.",
+      "explanation": "The output is held at V_z only when the Zener current stays between its minimum and the maximum.",
+      "commonMistake": "Connecting the Zener diode in forward bias."
+    },
+    {
+      "id": "isc-12-phy-q-ed-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Draw the circuit of a full wave rectifier using two diodes (or a bridge) and explain its working. Draw the input and output waveforms and state the frequency of the output ripple.",
+      "answer": "In a centre tap full wave rectifier two diodes D₁ and D₂ are connected to the ends of the secondary of a centre tapped transformer and the load R_L is connected between the centre tap and the junction of the cathodes of the diodes. During the positive half cycle the end A is positive, D₁ is forward biased and conducts, and D₂ is reverse biased; the current flows through R_L in one direction. During the negative half cycle the end B is positive, D₂ conducts and D₁ is off; the current flows through R_L in the same direction as before. The output across R_L is therefore a series of pulses of the same polarity, in both half cycles, and its frequency is twice that of the input (100 Hz for a 50 Hz supply). A capacitor filter in parallel with R_L smooths it to give a steady d.c.",
+      "explanation": "In the bridge rectifier four diodes are used, two conducting in each half cycle, and no centre tap is needed.",
+      "commonMistake": "Showing the current through the load in opposite directions in the two half cycles."
+    },
+    {
+      "id": "isc-12-phy-q-ed-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the working of a half wave rectifier with a circuit diagram and waveforms. State why the output is pulsating and how a capacitor filter reduces the ripple.",
+      "answer": "A single diode is connected in series with the load R_L and the a.c. source. In the positive half cycle the diode is forward biased and the current flows through R_L; in the negative half cycle the diode is reverse biased and there is no current. The output across R_L is a series of pulses for the positive half cycles, with the same frequency as the input. It varies between zero and the peak value, so it is a pulsating d.c. A capacitor connected across R_L charges to the peak value when the diode conducts and discharges slowly through R_L while the diode is off, which fills the gaps between the pulses and reduces the ripple.",
+      "explanation": "The larger the capacitance and the load resistance, the slower the discharge and the smaller the ripple.",
+      "commonMistake": "Saying that the output of a half wave rectifier is a steady d.c."
+    },
+    {
+      "id": "isc-12-phy-q-ed-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the formation of the p-n junction and describe the action of the junction under forward and reverse bias, giving the changes in the width of the depletion region and the current.",
+      "answer": "A p-n junction is made from a p-type and an n-type region in one crystal. Electrons diffuse from the n side to the p side and holes the other way, forming the depletion region and the barrier potential V₀. In forward bias the p side is connected to the positive terminal; the applied voltage opposes V₀, the barrier is lowered and the depletion region is narrower, and the majority carriers cross the junction, giving a current of milliamperes which increases quickly with the voltage. In reverse bias the p side is connected to the negative terminal; the applied voltage adds to V₀, so the depletion region widens and the majority carrier current stops. A very small reverse current of microamperes flows because of the minority carriers.",
+      "explanation": "The forward current is by majority carriers and the reverse current by minority carriers.",
+      "commonMistake": "Taking the forward current as due to minority carriers."
+    },
+    {
+      "id": "isc-12-phy-q-ed-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Describe the I–V characteristics of a Zener diode and explain the mechanism of Zener and avalanche breakdown.",
+      "answer": "The Zener diode is a heavily doped p-n junction used in reverse bias. In forward bias it behaves like an ordinary diode. In reverse bias, a small leakage current flows up to the breakdown voltage V_z, where the current increases sharply while the voltage remains almost constant. In heavily doped diodes the depletion region is very thin (nanometres), and a reverse voltage of a few volts gives a very strong field, of the order of 10⁶ V per m, which pulls electrons out of the covalent bonds directly (Zener breakdown, below about 6 V). In lightly doped diodes at a higher voltage, the accelerated carriers ionise other atoms by collision and give an avalanche (avalanche breakdown).",
+      "explanation": "The Zener diode is designed for operation in the breakdown region without damage, if the power rating is not exceeded.",
+      "commonMistake": "Saying that the breakdown of a Zener diode destroys it."
+    },
+    {
+      "id": "isc-12-phy-q-ed-19",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A silicon diode is connected in forward bias in series with a 430 Ω resistor and a 5 V battery. Find the current in the circuit. Take the voltage drop across the diode as 0.7 V.",
+      "answer": "The voltage across the resistor is 5 − 0.7 = 4.3 V, so the current is I = 4.3 divided by 430 = 0.01 A = 10 mA.",
+      "explanation": "The drop across the silicon diode is subtracted from the supply voltage before Ohm's law is used for the resistor.",
+      "commonMistake": "Dividing 5 V by 430 Ω and ignoring the drop across the diode."
+    },
+    {
+      "id": "isc-12-phy-q-ed-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A Zener diode of Zener voltage 9 V is used to regulate the output from a 15 V supply with a series resistor of 300 Ω. The load resistance is 900 Ω. Find the current through the series resistor, the load current and the current through the Zener diode.",
+      "answer": "The voltage across the series resistor is 15 − 9 = 6 V, so the current through it is 6 divided by 300 = 20 mA. The load current is 9 divided by 900 = 10 mA. The current through the Zener diode is the difference, 20 − 10 = 10 mA.",
+      "explanation": "The current in the series resistor divides between the Zener diode and the load.",
+      "commonMistake": "Using the whole 15 V across the load."
+    },
+    {
+      "id": "isc-12-phy-q-ed-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A red LED emits light of wavelength 620 nm. Find the band gap of the semiconductor in eV, using hc = 1240 eV nm. If it is operated from a 5 V supply at a current of 20 mA with a forward drop of 2 V, find the series resistance needed.",
+      "answer": "E_g = hc divided by λ = 1240 divided by 620 = 2.0 eV. The voltage across the resistor is 5 − 2 = 3 V, so R = 3 divided by 0.02 = 150 Ω.",
+      "explanation": "The forward voltage of an LED is close to its band gap in volts.",
+      "commonMistake": "Forgetting the voltage across the LED when finding R."
+    },
+    {
+      "id": "isc-12-phy-q-ed-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "In a rectifier circuit, the a.c. input has a frequency of 50 Hz and a peak value of 10 V. State the frequency of the ripple in the output of a half wave and of a full wave rectifier. What is the peak output voltage of a half wave rectifier made with a silicon diode, taking a drop of 0.7 V?",
+      "answer": "The ripple frequency in a half wave rectifier is 50 Hz and in a full wave rectifier it is 100 Hz. The peak output voltage is 10 − 0.7 = 9.3 V.",
+      "explanation": "Each diode that conducts takes 0.7 V in the circuit.",
+      "commonMistake": "Taking the output frequency of the half wave rectifier as 100 Hz."
+    },
+    {
+      "id": "isc-12-phy-q-ed-23",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "In an n-type silicon sample the intrinsic carrier concentration is 1.5 × 10¹⁶ per m³ and the donor concentration is 4.5 × 10²¹ per m³. Find the concentration of the holes, assuming n_e is nearly equal to the donor concentration.",
+      "answer": "Using the law of mass action n_e n_h = n_i², n_h = n_i² divided by n_e = (1.5 × 10¹⁶)² divided by 4.5 × 10²¹ = 2.25 × 10³² divided by 4.5 × 10²¹ = 5 × 10¹⁰ per m³. The holes are much fewer than the electrons.",
+      "explanation": "Doping raises the majority carrier concentration and lowers the minority carrier concentration.",
+      "commonMistake": "Taking the hole concentration as equal to n_i."
+    }
+  ]
+}
