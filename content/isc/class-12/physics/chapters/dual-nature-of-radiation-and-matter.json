@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-dual-nature-of-radiation-and-matter",
+  "title": "Dual Nature of Radiation and Matter",
+  "kind": "physics",
+  "tagline": "Photoelectric effect, Einstein's equation, photons and de Broglie waves",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers the photoelectric effect and its experimental features, why the wave theory fails, Einstein's photoelectric equation, the graphs of the photocurrent and of the stopping potential, the photon as a quantum of energy and momentum, the de Broglie wavelength of matter waves and the Davisson and Germer experiment, together with the numericals which follow from them.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Dual Nature of Radiation and Matter, 7 marks"
+      },
+      {
+        "label": "Einstein's equation",
+        "value": "K_max = hν − W₀"
+      },
+      {
+        "label": "Photon momentum",
+        "value": "p = h divided by λ"
+      },
+      {
+        "label": "de Broglie wavelength",
+        "value": "λ = h divided by p"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "photo",
+      "title": "Photoelectric effect and Einstein's equation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The emission of electrons from a metal surface by light is the photoelectric effect. The observations are: a threshold frequency ν₀ below which there is no emission, a saturation current proportional to the intensity, a maximum kinetic energy and stopping potential which depend on the frequency and not on the intensity, and instantaneous emission. The wave theory fails on all of these. Einstein's photon picture explains them with K_max = hν − W₀ and eV₀ = hν − W₀, where W₀ = hν₀ is the work function."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Intensity decides the number of photoelectrons and the saturation current, not their energy.",
+            "The V₀ against ν graph is a straight line with slope h divided by e and intercept ν₀ on the frequency axis.",
+            "The graph is the same straight line shape for all metals, but for each metal it shifts along the frequency axis."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the photon energy for λ = 400 nm and K_max for W₀ = 2.48 eV (hc = 1240 eV nm).",
+              "note": "E = 3.1 eV and K_max = 0.62 eV, so V₀ = 0.62 V."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "photon",
+      "title": "Photons",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Light consists of photons with energy E = hν = hc divided by λ and momentum p = h divided by λ. The photon has no rest mass and no charge. The number of photons emitted per second by a source of power P is P divided by the energy of one photon."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The energy of a photon depends on the frequency alone.",
+            "A convenient value is hc ≈ 1240 eV nm, so E in eV = 1240 divided by λ in nm."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the number of photons per second from a 6.63 W source of 600 nm light.",
+              "note": "The photon energy is 3.315 × 10⁻¹⁹ J, so n = 2 × 10¹⁹ per second."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matter",
+      "title": "Matter waves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "De Broglie proposed that a particle of momentum p has a wavelength λ = h divided by p. For a particle of kinetic energy K, λ = h divided by √(2mK), and for an electron accelerated through V volt, λ ≈ 12.27 divided by √V angstrom. The wave nature of electrons was confirmed by Davisson and Germer, who obtained electron diffraction at a nickel crystal. For objects of ordinary size the wavelength is too small to be seen."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The lighter a particle is, the longer its wavelength for the same kinetic energy.",
+            "For the same speed the wavelength is inversely proportional to the mass."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the wavelength of an electron accelerated through 100 V.",
+              "note": "12.27 divided by √100 = 1.227 Å."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Photoelectric emission has a threshold frequency, and K_max and V₀ depend on the frequency and not on the intensity.",
+    "Einstein's equation: K_max = hν − W₀ = eV₀, with W₀ = hν₀.",
+    "The V₀ against ν graph is a straight line of slope h divided by e.",
+    "A photon has E = hν and p = h divided by λ.",
+    "de Broglie wavelength λ = h divided by p; for an electron accelerated through V volt, λ ≈ 12.27 divided by √V Å."
+  ],
+  "examFocus": [
+    "State the three failures of the wave theory and the explanation by photons.",
+    "Draw the graphs of photocurrent and of V₀ against frequency, and say what the slope gives.",
+    "In numericals, convert wavelengths to metres or use hc = 1240 eV nm consistently.",
+    "Know Davisson and Germer in brief: 54 eV electrons, peak at 50°."
+  ],
+  "vocabulary": [
+    {
+      "word": "Work function",
+      "meaning": "The minimum energy needed to free an electron from the metal."
+    },
+    {
+      "word": "Threshold frequency",
+      "meaning": "The lowest frequency which causes photoelectric emission."
+    },
+    {
+      "word": "Stopping potential",
+      "meaning": "The retarding potential at which the photocurrent becomes zero."
+    },
+    {
+      "word": "Photon",
+      "meaning": "A quantum of light with energy hν."
+    },
+    {
+      "word": "de Broglie wavelength",
+      "meaning": "The wavelength h divided by p of a moving particle."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-dn-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In the photoelectric effect, photoelectrons are emitted from a metal surface only if the incident light has:",
+      "options": [
+        "a high intensity",
+        "a frequency above the threshold frequency",
+        "a long wavelength",
+        "a long exposure time"
+      ],
+      "correctIndex": 1,
+      "answer": "a frequency above the threshold frequency",
+      "explanation": "Emission needs each photon to carry at least the work function of energy, hν ≥ W₀, so the frequency must be above the threshold frequency. Below it no electron is emitted however intense the light is or however long it falls.",
+      "commonMistake": "Thinking that a more intense light can make up for a frequency below the threshold."
+    },
+    {
+      "id": "isc-12-phy-q-dn-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "When the intensity of light of a fixed frequency above the threshold is increased, the maximum kinetic energy of the photoelectrons:",
+      "options": [
+        "increases",
+        "decreases",
+        "remains the same",
+        "becomes zero"
+      ],
+      "correctIndex": 2,
+      "answer": "remains the same",
+      "explanation": "Each photoelectron takes its energy from one photon, hν. Increasing the intensity increases the number of photons per second and hence the number of photoelectrons (the saturation current), but not the energy of each photon, so the maximum kinetic energy is unchanged.",
+      "commonMistake": "Thinking that brighter light gives faster electrons."
+    },
+    {
+      "id": "isc-12-phy-q-dn-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The stopping potential in a photoelectric experiment depends on:",
+      "options": [
+        "the intensity of the light only",
+        "the frequency of the light and the metal used",
+        "the area of the cathode",
+        "the distance of the source"
+      ],
+      "correctIndex": 1,
+      "answer": "the frequency of the light and the metal used",
+      "explanation": "eV₀ = hν − W₀, so the stopping potential depends on the frequency of the incident light and on the work function of the metal, and not on the intensity.",
+      "commonMistake": "Choosing the intensity, which only changes the saturation current."
+    },
+    {
+      "id": "isc-12-phy-q-dn-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The slope of the graph of the stopping potential against the frequency of the incident light, for any metal, is:",
+      "options": [
+        "the work function W₀",
+        "h divided by e",
+        "e divided by h",
+        "the threshold frequency"
+      ],
+      "correctIndex": 1,
+      "answer": "h divided by e",
+      "explanation": "From eV₀ = hν − W₀ we get V₀ = (h divided by e)ν − W₀ divided by e, a straight line with slope h divided by e that is the same for all metals; the intercept on the frequency axis gives the threshold frequency.",
+      "commonMistake": "Choosing the work function, which is related to the intercept and not the slope."
+    },
+    {
+      "id": "isc-12-phy-q-dn-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "An electron and a proton have the same kinetic energy. The longer de Broglie wavelength belongs to the:",
+      "options": [
+        "electron",
+        "proton",
+        "both have the same wavelength",
+        "neither, as the wavelengths cannot be compared"
+      ],
+      "correctIndex": 0,
+      "answer": "electron",
+      "explanation": "λ = h divided by √(2mK), so for the same kinetic energy K the lighter particle has the longer wavelength; the electron is much lighter than the proton, so the electron has the longer wavelength.",
+      "commonMistake": "Thinking that the heavier particle has more momentum and so a longer wavelength."
+    },
+    {
+      "id": "isc-12-phy-q-dn-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The momentum of a photon of wavelength λ is:",
+      "options": [
+        "h divided by λ",
+        "hλ",
+        "λ divided by h",
+        "hc divided by λ"
+      ],
+      "correctIndex": 0,
+      "answer": "h divided by λ",
+      "explanation": "The energy of a photon is hc divided by λ and, as E = pc for a particle with no rest mass, its momentum is p = E divided by c = h divided by λ. The expression hc divided by λ is its energy.",
+      "commonMistake": "Writing the energy of the photon as its momentum."
+    },
+    {
+      "id": "isc-12-phy-q-dn-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The minimum energy needed to free an electron from the surface of a metal is called its ______.",
+      "answer": "work function",
+      "explanation": "The work function W₀ depends on the metal; the threshold frequency is ν₀ = W₀ divided by h and the threshold wavelength is λ₀ = hc divided by W₀.",
+      "commonMistake": "Writing the ionisation energy, which refers to an isolated atom."
+    },
+    {
+      "id": "isc-12-phy-q-dn-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The wavelength associated with a particle of momentum p is λ = ______, which is known as the de Broglie relation.",
+      "answer": "h divided by p",
+      "explanation": "Louis de Broglie proposed that matter has a wave nature with λ = h divided by p = h divided by mv.",
+      "commonMistake": "Writing p divided by h."
+    },
+    {
+      "id": "isc-12-phy-q-dn-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the observations of the photoelectric effect which could not be explained by the wave theory of light.",
+      "answer": "(1) Threshold frequency: there is no emission below a certain frequency however intense the light is, whereas in the wave theory a strong enough wave should free electrons at any frequency. (2) The maximum kinetic energy of the photoelectrons is independent of the intensity and depends on the frequency, whereas the wave theory predicts that it should increase with the intensity. (3) The emission is instantaneous, within about 10⁻⁹ s, even for very faint light, whereas the wave theory predicts a time delay while the electron collects enough energy from the wave.",
+      "explanation": "All three observations are explained by Einstein's photon picture.",
+      "commonMistake": "Saying that intensity decides the energy of each photoelectron."
+    },
+    {
+      "id": "isc-12-phy-q-dn-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the postulates of Einstein's photoelectric theory and write Einstein's photoelectric equation.",
+      "answer": "Light consists of quanta called photons; each photon has an energy E = hν and travels with the speed of light. A photon is absorbed completely by a single electron in a one to one collision. Part of the energy, W₀, is used to free the electron from the metal and the rest becomes its kinetic energy: hν = W₀ + K_max, i.e. K_max = hν − W₀ = h(ν − ν₀). For the stopping potential, eV₀ = hν − W₀.",
+      "explanation": "Maximum kinetic energy is for the electrons emitted from the surface, which lose no energy to the metal.",
+      "commonMistake": "Saying that a photon shares its energy among many electrons."
+    },
+    {
+      "id": "isc-12-phy-q-dn-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the threshold frequency, the work function and the stopping potential. How are they related?",
+      "answer": "The threshold frequency ν₀ is the minimum frequency of the light which can cause photoelectric emission from a given metal. The work function W₀ is the minimum energy needed to free an electron from the metal, W₀ = hν₀. The stopping potential V₀ is the retarding potential at which the photocurrent just becomes zero, and so eV₀ = K_max = hν − W₀.",
+      "explanation": "A metal with a larger work function has a higher threshold frequency.",
+      "commonMistake": "Confusing the stopping potential with the accelerating potential."
+    },
+    {
+      "id": "isc-12-phy-q-dn-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Sketch and explain the graphs of (a) the photocurrent against the potential of the anode for different intensities of light of the same frequency and (b) for different frequencies of the same intensity.",
+      "answer": "(a) For a higher intensity the saturation current is higher, as more electrons are emitted per second, but the stopping potential is the same. (b) For a higher frequency the stopping potential is more negative, as the electrons have more energy, while the saturation current for the same intensity is nearly the same (it can differ slightly since the number of photons for a fixed intensity is smaller at a higher frequency). The curves cross the axis at the stopping potential.",
+      "explanation": "The saturation current depends on the number of photons and the stopping potential depends on the energy of one photon.",
+      "commonMistake": "Drawing a different stopping potential for the curves of different intensities."
+    },
+    {
+      "id": "isc-12-phy-q-dn-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Write the expression for the de Broglie wavelength of an electron accelerated from rest through a potential difference V and show that λ is nearly 12.27 divided by the square root of V angstrom.",
+      "answer": "The kinetic energy gained is eV = p² divided by 2m, so p = √(2meV) and λ = h divided by √(2meV). Putting h = 6.63 × 10⁻³⁴ J s, m = 9.1 × 10⁻³¹ kg and e = 1.6 × 10⁻¹⁹ C, λ ≈ 1.227 × 10⁻⁹ divided by √V metre, that is 12.27 divided by √V angstrom (1 Å = 10⁻¹⁰ m).",
+      "explanation": "For V = 100 V the wavelength is 1.227 Å, comparable to the spacing of atoms in a crystal.",
+      "commonMistake": "Using the proton mass or forgetting that the wavelength is in angstrom."
+    },
+    {
+      "id": "isc-12-phy-q-dn-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Why is the wave nature of matter not observed in daily life? Give an example.",
+      "answer": "The wavelength λ = h divided by mv is inversely proportional to the momentum, and h is extremely small (6.63 × 10⁻³⁴ J s). For a ball of mass 0.1 kg moving at 10 m per s, λ = 6.63 × 10⁻³⁴ divided by 1 = 6.63 × 10⁻³⁴ m, which is far too small to produce any observable diffraction or interference, whereas for an electron the wavelength is comparable to atomic spacings and shows diffraction.",
+      "explanation": "Waves show diffraction only when the size of the opening is comparable to the wavelength.",
+      "commonMistake": "Saying that large objects do not have a wavelength at all."
+    },
+    {
+      "id": "isc-12-phy-q-dn-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Describe the photoelectric effect and the experimental arrangement used to study it. State how the photocurrent and the stopping potential depend on the intensity and on the frequency.",
+      "answer": "In the photoelectric effect, electrons are emitted from a metal surface when light of a sufficiently high frequency falls on it. The apparatus is an evacuated tube with a photosensitive plate C (the cathode) and a collector A (the anode), with a potential difference between them that can be varied and reversed by a potentiometer, and a microammeter. Light of a chosen frequency falls on C through a quartz window. The photocurrent rises as the anode is made more positive until all the electrons emitted are collected, giving the saturation current. As the anode is made negative, the current falls and becomes zero at the stopping potential V₀. Results: (1) the saturation current is proportional to the intensity of the light (the number of photons); (2) V₀, and so the maximum kinetic energy, does not depend on the intensity; (3) V₀ increases linearly with the frequency; (4) no emission below the threshold frequency; (5) the emission is instantaneous.",
+      "explanation": "The graph of V₀ against ν is a straight line with slope h divided by e and the intercept on the frequency axis is ν₀.",
+      "commonMistake": "Saying that the stopping potential increases with the intensity."
+    },
+    {
+      "id": "isc-12-phy-q-dn-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "State Einstein's photoelectric equation and use it to explain the laws of photoelectric emission. Draw the graph of the maximum kinetic energy against the frequency and state what its slope and intercepts give.",
+      "answer": "Einstein's equation is K_max = hν − W₀. (1) If ν is below ν₀ = W₀ divided by h, the energy of the photon is less than the work function and no electron is emitted: this is the threshold frequency. (2) K_max depends only on ν and W₀, not on the intensity. (3) A higher intensity means more photons per second and hence more photoelectrons per second, so the photocurrent is proportional to the intensity. (4) The photon gives its energy to one electron at once, so the emission is instantaneous. The graph of K_max against ν is a straight line which cuts the frequency axis at ν₀ and the energy axis at −W₀ (by extending it backwards); its slope is Planck's constant h, the same for all metals.",
+      "explanation": "Lines for different metals are parallel with the same slope h but have different intercepts.",
+      "commonMistake": "Taking the slope of the K_max against ν graph as the work function."
+    },
+    {
+      "id": "isc-12-phy-q-dn-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain how the wave nature of a particle is expressed by the de Broglie hypothesis. Derive the expression for the de Broglie wavelength of a photon and that of a particle of mass m and kinetic energy K, and describe the Davisson and Germer experiment in brief.",
+      "answer": "De Broglie proposed that moving particles have a wave nature with wavelength λ = h divided by p. For a photon, E = hν = hc divided by λ and p = E divided by c, giving λ = h divided by p. For a particle of mass m and kinetic energy K, p = √(2mK), so λ = h divided by √(2mK). Davisson and Germer directed a beam of electrons of about 54 eV on to a nickel crystal and measured the intensity of the scattered electrons at different angles. A strong peak was found at 50° to the incident beam, and the wavelength from the Bragg condition for the crystal agreed with the de Broglie value 12.27 divided by √54 ≈ 1.67 Å. This showed the wave nature of electrons (they undergo diffraction).",
+      "explanation": "The agreement of the diffraction result with λ = h divided by p confirmed the hypothesis.",
+      "commonMistake": "Writing the kinetic energy as mv divided by 2."
+    },
+    {
+      "id": "isc-12-phy-q-dn-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain the particle nature of light. State the properties of photons.",
+      "answer": "In the photon picture, a beam of light of frequency ν consists of particles, each a photon with energy E = hν = hc divided by λ and momentum p = h divided by λ = hν divided by c. A photon has no rest mass and no charge, travels with the speed of light in vacuum, and is not deflected by electric and magnetic fields. In a collision with matter energy and momentum are conserved, and the photon is absorbed or emitted as a whole. The intensity of a beam is the number of photons per second per unit area times the energy of one photon. The photon is the basis of the photoelectric effect.",
+      "explanation": "The energy of a photon depends on the frequency only; its intensity is decided by the number of photons.",
+      "commonMistake": "Saying that photons have rest mass."
+    },
+    {
+      "id": "isc-12-phy-q-dn-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Distinguish the wave and the particle pictures of light. Name the phenomena which support each, and state what is meant by the dual nature of radiation and matter.",
+      "answer": "Interference, diffraction and polarisation need the wave picture, since they depend on superposition of waves and on the transverse nature. The photoelectric effect, and the emission and absorption of light in quanta, need the particle picture. Neither picture alone describes light; the behaviour depends on the experiment. Matter shows the same duality: electrons and neutrons show diffraction and have the wavelength h divided by p, while also behaving as particles in collisions. The relations E = hν and p = h divided by λ connect the particle properties (energy and momentum) with the wave properties (frequency and wavelength).",
+      "explanation": "The relation p = h divided by λ joins a property of a particle with a property of a wave.",
+      "commonMistake": "Saying that light is sometimes only a wave and sometimes only a particle, in the same experiment."
+    },
+    {
+      "id": "isc-12-phy-q-dn-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The work function of a metal is 2.48 eV. Light of wavelength 400 nm falls on it. Find the energy of a photon of this light in eV, the maximum kinetic energy of the photoelectrons, the stopping potential and the threshold wavelength. Use hc = 1240 eV nm.",
+      "answer": "E = hc divided by λ = 1240 divided by 400 = 3.1 eV. K_max = 3.1 − 2.48 = 0.62 eV, and so the stopping potential is V₀ = 0.62 V. The threshold wavelength is λ₀ = hc divided by W₀ = 1240 divided by 2.48 = 500 nm; as 400 nm is shorter than 500 nm, emission takes place.",
+      "explanation": "Emission occurs when the wavelength is shorter than the threshold wavelength.",
+      "commonMistake": "Comparing wavelengths the wrong way round."
+    },
+    {
+      "id": "isc-12-phy-q-dn-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The threshold frequency of a metal is 5 × 10¹⁴ Hz. It is illuminated by light of frequency 8 × 10¹⁴ Hz. Find the maximum kinetic energy of the photoelectrons in joule and in eV and the stopping potential. Take h = 6.63 × 10⁻³⁴ J s and e = 1.6 × 10⁻¹⁹ C.",
+      "answer": "K_max = h(ν − ν₀) = 6.63 × 10⁻³⁴ × 3 × 10¹⁴ = 1.989 × 10⁻¹⁹ J. In eV, K_max = 1.989 × 10⁻¹⁹ divided by 1.6 × 10⁻¹⁹ ≈ 1.24 eV. The stopping potential is V₀ = K_max divided by e ≈ 1.24 V.",
+      "explanation": "Convert joule to eV by dividing by 1.6 × 10⁻¹⁹.",
+      "commonMistake": "Using ν instead of ν − ν₀."
+    },
+    {
+      "id": "isc-12-phy-q-dn-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A graph of the stopping potential against the frequency of the light for a metal is a straight line passing through 0 V at 5 × 10¹⁴ Hz and through 1.2 V at 8 × 10¹⁴ Hz. Find the slope and hence the value of Planck's constant. Find also the work function in eV.",
+      "answer": "The slope is (1.2 − 0) divided by (8 × 10¹⁴ − 5 × 10¹⁴) = 1.2 divided by 3 × 10¹⁴ = 4 × 10⁻¹⁵ V s. As the slope is h divided by e, h = 4 × 10⁻¹⁵ × 1.6 × 10⁻¹⁹ = 6.4 × 10⁻³⁴ J s. The work function is W₀ = hν₀, so in eV it equals (h divided by e)ν₀ = 4 × 10⁻¹⁵ × 5 × 10¹⁴ = 2.0 eV.",
+      "explanation": "The slope times e gives h, and the slope times the threshold frequency gives the work function in eV.",
+      "commonMistake": "Forgetting to multiply the slope by e."
+    },
+    {
+      "id": "isc-12-phy-q-dn-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the de Broglie wavelength of an electron accelerated through 100 V, and of a ball of mass 0.1 kg moving with a speed of 10 m per s. Take h = 6.63 × 10⁻³⁴ J s. Why can the wave nature be observed for one and not for the other?",
+      "answer": "For the electron, λ = 12.27 divided by √100 = 1.227 Å. For the ball, p = 0.1 × 10 = 1 kg m per s, so λ = 6.63 × 10⁻³⁴ divided by 1 = 6.63 × 10⁻³⁴ m. The electron's wavelength is comparable to atomic spacings in a crystal, so it gives diffraction; the ball's wavelength is smaller than any structure it could meet by about 24 orders of magnitude, so no wave effect can be observed.",
+      "explanation": "Observation needs a wavelength comparable to the size of the obstacle or spacing.",
+      "commonMistake": "Taking the wavelength of the ball in angstrom without converting from metre."
+    },
+    {
+      "id": "isc-12-phy-q-dn-24",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A monochromatic source of power 6.63 W emits light of wavelength 600 nm. Find the energy and the momentum of one photon, and the number of photons emitted per second. If a metal plate collects 5 × 10¹⁴ photoelectrons per second, find the photocurrent. Take h = 6.63 × 10⁻³⁴ J s, c = 3 × 10⁸ m per s and e = 1.6 × 10⁻¹⁹ C.",
+      "answer": "E = hc divided by λ = 6.63 × 10⁻³⁴ × 3 × 10⁸ divided by 6 × 10⁻⁷ = 3.315 × 10⁻¹⁹ J. p = h divided by λ = 6.63 × 10⁻³⁴ divided by 6 × 10⁻⁷ = 1.105 × 10⁻²⁷ kg m per s. The number of photons per second is P divided by E = 6.63 divided by 3.315 × 10⁻¹⁹ = 2 × 10¹⁹. The photocurrent is I = ne = 5 × 10¹⁴ × 1.6 × 10⁻¹⁹ = 8 × 10⁻⁵ A = 80 μA.",
+      "explanation": "Check the result with p = E divided by c: 3.315 × 10⁻¹⁹ divided by 3 × 10⁸ = 1.105 × 10⁻²⁷.",
+      "commonMistake": "Dividing the power by the wavelength instead of by the energy of one photon."
+    }
+  ]
+}

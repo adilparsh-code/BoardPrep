@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-wave-optics",
+  "title": "Wave Optics",
+  "kind": "physics",
+  "tagline": "Huygens' principle, interference, Young's experiment and single slit diffraction",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers wavefronts and Huygens' principle with the proofs of the laws of reflection and refraction, coherent sources and the conditions for sustained interference, the phase and path differences for constructive and destructive interference, Young's double slit experiment with the fringe width and the intensity distribution, and the Fraunhofer diffraction at a single slit.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Optics, 18 marks together with Ray Optics"
+      },
+      {
+        "label": "Fringe width",
+        "value": "β = λD divided by d"
+      },
+      {
+        "label": "Single slit minima",
+        "value": "a sin θ = nλ"
+      },
+      {
+        "label": "Interference intensity",
+        "value": "I = 4I₀ cos²(φ divided by 2)"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "huygens",
+      "title": "Wavefronts and Huygens' principle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A wavefront is a surface of constant phase. Huygens' principle states that every point on a wavefront acts as a source of secondary wavelets, and the new wavefront is the envelope of them. The laws of reflection and refraction follow from it: for reflection i = r, and for refraction sin i divided by sin r = v₁ divided by v₂ = n₂ divided by n₁. The frequency does not change on refraction, and the wavelength in a medium is λ divided by n."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Wavefronts are spherical for a point source, cylindrical for a linear source and plane for a distant source.",
+            "The ray is perpendicular to the wavefront."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Light of 600 nm enters glass of n = 1.5. Find v and λ.",
+              "note": "v = 2 × 10⁸ m per s and λ = 400 nm; f = 5 × 10¹⁴ Hz is unchanged."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interference",
+      "title": "Interference and Young's experiment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two waves from coherent sources, which keep a constant phase difference, give a sustained interference pattern. The phase difference is φ = 2πΔx divided by λ. Constructive interference occurs for Δx = nλ and destructive interference for Δx = (n + ½)λ, and the intensity is I = 4I₀ cos²(φ divided by 2). In Young's experiment Δx = d sin θ ≈ yd divided by D, the bright fringes are at y_n = nλD divided by d, the dark ones are at (n + ½)λD divided by d, and the fringe width is β = λD divided by d."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Immersing the apparatus in a medium divides the fringe width by n.",
+            "With white light the central fringe is white and the others are coloured.",
+            "The fringes are equally spaced and are straight and parallel to the slits."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find β for d = 0.5 mm, D = 1 m and λ = 600 nm.",
+              "note": "β = 1.2 mm; the third bright fringe is at 3.6 mm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diffraction",
+      "title": "Diffraction at a single slit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When light passes through a slit of width a, it spreads into the geometrical shadow. In the Fraunhofer pattern the minima are at a sin θ = nλ and the secondary maxima are at about a sin θ = (n + ½)λ. The angular width of the central maximum is 2λ divided by a, and its width on the screen is 2λD divided by a. The intensity of the secondary maxima falls rapidly."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A narrower slit gives a wider central maximum.",
+            "In interference the fringes have equal widths, while in diffraction the central maximum is twice as wide as the others."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the width of the central maximum for a = 0.2 mm, λ = 600 nm and D = 1 m.",
+              "note": "2λD divided by a = 6 mm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Huygens' principle: each point on a wavefront is a source of secondary wavelets and the new wavefront is their envelope.",
+    "Reflection gives i = r; refraction gives sin i divided by sin r = v₁ divided by v₂, with the frequency unchanged.",
+    "Sustained interference needs coherent sources, with a constant phase difference.",
+    "Constructive interference: Δx = nλ; destructive: Δx = (n + ½)λ; φ = 2πΔx divided by λ.",
+    "Young's experiment: y_n = nλD divided by d and β = λD divided by d.",
+    "Single slit: minima at a sin θ = nλ, central maximum of angular width 2λ divided by a.",
+    "Interference fringes are of equal width; the central diffraction maximum is twice as wide as the others."
+  ],
+  "examFocus": [
+    "Proofs of the laws of reflection and refraction using Huygens' principle are standard long answers.",
+    "Derive the fringe width in Young's experiment with a clear figure and the condition D much greater than d.",
+    "Be careful to use the same units of length for all the quantities in a numerical.",
+    "Know the intensity distribution graphs of the double slit and the single slit."
+  ],
+  "vocabulary": [
+    {
+      "word": "Wavefront",
+      "meaning": "A surface of constant phase."
+    },
+    {
+      "word": "Coherent sources",
+      "meaning": "Sources with the same frequency and a constant phase difference."
+    },
+    {
+      "word": "Path difference",
+      "meaning": "The difference of the paths travelled by two waves to a point."
+    },
+    {
+      "word": "Fringe width",
+      "meaning": "The separation of two successive bright or dark fringes."
+    },
+    {
+      "word": "Diffraction",
+      "meaning": "The spreading of light into the region of the geometrical shadow."
+    },
+    {
+      "word": "Central maximum",
+      "meaning": "The bright central region between the first minima of a diffraction pattern."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-wo-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The shape of the wavefront of light from a very distant point source, such as a star, is nearly:",
+      "options": [
+        "spherical",
+        "cylindrical",
+        "plane",
+        "conical"
+      ],
+      "correctIndex": 2,
+      "answer": "plane",
+      "explanation": "A wavefront from a point source is spherical, but at a very large distance a small part of it is practically flat, so the wavefront reaching us from a distant star is plane.",
+      "commonMistake": "Choosing spherical, which is the shape close to the source."
+    },
+    {
+      "id": "isc-12-phy-q-wo-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In Young's double slit experiment the distance between the slits is doubled while everything else is unchanged. The fringe width:",
+      "options": [
+        "is doubled",
+        "becomes half",
+        "remains the same",
+        "becomes four times"
+      ],
+      "correctIndex": 1,
+      "answer": "becomes half",
+      "explanation": "β = λD divided by d, so the fringe width is inversely proportional to the separation of the slits. Doubling d halves β.",
+      "commonMistake": "Choosing doubled, as if the fringe width were proportional to the slit separation."
+    },
+    {
+      "id": "isc-12-phy-q-wo-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Young's double slit experiment is performed in water of refractive index n instead of air. The fringe width becomes:",
+      "options": [
+        "n times",
+        "β divided by n",
+        "β divided by n squared",
+        "unchanged"
+      ],
+      "correctIndex": 1,
+      "answer": "β divided by n",
+      "explanation": "The wavelength in the medium is λ divided by n, and β = λD divided by d, so the fringe width is β divided by n, and the pattern shrinks.",
+      "commonMistake": "Thinking that the fringe width is unchanged because the frequency does not change."
+    },
+    {
+      "id": "isc-12-phy-q-wo-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Two sources of light produce a sustained interference pattern only if they are:",
+      "options": [
+        "of the same intensity",
+        "coherent",
+        "of the same colour only",
+        "at the same distance from the screen"
+      ],
+      "correctIndex": 1,
+      "answer": "coherent",
+      "explanation": "Sustained interference needs a constant phase difference between the sources, which is the definition of coherent sources; independent sources like two bulbs have a phase difference that changes at random about 10⁸ times a second.",
+      "commonMistake": "Choosing the same colour, which is necessary but not sufficient."
+    },
+    {
+      "id": "isc-12-phy-q-wo-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The slit of a single-slit diffraction experiment is made half as wide. The width of the central maximum:",
+      "options": [
+        "is halved",
+        "is doubled",
+        "remains the same",
+        "becomes four times"
+      ],
+      "correctIndex": 1,
+      "answer": "is doubled",
+      "explanation": "The width of the central maximum is 2λD divided by a, so it is inversely proportional to the slit width a. Halving the slit doubles the width of the central maximum.",
+      "commonMistake": "Thinking that a narrower slit gives a narrower pattern."
+    },
+    {
+      "id": "isc-12-phy-q-wo-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "For two coherent waves, destructive interference takes place at a point where the path difference is:",
+      "options": [
+        "2λ",
+        "3λ divided by 2",
+        "λ",
+        "0"
+      ],
+      "correctIndex": 1,
+      "answer": "3λ divided by 2",
+      "explanation": "Destructive interference needs a path difference of an odd number of half wavelengths, (n + ½)λ, and 3λ divided by 2 is of that form with n = 1.",
+      "commonMistake": "Choosing 2λ, which is a whole number of wavelengths and gives a bright fringe."
+    },
+    {
+      "id": "isc-12-phy-q-wo-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "According to Huygens' principle, every point on a wavefront acts as a source of secondary ______.",
+      "answer": "wavelets",
+      "explanation": "The new wavefront at a later time is the common tangent (envelope) to the secondary wavelets from all the points of the earlier wavefront.",
+      "commonMistake": "Writing waves of the same amplitude going in the backward direction as well."
+    },
+    {
+      "id": "isc-12-phy-q-wo-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In Young's experiment the fringe width is β = ______, where λ is the wavelength, D the screen distance and d the slit separation.",
+      "answer": "λD divided by d",
+      "explanation": "The bright fringes are at y_n = nλD divided by d, so adjacent fringes are separated by λD divided by d.",
+      "commonMistake": "Writing λd divided by D."
+    },
+    {
+      "id": "isc-12-phy-q-wo-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Huygens' principle. Name the different types of wavefront with one example of each.",
+      "answer": "Huygens' principle: each point on a wavefront is a source of secondary wavelets which spread out in the forward direction with the speed of the wave; the new wavefront at a later time is the surface touching all the secondary wavelets (their envelope). Types of wavefront: spherical, from a point source; cylindrical, from a linear source such as a slit; and plane, from a very distant source or after a point source is placed at the focus of a lens.",
+      "explanation": "A wavefront is a surface of constant phase, and the rays are perpendicular to it.",
+      "commonMistake": "Saying that the secondary wavelets also travel backwards to form a new wavefront."
+    },
+    {
+      "id": "isc-12-phy-q-wo-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What are coherent sources? State the conditions for a sustained interference pattern. Why can two independent sources like sodium lamps not produce it?",
+      "answer": "Coherent sources are sources which emit waves of the same frequency with a constant phase difference between them. For a sustained interference pattern: (1) the sources must be coherent; (2) they must be close together and the waves should be of nearly equal amplitudes to give a good contrast; (3) the light should be monochromatic. In independent sources the atoms emit light independently with random, rapidly changing phases, so the phase difference between two sources changes irregularly and the pattern changes too fast to be observed. Coherent sources are obtained by dividing one wavefront into two, as in Young's experiment.",
+      "explanation": "Both beams must come from the same source in practice.",
+      "commonMistake": "Saying that two sources need only the same wavelength."
+    },
+    {
+      "id": "isc-12-phy-q-wo-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State three differences between interference and diffraction patterns.",
+      "answer": "(1) Interference is the superposition of waves from two coherent sources, whereas diffraction is the superposition of wavelets from different parts of the same wavefront at a single opening. (2) In the double slit interference pattern all the bright fringes are of equal width and nearly equal intensity, whereas in a diffraction pattern the central maximum is twice as wide as the others and the intensity of the secondary maxima falls rapidly. (3) In interference the minima are dark, but in a single-slit diffraction pattern the secondary maxima are much fainter than the central one.",
+      "explanation": "The double slit pattern is the interference pattern modulated by the diffraction from each slit.",
+      "commonMistake": "Saying that the two are caused by unrelated effects."
+    },
+    {
+      "id": "isc-12-phy-q-wo-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the conditions for constructive and destructive interference in terms of the path difference and the phase difference. How does the resultant intensity vary?",
+      "answer": "Constructive interference: the path difference is a whole number of wavelengths, Δx = nλ (n = 0, 1, 2, …), and the phase difference is 2nπ. Destructive interference: the path difference is an odd number of half wavelengths, Δx = (n + ½)λ, and the phase difference is (2n + 1)π. The phase difference and the path difference are related by φ = 2πΔx divided by λ. For two waves each of intensity I₀, the resultant intensity is I = 4I₀ cos²(φ divided by 2), from 4I₀ at the maxima to zero at the minima.",
+      "explanation": "A path difference of λ corresponds to a phase difference of 2π.",
+      "commonMistake": "Interchanging the conditions for the bright and the dark fringes."
+    },
+    {
+      "id": "isc-12-phy-q-wo-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What changes are seen in Young's experiment if white light is used instead of monochromatic light?",
+      "answer": "The central fringe is white, because all colours have zero path difference there and so are bright together. On either side the fringes are coloured, as the fringe width β = λD divided by d depends on the wavelength: violet is nearer to the centre and red is farther away in each order. A few coloured fringes are seen, and at larger distances the fringes of different colours overlap and give an almost uniform illumination.",
+      "explanation": "Red has the longest wavelength in the visible region, so its fringes are the widest.",
+      "commonMistake": "Saying that no fringes can be seen with white light."
+    },
+    {
+      "id": "isc-12-phy-q-wo-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How does the fringe width in Young's double slit experiment change if (a) the screen is moved farther away, (b) the wavelength is reduced, (c) the slits are moved closer together?",
+      "answer": "The fringe width is β = λD divided by d. (a) If the screen distance D is increased, β increases in proportion. (b) If the wavelength λ is reduced, for example by changing red light to blue, β decreases in proportion. (c) If the slits are brought closer, d decreases and β increases.",
+      "explanation": "Every change is found from the formula β = λD divided by d.",
+      "commonMistake": "Saying that moving the slits closer reduces the fringe width."
+    },
+    {
+      "id": "isc-12-phy-q-wo-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Using Huygens' principle, prove the law of reflection.",
+      "answer": "Let a plane wavefront AB be incident on a plane reflecting surface MN so that its angle of incidence is i, with the point A on the surface at t = 0, and B at a distance BC from the surface. The point B reaches the surface at C after a time t = BC divided by v. In this time the secondary wavelet from A spreads in the same medium to a radius AE = vt = BC. The reflected wavefront is the tangent CE drawn from C to the wavelet from A. In triangles ABC and AEC, AE = BC, AC is common, and the angles at B and E are right angles. The triangles are congruent, so ∠BAC = ∠ACE; that is, the angle of incidence i equals the angle of reflection r. The incident ray, the reflected ray and the normal lie in the same plane. This is the law of reflection.",
+      "explanation": "The two triangles are congruent because the wave travels the same distance in the same time in the same medium.",
+      "commonMistake": "Taking different speeds for the incident and the reflected waves."
+    },
+    {
+      "id": "isc-12-phy-q-wo-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Using Huygens' principle, prove Snell's law of refraction. How does the wavelength change on refraction and what remains unchanged?",
+      "answer": "Let a plane wavefront AB be incident on the surface between a medium 1 (speed v₁) and a medium 2 (speed v₂), with the angle of incidence i. While the point B travels the distance BC = v₁t to reach the surface at C, the secondary wavelet from A travels in medium 2 a distance AE = v₂t. The refracted wavefront is the tangent CE from C to this wavelet, and the angle of refraction r is the angle between CE and the surface. In triangle ABC sin i = BC divided by AC = v₁t divided by AC, and in triangle AEC sin r = AE divided by AC = v₂t divided by AC. So sin i divided by sin r = v₁ divided by v₂ = n₂ divided by n₁, a constant, which is Snell's law. The frequency is unchanged, since it is the property of the source, so v = fλ gives λ₁ divided by λ₂ = v₁ divided by v₂; the wavelength in the denser medium is shorter, λ₂ = λ₁ divided by n.",
+      "explanation": "The wave slows down in the denser medium, so the wavelength is smaller but the frequency is unchanged.",
+      "commonMistake": "Saying that the frequency of the light changes in a denser medium."
+    },
+    {
+      "id": "isc-12-phy-q-wo-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe Young's double slit experiment. Derive the expressions for the path difference, the positions of the bright and dark fringes and the fringe width. Draw the graph of the intensity distribution.",
+      "answer": "Light from a narrow slit S illuminates two narrow parallel slits S₁ and S₂, a distance d apart, which act as coherent sources. The pattern is observed on a screen at a distance D (much greater than d). For a point P at a distance y from the central point O, the angle θ is small. The path difference is Δx = S₂P − S₁P = d sin θ ≈ d tan θ = yd divided by D. For a bright fringe Δx = nλ, so y_n = nλD divided by d (n = 0, ±1, ±2, …). For a dark fringe Δx = (n + ½)λ, so y_n = (n + ½)λD divided by d. The separation between the successive bright (or dark) fringes is the fringe width β = λD divided by d, a constant, so the fringes are equally spaced. The central fringe is bright. The intensity is I = 4I₀ cos²(φ divided by 2), and the graph of the intensity against the distance is a series of equal peaks of height 4I₀ separated by β, with zero intensity at the dark fringes.",
+      "explanation": "The condition D much greater than d is needed to make the paths nearly parallel and θ small.",
+      "commonMistake": "Measuring the fringe width from the centre of the central fringe to the edge of the next one."
+    },
+    {
+      "id": "isc-12-phy-q-wo-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe the Fraunhofer diffraction at a single slit. Obtain the conditions for the minima and the secondary maxima, and the angular width of the central maximum. Describe the intensity distribution.",
+      "answer": "A parallel beam of monochromatic light falls on a narrow slit of width a, and the pattern is seen on a screen at a distance D (or in the focal plane of a lens). Every point of the slit sends out secondary wavelets. For the direction θ, the path difference between the wavelets from the two edges is a sin θ. If this is λ, divide the slit into two halves; each point of one half has a partner in the other with a path difference λ divided by 2, so they cancel in pairs and the intensity is zero. Hence the minima are at a sin θ_n = nλ (n = ±1, ±2, …). Dividing the slit into three parts, two of which cancel, the third gives a secondary maximum at a sin θ = (n + ½)λ. The central maximum lies between the first minima, θ = ±λ divided by a, so its angular width is 2λ divided by a, and its width on the screen is 2λD divided by a. The intensity has a bright central maximum, with a much lower intensity in the secondary maxima (under 5 per cent of the central value for the first), which are about half as wide.",
+      "explanation": "A narrower slit spreads the central maximum more.",
+      "commonMistake": "Writing the condition for the minima as a sin θ = (n + ½)λ."
+    },
+    {
+      "id": "isc-12-phy-q-wo-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain how two coherent waves superpose. For two identical waves of intensity I₀ with a phase difference φ, state the resultant intensity and find it for φ = 0, π divided by 2 and π.",
+      "answer": "When two waves of the same frequency overlap, the displacements add at each point. If the phase difference is φ, the amplitude of the resultant of two identical waves of amplitude a is 2a cos(φ divided by 2), and since the intensity is proportional to the square of the amplitude, I = 4I₀ cos²(φ divided by 2). For φ = 0, I = 4I₀ (constructive interference). For φ = π divided by 2, I = 4I₀ cos²(π divided by 4) = 2I₀. For φ = π, I = 0 (destructive interference). The average intensity over a pattern is 2I₀, which is the sum of the two separate intensities, so energy is conserved, being redistributed from the dark to the bright fringes.",
+      "explanation": "Interference redistributes the energy and does not create or destroy it.",
+      "commonMistake": "Adding the intensities directly, which gives only 2I₀ everywhere."
+    },
+    {
+      "id": "isc-12-phy-q-wo-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "In Young's double slit experiment the slits are 0.5 mm apart and the screen is 1 m from them. The light has a wavelength of 600 nm. Find the fringe width, the distance of the third bright fringe from the centre and the distance of the second dark fringe from the centre.",
+      "answer": "β = λD divided by d = 600 × 10⁻⁹ × 1 divided by 0.5 × 10⁻³ = 1.2 × 10⁻³ m = 1.2 mm. The third bright fringe is at y₃ = 3β = 3.6 mm. The first dark fringe is at β divided by 2 = 0.6 mm and the second at 1.5β = 1.8 mm.",
+      "explanation": "Dark fringes lie at odd multiples of β divided by 2 from the centre.",
+      "commonMistake": "Taking the second dark fringe at 2β."
+    },
+    {
+      "id": "isc-12-phy-q-wo-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The slits of a Young's experiment are 1 mm apart and the screen is 2 m away. The measured fringe width is 1.2 mm. Find the wavelength of the light. If the whole apparatus is immersed in water (n = 4/3), find the new fringe width for the first arrangement of 0.5 mm slit separation, 1 m distance and λ = 600 nm.",
+      "answer": "λ = βd divided by D = 1.2 × 10⁻³ × 10⁻³ divided by 2 = 6 × 10⁻⁷ m = 600 nm. In water the wavelength is λ divided by n = 450 nm, so the fringe width is 1.2 mm divided by (4/3) = 0.9 mm.",
+      "explanation": "The fringe width in the medium is divided by the refractive index.",
+      "commonMistake": "Multiplying by the refractive index."
+    },
+    {
+      "id": "isc-12-phy-q-wo-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the phase difference for a path difference of 3λ divided by 2 and say whether the point is bright or dark. For a path difference of 2 μm with light of wavelength 500 nm, find the number of wavelengths in the path difference and the nature of the point. Find the resultant intensity for two waves each of intensity 2 W per m² at a phase difference of π divided by 2.",
+      "answer": "φ = 2πΔx divided by λ = 2π × 3/2 = 3π, an odd multiple of π, so the point is dark. For 2 μm, Δx divided by λ = 2000 nm divided by 500 nm = 4, a whole number, so the point is bright, with a phase difference of 8π. For I₀ = 2 W per m² and φ = π divided by 2, I = 4I₀ cos²(π/4) = 8 × 0.5 = 4 W per m².",
+      "explanation": "Convert μm and nm to the same unit before dividing.",
+      "commonMistake": "Treating the path difference as the phase difference."
+    },
+    {
+      "id": "isc-12-phy-q-wo-23",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A slit of width 0.2 mm is illuminated by light of wavelength 600 nm and the pattern is seen on a screen 1 m away. Find the distance of the first minimum from the centre, the width of the central maximum, its angular width, and the distance of the first secondary maximum.",
+      "answer": "The first minimum is at y₁ = λD divided by a = 6 × 10⁻⁷ × 1 divided by 2 × 10⁻⁴ = 3 × 10⁻³ m = 3 mm. The width of the central maximum is 2y₁ = 6 mm. The angular width is 2λ divided by a = 2 × 6 × 10⁻⁷ divided by 2 × 10⁻⁴ = 6 × 10⁻³ rad. The first secondary maximum is at a sin θ = 1.5λ, that is y = 1.5λD divided by a = 4.5 mm.",
+      "explanation": "The central maximum extends on both sides of the centre, so its width is twice the distance of the first minimum.",
+      "commonMistake": "Taking the width of the central maximum as λD divided by a."
+    },
+    {
+      "id": "isc-12-phy-q-wo-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Light of wavelength 600 nm in air enters glass of refractive index 1.5. Find the speed, the wavelength and the frequency of the light in the glass. Take c = 3 × 10⁸ m per s.",
+      "answer": "The speed in the glass is v = c divided by n = 3 × 10⁸ divided by 1.5 = 2 × 10⁸ m per s. The wavelength is λ divided by n = 600 divided by 1.5 = 400 nm. The frequency is the same as in air, f = c divided by λ = 3 × 10⁸ divided by 6 × 10⁻⁷ = 5 × 10¹⁴ Hz, which also equals 2 × 10⁸ divided by 4 × 10⁻⁷.",
+      "explanation": "The frequency is fixed by the source and does not change.",
+      "commonMistake": "Dividing the frequency by n."
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-moving-charges-and-magnetism",
+  "title": "Moving Charges and Magnetism",
+  "kind": "physics",
+  "tagline": "Biot–Savart law, Ampere's law, Lorentz force, torque and the galvanometer",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers the magnetic field of currents through the Biot–Savart law and Ampere's circuital law, the Lorentz force and the circular and helical motion of charged particles, the force between parallel currents and the definition of the ampere, the torque on a current loop and the magnetic dipole moment, and the moving coil galvanometer with its conversion into an ammeter and a voltmeter.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Magnetic Effects of Current and Magnetism, 16 marks with EMI and AC"
+      },
+      {
+        "label": "Biot–Savart",
+        "value": "dB = (μ₀ divided by 4π) I dl sin θ divided by r²"
+      },
+      {
+        "label": "Lorentz force",
+        "value": "F = q(E + v × B)"
+      },
+      {
+        "label": "Torque on a coil",
+        "value": "τ = NIAB sin φ"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "fields",
+      "title": "Magnetic fields of currents",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A current element I dl produces a magnetic field dB = (μ₀ divided by 4π) I (dl × r̂) divided by r² (the Biot–Savart law), with μ₀ = 4π × 10⁻⁷ T m per A. Ampere's circuital law ∮B·dl = μ₀I links the field around a closed loop to the enclosed current and is used when the symmetry is high. The direction is given by the right-hand rule."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Centre of a circular coil of N turns: B = μ₀NI divided by 2R.",
+            "On the axis at distance x: B = μ₀NIR² divided by 2(R² + x²)^(3/2).",
+            "Long straight wire: B = μ₀I divided by 2πr. Long solenoid: B = μ₀nI. A current loop behaves as a magnetic dipole of moment m = NIA.",
+            "The Bohr model gives the orbital magnetic moment of an electron as (e divided by 2m) × L, where L is its orbital angular momentum."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find B at the centre of a 5-turn, 10 cm coil carrying 2 A.",
+              "note": "B = 4π × 10⁻⁷ × 5 × 2 divided by 0.2 = 2π × 10⁻⁵ T."
+            },
+            {
+              "text": "Find B near a long wire at 10 cm carrying 10 A.",
+              "note": "B = 2 × 10⁻⁷ × 10 divided by 0.1 = 2 × 10⁻⁵ T."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forces",
+      "title": "Forces on moving charges and currents",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The force on a charge q moving with velocity v in fields E and B is the Lorentz force F = q(E + v × B). The magnetic force is perpendicular to v, does no work and makes a charge moving across a field go in a circle of radius mv divided by qB with a period 2πm divided by qB. On a current-carrying conductor the force is F = I l × B, and two parallel currents attract with F divided by l = μ₀I₁I₂ divided by 2πd, which defines the ampere."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Force on a wire: F = BIl sin θ.",
+            "For a velocity selector qE = qvB, so v = E divided by B.",
+            "Torque on a coil: τ = NIAB sin φ = m × B, with the net force zero.",
+            "Fleming's left-hand rule gives the direction of the force on a current element."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "An electron moves at 2 × 10⁶ m per s across 0.1 T. Find the force.",
+              "note": "F = 1.6 × 10⁻¹⁹ × 2 × 10⁶ × 0.1 = 3.2 × 10⁻¹⁴ N."
+            },
+            {
+              "text": "Find the torque on a 100-turn, 0.02 m² coil carrying 0.5 A in 0.4 T when the normal is at 30° to the field.",
+              "note": "m = 1 A m²; τ = 1 × 0.4 × 0.5 = 0.2 N m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galvanometer",
+      "title": "Moving coil galvanometer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A moving coil galvanometer has a coil with N turns suspended in a radial field, so the torque NIAB is the same at every deflection and balances the spring's restoring torque kφ. The deflection φ = (NAB divided by k) I is proportional to the current. The current sensitivity is φ divided by I = NAB divided by k and the voltage sensitivity is φ divided by V = NAB divided by kR."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ammeter: a shunt S = I_g G divided by (I − I_g) in parallel with the galvanometer.",
+            "Voltmeter: a series resistance R = V divided by I_g − G.",
+            "Increasing N increases the current sensitivity, but the voltage sensitivity stays the same because R rises with N."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Convert a 50 ohm, 10 mA galvanometer to a 1 A ammeter.",
+              "note": "S = 0.01 × 50 divided by 0.99 = 0.505 ohm in parallel."
+            },
+            {
+              "text": "Convert it into a 5 V voltmeter.",
+              "note": "R = 5 divided by 0.01 − 50 = 450 ohm in series."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Biot–Savart law: dB = (μ₀ divided by 4π) I dl sin θ divided by r²; B at the centre of a coil is μ₀NI divided by 2R.",
+    "Ampere's circuital law: ∮B·dl = μ₀I; long wire μ₀I divided by 2πr; solenoid μ₀nI.",
+    "Lorentz force F = q(E + v × B); the magnetic part does no work.",
+    "A charge across a field moves in a circle of radius mv divided by qB with period 2πm divided by qB.",
+    "Parallel currents attract with F divided by l = μ₀I₁I₂ divided by 2πd; this defines the ampere.",
+    "A loop has dipole moment m = NIA and torque τ = m × B.",
+    "The moving coil galvanometer has a radial field, and φ = (NAB divided by k) I.",
+    "A shunt in parallel makes an ammeter and a high series resistance makes a voltmeter."
+  ],
+  "examFocus": [
+    "Derivations of B for a loop, a wire and a solenoid, the force between wires and the torque on a loop are standard long answers.",
+    "Give the direction using the right-hand rule, and say how a force on a charge changes its path.",
+    "For galvanometer conversions show the formula first, then substitute, and subtract G for a voltmeter.",
+    "Know the radial field and the meaning of current and voltage sensitivity."
+  ],
+  "vocabulary": [
+    {
+      "word": "Biot–Savart law",
+      "meaning": "The law giving the field of a current element."
+    },
+    {
+      "word": "Ampere's circuital law",
+      "meaning": "The line integral of B around a loop equals μ₀ times the enclosed current."
+    },
+    {
+      "word": "Lorentz force",
+      "meaning": "The total electromagnetic force on a moving charge."
+    },
+    {
+      "word": "Magnetic dipole moment",
+      "meaning": "m = NIA for a current loop."
+    },
+    {
+      "word": "Radial field",
+      "meaning": "A field that always lies in the plane of the coil."
+    },
+    {
+      "word": "Shunt",
+      "meaning": "A low resistance in parallel with a galvanometer to make an ammeter."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-mcm-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The magnetic field produced by a small current element at a point lying on the line of the element itself is:",
+      "options": [
+        "maximum",
+        "zero",
+        "half the maximum",
+        "infinite"
+      ],
+      "correctIndex": 1,
+      "answer": "zero",
+      "explanation": "In the Biot–Savart law dB is proportional to sin θ, where θ is the angle between the element dl and the line to the point. On the line of the element θ is 0° or 180°, so sin θ = 0 and dB = 0.",
+      "commonMistake": "Thinking that the field is greatest closest to the element along its own length."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A charged particle moves in a uniform magnetic field with its velocity along the field. The magnetic force on it is:",
+      "options": [
+        "maximum",
+        "zero",
+        "qvB divided by 2",
+        "always perpendicular to the field and non-zero"
+      ],
+      "correctIndex": 1,
+      "answer": "zero",
+      "explanation": "The magnetic force is F = qvB sin θ. When the velocity is parallel to B, θ = 0° and the force is zero, so the particle keeps moving in a straight line.",
+      "commonMistake": "Assuming that a moving charge always feels a magnetic force."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Two long parallel wires carry currents in the same direction. The force between them is:",
+      "options": [
+        "attractive",
+        "repulsive",
+        "zero",
+        "attractive for the larger current only"
+      ],
+      "correctIndex": 0,
+      "answer": "attractive",
+      "explanation": "The field of one wire at the other is perpendicular to the wires, and F = I l × B on the second wire points towards the first. Parallel currents attract and antiparallel currents repel.",
+      "commonMistake": "Applying the rule for electric charges, that like quantities repel."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The work done by the magnetic force on a moving charged particle in a magnetic field is:",
+      "options": [
+        "positive",
+        "negative",
+        "zero",
+        "dependent on the speed"
+      ],
+      "correctIndex": 2,
+      "answer": "zero",
+      "explanation": "The magnetic force is always perpendicular to the velocity, so the force does no work and the speed and kinetic energy of the particle do not change. Only the direction of the velocity changes.",
+      "commonMistake": "Saying that the force increases the speed because it acts continuously."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A moving coil galvanometer is converted into an ammeter by connecting:",
+      "options": [
+        "a high resistance in series",
+        "a high resistance in parallel",
+        "a low resistance in parallel",
+        "a low resistance in series"
+      ],
+      "correctIndex": 2,
+      "answer": "a low resistance in parallel",
+      "explanation": "A shunt of small resistance connected in parallel takes most of the current, so the galvanometer carries only its safe current, and the combined resistance is small, as an ammeter needs.",
+      "commonMistake": "Choosing a series resistance, which is the arrangement for a voltmeter."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The magnetic field at the centre of a long solenoid carrying a current I with n turns per unit length is:",
+      "options": [
+        "μ₀nI divided by 2",
+        "μ₀nI",
+        "μ₀I divided by 2πr",
+        "zero"
+      ],
+      "correctIndex": 1,
+      "answer": "μ₀nI",
+      "explanation": "By Ampere's circuital law B = μ₀nI inside a long solenoid; it is nearly uniform inside, and at either end it is about half this value.",
+      "commonMistake": "Using the formula for a long straight wire, which has the distance r."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of magnetic field is the ______.",
+      "answer": "tesla",
+      "explanation": "From F = qvB the unit of B is newton per (coulomb metre per second), which is the tesla, equal to weber per m².",
+      "commonMistake": "Writing the gauss, which is a smaller unit, 10⁻⁴ tesla."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The torque on a current-carrying coil in a uniform magnetic field is greatest when the plane of the coil is ______ to the field.",
+      "answer": "parallel",
+      "explanation": "The torque is NIAB sin φ, with φ the angle between the normal to the coil and the field. It is largest at φ = 90°, which is when the plane of the coil is parallel to the field.",
+      "commonMistake": "Writing perpendicular. The normal is perpendicular, not the plane."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State the Biot–Savart law and write it in vector form.",
+      "answer": "The magnetic field dB at a point due to a current element I dl is directly proportional to the current and the length of the element and to the sine of the angle between the element and the line to the point, and inversely proportional to the square of the distance r. In vector form dB = (μ₀ divided by 4π) I (dl × r̂) divided by r², where r̂ is the unit vector from the element to the point.",
+      "explanation": "The direction of dB is that of dl × r, perpendicular to both.",
+      "commonMistake": "Writing the distance as r instead of r²."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Ampere's circuital law. Name three situations to which it is applied.",
+      "answer": "Ampere's circuital law: the line integral of the magnetic field around any closed loop is μ₀ times the net current passing through the loop, ∮B·dl = μ₀I. It is applied to find the field (a) near a long straight current-carrying wire, B = μ₀I divided by 2πr, (b) inside a long solenoid, B = μ₀nI, and (c) inside a toroid.",
+      "explanation": "The law is useful when the symmetry of the current makes B constant along the loop.",
+      "commonMistake": "Using the total current in the neighbourhood instead of the current enclosed by the loop."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the ampere in terms of the force between two long parallel current-carrying wires. Hence define the coulomb.",
+      "answer": "One ampere is the steady current which, when flowing in each of two infinitely long parallel straight wires of negligible cross-section kept 1 metre apart in vacuum, produces a force of 2 × 10⁻⁷ newton per metre of length between them. One coulomb is the charge that passes through a section of a conductor in 1 second when the current is 1 ampere, Q = It.",
+      "explanation": "The definition uses F per unit length = μ₀I₁I₂ divided by 2πd.",
+      "commonMistake": "Forgetting that the wires are in vacuum and infinitely long."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is the Lorentz force? Why does a magnetic field do no work on a moving charge, and what path does the charge follow if it moves perpendicular to a uniform field?",
+      "answer": "The Lorentz force on a charge q moving with velocity v in an electric field E and a magnetic field B is F = q(E + v × B). The magnetic part qv × B is always perpendicular to v, so it does no work and does not change the speed. If v is perpendicular to a uniform B, the force provides the centripetal force and the charge moves in a circle of radius r = mv divided by qB.",
+      "explanation": "The magnetic force changes only the direction of the velocity.",
+      "commonMistake": "Saying that the charge moves in a straight line because the force does no work."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is meant by a radial magnetic field in a moving coil galvanometer? Why is it needed?",
+      "answer": "A radial magnetic field is one in which the field lines always lie in the plane of the coil, whatever its rotation. It is produced by concave pole pieces and a soft iron core. It makes the torque NIAB the same at every deflection, so the deflection is proportional to the current, and the scale is linear.",
+      "explanation": "Without a radial field the torque would vary with sin φ and the scale would not be uniform.",
+      "commonMistake": "Saying that the field is the same in direction everywhere, which describes a uniform field."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the current sensitivity and the voltage sensitivity of a moving coil galvanometer. How can the current sensitivity be increased? Why does doubling the number of turns not increase the voltage sensitivity?",
+      "answer": "Current sensitivity is the deflection per unit current, φ divided by I = NAB divided by k. Voltage sensitivity is the deflection per unit potential difference, φ divided by V = NAB divided by kR. The current sensitivity is increased by increasing N, A or B, or by using a suspension with a smaller torsion constant k. Doubling N doubles the current sensitivity, but it also doubles the resistance R of the coil, so φ divided by V = NAB divided by kR does not change.",
+      "explanation": "The deflection is φ = (NAB divided by k) I.",
+      "commonMistake": "Assuming that more turns always make the galvanometer more sensitive to voltage."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Using the Biot–Savart law, derive an expression for the magnetic field (a) at the centre of a circular loop of radius R carrying a current I and (b) at a point on its axis at a distance x from the centre.",
+      "answer": "Consider an element dl of the loop. The angle between dl and the line to any point is 90° at the centre, so the field at the centre is dB = (μ₀ divided by 4π) I dl divided by R². All elements give fields in the same direction along the axis, so B = (μ₀ divided by 4π)(I divided by R²) × 2πR = μ₀I divided by 2R. For N turns B = μ₀NI divided by 2R. (b) At a point P on the axis at distance x from the centre, each element is at distance r = √(R² + x²) from P, with dl perpendicular to r. dB = (μ₀ divided by 4π) I dl divided by r². The components perpendicular to the axis cancel by symmetry, and the axial components add, each with the factor R divided by r. So B = (μ₀ divided by 4π)(I divided by r²)(R divided by r)(2πR) = μ₀IR² divided by 2(R² + x²)^(3/2). At x = 0 it gives μ₀I divided by 2R.",
+      "explanation": "Only the components along the axis survive, so each element's field is multiplied by R divided by r.",
+      "commonMistake": "Forgetting the factor R divided by r when finding the axial component."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Use Ampere's circuital law to derive the magnetic field (a) at a distance r from a long straight wire carrying a current I, and (b) inside a long solenoid with n turns per unit length.",
+      "answer": "(a) Take a circle of radius r centred on the wire in a plane perpendicular to it. By symmetry B is tangential and has the same magnitude all around. ∮B·dl = B × 2πr = μ₀I, so B = μ₀I divided by 2πr. (b) Take a rectangle abcd with side ab = L inside the solenoid, parallel to the axis, and cd outside, where the field is negligible. The sides bc and da are perpendicular to the field or outside it, so they contribute nothing. ∮B·dl = BL. The current enclosed is nLI. So BL = μ₀nLI and B = μ₀nI. The field is uniform inside a long solenoid and does not depend on the position.",
+      "explanation": "The loop for Ampere's law is chosen to follow the symmetry of the field lines.",
+      "commonMistake": "Forgetting that nL is the number of turns that pass through the rectangle, and so using the total current of the whole solenoid."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive an expression for the force per unit length between two long parallel straight wires carrying currents I₁ and I₂ at a distance d apart. Show that the force is attractive for currents in the same direction.",
+      "answer": "The field of wire 1 at wire 2 is B₁ = μ₀I₁ divided by 2πd, directed perpendicular to the plane of the wires. The force on a length l of wire 2 is F = I₂ l B₁ sin 90° = μ₀I₁I₂ l divided by 2πd, so F divided by l = μ₀I₁I₂ divided by 2πd. By the right-hand rule, when the currents are in the same direction, the field B₁ at wire 2 makes the force I₂ l × B₁ point towards wire 1. By symmetry the force on wire 1 points towards wire 2. So the wires attract. For opposite currents the force is repulsive. With I₁ = I₂ = 1 A and d = 1 m, F divided by l = 2 × 10⁻⁷ N per m, which defines the ampere.",
+      "explanation": "The two forces are an equal and opposite pair, as Newton's third law requires.",
+      "commonMistake": "Using the distance d without the factor 2π in the denominator."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the expression for the torque on a rectangular current loop of N turns, in a uniform magnetic field. Write the result in terms of the magnetic dipole moment.",
+      "answer": "Let the loop have sides a and b, area A = ab, and its normal make an angle φ with the field B. The forces on the two sides of length b are equal, opposite and along the same line, so they cancel and give no torque. The forces on the two sides of length a are each IaB, equal and opposite, but their lines of action are a distance b sin φ apart, so they form a couple. Torque τ = IaB × b sin φ = IAB sin φ. For N turns τ = NIAB sin φ. With the dipole moment m = NIA, directed along the normal by the right-hand rule, τ = mB sin φ or τ = m × B. The net force on the loop is zero.",
+      "explanation": "The moment arm of the couple is b sin φ, the distance between the lines of action.",
+      "commonMistake": "Writing the torque as NIAB without sin φ, which is the maximum value only."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Describe the construction, principle and working of a moving coil galvanometer. Show how it can be converted into (a) an ammeter and (b) a voltmeter.",
+      "answer": "Construction: a rectangular coil of many turns of insulated copper wire is wound on a soft iron core and suspended between the concave pole pieces of a strong horizontal magnet by a fine phosphor-bronze strip, with a hairspring and a pointer. Principle: a current-carrying coil in a magnetic field experiences a torque. The radial field makes the torque NIAB at all positions. The restoring torque of the spring is kφ, so at equilibrium NIAB = kφ, φ = (NAB divided by k) I, so the deflection is proportional to the current. (a) Ammeter: a low resistance (shunt) S = I_g G divided by (I − I_g) is connected in parallel, where G is the coil resistance and I_g the full-scale current; I is the new range. (b) Voltmeter: a high resistance R = V divided by I_g − G is connected in series, for a range V.",
+      "explanation": "A shunt of low resistance goes in parallel and a high series resistance makes a voltmeter.",
+      "commonMistake": "Connecting the shunt in series."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-20",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Show that a charged particle moving perpendicular to a uniform magnetic field describes a circle. Obtain expressions for the radius and the time period. What path results if the velocity is not perpendicular to the field?",
+      "answer": "The magnetic force qvB is perpendicular to v and acts as the centripetal force: qvB = mv² divided by r, so r = mv divided by qB. The period is T = 2πr divided by v = 2πm divided by qB, which is independent of the speed and the radius. If the velocity has a component v∥ along the field and v⊥ across it, the component along the field is unchanged, and the particle moves in a circle of radius mv⊥ divided by qB in the plane perpendicular to B while advancing along B. The path is a helix with a pitch of v∥T.",
+      "explanation": "The period does not depend on the speed, which is the basis of the cyclotron.",
+      "commonMistake": "Stating that the radius is independent of the speed."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A circular coil of 5 turns and radius 10 cm carries a current of 2 A. Find the magnetic field at its centre. Take μ₀ = 4π × 10⁻⁷ T m per A.",
+      "answer": "B = μ₀NI divided by 2R = 4π × 10⁻⁷ × 5 × 2 divided by (2 × 0.1) = 4π × 10⁻⁷ × 50 = 2π × 10⁻⁵ T = 6.28 × 10⁻⁵ T.",
+      "explanation": "Use the radius in metres.",
+      "commonMistake": "Forgetting the number of turns N."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Find the magnetic field at 10 cm from a long straight wire carrying a current of 10 A. A long solenoid has 1000 turns per metre and carries 2 A; find the field inside it. Take μ₀ = 4π × 10⁻⁷.",
+      "answer": "For the wire, B = μ₀I divided by 2πr = 2 × 10⁻⁷ × 10 divided by 0.1 = 2 × 10⁻⁵ T. For the solenoid, B = μ₀nI = 4π × 10⁻⁷ × 1000 × 2 = 8π × 10⁻⁴ T = 2.5 × 10⁻³ T.",
+      "explanation": "The solenoid's field does not depend on the distance from the axis inside it.",
+      "commonMistake": "Using 2πr in the solenoid formula."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Two long parallel wires carry currents of 5 A and 10 A in the same direction and are 10 cm apart in air. Find the force per metre between them and say whether it is attractive or repulsive.",
+      "answer": "F divided by l = μ₀I₁I₂ divided by 2πd = 2 × 10⁻⁷ × 5 × 10 divided by 0.1 = 10⁻⁴ N per m. The currents are in the same direction, so the force is attractive.",
+      "explanation": "The factor μ₀ divided by 2π = 2 × 10⁻⁷ makes the calculation shorter.",
+      "commonMistake": "Using d = 10 instead of 0.1 m."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-24",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "An electron moves at 2 × 10⁶ m per s perpendicular to a uniform magnetic field of 0.1 T. Find the force on it and the radius of its circular path. Take e = 1.6 × 10⁻¹⁹ C and m = 9.1 × 10⁻³¹ kg.",
+      "answer": "F = evB = 1.6 × 10⁻¹⁹ × 2 × 10⁶ × 0.1 = 3.2 × 10⁻¹⁴ N. r = mv divided by eB = 9.1 × 10⁻³¹ × 2 × 10⁶ divided by (1.6 × 10⁻¹⁹ × 0.1) = 1.82 × 10⁻²⁴ divided by 1.6 × 10⁻²⁰ = 1.14 × 10⁻⁴ m.",
+      "explanation": "Equating the magnetic force with the centripetal force gives the radius.",
+      "commonMistake": "Taking the mass of the electron as 1.67 × 10⁻²⁷ kg, which is the mass of a proton."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A straight conductor 0.5 m long carries a current of 4 A and lies in a magnetic field of 0.2 T making an angle of 30° with the conductor. Find the force on it.",
+      "answer": "F = BIl sin θ = 0.2 × 4 × 0.5 × sin 30° = 0.4 × 0.5 = 0.2 N, perpendicular to both the conductor and the field.",
+      "explanation": "The angle in the formula is between the conductor and the field.",
+      "commonMistake": "Using cos 30° in place of sin 30°."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A coil of 100 turns and area 0.02 m² carries a current of 0.5 A in a uniform field of 0.4 T. Find its magnetic dipole moment and the torque when the normal to the coil makes (a) 90° and (b) 30° with the field.",
+      "answer": "m = NIA = 100 × 0.5 × 0.02 = 1 A m². (a) τ = mB sin 90° = 1 × 0.4 = 0.4 N m. (b) τ = mB sin 30° = 0.4 × 0.5 = 0.2 N m.",
+      "explanation": "Maximum torque is when the field is in the plane of the coil.",
+      "commonMistake": "Using the angle between the plane and the field in the formula, instead of the angle of the normal."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-27",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A galvanometer of resistance 50 ohm gives a full-scale deflection for 10 mA. How can it be converted into (a) an ammeter of range 1 A and (b) a voltmeter of range 5 V?",
+      "answer": "(a) A shunt S = I_g G divided by (I − I_g) = 0.01 × 50 divided by (1 − 0.01) = 0.5 divided by 0.99 = 50/99 = 0.505 ohm in parallel. (b) A series resistance R = V divided by I_g − G = 5 divided by 0.01 − 50 = 500 − 50 = 450 ohm.",
+      "explanation": "Subtract the galvanometer's own resistance from V divided by I_g for the voltmeter.",
+      "commonMistake": "Forgetting to subtract G in the voltmeter formula."
+    },
+    {
+      "id": "isc-12-phy-q-mcm-28",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Crossed electric and magnetic fields are used as a velocity selector. The electric field is 3000 V per m. What magnetic field allows charged particles of speed 3 × 10⁴ m per s to pass through undeflected? Find also the ratio of the field on the axis of a circular loop of radius 3 cm at a distance of 4 cm to the field at its centre.",
+      "answer": "For no deflection qE = qvB, so B = E divided by v = 3000 divided by 3 × 10⁴ = 0.1 T. On the axis B = μ₀IR² divided by 2(R² + x²)^(3/2) and at the centre B = μ₀I divided by 2R, so the ratio is R³ divided by (R² + x²)^(3/2). Here R² + x² = 9 + 16 = 25 cm², so (R² + x²)^(3/2) = 125 cm³, and the ratio is 27 divided by 125 = 0.216.",
+      "explanation": "The same speed passes, whatever the charge or mass.",
+      "commonMistake": "Using R divided by x for the ratio."
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-magnetism-and-matter",
+  "title": "Magnetism and Matter",
+  "kind": "physics",
+  "tagline": "Magnetic dipoles, bar magnets, dia-, para- and ferromagnetism and electromagnets",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers the current loop as a magnetic dipole, the magnetic moment of a revolving electron, the bar magnet as an equivalent solenoid and its torque and energy in a field, the closed loops of magnetic field lines and magnetic flux, magnetisation, the field strength H, susceptibility and relative permeability, the properties of dia-, para- and ferromagnetic substances, Curie's law, electromagnets and the choice of materials from the B–H loop.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Magnetic Effects of Current and Magnetism, 16 marks with EMI and AC"
+      },
+      {
+        "label": "Dipole in a field",
+        "value": "τ = m × B; U = −m·B"
+      },
+      {
+        "label": "Susceptibility",
+        "value": "χ_m = M divided by H; μ_r = 1 + χ_m"
+      },
+      {
+        "label": "Curie's law",
+        "value": "χ ∝ 1 divided by T for paramagnetic substances"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "dipole",
+      "title": "Magnetic dipole and bar magnet",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A current loop is a magnetic dipole with moment m = NIA along its normal. A bar magnet is equivalent to a solenoid, so its moment is the sum of the moments of the atomic current loops. In a uniform field a dipole feels no net force, but it feels a torque τ = m × B, and has the potential energy U = −m·B. The field of a short magnet is stronger on the axial line than on the equatorial line at the same distance. A revolving electron has the orbital moment μ = evr divided by 2 = (e divided by 2m) L, directed opposite to L."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Magnetic field lines form closed loops, so the net flux through a closed surface is zero and there are no magnetic monopoles.",
+            "Magnetic flux φ = BA cos θ in weber; flux density B = φ divided by A in tesla; 1 T = 10⁴ gauss.",
+            "B = μ₀(H + M), where H is the magnetising field and M the magnetisation."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A solenoid of 50 turns, 4 cm², carries 2 A. Find m and the torque at 30° in 0.5 T.",
+              "note": "m = 50 × 2 × 4 × 10⁻⁴ = 0.04 A m²; τ = 0.04 × 0.5 × 0.5 = 0.01 N m."
+            },
+            {
+              "text": "Find the flux when B = 0.2 T is at 60° to the normal of 0.05 m².",
+              "note": "φ = 0.2 × 0.05 × 0.5 = 5 × 10⁻³ Wb."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Dia-, para- and ferromagnetic materials",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Materials are classed by their response to a magnetic field. The magnetic susceptibility is χ_m = M divided by H and the relative permeability is μ_r = 1 + χ_m. For diamagnetic substances χ_m is small and negative, for paramagnetic substances it is small and positive, and for ferromagnetic substances it is large and positive."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Diamagnetic",
+              "meaning": "χ negative and independent of temperature; weakly repelled; a rod turns perpendicular to the field. Examples: bismuth, copper, water."
+            },
+            {
+              "term": "Paramagnetic",
+              "meaning": "χ positive and small, and obeys Curie's law χ ∝ 1 divided by T; weakly attracted. Examples: aluminium, platinum."
+            },
+            {
+              "term": "Ferromagnetic",
+              "meaning": "Domains give a very large χ; strongly attracted; becomes paramagnetic above the Curie temperature. Examples: iron, cobalt, nickel."
+            },
+            {
+              "term": "B–H loop",
+              "meaning": "The closed curve traced by B against H; retentivity is B at H = 0 and the coercive force is the reverse H that brings B to zero."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A permanent magnet needs high retentivity and high coercivity (steel, alnico).",
+            "An electromagnet and a transformer core need low retentivity, low coercivity and high permeability (soft iron), which gives a narrow loop and small loss.",
+            "The strength of an electromagnet depends on the number of turns per unit length, the current and the permeability of the core."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find μ_r and M for χ = 2.4 × 10⁻⁵ and H = 1.5 × 10⁴ A per m.",
+              "note": "μ_r = 1.000024; M = 2.4 × 10⁻⁵ × 1.5 × 10⁴ = 0.36 A per m."
+            },
+            {
+              "text": "Find B in a solenoid (n = 1000 per m, I = 0.5 A) with μ_r = 400.",
+              "note": "B = 400 × 2π × 10⁻⁴ = 0.08π T = 0.25 T."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A current loop is a magnetic dipole of moment m = NIA, and a bar magnet is equivalent to a solenoid.",
+    "τ = mB sin θ and U = −mB cos θ for a dipole in a uniform field.",
+    "The orbital moment of an electron is evr divided by 2 = (e divided by 2m) L.",
+    "B lines are closed loops, so the net flux through a closed surface is zero; φ = BA cos θ in weber.",
+    "B = μ₀(H + M), χ_m = M divided by H and μ_r = 1 + χ_m.",
+    "Diamagnetic χ is small and negative; paramagnetic is small and positive (∝ 1 divided by T); ferromagnetic is large and positive.",
+    "A ferromagnet becomes paramagnetic above its Curie temperature.",
+    "Soft iron suits electromagnets and transformer cores; steel and alnico suit permanent magnets."
+  ],
+  "examFocus": [
+    "Questions often ask for a comparison table of dia-, para- and ferromagnetic substances; learn the sign and size of χ for each.",
+    "Know the definitions of retentivity and coercive force and use them to choose materials.",
+    "The torque and the potential energy of a dipole in a field can be asked as a short derivation.",
+    "Convert cm² to m² before using NIA."
+  ],
+  "vocabulary": [
+    {
+      "word": "Magnetic dipole moment",
+      "meaning": "The product NIA of a current loop, a vector along its normal."
+    },
+    {
+      "word": "Magnetisation",
+      "meaning": "The magnetic dipole moment per unit volume."
+    },
+    {
+      "word": "Magnetic susceptibility",
+      "meaning": "The ratio of the magnetisation to the magnetising field."
+    },
+    {
+      "word": "Retentivity",
+      "meaning": "The magnetisation left in a material when the field is removed."
+    },
+    {
+      "word": "Coercive force",
+      "meaning": "The reverse field needed to bring the residual magnetisation to zero."
+    },
+    {
+      "word": "Curie temperature",
+      "meaning": "The temperature above which a ferromagnet becomes paramagnetic."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-mm-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The magnetic field lines of a bar magnet:",
+      "options": [
+        "start at the north pole and end at the south pole only",
+        "form closed loops, passing from the south pole to the north pole inside the magnet",
+        "start on the south pole and end on infinity",
+        "cross each other near the poles"
+      ],
+      "correctIndex": 1,
+      "answer": "form closed loops, passing from the south pole to the north pole inside the magnet",
+      "explanation": "Magnetic field lines have no beginning or end. Outside the magnet they go from north to south, and inside they continue from south to north, so they form closed loops.",
+      "commonMistake": "Treating field lines as electric lines, which begin and end on charges."
+    },
+    {
+      "id": "isc-12-phy-q-mm-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The net magnetic flux through any closed surface is:",
+      "options": [
+        "equal to μ₀ times the enclosed current",
+        "equal to q divided by μ₀",
+        "zero",
+        "dependent on the shape of the surface"
+      ],
+      "correctIndex": 2,
+      "answer": "zero",
+      "explanation": "Isolated magnetic poles (monopoles) do not exist, so every field line that enters a closed surface also leaves it, and the net flux is zero for every closed surface.",
+      "commonMistake": "Writing a result like Gauss's theorem for electric charge."
+    },
+    {
+      "id": "isc-12-phy-q-mm-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A rod of a diamagnetic substance is suspended freely in a uniform magnetic field. It comes to rest:",
+      "options": [
+        "parallel to the field",
+        "perpendicular to the field",
+        "at 45° to the field",
+        "in any direction"
+      ],
+      "correctIndex": 1,
+      "answer": "perpendicular to the field",
+      "explanation": "A diamagnetic substance acquires a weak magnetisation opposite to the field, and a rod of it turns so that its length is perpendicular to the field, whereas a paramagnetic or ferromagnetic rod aligns along the field.",
+      "commonMistake": "Choosing parallel, which is the behaviour of paramagnetic and ferromagnetic materials."
+    },
+    {
+      "id": "isc-12-phy-q-mm-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The relative permeability of a substance is slightly more than 1 and its susceptibility is small and positive. The substance is:",
+      "options": [
+        "diamagnetic",
+        "paramagnetic",
+        "ferromagnetic",
+        "a perfect conductor"
+      ],
+      "correctIndex": 1,
+      "answer": "paramagnetic",
+      "explanation": "Since μ_r = 1 + χ, a small positive χ gives a μ_r slightly greater than 1, which is the mark of a paramagnetic substance. A ferromagnetic substance has a very large χ.",
+      "commonMistake": "Choosing ferromagnetic because of the positive sign alone, ignoring the magnitude."
+    },
+    {
+      "id": "isc-12-phy-q-mm-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "On heating above its Curie temperature a ferromagnetic substance becomes:",
+      "options": [
+        "diamagnetic",
+        "paramagnetic",
+        "a permanent magnet",
+        "a superconductor"
+      ],
+      "correctIndex": 1,
+      "answer": "paramagnetic",
+      "explanation": "Above the Curie temperature the domain structure is destroyed by thermal motion and the substance behaves as a paramagnetic one, with χ following Curie's law.",
+      "commonMistake": "Saying diamagnetic, because the magnetism seems to vanish."
+    },
+    {
+      "id": "isc-12-phy-q-mm-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "For the core of a transformer, the best material is one with:",
+      "options": [
+        "high retentivity and high coercivity",
+        "low retentivity and low coercivity, and high permeability",
+        "high retentivity and low coercivity",
+        "low permeability and high coercivity"
+      ],
+      "correctIndex": 1,
+      "answer": "low retentivity and low coercivity, and high permeability",
+      "explanation": "A transformer core is magnetised and demagnetised 100 times per second by the alternating current. A material with low coercivity gives a narrow hysteresis loop and little energy loss, and a high permeability gives a strong flux. Soft iron has these properties.",
+      "commonMistake": "Choosing the properties of a permanent magnet, which has high retentivity and high coercivity."
+    },
+    {
+      "id": "isc-12-phy-q-mm-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of magnetic flux is the ______.",
+      "answer": "weber",
+      "explanation": "Magnetic flux is φ = BA, so its unit is tesla metre², which is the weber (Wb).",
+      "commonMistake": "Writing the tesla, which is the unit of flux density B."
+    },
+    {
+      "id": "isc-12-phy-q-mm-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The magnetic susceptibility of a diamagnetic substance is ______ and almost independent of temperature.",
+      "answer": "negative",
+      "explanation": "In a diamagnetic substance the induced magnetisation is opposite to the applied field, so M and therefore χ = M divided by H are negative.",
+      "commonMistake": "Writing positive."
+    },
+    {
+      "id": "isc-12-phy-q-mm-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State two differences between electric field lines and magnetic field lines. Why can a magnetic monopole not be separated by breaking a magnet?",
+      "answer": "Electric field lines begin on positive charges and end on negative charges, but magnetic field lines form closed loops. Electric field lines are never closed. If a bar magnet is broken, each piece becomes a smaller complete magnet with its own north and south poles, because the magnetism arises from the circulating currents and the atomic dipole moments, and no isolated pole exists. Gauss's law for magnetism states that the net flux through a closed surface is zero.",
+      "explanation": "Magnetic monopoles have never been found, so the north and south poles always come together.",
+      "commonMistake": "Saying that magnetic field lines start at the north pole and end at the south pole."
+    },
+    {
+      "id": "isc-12-phy-q-mm-10",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Obtain the expression for the magnetic moment of an electron revolving in a circular orbit of radius r with speed v. Relate it to the orbital angular momentum.",
+      "answer": "The revolving electron is equivalent to a current loop. If the period is T = 2πr divided by v, the current is I = e divided by T = ev divided by 2πr. The area of the orbit is πr², so the magnetic moment is μ = IA = (ev divided by 2πr) × πr² = evr divided by 2. The angular momentum is L = mvr, so μ = (e divided by 2m) L. The direction of μ is opposite to L, since the electron is negatively charged.",
+      "explanation": "The ratio of μ to L is e divided by 2m, and is the same for every orbit.",
+      "commonMistake": "Forgetting the factor ½ in the magnetic moment."
+    },
+    {
+      "id": "isc-12-phy-q-mm-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between diamagnetic, paramagnetic and ferromagnetic substances on the basis of their susceptibility, behaviour in a non-uniform field and an example of each.",
+      "answer": "Diamagnetic: χ small and negative, μ_r slightly less than 1; weakly repelled by a magnet and tending to move to the weaker part of a field; examples: bismuth, copper, water. Paramagnetic: χ small and positive, μ_r slightly more than 1; weakly attracted, moving to the stronger part of the field; examples: aluminium, platinum, oxygen. Ferromagnetic: χ large and positive, μ_r very large; strongly attracted and retains magnetism; examples: iron, cobalt, nickel.",
+      "explanation": "The size and the sign of χ separate the three classes.",
+      "commonMistake": "Saying that a paramagnetic substance is repelled."
+    },
+    {
+      "id": "isc-12-phy-q-mm-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define magnetic susceptibility and relative permeability. Show that μ_r = 1 + χ_m.",
+      "answer": "Magnetic susceptibility is the ratio of the magnetisation M to the magnetising field H, χ_m = M divided by H. Relative permeability is the ratio of the permeability of the medium to that of free space, μ_r = μ divided by μ₀ = B divided by B₀. Since H = B divided by μ₀ − M, we get B = μ₀(H + M) = μ₀H(1 + χ_m). With B = μH = μ₀μ_rH, μ_r = 1 + χ_m.",
+      "explanation": "Both quantities are pure numbers and have no units.",
+      "commonMistake": "Giving the units of susceptibility as A per m."
+    },
+    {
+      "id": "isc-12-phy-q-mm-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Curie's law. What is the Curie temperature?",
+      "answer": "Curie's law: the magnetic susceptibility of a paramagnetic substance is inversely proportional to its absolute temperature, χ_m ∝ 1 divided by T, because thermal motion disturbs the alignment of the dipoles. The Curie temperature is the temperature above which a ferromagnetic substance loses its strong magnetism and becomes paramagnetic. The susceptibility of a diamagnetic substance does not depend on temperature.",
+      "explanation": "Temperatures in the law are on the Kelvin scale.",
+      "commonMistake": "Saying that susceptibility is proportional to the temperature."
+    },
+    {
+      "id": "isc-12-phy-q-mm-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is an electromagnet? State the factors on which its strength depends and why soft iron is used for its core.",
+      "answer": "An electromagnet is a coil of insulated wire wound on a soft iron core, which becomes a strong magnet when current flows and loses its magnetism when the current is stopped. Its strength depends on the number of turns per unit length, on the current, and on the permeability of the core. Soft iron is used because its permeability is high, so the field is greatly increased, and its retentivity and coercivity are low, so it is magnetised easily and loses almost all its magnetism when the current is switched off.",
+      "explanation": "The core multiplies the field by the relative permeability.",
+      "commonMistake": "Using steel as the core, which would remain magnetised."
+    },
+    {
+      "id": "isc-12-phy-q-mm-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Show that a bar magnet is equivalent to a solenoid. Derive the torque on a bar magnet of dipole moment m placed in a uniform magnetic field B, and its potential energy.",
+      "answer": "Outside a finite solenoid the field lines resemble those of a bar magnet, and the solenoid behaves like a bar magnet whose magnetic moment is m = NIA, with the direction along the axis from the south end to the north end of the solenoid. A bar magnet is therefore a collection of small current loops, with the magnetisation arising from atomic currents. For a magnet of moment m making an angle θ with B, the forces on the two poles are equal and opposite (qB), so there is no net force, but they form a couple, so the torque is τ = mB sin θ, or τ = m × B. Work done in turning it from θ₀ = 90° to θ gives the potential energy U = −mB cos θ. U is least (−mB) when m is along B, which is stable, and greatest (+mB) when m is opposite to B.",
+      "explanation": "The same mathematics describes the electric dipole in a field, with p replaced by m and E by B.",
+      "commonMistake": "Giving the torque as mB cos θ."
+    },
+    {
+      "id": "isc-12-phy-q-mm-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Describe the B–H loop of a ferromagnetic material. Define retentivity and coercive force, and discuss the choice of material for a permanent magnet, an electromagnet and the core of a transformer.",
+      "answer": "When a ferromagnetic specimen is taken through a cycle of magnetisation, B does not retrace its path as H is reduced, and a closed B–H loop is traced; its area is the energy lost per unit volume in one cycle. Retentivity is the value of B (or of the magnetisation) that remains when H is reduced to zero. The coercive force is the reverse magnetising field needed to reduce the residual B to zero. A permanent magnet needs a high retentivity and a high coercivity, so that it stays magnetised, as steel and alnico do. An electromagnet and a transformer core need a high permeability, with low retentivity and low coercivity, so that they magnetise and demagnetise easily and the hysteresis loop is narrow with a small loss, as soft iron does.",
+      "explanation": "A wide loop means a large energy loss per cycle, which is bad for a transformer.",
+      "commonMistake": "Choosing steel for a transformer core because it is a good magnet."
+    },
+    {
+      "id": "isc-12-phy-q-mm-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the origin of dia-, para- and ferromagnetism in terms of the magnetic dipole moments of atoms. Describe the behaviour of each in an external field and the nature of the field lines.",
+      "answer": "Diamagnetism: the atoms have no net magnetic moment. An external field induces a small moment in each atom opposite to the field, so the magnetisation is small and opposite to B. The field lines are less dense inside the substance, so it is weakly repelled. Paramagnetism: the atoms have permanent moments which are randomly oriented. An external field aligns them slightly, which gives a small magnetisation along B, so the field lines are slightly denser inside and the substance is weakly attracted; the alignment is reduced by thermal motion, so χ ∝ 1 divided by T. Ferromagnetism: the atomic moments are aligned in regions called domains, and an external field makes the domains grow and line up, so a very large magnetisation along B appears. The lines crowd into the material and it is strongly attracted. Above the Curie temperature the order is lost.",
+      "explanation": "In the three cases the magnetisation M is, respectively, opposite to the field, small and along the field, and very large and along the field.",
+      "commonMistake": "Saying that diamagnetic substances have permanent atomic dipoles."
+    },
+    {
+      "id": "isc-12-phy-q-mm-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Define magnetic flux, magnetic flux density and the magnetic field strength H. State the SI units of each and the relation between the tesla and the gauss. Write the relation connecting B, H and M.",
+      "answer": "Magnetic flux through a surface of area A in a uniform field is φ = B·A = BA cos θ, where θ is the angle between B and the normal. Its SI unit is the weber. The flux density B = φ divided by A (for a uniform B perpendicular to the area) is the flux per unit area, in tesla (Wb per m²); 1 tesla = 10⁴ gauss. The magnetic field strength H = B divided by μ₀ − M is measured in ampere per metre, and M is the magnetisation, the dipole moment per unit volume, also in A per m. So B = μ₀(H + M).",
+      "explanation": "Flux is a scalar but flux density B is a vector.",
+      "commonMistake": "Treating the weber as the unit of B."
+    },
+    {
+      "id": "isc-12-phy-q-mm-19",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A solenoid of 50 turns and area 4 cm² carries a current of 2 A and behaves as a bar magnet. Find its magnetic moment. Find the torque on it when placed at 30° to a field of 0.5 T, and the work done in turning it from the position of stable equilibrium through 90°.",
+      "answer": "m = NIA = 50 × 2 × 4 × 10⁻⁴ = 0.04 A m². τ = mB sin θ = 0.04 × 0.5 × sin 30° = 0.04 × 0.5 × 0.5 = 0.01 N m. Work from θ = 0° to 90° is W = mB(cos 0° − cos 90°) = mB = 0.04 × 0.5 = 0.02 J.",
+      "explanation": "The area in m² is 4 × 10⁻⁴.",
+      "commonMistake": "Using an area of 4 for the cross-section."
+    },
+    {
+      "id": "isc-12-phy-q-mm-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A uniform magnetic field of 0.2 T makes an angle of 60° with the normal to a coil of area 0.05 m². Find the magnetic flux through the coil. Express the field in gauss.",
+      "answer": "φ = BA cos θ = 0.2 × 0.05 × cos 60° = 0.01 × 0.5 = 5 × 10⁻³ Wb. The field is 0.2 T = 0.2 × 10⁴ gauss = 2000 gauss.",
+      "explanation": "The angle in the flux formula is measured from the normal to the coil.",
+      "commonMistake": "Using the angle with the plane of the coil, which would give a different flux."
+    },
+    {
+      "id": "isc-12-phy-q-mm-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A paramagnetic substance has susceptibility 2.4 × 10⁻⁵ at 300 K. Find its relative permeability. Find the magnetisation in a field with H = 1.5 × 10⁴ A per m, and its susceptibility at 200 K.",
+      "answer": "μ_r = 1 + χ_m = 1.000024. M = χH = 2.4 × 10⁻⁵ × 1.5 × 10⁴ = 0.36 A per m. By Curie's law χ ∝ 1 divided by T, so χ at 200 K = 2.4 × 10⁻⁵ × 300 divided by 200 = 3.6 × 10⁻⁵.",
+      "explanation": "A lower temperature increases the susceptibility of a paramagnetic substance.",
+      "commonMistake": "Multiplying by 200 divided by 300 instead of 300 divided by 200."
+    },
+    {
+      "id": "isc-12-phy-q-mm-22",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A long solenoid with 1000 turns per metre carries a current of 0.5 A. Find the magnetic field inside it (a) with air and (b) when the solenoid is filled with a core of relative permeability 400. Take μ₀ = 4π × 10⁻⁷.",
+      "answer": "(a) B₀ = μ₀nI = 4π × 10⁻⁷ × 1000 × 0.5 = 2π × 10⁻⁴ T = 6.3 × 10⁻⁴ T. (b) B = μ₀μ_r nI = 400 × B₀ = 0.08π T = 0.25 T. The core increases the field by the factor μ_r = 400.",
+      "explanation": "The core multiplies the field by μ_r at the same current.",
+      "commonMistake": "Adding μ_r instead of multiplying by it."
+    },
+    {
+      "id": "isc-12-phy-q-mm-23",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "In a model of the hydrogen atom an electron moves in a circle of radius 5.3 × 10⁻¹¹ m at a speed of 2.2 × 10⁶ m per s. Find the magnetic moment due to its orbital motion. Take e = 1.6 × 10⁻¹⁹ C.",
+      "answer": "μ = evr divided by 2 = 1.6 × 10⁻¹⁹ × 2.2 × 10⁶ × 5.3 × 10⁻¹¹ divided by 2 = 1.8656 × 10⁻²³ divided by 2 = 9.33 × 10⁻²⁴ A m², close to the Bohr magneton 9.27 × 10⁻²⁴ A m².",
+      "explanation": "Use μ = evr divided by 2 and do not forget the division by 2.",
+      "commonMistake": "Using the formula for a current loop of the radius, evr, without the ½."
+    }
+  ]
+}

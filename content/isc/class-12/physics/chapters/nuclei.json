@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-12-phy-nuclei",
+  "title": "Nuclei",
+  "kind": "physics",
+  "tagline": "Nuclear size and binding energy, radioactivity, fission and fusion",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XII Physics, following the unit and sub-unit headings of the CISCE ISC Physics Class XI and XII syllabus pages supplied by the BoardPrep owner. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question. The chapter is a draft that needs teacher review before it is relied on."
+  },
+  "overview": {
+    "intro": "This chapter covers the composition and size of the nucleus, isotopes, isobars and isotones, the mass defect and the binding energy and the variation of the binding energy per nucleon, the nuclear force, the law of radioactive decay with the half-life, the mean life and the activity, alpha, beta and gamma decay, nuclear fission with a reactor and the nuclear fusion, and the numericals on them.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Atoms and Nuclei, 6 marks together with Atoms"
+      },
+      {
+        "label": "Nuclear radius",
+        "value": "R = R₀A^(1/3), R₀ = 1.2 fm"
+      },
+      {
+        "label": "Decay law",
+        "value": "N = N₀e^(−λt)"
+      },
+      {
+        "label": "Half-life",
+        "value": "T = 0.693 divided by λ"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "nucleus",
+      "title": "The nucleus: size, mass and binding energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The nucleus contains Z protons and N = A − Z neutrons. Its radius is R = R₀A^(1/3) with R₀ = 1.2 fm, so its density, about 2.3 × 10¹⁷ kg per m³, is the same for all nuclei. The mass of a nucleus is less than that of its nucleons by the mass defect Δm, and the binding energy is Δm c², with 1 u = 931.5 MeV divided by c². The binding energy per nucleon has a maximum of about 8.8 MeV near A = 56."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Isotopes have the same Z, isobars the same A and isotones the same N.",
+            "The nuclear force is strong, short ranged, charge independent and saturated."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the binding energy per nucleon of ⁴He for Δm = 0.0305 u.",
+              "note": "BE = 28.4 MeV, which is 7.1 MeV per nucleon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "title": "Radioactivity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Radioactive decay follows N = N₀e^(−λt) and the activity A = λN. The half-life is T = 0.693 divided by λ and the mean life is τ = 1 divided by λ. In α decay A falls by 4 and Z by 2; in β⁻ decay Z rises by 1; γ decay changes neither. The unit of activity is the becquerel, 1 Bq = 1 decay per s."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "After n half-lives the fraction left is 1 divided by 2ⁿ.",
+            "The mean life is 1.44 times the half-life."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "How much of 80 g remains after 3 half-lives?",
+              "note": "80 divided by 8 = 10 g."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "title": "Fission and fusion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In fission a heavy nucleus splits and releases about 200 MeV; the neutrons released start a chain reaction which a reactor controls with a moderator, control rods and a coolant. In fusion light nuclei combine and release energy, for example 17.6 MeV in ²H + ³H → ⁴He + n; it needs a very high temperature, as in the Sun. Both are explained by the binding energy per nucleon curve."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The moderator slows neutrons; the control rods absorb them.",
+            "Q = (mass of reactants − mass of products) × 931.5 MeV per u."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the fissions per second for 1000 MW at 200 MeV each.",
+              "note": "3.125 × 10¹⁹ per second."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "R = R₀A^(1/3) and the density of nuclear matter is about 2.3 × 10¹⁷ kg per m³.",
+    "Binding energy = Δm c², with 1 u = 931.5 MeV divided by c².",
+    "N = N₀e^(−λt), T = 0.693 divided by λ, τ = 1 divided by λ and A = λN.",
+    "Fission and fusion both release energy as the binding energy per nucleon increases.",
+    "The moderator slows neutrons and the control rods absorb them."
+  ],
+  "examFocus": [
+    "Draw the binding energy per nucleon curve and use it to explain both fission and fusion.",
+    "Show the working for the half-life and the mean life.",
+    "In numericals, express the time in half-lives and use the fraction 1 divided by 2ⁿ.",
+    "Learn the changes of A and Z in alpha, beta and gamma decay."
+  ],
+  "vocabulary": [
+    {
+      "word": "Mass defect",
+      "meaning": "The difference between the mass of the nucleons and that of the nucleus."
+    },
+    {
+      "word": "Binding energy",
+      "meaning": "The energy needed to separate a nucleus into its nucleons."
+    },
+    {
+      "word": "Half-life",
+      "meaning": "The time in which half of the nuclei decay."
+    },
+    {
+      "word": "Activity",
+      "meaning": "The number of decays per second, in becquerel."
+    },
+    {
+      "word": "Moderator",
+      "meaning": "A substance which slows down neutrons in a reactor."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-12-phy-q-nu-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The radius of a nucleus of mass number A is proportional to:",
+      "options": [
+        "A",
+        "A squared",
+        "the cube root of A",
+        "the square root of A"
+      ],
+      "correctIndex": 2,
+      "answer": "the cube root of A",
+      "explanation": "R = R₀A^(1/3) with R₀ = 1.2 fm, since the volume of a nucleus is proportional to the number of nucleons, V proportional to A, and the volume is proportional to R³.",
+      "commonMistake": "Choosing A, which would be correct for the volume and not the radius."
+    },
+    {
+      "id": "isc-12-phy-q-nu-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In the beta minus decay of a nucleus, the atomic number of the daughter nucleus:",
+      "options": [
+        "decreases by 2",
+        "decreases by 1",
+        "increases by 1",
+        "does not change"
+      ],
+      "correctIndex": 2,
+      "answer": "increases by 1",
+      "explanation": "In β⁻ decay a neutron changes into a proton, n → p + e⁻ + antineutrino. The mass number is unchanged and the atomic number increases by 1.",
+      "commonMistake": "Choosing the decrease by 1, which is what happens in β⁺ decay."
+    },
+    {
+      "id": "isc-12-phy-q-nu-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "After three half-lives, the fraction of the radioactive nuclei which remains undecayed is:",
+      "options": [
+        "one half",
+        "one quarter",
+        "one eighth",
+        "one third"
+      ],
+      "correctIndex": 2,
+      "answer": "one eighth",
+      "explanation": "N = N₀ divided by 2ⁿ for n half-lives, so after n = 3 it is one eighth.",
+      "commonMistake": "Taking one third, from the idea that each half-life removes the same number of nuclei."
+    },
+    {
+      "id": "isc-12-phy-q-nu-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The binding energy per nucleon is the greatest, about 8.8 MeV, for nuclei of mass number about:",
+      "options": [
+        "about 2",
+        "about 56",
+        "about 120",
+        "about 238"
+      ],
+      "correctIndex": 1,
+      "answer": "about 56",
+      "explanation": "The curve rises steeply from the light nuclei, has a broad maximum of about 8.8 MeV at A near 56 (iron), and falls slowly to about 7.6 MeV for uranium. This is why fusion of light nuclei and fission of heavy nuclei both release energy.",
+      "commonMistake": "Choosing a heavy nucleus such as uranium because it has the most nucleons."
+    },
+    {
+      "id": "isc-12-phy-q-nu-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The mean life τ of a radioactive substance is related to its decay constant λ by:",
+      "options": [
+        "τ = λ",
+        "τ = 1 divided by λ",
+        "τ = λ squared",
+        "τ = 0.693 divided by λ"
+      ],
+      "correctIndex": 1,
+      "answer": "τ = 1 divided by λ",
+      "explanation": "The mean life is the average time for which a nucleus survives and is τ = 1 divided by λ. The expression 0.693 divided by λ is the half-life.",
+      "commonMistake": "Choosing 0.693 divided by λ, which is the half-life and not the mean life."
+    },
+    {
+      "id": "isc-12-phy-q-nu-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In a nuclear reactor the control rods are made of cadmium or boron in order to:",
+      "options": [
+        "slow the neutrons down",
+        "absorb neutrons and so control the chain reaction",
+        "cool the core",
+        "produce more neutrons"
+      ],
+      "correctIndex": 1,
+      "answer": "absorb neutrons and so control the chain reaction",
+      "explanation": "Cadmium and boron absorb neutrons strongly; pushing the rods in absorbs more neutrons and reduces the rate of fission, while withdrawing them increases it. Slowing down of neutrons is done by the moderator.",
+      "commonMistake": "Mixing up the control rods with the moderator."
+    },
+    {
+      "id": "isc-12-phy-q-nu-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Nuclei of the same atomic number but different mass numbers are called ______.",
+      "answer": "isotopes",
+      "explanation": "Isotopes have the same number of protons and different numbers of neutrons, for example ¹H, ²H and ³H. Isobars have the same mass number and isotones the same number of neutrons.",
+      "commonMistake": "Writing isobars, which have the same mass number."
+    },
+    {
+      "id": "isc-12-phy-q-nu-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The relation between the half-life T and the decay constant λ of a radioactive substance is T = ______.",
+      "answer": "0.693 divided by λ",
+      "explanation": "From N = N₀e^(−λt), N = N₀ divided by 2 at t = T, so λT = ln 2 = 0.693.",
+      "commonMistake": "Writing 1 divided by λ."
+    },
+    {
+      "id": "isc-12-phy-q-nu-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the mass defect and the binding energy of a nucleus and obtain the relation between them. What is the energy equivalent of 1 u?",
+      "answer": "The mass defect is the difference between the total mass of the separated nucleons and the mass of the nucleus, Δm = Zm_p + (A − Z)m_n − m. The binding energy is the energy needed to separate the nucleus into its nucleons and equals the energy equivalent of the mass defect by Einstein's relation, BE = Δm c². Since 1 u = 931.5 MeV divided by c², a mass defect of 1 u corresponds to 931.5 MeV.",
+      "explanation": "A larger binding energy per nucleon means a more stable nucleus.",
+      "commonMistake": "Taking the mass defect as the mass of the nucleus."
+    },
+    {
+      "id": "isc-12-phy-q-nu-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the main properties of the nuclear force.",
+      "answer": "The nuclear force is (1) the strongest of the forces, about 100 times the electrostatic force between protons at a distance of 1 fm; (2) of a short range, of the order of a few fm, and negligible beyond; (3) attractive between the nucleons at separations above about 0.8 fm and repulsive at smaller separations; (4) independent of charge, the same for proton and proton, neutron and neutron and proton and neutron; (5) saturated, so that a nucleon interacts only with its neighbours.",
+      "explanation": "The saturation of the nuclear force explains the binding energy per nucleon being nearly constant.",
+      "commonMistake": "Saying that the nuclear force depends on the charge of the nucleons."
+    },
+    {
+      "id": "isc-12-phy-q-nu-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain why the density of nuclear matter is nearly constant for all nuclei. Estimate its value.",
+      "answer": "As R = R₀A^(1/3), the volume is (4/3)πR₀³A, proportional to A, and the mass is nearly A atomic mass units, so the density is mass divided by volume = A × 1.66 × 10⁻²⁷ divided by (4/3)π(1.2 × 10⁻¹⁵)³A = 2.3 × 10¹⁷ kg per m³, independent of A.",
+      "explanation": "This is about 10¹⁴ times the density of ordinary matter.",
+      "commonMistake": "Thinking that the density increases with the mass number."
+    },
+    {
+      "id": "isc-12-phy-q-nu-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the law of radioactive decay and obtain the relation N = N₀e^(−λt). Define the activity and give its SI unit.",
+      "answer": "The number of nuclei decaying per unit time is proportional to the number N of nuclei present, so −dN divided by dt = λN, where λ is the decay constant. On integration, N = N₀e^(−λt). The activity A = λN = A₀e^(−λt) is the number of decays per second and its SI unit is the becquerel, 1 Bq = 1 decay per second; 1 curie = 3.7 × 10¹⁰ Bq.",
+      "explanation": "The activity falls with time in the same way as the number of nuclei.",
+      "commonMistake": "Taking the activity as the number of nuclei."
+    },
+    {
+      "id": "isc-12-phy-q-nu-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Write the changes in the mass number and atomic number in alpha, beta minus and gamma decay, with an example of the alpha decay.",
+      "answer": "Alpha decay: A decreases by 4 and Z by 2, for example ²³⁸U → ²³⁴Th + ⁴He. Beta minus decay: A unchanged and Z increases by 1. Gamma decay: no change in either, the nucleus goes from an excited state to a lower state by emitting a photon.",
+      "explanation": "Beta particles are electrons made in the nucleus by the decay of a neutron; they are not orbital electrons.",
+      "commonMistake": "Saying that the beta particles are the orbital electrons of the atom."
+    },
+    {
+      "id": "isc-12-phy-q-nu-14",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is meant by the Q value of a nuclear reaction? Explain how it is calculated, and when a reaction releases energy.",
+      "answer": "The Q value is the energy released in the reaction, Q = (total mass of the reactants − total mass of the products)c². If Q is positive the reaction releases energy (exothermic); if it is negative, energy has to be supplied. Masses are taken in u with 1 u = 931.5 MeV divided by c².",
+      "explanation": "Count the electrons in the same way on the two sides when atomic masses are used.",
+      "commonMistake": "Subtracting the mass of the reactants from that of the products and finding the wrong sign."
+    },
+    {
+      "id": "isc-12-phy-q-nu-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the variation of the binding energy per nucleon with the mass number, draw the curve, and explain from it why energy is released in nuclear fission and in nuclear fusion.",
+      "answer": "The binding energy per nucleon rises quickly from about 1.1 MeV for ²H to about 7 MeV for ⁴He, shows a flat maximum of about 8.8 MeV around A = 56 (iron), and falls slowly to about 7.6 MeV for ²³⁸U. In fission a heavy nucleus (A about 240, 7.6 MeV per nucleon) breaks into two medium mass nuclei (A about 120, about 8.5 MeV per nucleon). The products are bound more strongly, so the difference, about 0.9 MeV per nucleon, or about 200 MeV per fission, is released. In fusion, two light nuclei join to give a heavier nucleus which has a higher binding energy per nucleon, and the difference is released as energy.",
+      "explanation": "The nuclei near iron are the most stable.",
+      "commonMistake": "Saying that the binding energy per nucleon is greatest for the heaviest nuclei."
+    },
+    {
+      "id": "isc-12-phy-q-nu-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the half-life and the mean life of a radioactive substance. Derive the relation between the half-life and the decay constant, and the relation between the mean life and the half-life.",
+      "answer": "The half-life T is the time in which half of the nuclei decay. From N = N₀e^(−λt), putting N = N₀ divided by 2 at t = T gives e^(λT) = 2, so T = ln 2 divided by λ = 0.693 divided by λ. The mean life τ is the average time for which a nucleus survives, equal to the sum of the lifetimes of all the nuclei divided by their number; evaluating this with the decay law gives τ = 1 divided by λ. Therefore τ = T divided by 0.693 = 1.44T. After one mean life the number remaining is N₀ divided by e, or 37 per cent.",
+      "explanation": "The mean life is longer than the half-life.",
+      "commonMistake": "Stating that all the nuclei decay after two half-lives."
+    },
+    {
+      "id": "isc-12-phy-q-nu-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "What is nuclear fission? Describe the chain reaction, and explain the use of the moderator, the control rods and the coolant in a nuclear reactor.",
+      "answer": "In nuclear fission a heavy nucleus such as ²³⁵U, after absorbing a slow neutron, splits into two medium mass nuclei and releases 2 or 3 neutrons and about 200 MeV of energy. The neutrons released can cause fission of further nuclei, which is a chain reaction; it is controlled in a reactor so that on average one neutron from each fission goes on to cause another fission. In a reactor the moderator (heavy water or graphite) slows down the fast neutrons, as slow neutrons are the ones captured by ²³⁵U. The control rods (cadmium or boron) absorb neutrons and are moved in or out to regulate the rate of fission. The coolant (water, or liquid sodium) carries the heat to a heat exchanger to produce steam for the turbine.",
+      "explanation": "A fast neutron has a low chance of causing fission of ²³⁵U, so it has to be slowed down.",
+      "commonMistake": "Saying that the control rods slow the neutrons down."
+    },
+    {
+      "id": "isc-12-phy-q-nu-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "What is nuclear fusion? Write the conditions for it. Why does it take place in the Sun and why is it difficult to achieve on the Earth?",
+      "answer": "In fusion two light nuclei combine to form a heavier nucleus with the release of energy, for example ²H + ³H → ⁴He + n + 17.6 MeV. The nuclei are positively charged and repel each other, so they must come close within the range of the nuclear force (a few fm) against this repulsion, which needs a very high temperature of about 10⁷ to 10⁸ K and a high density. In the Sun the very high temperature and pressure in the core permit the proton-proton cycle, 4 ¹H → ⁴He + 2e⁺ + 2ν + 26.7 MeV. On the Earth the conditions have to be created and a plasma at this temperature has to be confined for long enough, which is a very difficult problem.",
+      "explanation": "The energy per unit mass of fuel in fusion is greater than in fission.",
+      "commonMistake": "Saying that fusion needs a low temperature since the nuclei are light."
+    },
+    {
+      "id": "isc-12-phy-q-nu-19",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the radius of a nucleus of mass number 64 and the ratio of the radii of the nuclei of mass numbers 8 and 64. Take R₀ = 1.2 fm.",
+      "answer": "R = R₀A^(1/3) = 1.2 × 64^(1/3) = 1.2 × 4 = 4.8 fm. The ratio of the radii is (8 divided by 64)^(1/3) = (1 divided by 8)^(1/3) = 1 divided by 2, i.e. 1 : 2.",
+      "explanation": "A cube root is needed, and 64 = 4³ and 8 = 2³.",
+      "commonMistake": "Taking the ratio of the radii equal to the ratio of the mass numbers."
+    },
+    {
+      "id": "isc-12-phy-q-nu-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Calculate the binding energy and the binding energy per nucleon of the helium nucleus, using the masses m_p = 1.0073 u, m_n = 1.0087 u and mass of the helium nucleus 4.0015 u. Take 1 u = 931.5 MeV divided by c².",
+      "answer": "Δm = 2(1.0073) + 2(1.0087) − 4.0015 = 2.0146 + 2.0174 − 4.0015 = 0.0305 u. BE = 0.0305 × 931.5 = 28.4 MeV. The binding energy per nucleon is 28.4 divided by 4 = 7.1 MeV.",
+      "explanation": "Use the mass of the bare nucleus with the proton mass, not the atomic mass with the proton mass.",
+      "commonMistake": "Forgetting to multiply the masses of the protons and neutrons by their numbers, 2 and 2."
+    },
+    {
+      "id": "isc-12-phy-q-nu-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The half-life of a radioactive substance is 69.3 s. Find the decay constant and the mean life. What fraction remains after 207.9 s, and what percentage has decayed by then?",
+      "answer": "λ = 0.693 divided by T = 0.693 divided by 69.3 = 0.01 per s. The mean life is τ = 1 divided by λ = 100 s. The time 207.9 s is 3 half-lives, so the fraction remaining is 1 divided by 2³ = 1/8, and the percentage decayed is 7/8 = 87.5 per cent.",
+      "explanation": "Express the time in the number of half-lives first.",
+      "commonMistake": "Saying that 3 half-lives remove all the nuclei, or 75 per cent of them."
+    },
+    {
+      "id": "isc-12-phy-q-nu-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A sample of 80 g of a radioactive isotope has a half-life of 10 days. How much of it remains after 30 days? Convert an activity of 5 mCi to becquerel. Take 1 Ci = 3.7 × 10¹⁰ Bq.",
+      "answer": "30 days is 3 half-lives, so the mass left is 80 divided by 8 = 10 g. The activity is 5 × 10⁻³ × 3.7 × 10¹⁰ = 1.85 × 10⁸ Bq.",
+      "explanation": "Divide the mass by 2 once for each half-life.",
+      "commonMistake": "Dividing 80 by 3 for the 3 half-lives."
+    },
+    {
+      "id": "isc-12-phy-q-nu-23",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A nuclear reactor runs at a power of 1000 MW. Taking the energy released per fission as 200 MeV, find the number of fissions per second. Find also the energy released in the fusion reaction ²H + ³H → ⁴He + n, given the masses 2.0141 u, 3.0160 u, 4.0026 u and 1.0087 u. Take 1 MeV = 1.6 × 10⁻¹³ J and 1 u = 931.5 MeV divided by c².",
+      "answer": "The energy per fission is 200 × 1.6 × 10⁻¹³ = 3.2 × 10⁻¹¹ J, so the number of fissions per second is 10⁹ divided by 3.2 × 10⁻¹¹ = 3.125 × 10¹⁹. For the fusion, the mass of the reactants is 2.0141 + 3.0160 = 5.0301 u and that of the products is 4.0026 + 1.0087 = 5.0113 u, so Δm = 0.0188 u and Q = 0.0188 × 931.5 = 17.5 MeV. This is 3.5 MeV per nucleon, against about 0.85 MeV per nucleon in fission.",
+      "explanation": "Power divided by the energy of a single event gives the number of events per second.",
+      "commonMistake": "Using MeV in place of joule when the power is in watt."
+    }
+  ]
+}
