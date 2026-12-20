@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-waves",
+  "title": "Waves",
+  "kind": "physics",
+  "tagline": "Wave motion, the speed of sound, superposition, standing waves, beats and the Doppler effect",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers the transverse and the longitudinal waves, the equation of a progressive wave, the speed of a wave on a string and of sound in a gas, Newton's and Laplace's formulae, the superposition and reflection of waves, the standing waves on strings and in the open and closed pipes, the beats and the Doppler effect.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Oscillations and waves, unit 10, 10 marks"
+      },
+      {
+        "label": "Wave speed",
+        "value": "v = νλ"
+      },
+      {
+        "label": "String",
+        "value": "v = root of T divided by μ"
+      },
+      {
+        "label": "Sound",
+        "value": "v = root of γP divided by ρ"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "wave",
+      "title": "Wave motion and the progressive wave",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A wave carries energy without the transport of matter. In a transverse wave the particles vibrate perpendicular to the direction of the propagation; in a longitudinal wave, along it. The equation of a travelling wave is y = A sin(kx − ωt), with k = 2π/λ, ω = 2πν and v = νλ = ω/k. On a string v = sqrt(T/μ) and in a gas v = sqrt(γP/ρ) = sqrt(γRT/M), which is proportional to sqrt(T)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The speed of a wave is fixed by the medium.",
+            "Newton's isothermal formula gives about 289 m per s, and Laplace's adiabatic formula gives about 340 m per s."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A wave has ν = 500 Hz and λ = 0.68 m.",
+              "note": "v = νλ = 340 m per s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standing",
+      "title": "Superposition and standing waves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The principle of superposition gives the interference and the standing waves. A wave reflected at a fixed end is inverted; at a free end, it is not. A string fixed at both ends has the frequencies nv/2L. An open pipe has all the harmonics, nv/2L; a closed pipe has only the odd harmonics, (2n − 1)v/4L. Adjacent nodes are λ/2 apart."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Nodes are points of zero amplitude; antinodes are of the maximum amplitude.",
+            "The closed pipe is an octave lower than the open pipe of the same length."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "An open pipe of 0.85 m, v = 340 m per s.",
+              "note": "ν₁ = 340/1.7 = 200 Hz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beats",
+      "title": "Beats and the Doppler effect",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two waves of nearly equal frequencies give the beats, with the beat frequency |ν₁ − ν₂|. The Doppler effect changes the apparent frequency: f' = f (v − v_o)/(v − v_s), with the velocities positive in the direction from the source to the observer. An approaching source raises the pitch and a receding source lowers it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The beats come from the superposition of two close frequencies.",
+            "The Doppler effect applies to the light also, with different formulae."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A source of 400 Hz approaches at 20 m per s.",
+              "note": "f' = 425 Hz."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "v = νλ; y = A sin(kx − ωt), with k = 2π/λ and ω = 2πν.",
+    "String v = sqrt(T/μ); sound v = sqrt(γP/ρ), proportional to sqrt(T).",
+    "String and open pipe: nv/2L; closed pipe: odd harmonics, v/4L, 3v/4L, ...",
+    "Beat frequency = |ν₁ − ν₂|.",
+    "Doppler: f' = f (v − v_o)/(v − v_s) with the signs set by the direction."
+  ],
+  "examFocus": [
+    "Write the signs of the velocities clearly in the Doppler formula.",
+    "Distinguish the harmonics from the overtones.",
+    "Draw the standing wave patterns with nodes and antinodes for the pipes and strings.",
+    "Use SI units for the tension and the linear density."
+  ],
+  "vocabulary": [
+    {
+      "word": "Wavelength",
+      "meaning": "The distance between two successive points in the same phase."
+    },
+    {
+      "word": "Node",
+      "meaning": "A point of zero amplitude in a standing wave."
+    },
+    {
+      "word": "Antinode",
+      "meaning": "A point of maximum amplitude in a standing wave."
+    },
+    {
+      "word": "Beats",
+      "meaning": "The periodic variation of the intensity of sound due to two close frequencies."
+    },
+    {
+      "word": "Doppler effect",
+      "meaning": "The change of the apparent frequency due to the relative motion of the source and the observer."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-wv-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The speed v of a wave in terms of its frequency ν and wavelength λ is:",
+      "options": [
+        "the product of the frequency and the wavelength",
+        "the frequency divided by the wavelength",
+        "the wavelength divided by the frequency",
+        "the sum of the frequency and the wavelength"
+      ],
+      "correctIndex": 0,
+      "answer": "the product of the frequency and the wavelength",
+      "explanation": "In one period T the wave advances by one wavelength, so v = λ/T = νλ. For a given medium v is fixed, so λ is inversely proportional to ν.",
+      "commonMistake": "Dividing the frequency by the wavelength."
+    },
+    {
+      "id": "isc-11-phy-q-wv-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Sound waves in air are:",
+      "options": [
+        "transverse waves",
+        "longitudinal waves",
+        "electromagnetic waves",
+        "stationary waves only"
+      ],
+      "correctIndex": 1,
+      "answer": "longitudinal waves",
+      "explanation": "In air, the particles vibrate along the direction of the propagation, which makes the compressions and the rarefactions, so the sound wave is longitudinal.",
+      "commonMistake": "Choosing transverse, which is the case of the waves on a string."
+    },
+    {
+      "id": "isc-11-phy-q-wv-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The speed of a transverse wave on a stretched string of tension T and linear mass density μ is:",
+      "options": [
+        "T times μ",
+        "the square root of T divided by μ",
+        "the square root of μ divided by T",
+        "T divided by μ"
+      ],
+      "correctIndex": 1,
+      "answer": "the square root of T divided by μ",
+      "explanation": "v = sqrt(T/μ): a greater tension gives a faster wave, and a heavier string, a slower wave.",
+      "commonMistake": "Forgetting the square root."
+    },
+    {
+      "id": "isc-11-phy-q-wv-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Two tuning forks of the frequencies 256 Hz and 260 Hz are sounded together. The number of beats heard per second is:",
+      "options": [
+        "four",
+        "two",
+        "516",
+        "one"
+      ],
+      "correctIndex": 0,
+      "answer": "four",
+      "explanation": "The beat frequency is the difference of the two frequencies, 260 − 256 = 4 per second.",
+      "commonMistake": "Adding the two frequencies."
+    },
+    {
+      "id": "isc-11-phy-q-wv-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The distance between two successive nodes in a standing wave of wavelength λ is:",
+      "options": [
+        "λ",
+        "λ divided by 2",
+        "λ divided by 4",
+        "2λ"
+      ],
+      "correctIndex": 1,
+      "answer": "λ divided by 2",
+      "explanation": "In a standing wave, the adjacent nodes, or the adjacent antinodes, are a half-wavelength apart; a node and the next antinode are λ/4 apart.",
+      "commonMistake": "Taking the distance as a full wavelength."
+    },
+    {
+      "id": "isc-11-phy-q-wv-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A closed pipe of length L vibrates in its fundamental mode. The wavelength of the sound is:",
+      "options": [
+        "four times L",
+        "two times L",
+        "the length L itself",
+        "half of L"
+      ],
+      "correctIndex": 0,
+      "answer": "four times L",
+      "explanation": "A closed pipe has a node at the closed end and an antinode at the open end, so L = λ/4, giving λ = 4L and f = v/4L. Only the odd harmonics are present.",
+      "commonMistake": "Using 2L, which is for an open pipe or a string."
+    },
+    {
+      "id": "isc-11-phy-q-wv-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A source of sound moves towards a stationary observer. The frequency heard by the observer is:",
+      "options": [
+        "greater than that of the source",
+        "less than that of the source",
+        "the same",
+        "zero"
+      ],
+      "correctIndex": 0,
+      "answer": "greater than that of the source",
+      "explanation": "The waves in front of the moving source are crowded, with a smaller wavelength, so the observer receives more waves per second: f' = f v/(v − v_s), greater than f.",
+      "commonMistake": "Choosing the same, as if the motion of the source has no effect."
+    },
+    {
+      "id": "isc-11-phy-q-wv-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The points of zero amplitude in a standing wave are called ______.",
+      "answer": "nodes",
+      "explanation": "The points of the maximum amplitude are the antinodes. A node is a point of the permanent destructive interference.",
+      "commonMistake": "Writing antinodes."
+    },
+    {
+      "id": "isc-11-phy-q-wv-09",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The periodic variation of the intensity of sound due to the superposition of two waves of slightly different frequencies is called ______.",
+      "answer": "beats",
+      "explanation": "The beat frequency is the difference |ν₁ − ν₂|. The beats can be used to tune the musical instruments.",
+      "commonMistake": "Writing resonance."
+    },
+    {
+      "id": "isc-11-phy-q-wv-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between the transverse and the longitudinal waves with an example of each. Which of these can propagate in a fluid?",
+      "answer": "In a transverse wave, the particles of the medium vibrate perpendicular to the direction of the propagation, forming the crests and the troughs, as the waves on a string. In a longitudinal wave, the particles vibrate along the direction of the propagation, forming the compressions and the rarefactions, as the sound in air. A transverse wave needs the rigidity, a shear modulus, so it travels in solids and on the surface of a liquid. A longitudinal wave needs the bulk modulus, so it travels in solids, liquids and gases.",
+      "explanation": "In a fluid, only the longitudinal waves travel in the interior.",
+      "commonMistake": "Saying that the sound in air is a transverse wave."
+    },
+    {
+      "id": "isc-11-phy-q-wv-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Write the equation of a plane progressive wave travelling along the +x direction. Define the amplitude, the angular wave number and the angular frequency, and write the relation among them.",
+      "answer": "y(x, t) = A sin(kx − ωt + φ). A is the amplitude, the maximum displacement. k = 2π/λ is the angular wave number, in rad per m, and ω = 2πν = 2π/T is the angular frequency, in rad per s. The speed of the wave is v = ω/k = νλ. A wave travelling along the −x direction has the form A sin(kx + ωt + φ).",
+      "explanation": "The sign of the ωt term gives the direction of the motion of the wave.",
+      "commonMistake": "Taking v as k divided by ω."
+    },
+    {
+      "id": "isc-11-phy-q-wv-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the principle of superposition. What are the constructive and the destructive interferences?",
+      "answer": "When two or more waves overlap in a medium, the resultant displacement at any point is the algebraic (vector) sum of the displacements due to the individual waves, y = y₁ + y₂ + ..., and each wave goes on as if the others were absent. If the waves meet in phase, with a path difference of nλ, the amplitudes add: the constructive interference. If they meet in the opposite phase, with the path difference (n + 1/2)λ, the resultant amplitude is the difference: the destructive interference. For equal amplitudes the resultant is zero.",
+      "explanation": "The energy is redistributed, not lost, in the interference.",
+      "commonMistake": "Saying that the waves destroy each other after they meet."
+    },
+    {
+      "id": "isc-11-phy-q-wv-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Describe the reflection of a wave from a rigid boundary and from a free boundary. What is the phase change in each case?",
+      "answer": "At a rigid (fixed) boundary, such as a string fixed to a wall, the reflected pulse is inverted: a phase change of π, as the boundary forces a node. At a free boundary, such as a string whose end can slide on a frictionless rod, the reflected pulse is not inverted: there is no phase change, and the boundary has an antinode. In both cases the incident and the reflected waves combine to form a standing wave. For the sound in a pipe, a closed end is a node (displacement) and an open end is an antinode.",
+      "explanation": "The speed and the frequency do not change on a reflection.",
+      "commonMistake": "Saying that the pulse is inverted at the free end."
+    },
+    {
+      "id": "isc-11-phy-q-wv-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What are the beats? Show that the beat frequency is the difference of the two frequencies.",
+      "answer": "When two waves of nearly equal frequencies ν₁ and ν₂ and equal amplitude overlap, the resultant is y = 2A cos(π(ν₁ − ν₂)t) sin(π(ν₁ + ν₂)t), a wave of the mean frequency whose amplitude varies slowly with the frequency (ν₁ − ν₂)/2. The intensity is the maximum twice in each cycle of the cosine, so the intensity varies with the frequency |ν₁ − ν₂|, which is the beat frequency. For 256 Hz and 260 Hz, there are 4 beats per second.",
+      "explanation": "The ear can hear the beats only if the difference is less than about 10 Hz.",
+      "commonMistake": "Using the sum of the frequencies for the beat frequency."
+    },
+    {
+      "id": "isc-11-phy-q-wv-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is the Doppler effect? Write the apparent frequency when the source moves towards a stationary observer and when it moves away.",
+      "answer": "The Doppler effect is the apparent change in the frequency of a wave heard by an observer due to the relative motion of the source and the observer. For a source moving at v_s towards a stationary observer, f' = f v/(v − v_s), a higher pitch; for a source moving away, f' = f v/(v + v_s), a lower pitch, where v is the speed of sound. When the observer moves at v_o towards a stationary source, f' = f (v + v_o)/v. It is used in the radar speed guns and in the medical ultrasound of the flow of blood.",
+      "explanation": "The speed of sound is fixed by the medium, and not by the source.",
+      "commonMistake": "Using the sum of the speeds in the denominator for an approaching source."
+    },
+    {
+      "id": "isc-11-phy-q-wv-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the expression for the speed of sound in a gas as v = sqrt(γP/ρ). Explain why Newton's formula was corrected by Laplace, and write the factors on which the speed of sound in air depends.",
+      "answer": "The speed of a longitudinal wave in a medium is v = sqrt(B/ρ), with B the bulk modulus and ρ the density. Newton assumed an isothermal process, with the compressions and rarefactions slow enough for the temperature to be constant, so B = P and v = sqrt(P/ρ) ≈ 280 m per s at STP, about 288 m per s from the numbers P = 10⁵ Pa and ρ = 1.2 kg per m³, which does not agree with the measured 332 m per s. Laplace argued that the changes are so rapid that the heat has no time to flow, so the process is adiabatic, with B = γP. Then v = sqrt(γP/ρ) ≈ 340 m per s for γ = 1.4, which agrees with the experiment. Since P/ρ = RT/M, v = sqrt(γRT/M): the speed is proportional to the square root of the absolute temperature, increases with the humidity because the moist air is lighter, and is independent of the pressure at a constant temperature.",
+      "explanation": "At a constant temperature, an increase of P also increases ρ in the same ratio.",
+      "commonMistake": "Saying that the speed of sound increases with the pressure at a constant temperature."
+    },
+    {
+      "id": "isc-11-phy-q-wv-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the formation of the standing waves on a stretched string fixed at both ends. Derive the frequencies of the harmonics and define the fundamental frequency and the overtones.",
+      "answer": "When a wave travelling on a string is reflected from the fixed ends, the incident and the reflected waves of the same amplitude and frequency, in the opposite directions, superpose to form a standing wave y = 2A sin(kx) cos(ωt). The ends are nodes, so sin(kL) = 0, which gives kL = nπ, or λ = 2L/n, where n = 1, 2, 3, ... The frequencies are ν_n = v/λ_n = n v/2L, with v = sqrt(T/μ). The lowest frequency, ν₁ = v/2L, is the fundamental or the first harmonic; the others, 2ν₁, 3ν₁, ..., are the second, third, ... harmonics, which are the overtones above the fundamental, so all integral multiples are present. In the n-th mode there are n loops, n + 1 nodes and n antinodes. The musical quality of an instrument depends on the mixture of the harmonics.",
+      "explanation": "The frequency of a string increases with the tension and decreases with the length.",
+      "commonMistake": "Counting the first overtone as the first harmonic."
+    },
+    {
+      "id": "isc-11-phy-q-wv-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Obtain the natural frequencies of the vibrations of the air in an open pipe and in a closed pipe, and compare the two. Why do the closed pipe and the open pipe of the same length sound different?",
+      "answer": "In an open pipe of length L, both ends are antinodes of displacement, so L = nλ/2, giving ν_n = n v/2L with n = 1, 2, 3, ...: all harmonics are present, and the fundamental is v/2L. In a closed pipe, the closed end is a node and the open end is an antinode, so L = (2n − 1)λ/4, giving ν = (2n − 1) v/4L, with n = 1, 2, ...: only the odd harmonics, v/4L, 3v/4L, 5v/4L, ..., are present. For the same length, the fundamental of the closed pipe is half that of the open pipe, so it is an octave lower. Because the two pipes have different sets of harmonics, they have a different quality (timbre). The end correction, of about 0.6 times the radius at the open end, makes the effective length greater than the geometric length.",
+      "explanation": "The closed pipe has only the odd harmonics of its fundamental.",
+      "commonMistake": "Saying that the closed pipe has all harmonics."
+    },
+    {
+      "id": "isc-11-phy-q-wv-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the Doppler effect for the sound when the source and the observer both move along the line joining them. Obtain the apparent frequency, and discuss the three particular cases.",
+      "answer": "Let the speed of sound be v, the speed of the source v_s and that of the observer v_o, both along the line from the source to the observer, positive in the direction from the source to the observer. In the time of 1 s, the source emits f waves. The waves are spread over the distance v − v_s, so the wavelength is λ' = (v − v_s)/f. The observer moving at v_o in the same direction meets the waves at the relative speed v − v_o, so the apparent frequency is f' = (v − v_o)/λ' = f (v − v_o)/(v − v_s). Cases: (i) the source moving towards the stationary observer, v_o = 0: f' = f v/(v − v_s), greater than f; (ii) the observer moving towards the stationary source, v_s = 0, with the sign reversed: f' = f (v + v_o)/v; (iii) the source and the observer moving with the same velocity: f' = f, no change. A police siren is heard with a higher pitch as it approaches and with a lower pitch as it moves away.",
+      "explanation": "The signs depend on the choice of the positive direction.",
+      "commonMistake": "Using the same sign for the source and the observer in the formula."
+    },
+    {
+      "id": "isc-11-phy-q-wv-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A sound wave has the frequency 500 Hz and the wavelength 0.68 m in air. Find its speed. Find the wavelength of a 1 kHz wave in the same air.",
+      "answer": "v = νλ = 500 × 0.68 = 340 m per s. For 1000 Hz, λ = v/ν = 340/1000 = 0.34 m.",
+      "explanation": "The wave speed is fixed by the medium.",
+      "commonMistake": "Keeping the wavelength the same when the frequency changes."
+    },
+    {
+      "id": "isc-11-phy-q-wv-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A wave on a string is y = 0.05 sin(10πt − 2πx) in SI units. Find the amplitude, the frequency, the wavelength and the speed of the wave. State the direction of its motion.",
+      "answer": "A = 0.05 m. ω = 10π, so ν = ω/2π = 5 Hz. k = 2π, so λ = 2π/k = 1 m. v = ω/k = 10π/2π = 5 m per s (also νλ = 5 × 1). The form sin(ωt − kx) shows that the wave travels in the +x direction.",
+      "explanation": "A minus sign between kx and ωt shows motion in the +x direction.",
+      "commonMistake": "Using v = k/ω."
+    },
+    {
+      "id": "isc-11-phy-q-wv-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A string of the linear mass density 0.01 kg per m is under a tension of 100 N and has a length of 0.5 m fixed at both ends. Find the speed of the wave and the fundamental frequency. What are the frequencies of the second and the third harmonics?",
+      "answer": "v = sqrt(T/μ) = sqrt(100/0.01) = sqrt(10 000) = 100 m per s. ν₁ = v/2L = 100/(2 × 0.5) = 100 Hz. The second harmonic is 200 Hz and the third is 300 Hz.",
+      "explanation": "The harmonics of a string are integral multiples of the fundamental.",
+      "commonMistake": "Using v/L for the fundamental."
+    },
+    {
+      "id": "isc-11-phy-q-wv-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the fundamental frequency of an open pipe of length 0.85 m and of a closed pipe of the same length. Take the speed of sound as 340 m per s. State the first two frequencies in the closed pipe.",
+      "answer": "Open pipe: ν₁ = v/2L = 340/1.7 = 200 Hz. Closed pipe: ν₁ = v/4L = 340/3.4 = 100 Hz. Only the odd harmonics are present in the closed pipe: 100 Hz and 300 Hz.",
+      "explanation": "The closed pipe is an octave lower than the open pipe of the same length.",
+      "commonMistake": "Counting 200 Hz as the second frequency of the closed pipe."
+    },
+    {
+      "id": "isc-11-phy-q-wv-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A source of the frequency 400 Hz moves towards a stationary observer with a speed of 20 m per s. Find the frequency heard. If it moves away at 60 m per s, what is the frequency heard? Take v = 340 m per s.",
+      "answer": "Approaching: f' = f v/(v − v_s) = 400 × 340/(340 − 20) = 400 × 340/320 = 425 Hz. Receding: f' = 400 × 340/(340 + 60) = 400 × 340/400 = 340 Hz.",
+      "explanation": "An approaching source raises the pitch and a receding source lowers it.",
+      "commonMistake": "Using v + v_s for the approaching source."
+    },
+    {
+      "id": "isc-11-phy-q-wv-25",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the speed of sound in air from v = sqrt(γP/ρ) for γ = 1.4, P = 1.0 × 10⁵ Pa and ρ = 1.2 kg per m³. What would Newton's formula give for the same data?",
+      "answer": "v = sqrt(1.4 × 10⁵/1.2) = sqrt(1.167 × 10⁵) ≈ 342 m per s. Newton's formula gives v = sqrt(P/ρ) = sqrt(10⁵/1.2) = sqrt(8.33 × 10⁴) ≈ 289 m per s, about 15 per cent less than the measured value.",
+      "explanation": "The factor of sqrt(1.4) is about 1.18.",
+      "commonMistake": "Using the pressure in atmospheres in the formula."
+    }
+  ]
+}

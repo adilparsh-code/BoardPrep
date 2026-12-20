@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-work-energy",
+  "title": "Work, Energy and Power",
+  "kind": "physics",
+  "tagline": "Work, kinetic and potential energy, power and collisions",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers work done by constant and variable forces, the work-energy theorem, kinetic energy, power, conservative and non-conservative forces, potential energy including the spring, the conservation of mechanical energy, the energy of an oscillating spring, the mass-energy relation, and elastic and inelastic collisions in one and two dimensions.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Work, Power and Energy, part of the 17 marks of units 4 to 6"
+      },
+      {
+        "label": "Work-energy theorem",
+        "value": "W = K_f − K_i"
+      },
+      {
+        "label": "Spring energy",
+        "value": "U = ½kx²"
+      },
+      {
+        "label": "Elastic collision",
+        "value": "Momentum and kinetic energy both conserved"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "work",
+      "title": "Work, energy and power",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The work done by a constant force is W = F s cos θ, and by a variable force it is the area under the F-x graph, ∫F dx. The kinetic energy is ½mv² and the work-energy theorem states that the net work equals the change in kinetic energy. Power is P = W/t = F v. The unit of work is the joule, of power the watt, with 1 hp = 746 W and 1 kWh = 3.6 × 10⁶ J."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The work of the centripetal force is zero.",
+            "K = p²/2m, so for equal momentum the lighter body has the greater kinetic energy.",
+            "A kilowatt hour is a unit of energy."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the work of 10 N at 60° over 5 m.",
+              "note": "W = 10 × 5 × cos 60° = 25 J."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pe",
+      "title": "Potential energy and conservation of energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A conservative force does work which depends only on the end positions, and gives a potential energy, F = −dU/dx, as for gravity (U = mgh) and the spring (U = ½kx²). Friction is non-conservative. When only conservative forces act, K + U is constant. For an oscillating spring ½mv² + ½kx² = ½kA². The energy is related to mass by E = mc², stated without proof."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The total energy of the oscillating spring is ½kA² and is a constant.",
+            "A falling body gains kinetic energy equal to the loss of potential energy."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the energy stored in a spring with k = 200 N/m compressed by 0.1 m.",
+              "note": "U = ½ × 200 × 0.01 = 1 J."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collisions",
+      "title": "Collisions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In every collision the linear momentum is conserved; in an elastic collision the kinetic energy is conserved as well, and the relative speed of approach equals the relative speed of separation. For m₂ at rest: v₁ = (m₁ − m₂)u₁/(m₁ + m₂) and v₂ = 2m₁u₁/(m₁ + m₂). In a perfectly inelastic collision the bodies move together with V = m₁u₁/(m₁ + m₂) and there is a loss of kinetic energy. In an oblique elastic collision of equal masses, one at rest, the bodies move at 90° to each other."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Equal masses exchange their velocities in a head on elastic collision.",
+            "The coefficient of restitution is 1 for an elastic and 0 for a perfectly inelastic collision."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "2 kg at 6 m/s hits 1 kg at rest elastically. Find v₁ and v₂.",
+              "note": "v₁ = 2 m/s and v₂ = 8 m/s."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "W = F s cos θ; for a variable force it is the area under the F-x graph.",
+    "The net work equals the change in kinetic energy, W = ½mv² − ½mu².",
+    "A conservative force allows a potential energy; K + U is constant if only conservative forces act.",
+    "In an elastic collision both momentum and kinetic energy are conserved.",
+    "P = W/t = F v; 1 kWh = 3.6 × 10⁶ J."
+  ],
+  "examFocus": [
+    "Derive the velocities in the elastic collision in one dimension, as it is a standard long answer.",
+    "Write the work-energy theorem with the sign of the work.",
+    "For oblique collisions, apply the conservation of momentum along the two axes.",
+    "Show the units for every step in numericals."
+  ],
+  "vocabulary": [
+    {
+      "word": "Work",
+      "meaning": "The product of a force and the displacement in its direction."
+    },
+    {
+      "word": "Kinetic energy",
+      "meaning": "The energy of a body due to its motion, ½mv²."
+    },
+    {
+      "word": "Conservative force",
+      "meaning": "A force whose work depends only on the end points."
+    },
+    {
+      "word": "Power",
+      "meaning": "The rate of doing work."
+    },
+    {
+      "word": "Coefficient of restitution",
+      "meaning": "The ratio of the speed of separation to the speed of approach."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-we-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The work done by the centripetal force on a body moving in a circle with a uniform speed is:",
+      "options": [
+        "positive",
+        "negative",
+        "zero",
+        "dependent on the radius"
+      ],
+      "correctIndex": 2,
+      "answer": "zero",
+      "explanation": "The centripetal force is always perpendicular to the displacement, so W = F s cos 90° = 0. The speed, and hence the kinetic energy, does not change.",
+      "commonMistake": "Choosing positive, as the force is not zero."
+    },
+    {
+      "id": "isc-11-phy-q-we-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The area under the force-displacement graph gives:",
+      "options": [
+        "power",
+        "work done",
+        "momentum",
+        "impulse"
+      ],
+      "correctIndex": 1,
+      "answer": "work done",
+      "explanation": "The work done by a force over a displacement is the area under the F-x graph, W = ∫F dx; this holds for a variable force as well.",
+      "commonMistake": "Choosing impulse, which is the area under the force-time graph."
+    },
+    {
+      "id": "isc-11-phy-q-we-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Two bodies of different masses have the same linear momentum. The body of the smaller mass has:",
+      "options": [
+        "the smaller kinetic energy",
+        "the greater kinetic energy",
+        "the same kinetic energy",
+        "zero kinetic energy"
+      ],
+      "correctIndex": 1,
+      "answer": "the greater kinetic energy",
+      "explanation": "K = p²/2m, so for the same p the kinetic energy is inversely proportional to the mass; the lighter body has the greater kinetic energy.",
+      "commonMistake": "Thinking that equal momentum means equal kinetic energy."
+    },
+    {
+      "id": "isc-11-phy-q-we-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In an elastic collision between two bodies, which of the following is conserved?",
+      "options": [
+        "the linear momentum only",
+        "the kinetic energy only",
+        "both the linear momentum and the kinetic energy",
+        "neither of the two"
+      ],
+      "correctIndex": 2,
+      "answer": "both the linear momentum and the kinetic energy",
+      "explanation": "In an elastic collision the forces are conservative, so the kinetic energy is conserved along with the linear momentum. In an inelastic collision only the momentum is conserved.",
+      "commonMistake": "Saying that only the momentum is conserved, which is the case of an inelastic collision."
+    },
+    {
+      "id": "isc-11-phy-q-we-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The potential energy stored in a spring of force constant k when it is stretched by x is:",
+      "options": [
+        "k times x",
+        "half of k times x",
+        "half of k times x squared",
+        "k times x squared"
+      ],
+      "correctIndex": 2,
+      "answer": "half of k times x squared",
+      "explanation": "The restoring force is kx and the work done in stretching from 0 to x is ∫kx dx = ½kx², which is stored as potential energy.",
+      "commonMistake": "Choosing kx², by leaving out the factor of 1/2 that comes from the integration."
+    },
+    {
+      "id": "isc-11-phy-q-we-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which one of the following is a non-conservative force?",
+      "options": [
+        "the force of gravity",
+        "the spring force",
+        "the force of friction",
+        "the electrostatic force"
+      ],
+      "correctIndex": 2,
+      "answer": "the force of friction",
+      "explanation": "The work done by friction depends on the path, and over a closed path it is not zero, so it is a non-conservative force. Gravity, the spring force and the electrostatic force are conservative.",
+      "commonMistake": "Choosing the spring force, which is conservative."
+    },
+    {
+      "id": "isc-11-phy-q-we-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "According to the work-energy theorem, the work done by the net force on a body is equal to the change in its ______ energy.",
+      "answer": "kinetic",
+      "explanation": "W_net = K_f − K_i = ½mv² − ½mu².",
+      "commonMistake": "Writing potential, which changes by the work of a conservative force."
+    },
+    {
+      "id": "isc-11-phy-q-we-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In a perfectly inelastic collision, the two bodies ______ after the collision and move with a common velocity.",
+      "answer": "stick together",
+      "explanation": "The maximum possible loss of kinetic energy takes place in this collision, while the linear momentum is conserved.",
+      "commonMistake": "Saying that they separate with equal speeds."
+    },
+    {
+      "id": "isc-11-phy-q-we-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define work. Write the expression for the work done by a constant force at an angle θ with the displacement, and state when the work is positive, negative and zero.",
+      "answer": "Work is done when a force produces a displacement. For a constant force F and displacement s with the angle θ between them, W = F · s = F s cos θ, a scalar quantity, with the unit joule (1 J = 1 N m). The work is positive for θ less than 90°, as when a force pulls a body along its motion; negative for θ greater than 90°, as friction on a sliding body, with θ = 180°; and zero for θ = 90°, or when s = 0.",
+      "explanation": "A force which does not displace its point of application does no work.",
+      "commonMistake": "Saying that carrying a load on a level road involves positive work done by the carrier's force on the load."
+    },
+    {
+      "id": "isc-11-phy-q-we-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State and prove the work-energy theorem for a constant force.",
+      "answer": "The work done by the net force on a body is equal to the change in its kinetic energy. For a constant force F, the acceleration is a = F/m. From v² = u² + 2as, we have as = (v² − u²)/2, so the work W = F s = m a s = ½mv² − ½mu², which is K_f − K_i. By calculus, W = ∫F dx = ∫m (dv/dt) dx = ∫m v dv = ½mv² − ½mu², so it is true for a variable force as well.",
+      "explanation": "The theorem applies to the net work of all the forces, conservative or not.",
+      "commonMistake": "Applying it with the work of only one of the forces, when more than one force acts."
+    },
+    {
+      "id": "isc-11-phy-q-we-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between conservative and non-conservative forces with two examples each. State the condition for the work done by a conservative force.",
+      "answer": "A conservative force does a work which depends only on the initial and the final positions and not on the path, so the work in a closed path is zero; examples: gravity and the spring force. A non-conservative force does a work which depends on the path, and the work over a closed path is not zero; examples: friction and air resistance. For a conservative force a potential energy can be defined, F = −dU/dx.",
+      "explanation": "The work of friction is negative and increases with the length of the path.",
+      "commonMistake": "Saying that the work of gravity depends on the path."
+    },
+    {
+      "id": "isc-11-phy-q-we-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define power. Write its SI unit and the relation P = F v. What is the kilowatt hour? Relate it to the joule.",
+      "answer": "Power is the rate of doing work, P = W/t = dW/dt. The SI unit is the watt, 1 W = 1 J per s; 1 horse power = 746 W. If a force F acts on a body moving with velocity v, P = F · v. The kilowatt hour is a unit of energy, the energy used by a power of 1 kW working for 1 hour: 1 kWh = 1000 × 3600 = 3.6 × 10⁶ J.",
+      "explanation": "The kilowatt hour is a unit of energy and not of power.",
+      "commonMistake": "Taking the kilowatt hour as a unit of power."
+    },
+    {
+      "id": "isc-11-phy-q-we-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the law of conservation of mechanical energy. Show that it holds for a freely falling body.",
+      "answer": "If only conservative forces act on a system, the total mechanical energy, the sum of the kinetic and the potential energy, remains constant. For a body of mass m falling freely from a height h: at the height x above the ground, the speed v is given by v² = 2g(h − x), so K = ½mv² = mg(h − x) and U = mgx, and K + U = mgh, which is a constant, the same as at the start.",
+      "explanation": "The loss of potential energy appears as the gain of kinetic energy.",
+      "commonMistake": "Including air resistance, which is a non-conservative force, and still using the law."
+    },
+    {
+      "id": "isc-11-phy-q-we-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the mass-energy relation. Find the energy equivalent of 1 gram of matter.",
+      "answer": "The relation of Einstein is E = mc², where c is the speed of light in vacuum; a mass m is equivalent to an energy mc², which is released in nuclear reactions when the total mass decreases. For m = 1 g = 10⁻³ kg, E = 10⁻³ × (3 × 10⁸)² = 9 × 10¹³ J. The relation is stated without a derivation in this course.",
+      "explanation": "The speed of light is squared in the relation.",
+      "commonMistake": "Using the mass in grams, which gives an energy 1000 times smaller."
+    },
+    {
+      "id": "isc-11-phy-q-we-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the expression for the work done by a variable force as the area under the force-displacement graph. Obtain the elastic potential energy of a spring from it.",
+      "answer": "Let a force F(x) act along the x-axis. Dividing the displacement from x₁ to x₂ into small strips dx, the force is nearly constant in each and the work is dW = F dx, which is the area of the strip. The total work is W = ∫F dx from x₁ to x₂, the area under the F-x graph. For a spring, the restoring force is F = −kx and the external force needed to stretch it by x is F = kx. The work done in stretching from 0 to x is W = ∫kx dx = ½kx², which is the area of the triangle of base x and height kx. It is stored in the spring as the potential energy U = ½kx², the same for a compression. If the spring is stretched from x₁ to x₂, the work is ½k(x₂² − x₁²).",
+      "explanation": "The area of the triangle ½ × x × kx is the work and the potential energy.",
+      "commonMistake": "Using W = Fx with the final force kx for the whole displacement."
+    },
+    {
+      "id": "isc-11-phy-q-we-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Show that the total mechanical energy of an oscillating spring-mass system is constant. Write the kinetic, the potential and the total energy at the displacement x if the amplitude is A.",
+      "answer": "A mass m on a spring of constant k oscillates with the amplitude A on a smooth surface. At the displacement x the potential energy is U = ½kx². The speed is given by the conservation of energy; at the extreme position the speed is zero and the energy is ½kA². So at x, ½mv² + ½kx² = ½kA², and K = ½mv² = ½k(A² − x²). The total energy E = K + U = ½kA² is a constant. At x = 0 the energy is wholly kinetic and the speed is the greatest, v_max = A√(k/m); at x = ±A it is wholly potential. The energy is thus changing between the two forms, with a constant total.",
+      "explanation": "The total energy is proportional to the square of the amplitude.",
+      "commonMistake": "Taking the potential energy as zero at the extreme position."
+    },
+    {
+      "id": "isc-11-phy-q-we-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Derive the expressions for the final velocities of two bodies of masses m₁ and m₂ after an elastic collision in one dimension, when m₂ is initially at rest. Discuss the cases m₁ = m₂, m₁ much greater than m₂ and m₁ much smaller than m₂.",
+      "answer": "Let m₁ with the velocity u₁ collide with m₂ at rest, and let the velocities after the collision be v₁ and v₂. Momentum: m₁u₁ = m₁v₁ + m₂v₂ (1). Kinetic energy: ½m₁u₁² = ½m₁v₁² + ½m₂v₂² (2). From (1), m₁(u₁ − v₁) = m₂v₂ and from (2), m₁(u₁² − v₁²) = m₂v₂²; dividing, u₁ + v₁ = v₂ (3), so the relative speed of the separation equals the relative speed of the approach. Substituting v₂ in (1): v₁ = (m₁ − m₂)u₁/(m₁ + m₂) and v₂ = 2m₁u₁/(m₁ + m₂). Cases: (a) m₁ = m₂ gives v₁ = 0 and v₂ = u₁: the bodies exchange velocities. (b) m₁ much greater than m₂ gives v₁ ≈ u₁ and v₂ ≈ 2u₁: the heavy body is almost unaffected and the light body moves with twice the speed. (c) m₁ much smaller than m₂ gives v₁ ≈ −u₁ and v₂ ≈ 0: the light body rebounds with nearly the same speed and the heavy body stays nearly at rest.",
+      "explanation": "The relative speed of approach equals the relative speed of separation in an elastic collision.",
+      "commonMistake": "Using the conservation of the momentum only, which gives one equation for two unknowns."
+    },
+    {
+      "id": "isc-11-phy-q-we-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the inelastic collision in one dimension. Obtain the common velocity and the loss of kinetic energy in a perfectly inelastic collision of m₁ moving with u₁ with m₂ at rest. Define the coefficient of restitution.",
+      "answer": "In an inelastic collision the linear momentum is conserved but the kinetic energy is not; part of it becomes heat, sound or deformation. In a perfectly inelastic collision the bodies stick together with a common velocity V. By the conservation of momentum, m₁u₁ = (m₁ + m₂)V, so V = m₁u₁/(m₁ + m₂). The kinetic energy before is ½m₁u₁² and after is ½(m₁ + m₂)V² = ½ m₁²u₁²/(m₁ + m₂). The loss is ΔK = ½m₁u₁² × m₂/(m₁ + m₂), which is positive. The coefficient of restitution e is the ratio of the relative speed of separation to the relative speed of approach, e = (v₂ − v₁)/(u₁ − u₂); e = 1 for an elastic collision, e = 0 for a perfectly inelastic one, and 0 less than e less than 1 otherwise.",
+      "explanation": "The loss of kinetic energy is not the loss of energy, as the total energy is conserved.",
+      "commonMistake": "Saying that the momentum is lost in an inelastic collision."
+    },
+    {
+      "id": "isc-11-phy-q-we-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Discuss the collisions in two dimensions. Show that two equal masses, one of them at rest, move at right angles to each other after an elastic oblique collision.",
+      "answer": "In a collision in a plane the momentum is conserved along the x-axis and the y-axis separately. Let the mass m with velocity u collide with a mass m at rest, and the velocities after the collision be v₁ and v₂. The conservation of momentum gives the vector equation u = v₁ + v₂. Squaring (dot product), u² = v₁² + v₂² + 2 v₁ · v₂. By the conservation of kinetic energy in an elastic collision, u² = v₁² + v₂². Comparing, v₁ · v₂ = 0, so v₁ and v₂ are perpendicular if both are non-zero. This is true for the collisions of two equal masses, as with the billiard balls, if the collision is not head on.",
+      "explanation": "The momentum is conserved as a vector in two dimensions.",
+      "commonMistake": "Applying the result to unequal masses."
+    },
+    {
+      "id": "isc-11-phy-q-we-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A force of 10 N acts on a body at an angle of 60° with the horizontal and moves it by 5 m along the horizontal. Find the work done. A variable force F = 3x newton acts on a body from x = 0 to x = 4 m. Find the work done.",
+      "answer": "W = F s cos θ = 10 × 5 × cos 60° = 10 × 5 × 0.5 = 25 J. For the variable force, W = ∫3x dx from 0 to 4 = 3 × 16/2 = 24 J, which is the area of the triangle with the base 4 m and the height 12 N: ½ × 4 × 12 = 24 J.",
+      "explanation": "The work is the area under the F-x graph, as the force varies linearly.",
+      "commonMistake": "Using W = F s with the final force 12 N, which gives 48 J."
+    },
+    {
+      "id": "isc-11-phy-q-we-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A force of 20 N acts on a body of mass 4 kg, at rest initially, over a distance of 10 m. Use the work-energy theorem to find its final speed. Find the kinetic energy of a body of mass 2 kg moving at 10 m per s.",
+      "answer": "W = F s = 20 × 10 = 200 J = ½mv² − 0, so v² = 2 × 200/4 = 100 and v = 10 m per s. The kinetic energy of the 2 kg body = ½ × 2 × 100 = 100 J.",
+      "explanation": "The work done by the net force equals the change in kinetic energy.",
+      "commonMistake": "Using the force in place of the net force when friction acts as well."
+    },
+    {
+      "id": "isc-11-phy-q-we-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A spring of force constant 200 N per m is compressed by 0.1 m. Find the potential energy stored. Find the work done in stretching it further from 0.1 m to 0.2 m.",
+      "answer": "U = ½kx² = ½ × 200 × 0.01 = 1 J. The work for the further stretch is ½k(x₂² − x₁²) = ½ × 200 × (0.04 − 0.01) = 100 × 0.03 = 3 J.",
+      "explanation": "The work for the second 0.1 m is greater than for the first, as the spring force is greater.",
+      "commonMistake": "Taking the work as k (x₂ − x₁)² which gives 2 J."
+    },
+    {
+      "id": "isc-11-phy-q-we-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A lift of mass 100 kg is raised through 20 m in 10 s at a constant speed. Find the work done and the power. Take g = 10 m per s². A car engine of power 20 kW moves a car at 10 m per s. Find the force of the engine.",
+      "answer": "W = mgh = 100 × 10 × 20 = 20 000 J and P = W/t = 20 000/10 = 2000 W. For the car, P = F v, so F = 20 000/10 = 2000 N.",
+      "explanation": "Power is work divided by time, or force times velocity.",
+      "commonMistake": "Dividing the power by the time, which gives wrong units."
+    },
+    {
+      "id": "isc-11-phy-q-we-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A ball is dropped from a height of 20 m. Find the speed at the ground using the conservation of energy, taking g = 10 m per s². Find its kinetic energy and potential energy at a height of 10 m, for a mass of 1 kg.",
+      "answer": "mgh = ½mv², so v = √(2gh) = √(2 × 10 × 20) = √400 = 20 m per s. At 10 m, U = mgh = 1 × 10 × 10 = 100 J, and by the conservation K = mg × 20 − 100 = 200 − 100 = 100 J, half of the total energy of 200 J.",
+      "explanation": "At half the height, the potential energy and the kinetic energy are equal.",
+      "commonMistake": "Finding the speed without the factor 2 in 2gh."
+    },
+    {
+      "id": "isc-11-phy-q-we-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A body of mass 2 kg moving at 6 m per s collides elastically with a body of mass 1 kg at rest. Find the velocities after the collision and verify the conservation of the kinetic energy.",
+      "answer": "v₁ = (m₁ − m₂)u₁/(m₁ + m₂) = (1/3) × 6 = 2 m per s and v₂ = 2m₁u₁/(m₁ + m₂) = (4/3) × 6 = 8 m per s. Momentum: before 2 × 6 = 12 and after 2 × 2 + 1 × 8 = 12. Kinetic energy: before ½ × 2 × 36 = 36 J, after ½ × 2 × 4 + ½ × 1 × 64 = 4 + 32 = 36 J, so it is conserved.",
+      "explanation": "Check that the relative speed of separation 8 − 2 = 6 equals the relative speed of approach.",
+      "commonMistake": "Using the formula with the masses interchanged."
+    },
+    {
+      "id": "isc-11-phy-q-we-26",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A body of mass 3 kg moving at 4 m per s collides with a stationary body of mass 1 kg and they stick together. Find the common velocity and the loss of kinetic energy. A ball dropped from 10 m rebounds to 2.5 m. Find the coefficient of restitution.",
+      "answer": "The common velocity V = 3 × 4/(3 + 1) = 3 m per s. The kinetic energy before is ½ × 3 × 16 = 24 J and after is ½ × 4 × 9 = 18 J, so the loss is 6 J. For the ball, the speed before the impact is √(2gh₁) and after it is √(2gh₂), so e = √(h₂/h₁) = √(2.5/10) = 1/2.",
+      "explanation": "The momentum is conserved but the kinetic energy decreases.",
+      "commonMistake": "Taking the coefficient of restitution as the ratio of the heights, which gives 1/4."
+    }
+  ]
+}

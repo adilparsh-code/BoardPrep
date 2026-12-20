@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-kinetic-theory",
+  "title": "Behaviour of Perfect Gases and Kinetic Theory",
+  "kind": "physics",
+  "tagline": "Ideal gas laws, the kinetic theory, rms speed, degrees of freedom and the mean free path",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers the gas laws and the ideal gas equation, the assumptions of the kinetic theory, the derivation of the pressure and the mean kinetic energy, the rms speed, Dalton's and Graham's laws, the degrees of freedom and the law of equipartition of energy with the specific heats of gases, the mean free path and the Brownian motion.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Behaviour of perfect gases and kinetic theory, part of the 20 marks of units 7 to 9"
+      },
+      {
+        "label": "Gas equation",
+        "value": "PV = nRT"
+      },
+      {
+        "label": "Mean kinetic energy",
+        "value": "3kT divided by 2 per molecule"
+      },
+      {
+        "label": "rms speed",
+        "value": "square root of 3RT divided by M"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "gas",
+      "title": "The ideal gas and its laws",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Boyle's law (PV constant at constant T), Charles' law (V proportional to T at constant P) and Avogadro's law give PV = nRT = NkT. R = 8.3 J per mol K, k = R/N_A = 1.38 × 10⁻²³ J per K, and one mole of an ideal gas at STP occupies 22.4 litres. Dalton's law of the partial pressures says that P = P₁ + P₂ + ...; the partial pressure of a gas is its mole fraction times the total pressure."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The temperature must be in kelvin.",
+            "In SI, the pressure is in Pa, the volume in m³ and the molar mass in kg per mole."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the pressure of 2 mol at 300 K in 10 litres.",
+              "note": "P = nRT/V = 4.98 × 10⁵ Pa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kinetic",
+      "title": "Kinetic theory, rms speed and equipartition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The molecules of an ideal gas have a negligible size, a random motion and elastic collisions. The pressure is P = (1/3)(N/V) m⟨v²⟩ = (1/3)ρ⟨v²⟩. The mean kinetic energy per molecule is (3/2)kT, and v_rms = sqrt(3RT/M). Each degree of freedom gets kT/2 per molecule, so U = (f/2)RT per mole, C_v = fR/2 and γ = (f + 2)/f: 5/3 for a monatomic gas and 7/5 for a rigid diatomic gas."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "v_rms is proportional to the square root of T and inversely to the square root of M.",
+            "Graham's law: the rate of diffusion is inversely proportional to the square root of the molar mass."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the average kinetic energy at 300 K.",
+              "note": "(3/2)kT = 6.21 × 10⁻²¹ J."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mfp",
+      "title": "Mean free path",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The mean free path is λ = 1/(√2 π d² n) = kT/(√2 π d² P). It decreases when the pressure or the size of the molecule increases. In air at the normal conditions it is about 10⁻⁷ m. The Brownian motion of the small particles in a fluid shows the random motion of the molecules."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A lower pressure gives a longer mean free path.",
+            "d is the diameter of the molecule."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "The pressure is doubled at constant T.",
+              "note": "The mean free path becomes half."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "PV = nRT = NkT; R = 8.3 J per mol K and k = 1.38 × 10⁻²³ J per K.",
+    "P = (1/3)ρ⟨v²⟩ and the mean kinetic energy is (3/2)kT per molecule.",
+    "v_rms = sqrt(3RT/M); the lighter gas is faster at the same temperature.",
+    "Each degree of freedom has kT/2; C_v = fR/2 and γ = (f + 2)/f.",
+    "λ = 1/(√2 π d² n); it is inversely proportional to the pressure."
+  ],
+  "examFocus": [
+    "Convert the temperature to kelvin and the molar mass to kg per mole.",
+    "Show the derivation of the pressure in steps, with the 2L distance and the factor of 1/3.",
+    "State the degrees of freedom before the specific heats.",
+    "Write the units with every numerical result."
+  ],
+  "vocabulary": [
+    {
+      "word": "Ideal gas",
+      "meaning": "A gas with negligible molecular size and no intermolecular forces, which obeys PV = nRT."
+    },
+    {
+      "word": "rms speed",
+      "meaning": "The square root of the mean of the squares of the speeds of the molecules."
+    },
+    {
+      "word": "Degree of freedom",
+      "meaning": "An independent way in which a molecule can store energy."
+    },
+    {
+      "word": "Mean free path",
+      "meaning": "The average distance travelled between two successive collisions."
+    },
+    {
+      "word": "Brownian motion",
+      "meaning": "The random motion of the small particles suspended in a fluid."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-kt-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The ideal gas equation for n moles of a gas is:",
+      "options": [
+        "PV = nRT",
+        "P = nRTV",
+        "PV = RT divided by n",
+        "P = nR divided by VT"
+      ],
+      "correctIndex": 0,
+      "answer": "PV = nRT",
+      "explanation": "For n moles, PV = nRT, with R = 8.3 J per mol K. It combines Boyle's, Charles' and Avogadro's laws.",
+      "commonMistake": "Writing the equation without the volume on the left side."
+    },
+    {
+      "id": "isc-11-phy-q-kt-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The average kinetic energy of translation of a molecule of an ideal gas at the absolute temperature T is:",
+      "options": [
+        "kT",
+        "3kT divided by 2",
+        "kT divided by 2",
+        "3kT"
+      ],
+      "correctIndex": 1,
+      "answer": "3kT divided by 2",
+      "explanation": "The mean translational kinetic energy per molecule is (3/2)kT, with three degrees of freedom and kT/2 for each. It depends on the temperature only, and not on the mass of the molecule.",
+      "commonMistake": "Choosing kT/2, which is the energy of one degree of freedom."
+    },
+    {
+      "id": "isc-11-phy-q-kt-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "If the absolute temperature of a gas is made four times, its rms speed becomes:",
+      "options": [
+        "the same",
+        "two times",
+        "four times",
+        "sixteen times"
+      ],
+      "correctIndex": 1,
+      "answer": "two times",
+      "explanation": "v_rms = sqrt(3RT/M) is proportional to the square root of T, and the square root of 4 is 2.",
+      "commonMistake": "Choosing four times, which would be for the kinetic energy."
+    },
+    {
+      "id": "isc-11-phy-q-kt-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The number of the degrees of freedom of a rigid diatomic molecule, at room temperature, is:",
+      "options": [
+        "three",
+        "five",
+        "six",
+        "seven"
+      ],
+      "correctIndex": 1,
+      "answer": "five",
+      "explanation": "There are 3 translational and 2 rotational degrees of freedom, so f = 5, and the vibration is not excited at room temperature. Then C_v = 5R/2 and γ = 7/5.",
+      "commonMistake": "Choosing six or seven, which includes the vibration."
+    },
+    {
+      "id": "isc-11-phy-q-kt-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "At constant temperature, if the pressure of a gas is doubled, the mean free path of its molecules becomes:",
+      "options": [
+        "double",
+        "half",
+        "the same",
+        "four times"
+      ],
+      "correctIndex": 1,
+      "answer": "half",
+      "explanation": "The mean free path is λ = kT/(√2 π d² P). At a constant T it is inversely proportional to the pressure, as the number density doubles.",
+      "commonMistake": "Choosing double, forgetting that more molecules means shorter paths between collisions."
+    },
+    {
+      "id": "isc-11-phy-q-kt-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Two gases A and B at the same temperature have molar masses in the ratio 1 : 16. The ratio of the rms speed of A to that of B is:",
+      "options": [
+        "1 : 4",
+        "4 : 1",
+        "16 : 1",
+        "1 : 16"
+      ],
+      "correctIndex": 1,
+      "answer": "4 : 1",
+      "explanation": "v_rms is inversely proportional to the square root of M, so v_A : v_B = sqrt(16) : sqrt(1) = 4 : 1. The lighter gas is faster, and hydrogen escapes from the Earth easily.",
+      "commonMistake": "Taking the ratio of the speeds equal to the ratio of the masses."
+    },
+    {
+      "id": "isc-11-phy-q-kt-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In the kinetic theory, the pressure of a gas is explained by:",
+      "options": [
+        "the weight of the molecules",
+        "the collisions of the molecules with the walls",
+        "the attraction between the molecules",
+        "the collisions of the molecules with one another"
+      ],
+      "correctIndex": 1,
+      "answer": "the collisions of the molecules with the walls",
+      "explanation": "The pressure is the average rate of the transfer of momentum to the wall per unit area by the molecules which collide with it.",
+      "commonMistake": "Choosing collisions with one another, which do not change the pressure on the wall."
+    },
+    {
+      "id": "isc-11-phy-q-kt-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "According to the law of equipartition of energy, each degree of freedom of a molecule has the average energy ______ at the temperature T.",
+      "answer": "kT divided by 2",
+      "explanation": "Each quadratic term in the energy gets (1/2)kT in thermal equilibrium, where k is the Boltzmann constant, 1.38 × 10⁻²³ J per K.",
+      "commonMistake": "Writing kT, which is for two degrees of freedom."
+    },
+    {
+      "id": "isc-11-phy-q-kt-09",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The average distance travelled by a molecule between two successive collisions is called the ______.",
+      "answer": "mean free path",
+      "explanation": "In air at the normal pressure, it is about 10⁻⁷ m, a few hundred times the molecular diameter.",
+      "commonMistake": "Writing the size of the molecule."
+    },
+    {
+      "id": "isc-11-phy-q-kt-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the assumptions of the kinetic theory of gases.",
+      "answer": "A gas has a very large number of identical molecules, in a continuous random motion. The volume of the molecules is negligible against the volume of the container. The molecules exert no force on each other except during the collisions, which are elastic and short, so the total kinetic energy is conserved. The collisions with the walls are elastic. The molecules obey Newton's laws, and the gas is at equilibrium, so the distribution of the velocity is the same in all directions. The time of a collision is negligible against the time between collisions.",
+      "explanation": "These assumptions describe an ideal gas.",
+      "commonMistake": "Saying that the molecules attract each other strongly."
+    },
+    {
+      "id": "isc-11-phy-q-kt-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Boyle's law, Charles' law and Avogadro's law. How are they combined into the ideal gas equation?",
+      "answer": "Boyle's law: at constant temperature, PV is constant for a fixed mass of a gas. Charles' law: at constant pressure, V is proportional to the absolute temperature T. Avogadro's law: equal volumes of all the gases at the same temperature and pressure contain the same number of molecules. Together they give PV = nRT for n moles, or PV = NkT for N molecules, where k = R/N_A = 1.38 × 10⁻²³ J per K.",
+      "explanation": "At STP, one mole of any ideal gas occupies 22.4 litres.",
+      "commonMistake": "Using the temperature in the Celsius scale."
+    },
+    {
+      "id": "isc-11-phy-q-kt-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is the Brownian motion? What does it show about the molecules?",
+      "answer": "The Brownian motion is the continuous, random, zig-zag motion of the tiny particles suspended in a fluid, as the pollen grains in water or the smoke particles in air. It is caused by the unbalanced impacts of the fluid molecules from different sides on the particle. It gives direct evidence that the molecules of the fluid are in a constant random motion, and that the motion increases with the temperature.",
+      "explanation": "The motion does not stop, and it is faster at a higher temperature or for smaller particles.",
+      "commonMistake": "Saying that it is caused by the convection currents in the liquid."
+    },
+    {
+      "id": "isc-11-phy-q-kt-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the rms speed of the molecules of a gas and write the expression for it in terms of T and of the pressure and density.",
+      "answer": "The rms speed is the square root of the mean of the squares of the speeds of the molecules, v_rms = sqrt(⟨v²⟩). From the kinetic theory, P = (1/3)ρ⟨v²⟩, so v_rms = sqrt(3P/ρ). Using the gas equation, v_rms = sqrt(3RT/M) = sqrt(3kT/m), with M the molar mass and m the mass of a molecule. It is greater than the mean speed, in the ratio of about 1.09 to 1.",
+      "explanation": "In SI, M must be in kg per mole.",
+      "commonMistake": "Using M in grams per mole, which gives the wrong value by a factor of about 30."
+    },
+    {
+      "id": "isc-11-phy-q-kt-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Dalton's law of the partial pressures and Graham's law of diffusion.",
+      "answer": "Dalton's law: the total pressure of a mixture of non-reacting gases is the sum of the partial pressures, which each gas would exert alone in the same volume at the same temperature, P = P₁ + P₂ + .... Graham's law: at the same temperature and pressure, the rate of the diffusion of a gas is inversely proportional to the square root of its density or of its molar mass, so r₁/r₂ = sqrt(M₂/M₁).",
+      "explanation": "The partial pressure of a gas in a mixture is proportional to its mole fraction.",
+      "commonMistake": "Taking the rate of diffusion proportional to the molar mass."
+    },
+    {
+      "id": "isc-11-phy-q-kt-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is the law of equipartition of energy? State the degrees of freedom of monatomic, diatomic and polyatomic molecules.",
+      "answer": "In thermal equilibrium at the temperature T, the total energy is shared equally among all the degrees of freedom, and each degree of freedom has the average energy kT/2 per molecule. A monatomic molecule has 3 translational degrees of freedom; a rigid diatomic molecule has 3 translational and 2 rotational, so 5; a non-linear rigid polyatomic molecule has 3 translational and 3 rotational, so 6. A vibrational mode adds two quadratic terms, so kT in the energy.",
+      "explanation": "The theory fails at a low temperature, where the modes are frozen.",
+      "commonMistake": "Counting 3 rotational degrees of freedom for a diatomic molecule."
+    },
+    {
+      "id": "isc-11-phy-q-kt-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the expression for the pressure exerted by an ideal gas, P = (1/3)(N/V) m⟨v²⟩, from the kinetic theory. Hence show that the average kinetic energy of a molecule is (3/2)kT.",
+      "answer": "Take a cubical box of side L with N molecules, each of mass m. A molecule with the velocity component v_x hits the wall perpendicular to x and rebounds with −v_x, so the change in its momentum is 2mv_x. It travels the distance 2L between two collisions with this wall, taking the time 2L/v_x, so the number of collisions per second is v_x/2L. The force from this molecule is (2mv_x)(v_x/2L) = m v_x²/L. For all the molecules, the total force is F = (m/L) Σ v_x² = (m N/L)⟨v_x²⟩. The motion is random, so ⟨v_x²⟩ = ⟨v_y²⟩ = ⟨v_z²⟩ = ⟨v²⟩/3. The pressure is P = F/L² = (1/3)(N m ⟨v²⟩)/L³ = (1/3)(N/V) m⟨v²⟩. With PV = NkT, we get (1/3) N m⟨v²⟩ = NkT, so (1/2) m⟨v²⟩ = (3/2)kT. The average kinetic energy depends only on the temperature.",
+      "explanation": "The factor of one third comes from the three directions of the random motion.",
+      "commonMistake": "Forgetting that the molecule travels 2L between two collisions with the same wall."
+    },
+    {
+      "id": "isc-11-phy-q-kt-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Use the kinetic theory to prove Boyle's law, Charles' law, Graham's law and Avogadro's law.",
+      "answer": "From the kinetic theory, P = (1/3)(N/V) m⟨v²⟩ and (1/2) m⟨v²⟩ = (3/2)kT, so PV = NkT. Boyle's law: at a constant T, the mean kinetic energy is constant, so PV is constant for a fixed N. Charles' law: at a constant P, PV = NkT shows that V is proportional to T. Graham's law: P = (1/3)ρ⟨v²⟩ gives v_rms = sqrt(3P/ρ); at the same P, the rate of diffusion is proportional to the rms speed, so it is inversely proportional to sqrt(ρ). Avogadro's law: for two gases at the same P, V and T, the mean kinetic energy per molecule is the same, (3/2)kT, so P V = N₁kT = N₂kT gives N₁ = N₂: equal volumes have equal numbers of molecules.",
+      "explanation": "All of these laws follow from PV = NkT.",
+      "commonMistake": "Using different temperatures for the two gases in Avogadro's law."
+    },
+    {
+      "id": "isc-11-phy-q-kt-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "What is the mean free path? Obtain the expression λ = 1/(√2 π d² n) in a simple way, and state its dependence on the temperature and the pressure.",
+      "answer": "The mean free path λ is the average distance travelled by a molecule between two successive collisions. Consider the molecules as spheres of diameter d. A molecule moving with the average speed v collides with another when the centre of the other lies within a cylinder of the radius d around its path. In a time t, the volume of the cylinder is π d² v t, which contains n π d² v t molecules, if the others are at rest, where n is the number per unit volume. The distance travelled is v t, so λ = v t/(n π d² v t) = 1/(n π d²). When the motion of the other molecules is taken into account, the relative speed is √2 times greater, so λ = 1/(√2 π d² n). As n = P/kT, we have λ = kT/(√2 π d² P): it is proportional to the temperature at the constant pressure and inversely proportional to the pressure at the constant temperature.",
+      "explanation": "The relative motion of the other molecules adds the factor of √2.",
+      "commonMistake": "Leaving out the number density n."
+    },
+    {
+      "id": "isc-11-phy-q-kt-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Use the law of equipartition of energy to find C_v, C_p and γ for the monatomic and the diatomic gases. Compare them with the experimental values.",
+      "answer": "The internal energy of one mole is U = (f/2) N_A kT = (f/2) RT, with f the number of degrees of freedom. So C_v = dU/dT = (f/2)R and C_p = C_v + R = ((f + 2)/2)R, giving γ = (f + 2)/f. Monatomic: f = 3, so C_v = 3R/2, C_p = 5R/2 and γ = 5/3 = 1.67. Rigid diatomic: f = 5, so C_v = 5R/2, C_p = 7R/2 and γ = 7/5 = 1.4. These agree with the measured values for the noble gases and for the gases like N₂ and O₂ at room temperature. For a diatomic gas at a high temperature, the vibration adds 2 to f, so C_v = 7R/2, and at a low temperature the rotation freezes. The theory fails for the polyatomic gases in the details, since the modes have the quantum nature.",
+      "explanation": "The values agree with the experiments only for the modes which are active.",
+      "commonMistake": "Using γ = f/(f + 2)."
+    },
+    {
+      "id": "isc-11-phy-q-kt-20",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A gas is a mixture of n₁ moles of a monatomic gas and n₂ moles of a diatomic gas, at the temperature T. Find the total internal energy of the mixture and the value of γ for n₁ = n₂ = 1.",
+      "answer": "For a monatomic gas, U₁ = n₁(3/2)RT and for a diatomic gas, U₂ = n₂(5/2)RT, so U = (3n₁ + 5n₂)RT/2. For n₁ = n₂ = 1, the total is U = 4RT. C_v of the mixture is (3R/2 + 5R/2)/2 = 2R per mole of the mixture, i.e. 4R for the 2 moles, per kelvin. For the 2 moles, C_p = 4R + 2R = 6R, so γ = 6R/4R = 3/2 = 1.5. This is between 5/3 and 7/5.",
+      "explanation": "The internal energy of the ideal gases is additive.",
+      "commonMistake": "Taking the average of 5/3 and 7/5 as γ, without using the specific heats."
+    },
+    {
+      "id": "isc-11-phy-q-kt-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Find the pressure of 2 moles of an ideal gas in a vessel of 10 litres at 300 K. Take R = 8.3 J per mol K.",
+      "answer": "V = 10 L = 10⁻² m³. P = nRT/V = 2 × 8.3 × 300/10⁻² = 4980/0.01 = 4.98 × 10⁵ Pa, about 4.9 atmospheres.",
+      "explanation": "1 litre = 10⁻³ m³.",
+      "commonMistake": "Using the volume in litres in the SI formula."
+    },
+    {
+      "id": "isc-11-phy-q-kt-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Calculate the average translational kinetic energy of a molecule at 300 K and the internal energy of one mole of a monatomic gas at this temperature. Take k = 1.38 × 10⁻²³ J per K and R = 8.3 J per mol K.",
+      "answer": "KE = (3/2)kT = 1.5 × 1.38 × 10⁻²³ × 300 = 6.21 × 10⁻²¹ J. U = (3/2)RT = 1.5 × 8.3 × 300 = 3735 J, about 3.7 kJ.",
+      "explanation": "U per mole = N_A times the KE per molecule.",
+      "commonMistake": "Using kT in place of 3kT/2."
+    },
+    {
+      "id": "isc-11-phy-q-kt-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the rms speed of oxygen molecules at 300 K. The molar mass of oxygen is 32 g per mole. By what factor does it change if the temperature becomes 1200 K?",
+      "answer": "v_rms = sqrt(3RT/M) = sqrt(3 × 8.3 × 300/0.032) = sqrt(2.33 × 10⁵) ≈ 483 m per s. For 1200 K, the temperature is 4 times, so the rms speed is sqrt(4) = 2 times, about 966 m per s.",
+      "explanation": "The molar mass must be in kg per mole.",
+      "commonMistake": "Using M = 32 and getting a result of 15 m per s."
+    },
+    {
+      "id": "isc-11-phy-q-kt-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "2 moles of nitrogen and 3 moles of oxygen are mixed in a vessel at a total pressure of 5 atm. Find the partial pressure of each gas. Compare the rates of the diffusion of hydrogen and oxygen under the same conditions.",
+      "answer": "The mole fraction of nitrogen is 2/5, so its partial pressure is 2/5 × 5 = 2 atm, and that of oxygen is 3/5 × 5 = 3 atm, so the sum is 5 atm. By Graham's law, r(H₂)/r(O₂) = sqrt(M_O₂/M_H₂) = sqrt(32/2) = sqrt(16) = 4, so hydrogen diffuses 4 times faster.",
+      "explanation": "The partial pressures add up to the total pressure.",
+      "commonMistake": "Taking the ratio as 16 : 1, without the square root."
+    },
+    {
+      "id": "isc-11-phy-q-kt-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A diatomic gas has f = 5. Find C_v, C_p, and γ in terms of R. How much heat is needed to raise the temperature of 2 moles of it by 10 K at constant volume? Take R = 8.3 J per mol K.",
+      "answer": "C_v = 5R/2 = 20.75 J per mol K and C_p = 7R/2, so γ = 7/5 = 1.4. Q = nC_vΔT = 2 × 2.5 × 8.3 × 10 = 415 J.",
+      "explanation": "At constant volume, Q = ΔU.",
+      "commonMistake": "Using C_p instead of C_v."
+    },
+    {
+      "id": "isc-11-phy-q-kt-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Air molecules have a diameter of 3 × 10⁻¹⁰ m and the number density at STP is 2.7 × 10²⁵ per m³. Estimate the mean free path. How does it change if the pressure is reduced to a thousandth of its value, at the same temperature?",
+      "answer": "λ = 1/(√2 π d² n) = 1/(1.414 × 3.14 × 9 × 10⁻²⁰ × 2.7 × 10²⁵) = 1/(1.08 × 10⁷) ≈ 9 × 10⁻⁸ m. At the constant temperature, λ is inversely proportional to P, so it becomes a thousand times larger: about 9 × 10⁻⁵ m.",
+      "explanation": "A mean free path of 10⁻⁷ m is about 300 times the molecular diameter at the normal pressure.",
+      "commonMistake": "Using the radius in place of the diameter."
+    }
+  ]
+}

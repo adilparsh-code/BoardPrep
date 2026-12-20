@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-rotational",
+  "title": "System of Particles and Rotational Motion",
+  "kind": "physics",
+  "tagline": "Centre of mass, torque, angular momentum and moment of inertia",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers the centre of mass of a system of particles and of a rigid body, the centre of gravity, the motion of the centre of mass, torque and angular momentum with the law of conservation of angular momentum, τ = Iα and L = Iω, the moment of inertia of standard bodies with the parallel and perpendicular axes theorems and the radius of gyration, a comparison of linear and rotational motion, and the equilibrium of a ladder.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Motion of System of Particles and Rigid Body, part of the 17 marks of units 4 to 6"
+      },
+      {
+        "label": "Torque",
+        "value": "τ = Iα = dL/dt"
+      },
+      {
+        "label": "Angular momentum",
+        "value": "L = Iω"
+      },
+      {
+        "label": "Parallel axis theorem",
+        "value": "I = I_cm + Md²"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "com",
+      "title": "Centre of mass",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The centre of mass of N particles has the coordinates x_cm = Σm x/M, and it moves as if the whole mass were concentrated there under the external force, M a_cm = F_ext. The internal forces cannot change its motion. The centre of mass of a uniform rod is at its middle point. In a uniform gravitational field, the centre of gravity coincides with the centre of mass."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The centre of mass of a ring or a hollow body can lie outside the matter.",
+            "Total momentum = M v_cm."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Masses 2 kg at x = 0 and 3 kg at x = 5 m. Find x_cm.",
+              "note": "x_cm = 15/5 = 3 m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "torque",
+      "title": "Torque, angular momentum and the moment of inertia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Torque τ = r × F = rF sin θ is the rate of change of angular momentum, τ = dL/dt, and for a fixed axis L = Iω and τ = Iα. The moment of inertia I = Σmr² depends on the mass, its distribution and the axis. For standard bodies: ring MR²; disc and solid cylinder ½MR²; thin rod ML²/12 (centre) and ML²/3 (end); solid sphere (2/5)MR²; hollow sphere (2/3)MR². The parallel axis theorem I = I_cm + Md² and the perpendicular axis theorem I_z = I_x + I_y (flat bodies) are used without proof. The radius of gyration is k = √(I/M). The rotational kinetic energy is ½Iω²."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "If the net torque is zero, Iω is constant.",
+            "A heavy rim gives a flywheel a large moment of inertia."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find I of a disc with M = 4 kg and R = 0.5 m.",
+              "note": "I = ½ × 4 × 0.25 = 0.5 kg m²."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analogy",
+      "title": "Linear and rotational motion; equilibrium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each linear quantity has a rotational analogue: m and I, F and τ, v and ω, p and L, with F = ma and τ = Iα, ½mv² and ½Iω². A rigid body is in equilibrium if the net force and the net torque are zero. For a uniform ladder on a smooth wall, N = W, f = N_w and the moments about the foot give N_w = W/(2 tan θ); the ladder is safe if f ≤ μN."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Take the moments about the foot to remove the unknown forces.",
+            "The friction needed is greater for a smaller angle with the ground."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A skater halves I. What happens to ω?",
+              "note": "It doubles, as Iω is constant."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "x_cm = Σm x / M, and M a_cm = F_ext.",
+    "τ = r × F = dL/dt; for a fixed axis, L = Iω and τ = Iα.",
+    "If the net torque is zero, L is constant: I₁ω₁ = I₂ω₂.",
+    "I = Σmr²; ring MR², disc ½MR², rod ML²/12 about its centre, solid sphere (2/5)MR².",
+    "Parallel axis I = I_cm + Md²; perpendicular axis I_z = I_x + I_y for flat bodies."
+  ],
+  "examFocus": [
+    "The moments of inertia of standard bodies are used without derivation, but the two theorems must be stated and applied.",
+    "In ladder problems take the moments about the foot.",
+    "Compare the linear and the rotational quantities in a table when asked.",
+    "Check that the axis of the moment of inertia is the one in the question."
+  ],
+  "vocabulary": [
+    {
+      "word": "Centre of mass",
+      "meaning": "The point where the whole mass of the system can be taken to be concentrated."
+    },
+    {
+      "word": "Torque",
+      "meaning": "The turning effect of a force, r × F."
+    },
+    {
+      "word": "Moment of inertia",
+      "meaning": "The sum of the products of the mass and the square of the distance from the axis."
+    },
+    {
+      "word": "Radius of gyration",
+      "meaning": "The distance from the axis at which all the mass gives the same moment of inertia."
+    },
+    {
+      "word": "Couple",
+      "meaning": "A pair of equal and opposite parallel forces with different lines of action."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-rm-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The centre of mass of a uniform thin rod of length L is at:",
+      "options": [
+        "one end",
+        "a distance L divided by 4 from one end",
+        "its mid-point",
+        "a distance L divided by 3 from one end"
+      ],
+      "correctIndex": 2,
+      "answer": "its mid-point",
+      "explanation": "For a uniform rod the mass is distributed evenly, so for every element on one side of the middle there is an equal element on the other side, and the centre of mass is at the mid-point.",
+      "commonMistake": "Choosing the end of the rod because the mass is along its length."
+    },
+    {
+      "id": "isc-11-phy-q-rm-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A skater spinning on ice pulls in her arms and spins faster. This is because of the conservation of:",
+      "options": [
+        "linear momentum",
+        "angular momentum",
+        "kinetic energy",
+        "mass"
+      ],
+      "correctIndex": 1,
+      "answer": "angular momentum",
+      "explanation": "No external torque acts on her about the vertical axis, so L = Iω is constant. Pulling in the arms decreases I, so ω increases.",
+      "commonMistake": "Choosing kinetic energy, which actually increases, as she does work in pulling her arms in."
+    },
+    {
+      "id": "isc-11-phy-q-rm-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The moment of inertia of a thin ring of mass M and radius R about an axis through its centre and perpendicular to its plane is:",
+      "options": [
+        "M R squared",
+        "half of M R squared",
+        "two fifths of M R squared",
+        "one quarter of M R squared"
+      ],
+      "correctIndex": 0,
+      "answer": "M R squared",
+      "explanation": "All of the mass of the ring is at the distance R from the axis, so I = ΣmR² = MR². For a disc of the same mass and radius it is half of this value.",
+      "commonMistake": "Choosing half of M R squared, which is the moment of inertia of a disc."
+    },
+    {
+      "id": "isc-11-phy-q-rm-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The radius of gyration k of a body of mass M and moment of inertia I about an axis is:",
+      "options": [
+        "I divided by M",
+        "square root of I divided by M",
+        "M divided by I",
+        "I times M"
+      ],
+      "correctIndex": 1,
+      "answer": "square root of I divided by M",
+      "explanation": "I = Mk², so k = √(I/M). It is the distance from the axis at which the whole mass could be concentrated to give the same moment of inertia.",
+      "commonMistake": "Writing I divided by M, which has the unit of the square of a length."
+    },
+    {
+      "id": "isc-11-phy-q-rm-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The perpendicular axis theorem applies to:",
+      "options": [
+        "any three dimensional body",
+        "a plane laminar (flat) body only",
+        "a sphere only",
+        "a long rod only"
+      ],
+      "correctIndex": 1,
+      "answer": "a plane laminar (flat) body only",
+      "explanation": "The theorem, I_z = I_x + I_y, holds for a flat plate or a laminar body, with x and y axes in its plane and the z-axis perpendicular to it, all meeting at a point.",
+      "commonMistake": "Choosing the three dimensional body, to which the theorem does not apply."
+    },
+    {
+      "id": "isc-11-phy-q-rm-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The torque acting on a body is zero when the force acts:",
+      "options": [
+        "perpendicular to the position vector",
+        "through the axis of rotation",
+        "at a large distance",
+        "in a plane perpendicular to the axis"
+      ],
+      "correctIndex": 1,
+      "answer": "through the axis of rotation",
+      "explanation": "τ = r × F = rF sin θ, which is zero if the line of action of the force passes through the axis (r = 0 or θ = 0° or 180°).",
+      "commonMistake": "Choosing perpendicular to the position vector, which gives the maximum torque."
+    },
+    {
+      "id": "isc-11-phy-q-rm-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The rotational analogue of the mass of a body in linear motion is its ______.",
+      "answer": "moment of inertia",
+      "explanation": "In the rotational motion I plays the part of mass: τ = Iα corresponds to F = ma and L = Iω to p = mv.",
+      "commonMistake": "Writing torque, which corresponds to force."
+    },
+    {
+      "id": "isc-11-phy-q-rm-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The net external torque on a body is equal to the rate of change of its ______ momentum.",
+      "answer": "angular",
+      "explanation": "τ = dL/dt. If the net torque is zero, the angular momentum is constant.",
+      "commonMistake": "Writing linear, which relates to the force."
+    },
+    {
+      "id": "isc-11-phy-q-rm-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the centre of mass of a system of particles. Write its coordinates for N particles in terms of the masses and the positions.",
+      "answer": "The centre of mass is the point of the system at which the whole mass may be considered to be concentrated, and which moves as if the total external force acted on it with all the mass there. For N particles, x_cm = Σm_i x_i divided by M, y_cm = Σm_i y_i divided by M and z_cm = Σm_i z_i divided by M, where M = Σm_i. For two particles m₁ and m₂ on a line, x_cm = (m₁x₁ + m₂x₂) divided by (m₁ + m₂), which lies between them, nearer the heavier one.",
+      "explanation": "The centre of mass need not lie within the body, as for a ring.",
+      "commonMistake": "Taking the centre of mass as the average of the positions, without weights."
+    },
+    {
+      "id": "isc-11-phy-q-rm-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between the centre of mass and the centre of gravity. When do they coincide?",
+      "answer": "The centre of mass is the point at which the whole mass of the body can be considered to be concentrated, and depends only on the distribution of the mass. The centre of gravity is the point at which the whole weight of the body acts, i.e. the point about which the total torque of the weights of all the particles is zero. For bodies of small size, where g is uniform over the body, the two coincide. For a very large body, such as a mountain, where g changes with the height, the centre of gravity is slightly lower than the centre of mass.",
+      "explanation": "In a uniform gravitational field the two points are the same.",
+      "commonMistake": "Saying that the two points always differ."
+    },
+    {
+      "id": "isc-11-phy-q-rm-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define torque. Write its expression and unit, and state when a pair of forces is called a couple.",
+      "answer": "The torque of a force F about a point is τ = r × F, with the magnitude τ = rF sin θ = F × (the perpendicular distance of the line of action from the axis); it is a vector, in the direction given by the right hand rule, with the unit newton metre (N m). A couple is a pair of equal and opposite parallel forces, not acting along the same line; it produces rotation without translation, and the torque is τ = F × d, where d is the perpendicular distance between the forces.",
+      "explanation": "The newton metre is the unit of torque and also of work, but torque is not energy.",
+      "commonMistake": "Saying that a couple has a resultant force."
+    },
+    {
+      "id": "isc-11-phy-q-rm-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the angular momentum of a particle and of a rigid body rotating about a fixed axis. State the law of conservation of angular momentum.",
+      "answer": "The angular momentum of a particle about a point is L = r × p, with magnitude rp sin θ. For a rigid body rotating about a fixed axis with the angular velocity ω, L = Iω, the unit being kg m² per s. The law states that if the net external torque on a system is zero, its total angular momentum remains constant, as I₁ω₁ = I₂ω₂.",
+      "explanation": "The product Iω is constant, so if I decreases, ω increases.",
+      "commonMistake": "Saying that the kinetic energy is also constant in the process."
+    },
+    {
+      "id": "isc-11-phy-q-rm-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the moment of inertia of a body. On what factors does it depend? Write its SI unit and dimensional formula.",
+      "answer": "The moment of inertia of a body about an axis is the sum ΣmR² of the products of the mass of each particle and the square of its distance from the axis, and it is a measure of the resistance of the body to the change in its rotational motion. It depends on the mass of the body, the distribution of the mass about the axis (the shape and size), and the position and the orientation of the axis. The SI unit is kg m² and the dimensional formula is M L².",
+      "explanation": "The same body has different moments of inertia about different axes.",
+      "commonMistake": "Saying that it depends on the angular velocity of the body."
+    },
+    {
+      "id": "isc-11-phy-q-rm-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Compare the linear motion and the rotational motion by writing the analogous quantities and equations.",
+      "answer": "Displacement s and the angle θ; velocity v and the angular velocity ω = dθ/dt; acceleration a and the angular acceleration α = dω/dt; mass m and the moment of inertia I; force F and the torque τ; momentum p = mv and the angular momentum L = Iω; F = ma and τ = Iα; kinetic energy ½mv² and ½Iω²; power Fv and τω; work F s and τθ. The equations ω = ω₀ + αt, θ = ω₀t + ½αt² and ω² = ω₀² + 2αθ correspond to those of the linear motion.",
+      "explanation": "Each rotational quantity is found from its linear analogue by replacing m by I, F by τ and v by ω.",
+      "commonMistake": "Writing the moment of inertia for the analogue of the force."
+    },
+    {
+      "id": "isc-11-phy-q-rm-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Show that the total momentum of a system of particles is the product of the total mass and the velocity of the centre of mass, and that the centre of mass moves as if the total external force acted on a particle of mass M at that point. Show that the centre of mass of a uniform rod is at its mid-point.",
+      "answer": "For N particles, M r_cm = Σm_i r_i. Differentiating, M v_cm = Σm_i v_i = Σp_i = P, so the total momentum is the total mass times the velocity of the centre of mass. Differentiating again, M a_cm = Σm_i a_i = ΣF_i. The internal forces occur in equal and opposite pairs (third law) and cancel, so M a_cm = F_ext. The centre of mass moves like a particle of mass M acted on by the external force: for example, the centre of mass of a bursting shell continues in the same parabola, if the shell is not acted on by any force other than gravity. For a uniform rod of length L and mass M, take the origin at the mid-point. An element dm at x has an equal element at −x. So x_cm = ∫x dm/M = 0, as the contributions of the pairs cancel, so the centre of mass is at the middle point of the rod.",
+      "explanation": "Internal forces cannot change the motion of the centre of mass.",
+      "commonMistake": "Saying that the internal forces change the velocity of the centre of mass."
+    },
+    {
+      "id": "isc-11-phy-q-rm-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive τ = dL/dt for a particle and obtain τ = Iα for a rigid body rotating about a fixed axis. Show that the angular momentum is conserved when the net torque is zero.",
+      "answer": "For a particle L = r × p. Differentiating, dL/dt = (dr/dt) × p + r × (dp/dt) = v × mv + r × F = 0 + r × F = τ. So the torque is the rate of change of angular momentum. For a rigid body rotating about a fixed axis with ω, the particle of mass m_i at the distance r_i has the speed r_iω, so L = Σm_i r_i²ω = Iω. Then τ = dL/dt = I dω/dt = Iα for a constant I. If the net external torque is zero, dL/dt = 0 and L is a constant, so I₁ω₁ = I₂ω₂, as in the case of a diver or a skater who changes I by changing the shape and so changes ω.",
+      "explanation": "The first term vanishes because v and p = mv are parallel.",
+      "commonMistake": "Using τ = Iα when I changes with time."
+    },
+    {
+      "id": "isc-11-phy-q-rm-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "State the parallel axis theorem and the perpendicular axis theorem. Write the moments of inertia of a thin rod, a ring, a disc, a solid cylinder, a solid sphere and a hollow sphere. Use the parallel axis theorem to find the moment of inertia of a rod about an axis through its end.",
+      "answer": "Parallel axis theorem: I = I_cm + Md², where I_cm is the moment of inertia about a parallel axis through the centre of mass and d is the distance between the axes. Perpendicular axis theorem (flat bodies): I_z = I_x + I_y. Moments of inertia (without derivations): thin rod of length L about an axis through its centre and perpendicular to it, ML²/12; ring about its axis, MR²; disc or solid cylinder about its axis, ½MR²; hollow cylinder about its axis, MR²; solid sphere about a diameter, (2/5)MR²; hollow sphere (thin shell) about a diameter, (2/3)MR². For the rod about its end, d = L/2: I = ML²/12 + M(L/2)² = ML²/12 + ML²/4 = ML²/3. For a ring about a diameter, by the perpendicular axis theorem, 2I_d = MR², so I_d = ½MR².",
+      "explanation": "The parallel axis theorem needs one of the axes through the centre of mass.",
+      "commonMistake": "Using the theorem between two axes, neither of which passes through the centre of mass."
+    },
+    {
+      "id": "isc-11-phy-q-rm-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the conditions for the equilibrium of a rigid body. A uniform ladder rests against a smooth wall and rough ground. Obtain the force of friction at the ground, the reaction of the wall and the condition for equilibrium.",
+      "answer": "A rigid body is in equilibrium if (1) the vector sum of the external forces is zero, so that there is no linear acceleration, and (2) the sum of the torques about any point is zero, so that there is no angular acceleration. Consider a ladder of weight W and length L, inclined at θ to the ground. The wall is smooth so its reaction N_w is horizontal; the ground exerts a vertical normal reaction N and the horizontal friction f. Then N = W and f = N_w. Taking moments about the foot, N_w L sin θ = W (L/2) cos θ, so N_w = W/(2 tan θ) = f. The ladder does not slip if f ≤ μN, i.e. tan θ ≥ 1/(2μ), so there is a least angle with the ground, and if the friction is less than needed the ladder will slip.",
+      "explanation": "Moments about the foot remove the unknown N and f from the equation.",
+      "commonMistake": "Taking the reaction of the wall along the ladder."
+    },
+    {
+      "id": "isc-11-phy-q-rm-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain why the kinetic energy of a rotating body is ½Iω². A flywheel is used in engines. State the reason for making its rim heavy.",
+      "answer": "A particle of mass m_i at the distance r_i from the axis has the speed v_i = r_iω and the kinetic energy ½m_i r_i²ω². Adding for all the particles, K = ½(Σm_i r_i²)ω² = ½Iω². A flywheel has a heavy rim and light spokes, so that most of the mass is far from the axis and I is large for a given mass. With a large I the flywheel stores a large energy ½Iω² and resists the change in its angular speed, so it smooths the jerks in the engine's speed during the cycle.",
+      "explanation": "The energy stored increases with the square of the angular speed.",
+      "commonMistake": "Saying that the rim is heavy to reduce the moment of inertia."
+    },
+    {
+      "id": "isc-11-phy-q-rm-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Two particles of masses 2 kg and 3 kg are at x = 0 and x = 5 m on a line. Find the position of their centre of mass. Find the centre of mass of particles of masses 1 kg, 2 kg and 3 kg placed at (0, 0), (2, 0) and (0, 3) m.",
+      "answer": "For the two particles, x_cm = (2 × 0 + 3 × 5)/5 = 3 m from the first particle. For the three particles, M = 6 kg, x_cm = (1 × 0 + 2 × 2 + 3 × 0)/6 = 4/6 = 2/3 m and y_cm = (1 × 0 + 2 × 0 + 3 × 3)/6 = 9/6 = 1.5 m.",
+      "explanation": "The centre of mass is closer to the heavier particle.",
+      "commonMistake": "Dividing by the number of the particles instead of the total mass."
+    },
+    {
+      "id": "isc-11-phy-q-rm-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A force of 10 N acts perpendicular to a spanner at a distance of 0.5 m from the nut. Find the torque. Find the torque of the same force if it makes an angle of 30° with the spanner.",
+      "answer": "τ = rF sin θ = 0.5 × 10 × sin 90° = 5 N m. For 30°, τ = 0.5 × 10 × sin 30° = 0.5 × 10 × 0.5 = 2.5 N m.",
+      "explanation": "The torque is the greatest when the force is perpendicular to the position vector.",
+      "commonMistake": "Using the cosine in place of the sine of the angle."
+    },
+    {
+      "id": "isc-11-phy-q-rm-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A disc of mass 4 kg and radius 0.5 m rotates about its axis. Find its moment of inertia. Find the angular acceleration produced by a torque of 2 N m.",
+      "answer": "I = ½MR² = ½ × 4 × 0.25 = 0.5 kg m². α = τ/I = 2/0.5 = 4 rad per s².",
+      "explanation": "For a disc the moment of inertia is ½MR² and not MR².",
+      "commonMistake": "Using MR², which gives I = 1 kg m²."
+    },
+    {
+      "id": "isc-11-phy-q-rm-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A skater spinning at 2 rad per s with a moment of inertia of 4 kg m² pulls in her arms so that the moment of inertia becomes 2 kg m². Find the new angular speed and the initial and final kinetic energies. Explain the difference.",
+      "answer": "I₁ω₁ = I₂ω₂, so ω₂ = 4 × 2/2 = 4 rad per s. K₁ = ½ × 4 × 4 = 8 J and K₂ = ½ × 2 × 16 = 16 J. The kinetic energy is doubled; the extra 8 J comes from the work done by the muscles of the skater in pulling the arms inwards.",
+      "explanation": "The angular momentum is constant, but the kinetic energy changes when I changes.",
+      "commonMistake": "Saying that the kinetic energy is conserved."
+    },
+    {
+      "id": "isc-11-phy-q-rm-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A uniform rod of mass 3 kg and length 2 m is considered. Find its moment of inertia about an axis through its centre perpendicular to its length, and about an axis through one end, by using the parallel axis theorem. Check by the formula ML²/3.",
+      "answer": "I_cm = ML²/12 = 3 × 4/12 = 1 kg m². With d = 1 m, I_end = I_cm + Md² = 1 + 3 × 1 = 4 kg m². By the formula ML²/3 = 3 × 4/3 = 4 kg m², which is the same.",
+      "explanation": "The distance between the axes is half of the length of the rod.",
+      "commonMistake": "Using d = 2 m, the whole length."
+    },
+    {
+      "id": "isc-11-phy-q-rm-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A ring has a mass of 2 kg and a radius of 0.5 m. Find its moment of inertia about its axis and about a diameter. Find the radius of gyration about its axis.",
+      "answer": "About its axis, I = MR² = 2 × 0.25 = 0.5 kg m². About a diameter, I = ½MR² = 0.25 kg m². The radius of gyration k = √(I/M) = √(0.5/2) = √0.25 = 0.5 m, which equals the radius of the ring.",
+      "explanation": "For a ring the radius of gyration about its axis is equal to the radius.",
+      "commonMistake": "Using MR² for the diameter."
+    },
+    {
+      "id": "isc-11-phy-q-rm-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A flywheel has a moment of inertia of 2 kg m² and rotates at 10 rad per s. Find its kinetic energy and its angular momentum. A uniform ladder of weight 200 N and length 5 m rests against a smooth wall at a height of 4 m with its foot 3 m from the wall. Find the friction at the foot and the least coefficient of friction.",
+      "answer": "K = ½Iω² = ½ × 2 × 100 = 100 J and L = Iω = 2 × 10 = 20 kg m² per s. For the ladder, N = 200 N. The moments about the foot: N_w × 4 = 200 × 1.5 = 300, so N_w = 75 N, and the friction f = 75 N. The least μ = f/N = 75/200 = 0.375.",
+      "explanation": "The weight acts at the centre of the ladder, whose horizontal distance from the foot is half of 3 m.",
+      "commonMistake": "Taking the moment arm of the weight as 3 m."
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-kinematics",
+  "title": "Kinematics",
+  "kind": "physics",
+  "tagline": "Motion in a line and a plane, vectors and projectile motion",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers motion in a straight line with the graphs and the equations of uniformly accelerated motion derived by graphs and by calculus, motion under gravity, scalar and vector quantities with the unit vectors, the addition and resolution of vectors, the scalar and vector products, projectile motion with its trajectory, time of flight, maximum height and range, and relative velocity in one dimension.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Kinematics, part of the 23 marks of units 1 to 3"
+      },
+      {
+        "label": "Equations",
+        "value": "v = u + at; s = ut + ½at²; v² = u² + 2as"
+      },
+      {
+        "label": "Range",
+        "value": "R = u² sin 2θ divided by g"
+      },
+      {
+        "label": "Maximum range",
+        "value": "At θ = 45°"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "line",
+      "title": "Motion in a straight line",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The position, velocity and acceleration are related by v = dx/dt and a = dv/dt. For a constant acceleration the equations of motion are v = u + at, s = ut + ½at² and v² = u² + 2as, and the distance in the nth second is u + a(2n − 1)/2. The slope of the x-t graph is the velocity, the slope of the v-t graph is the acceleration and the area under the v-t graph is the displacement. For a body falling freely from rest, a = g, and the distances in successive seconds are in the ratio 1 : 3 : 5."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Displacement",
+              "meaning": "The shortest change of position, a vector."
+            },
+            {
+              "term": "Instantaneous velocity",
+              "meaning": "The limit of Δx/Δt as Δt tends to zero, v = dx/dt."
+            },
+            {
+              "term": "Uniform acceleration",
+              "meaning": "A constant rate of change of velocity."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The area under the v-t graph is the displacement, and below the axis it is negative.",
+            "At the top of a vertical throw, v = 0 but a = g still acts.",
+            "A body thrown up returns with the same speed as the speed of throw."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A car has u = 10 m/s and a = 2 m/s². Find v and s after 5 s.",
+              "note": "v = 20 m/s and s = 75 m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vectors",
+      "title": "Vectors in a plane",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A vector has both magnitude and direction. Vectors are added by the triangle and the parallelogram laws, R = √(A² + B² + 2AB cos θ). A vector is resolved into the rectangular components F cos θ and F sin θ, and written in terms of the unit vectors i, j and k. The scalar product A · B = AB cos θ is a scalar and the vector product A × B = AB sin θ n̂ is a vector perpendicular to both; torque τ = r × F is a vector product."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A · B = 0 for perpendicular vectors and A × B = 0 for parallel vectors.",
+            "A × B = −B × A, while A · B = B · A.",
+            "In component form A · B = A_x B_x + A_y B_y + A_z B_z."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the resultant of 3 N and 4 N at right angles.",
+              "note": "R = √(9 + 16) = 5 N."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projectile",
+      "title": "Projectile motion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A projectile has a constant horizontal velocity u cos θ and a vertical motion with the acceleration −g. Its path y = x tan θ − gx²/(2u² cos² θ) is a parabola. The time of flight is T = 2u sin θ/g, the maximum height is H = u² sin² θ/2g and the range is R = u² sin 2θ/g, which is the greatest for θ = 45°. The ranges for θ and 90° − θ are equal."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "At the highest point the velocity is horizontal and equal to u cos θ.",
+            "The range is the horizontal speed multiplied by the time of flight.",
+            "Projection on an inclined plane is not required."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find T, H and R for u = 50 m/s at 53° (sin 53° = 0.8).",
+              "note": "T = 8 s, H = 80 m and R = 240 m."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "v = dx/dt and a = dv/dt; the slope of the v-t graph is the acceleration and the area is the displacement.",
+    "v = u + at, s = ut + ½at² and v² = u² + 2as hold for a constant acceleration only.",
+    "The vector sum is given by R = √(A² + B² + 2AB cos θ); the scalar product is AB cos θ and the magnitude of the vector product is AB sin θ.",
+    "For a projectile T = 2u sin θ/g, H = u² sin² θ/2g and R = u² sin 2θ/g.",
+    "The velocity of A relative to B is v_A − v_B."
+  ],
+  "examFocus": [
+    "Derive the equations of motion by the graph and by calculus, as both are asked.",
+    "Derive the trajectory, the time of flight, the maximum height and the range of a projectile in full.",
+    "Draw the graph neatly with the axes, the units and the labels when interpreting a graph.",
+    "State the value of g used, and the signs for upward and downward motion."
+  ],
+  "vocabulary": [
+    {
+      "word": "Scalar",
+      "meaning": "A quantity with magnitude only."
+    },
+    {
+      "word": "Vector",
+      "meaning": "A quantity with magnitude and direction."
+    },
+    {
+      "word": "Projectile",
+      "meaning": "A body thrown into the air which moves under gravity alone."
+    },
+    {
+      "word": "Trajectory",
+      "meaning": "The path of a projectile."
+    },
+    {
+      "word": "Relative velocity",
+      "meaning": "The velocity of a body as seen from another moving body."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-ki-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The area under the velocity-time graph of a body between two instants of time gives its:",
+      "options": [
+        "acceleration",
+        "displacement",
+        "force",
+        "momentum"
+      ],
+      "correctIndex": 1,
+      "answer": "displacement",
+      "explanation": "The displacement is the integral of the velocity with respect to time, which is the area under the v-t graph, taken with a sign (area below the time axis is negative).",
+      "commonMistake": "Choosing acceleration, which is the slope of the v-t graph and not its area."
+    },
+    {
+      "id": "isc-11-phy-q-ki-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The scalar product of two perpendicular vectors is:",
+      "options": [
+        "zero",
+        "one",
+        "the product of their magnitudes",
+        "the sum of their magnitudes"
+      ],
+      "correctIndex": 0,
+      "answer": "zero",
+      "explanation": "A · B = AB cos θ, and for θ = 90° the cosine is zero, so the scalar product is zero.",
+      "commonMistake": "Confusing it with the vector product, whose magnitude is the largest for perpendicular vectors."
+    },
+    {
+      "id": "isc-11-phy-q-ki-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A body is dropped from rest. The ratio of the distances covered in the first, second and third seconds is:",
+      "options": [
+        "1 : 3 : 5",
+        "1 : 2 : 3",
+        "1 : 4 : 9",
+        "1 : 1 : 1"
+      ],
+      "correctIndex": 0,
+      "answer": "1 : 3 : 5",
+      "explanation": "The distance in the nth second is s_n = ½g(2n − 1), so the distances are in the ratio 1 : 3 : 5. The ratio 1 : 4 : 9 is for the total distances in 1, 2 and 3 seconds.",
+      "commonMistake": "Choosing 1 : 4 : 9, which is the ratio of the total distances from the start."
+    },
+    {
+      "id": "isc-11-phy-q-ki-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "For a given speed of projection, the horizontal range of a projectile is the greatest when the angle of projection is:",
+      "options": [
+        "30 degrees",
+        "45 degrees",
+        "60 degrees",
+        "90 degrees"
+      ],
+      "correctIndex": 1,
+      "answer": "45 degrees",
+      "explanation": "R = u² sin 2θ divided by g is greatest when sin 2θ = 1, i.e. θ = 45°. The ranges for θ and 90° − θ are equal.",
+      "commonMistake": "Choosing 90 degrees, which gives the greatest height but a zero range."
+    },
+    {
+      "id": "isc-11-phy-q-ki-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "At the highest point of the path of a projectile, its velocity is:",
+      "options": [
+        "zero",
+        "horizontal and equal to u cos θ",
+        "vertical and equal to u sin θ",
+        "equal to the velocity of projection"
+      ],
+      "correctIndex": 1,
+      "answer": "horizontal and equal to u cos θ",
+      "explanation": "The horizontal component u cos θ does not change, as there is no horizontal acceleration. The vertical component u sin θ − gt becomes zero at the top. The velocity is therefore horizontal, with the magnitude u cos θ.",
+      "commonMistake": "Saying that the velocity is zero at the top, which is true only for vertical projection."
+    },
+    {
+      "id": "isc-11-phy-q-ki-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The slope of the velocity-time graph of a body gives its:",
+      "options": [
+        "displacement",
+        "speed",
+        "acceleration",
+        "distance"
+      ],
+      "correctIndex": 2,
+      "answer": "acceleration",
+      "explanation": "The slope Δv divided by Δt is the acceleration, a = dv/dt. A straight line of constant slope represents uniform acceleration.",
+      "commonMistake": "Choosing displacement, which is the area under the graph."
+    },
+    {
+      "id": "isc-11-phy-q-ki-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Two non-zero vectors are parallel if their vector product is ______.",
+      "answer": "zero",
+      "explanation": "The magnitude of A × B is AB sin θ, which is zero for θ = 0° or 180°, i.e. when the vectors are parallel or anti-parallel.",
+      "commonMistake": "Writing one, which would give a perpendicular pair for equal magnitudes."
+    },
+    {
+      "id": "isc-11-phy-q-ki-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The time of flight of a projectile is T = 2u sin θ divided by ______ (name the quantity).",
+      "answer": "the acceleration due to gravity",
+      "explanation": "The vertical velocity becomes −u sin θ after a time of 2u sin θ divided by g, when the projectile is at the level of the point of projection.",
+      "commonMistake": "Writing the speed of projection."
+    },
+    {
+      "id": "isc-11-phy-q-ki-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between distance and displacement, and between speed and velocity. Give an example in which the average speed is not equal to the magnitude of the average velocity.",
+      "answer": "Distance is the length of the path travelled, a scalar which is never negative; displacement is the shortest change of position from the initial to the final point, a vector which can be positive, negative or zero. Speed is the distance travelled per unit time, a scalar; velocity is the displacement per unit time, a vector. If a body goes round a circular track of length 400 m and returns to the start in 100 s, the average speed is 400/100 = 4 m per s but the average velocity is zero, as the displacement is zero.",
+      "explanation": "The magnitude of the displacement is equal to the distance only for a straight line motion in one direction.",
+      "commonMistake": "Saying that speed and velocity are the same because they have the same unit."
+    },
+    {
+      "id": "isc-11-phy-q-ki-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the average velocity and the instantaneous velocity. Write the instantaneous velocity and the acceleration of a body in the calculus form.",
+      "answer": "The average velocity over an interval is the displacement divided by the time taken, v_av = Δx divided by Δt. The instantaneous velocity is the limit of this ratio as Δt approaches zero, v = dx/dt, and it is the slope of the position-time graph at that instant. The instantaneous acceleration is the rate of change of velocity, a = dv/dt = d²x/dt².",
+      "explanation": "The instantaneous velocity is the slope of the tangent to the x-t curve.",
+      "commonMistake": "Taking the slope of the chord as the instantaneous velocity."
+    },
+    {
+      "id": "isc-11-phy-q-ki-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Describe what is shown by (a) a straight line, (b) a curve, in the position-time graph of a body, and by a straight line parallel to the time axis in the velocity-time graph.",
+      "answer": "(a) A straight line in the position-time graph means that the velocity is constant, and the slope is the velocity; a line parallel to the time axis means that the body is at rest. (b) A curve means that the velocity is changing, i.e. that the body has an acceleration; the slope of the tangent at a point is the instantaneous velocity. A straight line parallel to the time axis in the velocity-time graph means constant velocity, i.e. zero acceleration, and the area under it gives the displacement.",
+      "explanation": "The shape of the x-t graph is not the path of the body.",
+      "commonMistake": "Saying that a horizontal x-t graph means constant velocity of motion."
+    },
+    {
+      "id": "isc-11-phy-q-ki-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the triangle law and the parallelogram law of vector addition. Write the expression for the magnitude of the resultant of two vectors A and B with the angle θ between them.",
+      "answer": "Triangle law: if two vectors are represented in magnitude and direction by two sides of a triangle taken in order, the resultant is represented by the third side taken in the opposite order. Parallelogram law: if two vectors acting at a point are represented by two adjacent sides of a parallelogram, the resultant is represented by the diagonal through that point. The magnitude is R = √(A² + B² + 2AB cos θ), and the direction makes an angle α with A given by tan α = B sin θ divided by (A + B cos θ).",
+      "explanation": "For two vectors at 90°, R = √(A² + B²).",
+      "commonMistake": "Using the minus sign in front of 2AB cos θ."
+    },
+    {
+      "id": "isc-11-phy-q-ki-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define a unit vector. Write the vector A = 3 i + 4 j in terms of its magnitude and unit vector. State the properties of the scalar product.",
+      "answer": "A unit vector in the direction of A is Â = A divided by |A|; it has magnitude 1 and no unit. For A = 3 i + 4 j, |A| = 5 and Â = (3 i + 4 j) divided by 5, so A = 5Â. The scalar product A · B = AB cos θ is a scalar, is commutative (A · B = B · A), is distributive over addition, is zero for perpendicular vectors, and i · i = j · j = k · k = 1.",
+      "explanation": "The magnitude of a unit vector is one, and its direction is that of the vector.",
+      "commonMistake": "Writing the unit vector with a magnitude of 5."
+    },
+    {
+      "id": "isc-11-phy-q-ki-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Write the vector product of two vectors with its direction and properties. State one physical quantity which is a vector product.",
+      "answer": "A × B = AB sin θ n̂, where n̂ is a unit vector perpendicular to the plane of A and B, in the direction given by the right hand screw rule. It is not commutative: A × B = −(B × A). It is zero for parallel vectors, and i × j = k, j × k = i, k × i = j. Torque τ = r × F is a vector product, and so are the angular momentum L = r × p and the magnetic force F = q v × B.",
+      "explanation": "The direction of A × B is perpendicular to both A and B.",
+      "commonMistake": "Saying that A × B = B × A."
+    },
+    {
+      "id": "isc-11-phy-q-ki-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the three equations of uniformly accelerated motion in a straight line, v = u + at, s = ut + ½at² and v² = u² + 2as, using the velocity-time graph.",
+      "answer": "Let the velocity change uniformly from u at t = 0 to v at time t, with a constant acceleration a. The v-t graph is a straight line from A (0, u) to B (t, v). Its slope is the acceleration: a = (v − u) divided by t, so v = u + at. The area under the graph is the displacement: the trapezium of the parallel sides u and v and the width t, s = ½(u + v)t. Putting v = u + at, s = ½(2u + at)t = ut + ½at². Eliminating t between v = u + at and s = ½(u + v)t: t = (v − u) divided by a, so s = ½(u + v)(v − u) divided by a = (v² − u²) divided by 2a, i.e. v² = u² + 2as.",
+      "explanation": "The equations hold only for a constant acceleration.",
+      "commonMistake": "Using the equations when the acceleration changes with time."
+    },
+    {
+      "id": "isc-11-phy-q-ki-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Derive the equations of uniformly accelerated motion by the method of calculus.",
+      "answer": "By definition, a = dv/dt, which is constant. Integrating, dv = a dt gives v = at + c, and with v = u at t = 0, v = u + at. Now v = dx/dt, so dx = (u + at) dt; integrating from 0 to t, x − x₀ = ut + ½at², and s = ut + ½at². To get the third equation, write a = dv/dt = (dv/dx)(dx/dt) = v dv/dx, so v dv = a dx; integrating from u to v and from 0 to s, ½(v² − u²) = as, i.e. v² = u² + 2as.",
+      "explanation": "The three equations follow from the definitions of velocity and acceleration alone.",
+      "commonMistake": "Dropping the constant of integration, which is the initial velocity here."
+    },
+    {
+      "id": "isc-11-phy-q-ki-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "A projectile is projected with a velocity u at an angle θ with the horizontal. Derive the equation of its trajectory and the expressions for the time of flight, the maximum height and the horizontal range. Show that the range is maximum for 45 degrees.",
+      "answer": "Take the point of projection as the origin; the components of u are u cos θ along x and u sin θ along y; the acceleration is −g along y and zero along x. At time t: x = u cos θ t and y = u sin θ t − ½gt². Eliminating t, y = x tan θ − gx² divided by (2u² cos² θ), which is a parabola. Time of flight: y = 0 gives T = 2u sin θ divided by g. The maximum height: at the top v_y = 0, so t = u sin θ divided by g and H = u² sin² θ divided by 2g. Range: R = u cos θ × T = u² sin 2θ divided by g. As the maximum value of sin 2θ is 1, the range is greatest, R_max = u² divided by g, for θ = 45°. At the time t the velocity has the components v_x = u cos θ and v_y = u sin θ − gt, and speed √(v_x² + v_y²).",
+      "explanation": "The range for angles θ and (90° − θ) is the same.",
+      "commonMistake": "Using the time of ascent as the time of flight."
+    },
+    {
+      "id": "isc-11-phy-q-ki-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Define the resolution of a vector into rectangular components. A force F makes an angle θ with the x-axis. Find its components and the magnitude and direction in terms of the components. Find the resultant of two vectors of magnitudes A and B at right angles.",
+      "answer": "Resolution is the splitting of a vector into two perpendicular components: F_x = F cos θ along the x-axis and F_y = F sin θ along the y-axis. The magnitude is F = √(F_x² + F_y²) and the direction is given by tan θ = F_y divided by F_x. For the two vectors A and B at right angles, the resultant by the parallelogram law, which is the diagonal of a rectangle, has the magnitude R = √(A² + B²) and makes the angle α with A given by tan α = B divided by A. In the unit vector form, a vector is written A = A_x i + A_y j + A_z k.",
+      "explanation": "The components are along perpendicular directions, so they do not affect each other.",
+      "commonMistake": "Taking F_x = F sin θ when θ is measured from the x-axis."
+    },
+    {
+      "id": "isc-11-phy-q-ki-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain relative velocity in one dimension. Two cars A and B move along a straight road with velocities v_A and v_B. Find the velocity of A relative to B in the cases where they move in the same direction and in opposite directions.",
+      "answer": "The velocity of A relative to B is v_AB = v_A − v_B, the velocity of A as seen by an observer moving with B. If both move in the same direction, the relative velocity is the difference of the speeds, v_A − v_B. If they move in opposite directions, taking the direction of A as positive, v_B = −|v_B|, so v_AB = v_A + |v_B|, the sum of the speeds. If v_A = v_B, the relative velocity is zero and each appears at rest to the other.",
+      "explanation": "The velocity of B relative to A is the negative of the velocity of A relative to B.",
+      "commonMistake": "Adding the speeds for two cars moving in the same direction."
+    },
+    {
+      "id": "isc-11-phy-q-ki-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A car starts with a velocity of 10 m per s and has a uniform acceleration of 2 m per s². Find its velocity and the distance travelled in 5 s. Also find the distance in the fifth second only.",
+      "answer": "v = u + at = 10 + 2 × 5 = 20 m per s. s = ut + ½at² = 10 × 5 + ½ × 2 × 25 = 50 + 25 = 75 m. The distance in the fifth second is s_5 = u + a(2n − 1)/2 = 10 + 2 × 9/2 = 19 m.",
+      "explanation": "The distance in the nth second is the difference of the distances in n seconds and (n − 1) seconds.",
+      "commonMistake": "Taking the distance in the fifth second as the distance in 5 s."
+    },
+    {
+      "id": "isc-11-phy-q-ki-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A stone is dropped from the top of a tower 80 m high. Find the time taken to reach the ground and the velocity on reaching it. Take g = 10 m per s². Find also the distance travelled in the last second.",
+      "answer": "s = ½gt², so 80 = 5t², t² = 16 and t = 4 s. v = gt = 40 m per s. The distance in the first 3 s is ½ × 10 × 9 = 45 m, so the distance in the last second is 80 − 45 = 35 m.",
+      "explanation": "The last second is the fourth second, whose distance is the difference between 80 m and the distance in 3 s.",
+      "commonMistake": "Using s = gt² and getting t = 2.83 s."
+    },
+    {
+      "id": "isc-11-phy-q-ki-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A ball is thrown vertically upwards with a velocity of 20 m per s. Find the maximum height, the time taken to reach it and the total time of flight till it returns. Take g = 10 m per s².",
+      "answer": "At the top v = 0, so t = u/g = 20/10 = 2 s. H = u²/2g = 400/20 = 20 m. By symmetry the time of descent is also 2 s, so the total time of flight is 4 s and the ball returns with a speed of 20 m per s.",
+      "explanation": "The time of ascent and the time of descent are equal when the ball returns to the point of projection.",
+      "commonMistake": "Giving 2 s as the total time of flight."
+    },
+    {
+      "id": "isc-11-phy-q-ki-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A projectile is fired with a speed of 50 m per s at an angle of 53° with the horizontal, taking sin 53° = 0.8, cos 53° = 0.6 and g = 10 m per s². Find the time of flight, the maximum height and the range.",
+      "answer": "u_x = 50 × 0.6 = 30 m per s and u_y = 50 × 0.8 = 40 m per s. T = 2u_y/g = 2 × 40/10 = 8 s. H = u_y²/2g = 1600/20 = 80 m. R = u_x × T = 30 × 8 = 240 m.",
+      "explanation": "The horizontal component is constant, so the range is the horizontal speed times the time of flight.",
+      "commonMistake": "Using the speed 50 in place of the horizontal component to find the range."
+    },
+    {
+      "id": "isc-11-phy-q-ki-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A body is projected with a speed of 20 m per s at 45° with the horizontal. Find the horizontal range and the maximum height. Take g = 10 m per s².",
+      "answer": "R = u² sin 2θ/g = 400 × 1/10 = 40 m. H = u² sin² θ/2g = 400 × (1/2)/20 = 10 m.",
+      "explanation": "For 45° the range is the greatest, u²/g, and the height is a quarter of the range.",
+      "commonMistake": "Using sin 45° as 1 in the height formula."
+    },
+    {
+      "id": "isc-11-phy-q-ki-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The velocity of a body increases uniformly from 0 to 20 m per s in 5 s, remains constant for the next 10 s and then falls uniformly to zero in 5 s. Find the total distance and the average velocity.",
+      "answer": "The distance is the area under the v-t graph. For the first 5 s, ½ × 5 × 20 = 50 m; for the next 10 s, 10 × 20 = 200 m; for the last 5 s, ½ × 5 × 20 = 50 m. The total distance is 300 m in 20 s, so the average velocity is 300/20 = 15 m per s.",
+      "explanation": "The shape is a trapezium of parallel sides 20 s and 10 s and height 20 m per s.",
+      "commonMistake": "Taking the average of 0 and 20, which gives 10 m per s."
+    },
+    {
+      "id": "isc-11-phy-q-ki-26",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The position of a particle is x = 3t² + 2t + 5, where x is in metre and t in second. Find its velocity and acceleration at t = 2 s. Also find A · B and the z-component of A × B for A = 3 i + 4 j and B = 2 i − j.",
+      "answer": "v = dx/dt = 6t + 2, so at t = 2 s, v = 14 m per s; a = dv/dt = 6 m per s², constant. A · B = 3 × 2 + 4 × (−1) = 6 − 4 = 2. The z-component of A × B is A_x B_y − A_y B_x = 3 × (−1) − 4 × 2 = −3 − 8 = −11.",
+      "explanation": "Differentiate the position first and then substitute the time.",
+      "commonMistake": "Substituting t = 2 into the position before differentiating, which gives zero."
+    }
+  ]
+}

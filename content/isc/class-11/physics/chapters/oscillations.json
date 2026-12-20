@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-oscillations",
+  "title": "Oscillations",
+  "kind": "physics",
+  "tagline": "Periodic and simple harmonic motion, energy in SHM, the spring and the pendulum, damping and resonance",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers the periodic motion and the simple harmonic motion with its equations, the reference circle, the velocity and the acceleration, the energy of the SHM, the time period of a spring and of a simple pendulum, the combinations of springs, and the free, damped and forced oscillations with resonance.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Oscillations and waves, unit 10, 10 marks"
+      },
+      {
+        "label": "SHM",
+        "value": "a = −ω²x"
+      },
+      {
+        "label": "Spring",
+        "value": "T = 2π root of m divided by k"
+      },
+      {
+        "label": "Pendulum",
+        "value": "T = 2π root of L divided by g"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "shm",
+      "title": "Simple harmonic motion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In SHM the acceleration is a = −ω²x, so x = A sin(ωt + φ), v = ω sqrt(A² − x²) and the speed is the maximum, Aω, at the mean position, with zero acceleration. The period is T = 2π/ω, the frequency is ν = 1/T. SHM is the projection of the uniform circular motion on a diameter. The total energy E = (1/2) m ω² A² is constant: at x it is K = (1/2) m ω² (A² − x²) and U = (1/2) m ω² x²."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The kinetic and the potential energies oscillate at the frequency 2ν.",
+            "At the extreme position, v = 0 and a is the maximum."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find ω for m = 0.5 kg and k = 200 N per m.",
+              "note": "ω = sqrt(400) = 20 rad per s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "Spring and pendulum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a spring, T = 2π sqrt(m/k); for springs in parallel k = k₁ + k₂ and in series 1/k = 1/k₁ + 1/k₂. For a simple pendulum, T = 2π sqrt(L/g) for a small amplitude, independent of the mass. A second's pendulum has T = 2 s and L ≈ 1 m. A pendulum clock runs slow when g or the temperature changes, if the period increases."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The period of a mass on a spring does not depend on g.",
+            "T is proportional to the square root of L."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "L is made 4 times.",
+              "note": "T becomes 2 times."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "damping",
+      "title": "Damped and forced oscillations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A resistive force makes the oscillations damped, with the amplitude decreasing with time. A system driven by a periodic force oscillates at the driving frequency, and the amplitude is the largest at resonance, when the driving frequency equals the natural frequency; the damping makes the peak lower and broader. Resonance is used in tuning a radio and is harmful in the collapse of a bridge."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The amplitude at resonance is finite in a real system.",
+            "Less damping gives a sharper resonance."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A child pushed on a swing at the natural frequency.",
+              "note": "The amplitude builds up."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "a = −ω²x; x = A sin(ωt + φ); v = ω sqrt(A² − x²).",
+    "Speed is maximum at the mean position; acceleration is the maximum at the extremes.",
+    "E = (1/2) m ω² A²; K and U change with the frequency 2ν.",
+    "T = 2π sqrt(m/k) for a spring and 2π sqrt(L/g) for a pendulum.",
+    "Resonance occurs when the driving frequency equals the natural frequency."
+  ],
+  "examFocus": [
+    "Use the angle in radians for the SHM equations.",
+    "Convert the amplitude to metres before using the formulae.",
+    "Draw the graphs of x, v and a against time with the correct phases.",
+    "State the condition of a small angle for the pendulum."
+  ],
+  "vocabulary": [
+    {
+      "word": "Amplitude",
+      "meaning": "The maximum displacement from the mean position."
+    },
+    {
+      "word": "Time period",
+      "meaning": "The time of one complete oscillation."
+    },
+    {
+      "word": "Phase",
+      "meaning": "The argument of the sine in the equation of the SHM."
+    },
+    {
+      "word": "Resonance",
+      "meaning": "The large amplitude when the driving frequency equals the natural frequency."
+    },
+    {
+      "word": "Damping",
+      "meaning": "The loss of the energy of an oscillator by a resistive force."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-os-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The restoring force in a simple harmonic motion is:",
+      "options": [
+        "proportional to the displacement and directed towards the mean position",
+        "proportional to the square of the displacement and directed away",
+        "constant in magnitude and directed towards the mean position",
+        "proportional to the velocity and directed along it"
+      ],
+      "correctIndex": 0,
+      "answer": "proportional to the displacement and directed towards the mean position",
+      "explanation": "In SHM, F = −kx: the force is proportional to the displacement and is always directed towards the equilibrium position, so the acceleration a = −ω²x.",
+      "commonMistake": "Choosing a constant force, which gives a motion with a constant acceleration."
+    },
+    {
+      "id": "isc-11-phy-q-os-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The time period of a simple pendulum depends on:",
+      "options": [
+        "its length and the acceleration due to gravity",
+        "the mass of the bob",
+        "the amplitude for all values",
+        "the material of the bob"
+      ],
+      "correctIndex": 0,
+      "answer": "its length and the acceleration due to gravity",
+      "explanation": "T = 2π sqrt(L/g) for small amplitudes, which is independent of the mass of the bob and of its material.",
+      "commonMistake": "Choosing the mass of the bob."
+    },
+    {
+      "id": "isc-11-phy-q-os-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A particle in SHM has the amplitude A. Its speed is maximum:",
+      "options": [
+        "at the extreme positions",
+        "at the mean position",
+        "at half of the amplitude",
+        "at all positions"
+      ],
+      "correctIndex": 1,
+      "answer": "at the mean position",
+      "explanation": "v = ω sqrt(A² − x²) is maximum, v = Aω, at x = 0, i.e. at the mean position, where the kinetic energy is the maximum and the potential energy is zero.",
+      "commonMistake": "Choosing the extreme position, where the speed is zero."
+    },
+    {
+      "id": "isc-11-phy-q-os-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The total energy of a particle of mass m in SHM, with the amplitude A and the angular frequency ω, is:",
+      "options": [
+        "half of m times omega times A",
+        "half of m times omega squared times A squared",
+        "m times omega squared times A",
+        "half of m times omega times A squared"
+      ],
+      "correctIndex": 1,
+      "answer": "half of m times omega squared times A squared",
+      "explanation": "E = (1/2) m ω² A² = (1/2) k A². It is a constant, and it is proportional to the square of the amplitude.",
+      "commonMistake": "Using the first power of the amplitude or of the angular frequency."
+    },
+    {
+      "id": "isc-11-phy-q-os-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "If the length of a simple pendulum is made four times, its time period becomes:",
+      "options": [
+        "half",
+        "two times",
+        "four times",
+        "the same"
+      ],
+      "correctIndex": 1,
+      "answer": "two times",
+      "explanation": "T is proportional to the square root of L, and the square root of 4 is 2, so the period doubles.",
+      "commonMistake": "Choosing four times, the same as the factor of the length."
+    },
+    {
+      "id": "isc-11-phy-q-os-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Two springs of the spring constants k₁ and k₂ are connected in parallel. The equivalent spring constant is:",
+      "options": [
+        "k₁ plus k₂",
+        "k₁ times k₂ divided by the sum",
+        "k₁ minus k₂",
+        "the square root of k₁ times k₂"
+      ],
+      "correctIndex": 0,
+      "answer": "k₁ plus k₂",
+      "explanation": "In parallel, both springs extend by the same amount and the forces add, so k = k₁ + k₂. In series, 1/k = 1/k₁ + 1/k₂.",
+      "commonMistake": "Using the formula of the series combination."
+    },
+    {
+      "id": "isc-11-phy-q-os-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A system is driven by a periodic force whose frequency equals the natural frequency of the system. The amplitude of the oscillations becomes:",
+      "options": [
+        "very large, limited by the damping",
+        "zero",
+        "the same as without the force",
+        "infinite for all systems"
+      ],
+      "correctIndex": 0,
+      "answer": "very large, limited by the damping",
+      "explanation": "This is resonance. The amplitude is the maximum, and it is finite in a real system, as the damping removes the energy.",
+      "commonMistake": "Saying that the amplitude is infinite in all real systems."
+    },
+    {
+      "id": "isc-11-phy-q-os-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The time taken for one complete oscillation is called the ______ of the motion.",
+      "answer": "time period",
+      "explanation": "T = 1/ν, where ν is the frequency, in hertz, and ω = 2πν = 2π/T.",
+      "commonMistake": "Writing the frequency, which is the number of oscillations per second."
+    },
+    {
+      "id": "isc-11-phy-q-os-09",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The phase of the SHM x = A sin(ωt + φ) at t = 0 is called the ______ constant.",
+      "answer": "phase",
+      "explanation": "φ is the initial phase or phase constant. It is fixed by the position and the velocity at t = 0.",
+      "commonMistake": "Writing amplitude."
+    },
+    {
+      "id": "isc-11-phy-q-os-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the simple harmonic motion. Write the differential equation of the SHM and the solution.",
+      "answer": "SHM is the periodic motion of a particle, in which the restoring force, or the acceleration, is proportional to the displacement from the mean position and is directed towards it. The equation is d²x/dt² = −ω²x, with ω² = k/m. The solution is x = A sin(ωt + φ), or x = A cos(ωt + φ'), where A is the amplitude, ω the angular frequency and φ the initial phase.",
+      "explanation": "The negative sign means that the acceleration is opposite to the displacement.",
+      "commonMistake": "Writing a positive sign in the equation."
+    },
+    {
+      "id": "isc-11-phy-q-os-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Write the expressions for the displacement, velocity and acceleration in SHM, and give their values at the mean position and at the extreme position.",
+      "answer": "x = A sin ωt, v = Aω cos ωt = ω sqrt(A² − x²) and a = −Aω² sin ωt = −ω²x. At the mean position (x = 0): the speed is maximum, Aω, and the acceleration is zero. At the extreme position (x = ±A): the speed is zero and the acceleration is maximum, ω²A, directed to the mean position.",
+      "explanation": "The velocity leads the displacement by π/2 and the acceleration is opposite to the displacement.",
+      "commonMistake": "Taking the acceleration maximum at the mean position."
+    },
+    {
+      "id": "isc-11-phy-q-os-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Show that the motion of a mass on a spring is simple harmonic and write its time period. How does the period change on the Moon?",
+      "answer": "For a spring of the constant k, the restoring force is F = −kx. The equation of motion m d²x/dt² = −kx has the form a = −ω²x with ω² = k/m. So the motion is simple harmonic and T = 2π sqrt(m/k). The period depends on the mass and on the spring constant, but not on g, so it is the same on the Moon. For a vertical spring, the weight only shifts the mean position.",
+      "explanation": "A vertical spring has the same period as a horizontal spring.",
+      "commonMistake": "Saying that the period changes with the acceleration due to gravity."
+    },
+    {
+      "id": "isc-11-phy-q-os-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is a simple pendulum? Why is its motion simple harmonic only for the small angles? State what a second's pendulum is.",
+      "answer": "A simple pendulum is a heavy point mass hung from a light, inextensible string. For the angle θ, the restoring force along the arc is mg sin θ. For a small θ in radians, sin θ ≈ θ, so the force is −mg(x/L), proportional to the displacement x, and the motion is SHM with T = 2π sqrt(L/g). For large angles, sin θ is not equal to θ, and the motion is not simple harmonic. A second's pendulum has the time period 2 s, and its length at the place where g = 9.8 m per s² is about 0.99 m.",
+      "explanation": "The mass of the bob cancels in the equation.",
+      "commonMistake": "Using the angle in degrees in the approximation."
+    },
+    {
+      "id": "isc-11-phy-q-os-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between the free, damped and forced oscillations, with an example of each.",
+      "answer": "In free oscillations, the system oscillates at its natural frequency with a constant amplitude, as an ideal pendulum, with no energy loss. In damped oscillations, the resistive forces, such as the air drag, reduce the energy and so the amplitude decreases with time, as a pendulum in air or a mass in a liquid. In forced oscillations, an external periodic force acts on the system, which oscillates at the frequency of the driving force, as a child on a swing which is pushed. Resonance occurs when the driving frequency equals the natural frequency, and the amplitude is large.",
+      "explanation": "In real systems, all the free oscillations are slowly damped.",
+      "commonMistake": "Saying that the damped oscillation has a constant amplitude."
+    },
+    {
+      "id": "isc-11-phy-q-os-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain the reference circle for the SHM. How is the SHM related to the uniform circular motion?",
+      "answer": "If a particle moves on a circle of the radius A with a constant angular speed ω, the projection of its position on a diameter performs SHM. If the angle from the reference line is ωt + φ, the projection is x = A cos(ωt + φ), and the time period is that of the circular motion, T = 2π/ω. The acceleration of the projection is the component of the centripetal acceleration ω²A, giving a = −ω²x. So the SHM is the projection of the uniform circular motion on a diameter.",
+      "explanation": "The amplitude of the SHM is the radius of the circle.",
+      "commonMistake": "Saying that the SHM is the projection on a tangent."
+    },
+    {
+      "id": "isc-11-phy-q-os-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the expressions for the kinetic energy, the potential energy and the total energy of a particle executing SHM. Show that the total energy is constant, and state how the energies vary with time and with displacement.",
+      "answer": "Let x = A sin ωt, so v = Aω cos ωt. The kinetic energy is K = (1/2) m v² = (1/2) m ω² A² cos² ωt = (1/2) m ω² (A² − x²). The restoring force is F = −kx = −mω²x, and the work done against it from 0 to x is the potential energy, U = ∫ mω²x dx = (1/2) m ω² x² = (1/2) m ω² A² sin² ωt. The total energy is E = K + U = (1/2) m ω² A², which does not depend on time or on the position, so it is constant. At the mean position, U = 0 and K is maximum; at the extremes, K = 0 and U = E. Both K and U vary with time with the frequency 2ν, twice that of the motion, between 0 and E. Their average over a cycle is E/2 each. The graphs of K and U against x are parabolas, upside down and upright, and their sum is a straight line at the height E.",
+      "explanation": "The graph of the energy against the displacement is a parabola between the limits −A and A.",
+      "commonMistake": "Thinking that the kinetic and the potential energies have the same frequency as the motion."
+    },
+    {
+      "id": "isc-11-phy-q-os-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the time period of a mass m attached to a spring of constant k. Find the equivalent spring constants and the periods for two springs in series and in parallel.",
+      "answer": "For the displacement x, the restoring force is −kx, so m a = −kx, a = −(k/m)x = −ω²x, with ω = sqrt(k/m) and T = 2π sqrt(m/k). Parallel: both springs stretch by the same x, and the forces add, F = −(k₁ + k₂)x, so k_p = k₁ + k₂ and T = 2π sqrt(m/(k₁ + k₂)). Series: the same force F acts on each spring, and the extensions add, x = F/k₁ + F/k₂, so 1/k_s = 1/k₁ + 1/k₂, k_s = k₁k₂/(k₁ + k₂), and T = 2π sqrt(m/k_s). For two equal springs k: k_p = 2k and k_s = k/2, so the period in the series is 2 times the period in the parallel combination.",
+      "explanation": "The periods are shorter for stiffer springs.",
+      "commonMistake": "Using the formulae for the series and the parallel interchanged."
+    },
+    {
+      "id": "isc-11-phy-q-os-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the time period of a simple pendulum. Discuss the effect of the change of g and of the length, and the effect of the temperature on a pendulum clock.",
+      "answer": "For a bob of mass m at an angle θ, the force along the arc is −mg sin θ. For a small θ, sin θ ≈ θ = x/L, so m a = −(mg/L)x. This is SHM with ω² = g/L and T = 2π sqrt(L/g). T is independent of m and of the amplitude, for a small amplitude. T is proportional to sqrt(L) and inversely to sqrt(g). At a place of smaller g, as on a mountain or at the equator, T increases, so the clock loses time. A rise in the temperature increases the length of the metal rod, so T increases, and the clock runs slow. In a freely falling lift g is effectively zero and T is infinite, so the pendulum does not oscillate.",
+      "explanation": "The effective g is changed in an accelerating lift: g becomes g + a for an upward acceleration a.",
+      "commonMistake": "Saying that the period depends on the mass of the bob."
+    },
+    {
+      "id": "isc-11-phy-q-os-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Describe the damped oscillations, the forced oscillations and the resonance. Give two examples each of the useful and the harmful resonance.",
+      "answer": "In the damped oscillations, a resistive force, usually proportional to the velocity, removes the energy, so the amplitude decays with time (exponentially for a light damping), and the frequency is a little lower than the natural frequency. A forced oscillation is the motion under a periodic external force: after the initial transients, the system oscillates at the frequency of the driving force. The amplitude is the maximum when the driving frequency equals the natural frequency; this is the resonance, and the sharpness of the peak decreases with an increase of the damping. Useful: tuning a radio receiver to a station, and the sound box of the musical instruments. Harmful: the collapse of a bridge under the marching soldiers, and the vibration of a building in an earthquake or of a machine at some speed.",
+      "explanation": "More damping gives a lower and a broader resonance peak.",
+      "commonMistake": "Saying that resonance occurs at any driving frequency."
+    },
+    {
+      "id": "isc-11-phy-q-os-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A body of mass 0.5 kg is attached to a spring of constant 200 N per m and oscillates with an amplitude of 5 cm. Find ω, the time period, the maximum speed and the maximum acceleration.",
+      "answer": "ω = sqrt(k/m) = sqrt(200/0.5) = sqrt(400) = 20 rad per s. T = 2π/ω = 2π/20 ≈ 0.314 s. v_max = Aω = 0.05 × 20 = 1 m per s. a_max = Aω² = 0.05 × 400 = 20 m per s².",
+      "explanation": "A must be in metres.",
+      "commonMistake": "Using A = 5 in the formula."
+    },
+    {
+      "id": "isc-11-phy-q-os-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "For the same oscillator (m = 0.5 kg, k = 200 N per m, A = 5 cm), find the total energy. Find the kinetic and the potential energy at the displacement x = A/2.",
+      "answer": "E = (1/2) k A² = 0.5 × 200 × (0.05)² = 0.25 J. At x = A/2, U = (1/2) k x² = E/4 = 0.0625 J, and K = E − U = 3E/4 = 0.1875 J.",
+      "explanation": "At half the amplitude, the potential energy is a quarter of the total energy.",
+      "commonMistake": "Taking the potential energy as E/2 at A/2."
+    },
+    {
+      "id": "isc-11-phy-q-os-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Two springs of the constants 100 N per m and 300 N per m are connected to a mass of 1 kg, first in parallel and then in series. Find the equivalent spring constant in each case.",
+      "answer": "Parallel: k_p = 100 + 300 = 400 N per m. Series: k_s = (100 × 300)/(100 + 300) = 30000/400 = 75 N per m. The time period in parallel is 2π sqrt(1/400) = 0.314 s and in series it is 2π sqrt(1/75) ≈ 0.73 s.",
+      "explanation": "The series combination is always softer than the weakest spring.",
+      "commonMistake": "Taking the average of the two constants."
+    },
+    {
+      "id": "isc-11-phy-q-os-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Find the length of a second's pendulum at a place where g = 9.8 m per s². By what factor should the length be changed to double the time period?",
+      "answer": "T = 2π sqrt(L/g) = 2 s gives L = gT²/(4π²) = 9.8 × 4/(4 × 9.87) ≈ 0.993 m. T is proportional to sqrt(L), so for T doubled, the length must be made 4 times, about 3.97 m.",
+      "explanation": "L is about 1 m for a second's pendulum.",
+      "commonMistake": "Doubling the length to double the period."
+    },
+    {
+      "id": "isc-11-phy-q-os-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A particle in SHM has the equation x = 0.1 sin(2πt), in SI units. Find the amplitude, the frequency, the time period and the displacement at t = 1/12 s.",
+      "answer": "A = 0.1 m. ω = 2π rad per s, so ν = ω/2π = 1 Hz and T = 1 s. At t = 1/12 s, x = 0.1 sin(2π/12) = 0.1 sin(π/6) = 0.1 × 0.5 = 0.05 m.",
+      "explanation": "The angle in the sine is in radians.",
+      "commonMistake": "Using the angle in degrees."
+    },
+    {
+      "id": "isc-11-phy-q-os-25",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A particle in SHM has the amplitude 10 cm and the time period 2 s. Find its speed at the displacement 6 cm from the mean position, and the maximum speed.",
+      "answer": "ω = 2π/T = π rad per s. v = ω sqrt(A² − x²) = π sqrt(0.01 − 0.0036) = π × 0.08 = 0.251 m per s, about 25 cm per s. v_max = Aω = 0.1π = 0.314 m per s.",
+      "explanation": "sqrt(100 − 36) = 8, so the 6-8-10 triangle gives a clean value.",
+      "commonMistake": "Using the formula v = ωx."
+    }
+  ]
+}

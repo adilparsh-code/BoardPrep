@@ -6,10 +6,10 @@ Figures below are measured from the content tree, not estimated. Regenerate with
 The point of this file is that "a subject page exists" is **not** the same as "a subject is
 ready to study". Only Tier 1 has content a student can actually use.
 
-Current totals: **3 boards · 6 classes · 75 registered subjects · 63 published chapters ·
-135 planned chapters · 59 subjects awaiting syllabus verification · 1232 questions · 0 errors.**
+Current totals: **3 boards · 6 classes · 75 registered subjects · 74 published chapters ·
+125 planned chapters · 59 subjects awaiting syllabus verification · 1523 questions · 0 errors.**
 (Every Tier 1 chapter is published, so no Tier 1 subject has a planned chapter left; the table
-below covers all 135 remaining planned chapters.)
+below covers all 125 remaining planned chapters.)
 
 ## Tier 1 — Published (learning content + question bank)
 
@@ -20,6 +20,7 @@ below covers all 135 remaining planned chapters.)
 | ICSE | IX | History & Civics | 14 | 168 |
 | ICSE | IX | Physics | 9 | 234 |
 | ICSE | X | Physics | 11 (8 baseline + 3 supplementary) | 285 |
+| ISC | XI | Physics | 11 (draft) | 291 |
 
 All of the above carry recorded syllabus baselines in their `subject.json`. The History & Civics,
 Mathematics and Physics baselines are `official-verified` (CISCE ICSE Examination Year 2027).
@@ -40,6 +41,13 @@ past-year board questions.** No verified PYQ has been sourced for either, so the
 deliberately empty and says so. The validator enforces this: a question may only carry a
 year if its `origin` is `pyq`, and every Mathematics and Physics question is
 `origin: "practice"`.
+
+**ISC XI Physics is a draft.** All 11 chapters have `reviewStatus: "draft"` and need a teacher's
+read-through; the scripts check arithmetic and structure, not physics concepts or exam wording.
+The scope (including a Behaviour of Perfect Gases and Kinetic Theory chapter, added to the manifest
+as a syllabus unit) follows the Oswal Publishers 2026-27 reproduction of the ISC syllabus, because
+the cisce.org PDF could not be fetched. The unit marks recorded there were inferred from a garbled
+table. Practical work is not covered. All questions are original practice, not past-year questions.
 
 ### ICSE IX Physics in detail
 
@@ -76,7 +84,6 @@ says so rather than showing a broken page.
 | ICSE | X | Biology | 14 |
 | ISC | XI | English | 5 |
 | ISC | XI | Mathematics | 15 |
-| ISC | XI | Physics | 10 |
 | ISC | XI | Chemistry | 15 |
 | ISC | XI | Biology | 14 |
 

@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-measurement",
+  "title": "Physical World and Measurement",
+  "kind": "physics",
+  "tagline": "Units, errors, significant figures and dimensional analysis",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers the need for measurement, the SI and other systems of units with the base and derived units, the prefixes and the special units used for very large and very small sizes, errors in measurement and their combination, significant figures and the rules of rounding, the order of magnitude, and the dimensions of physical quantities with the uses and limitations of dimensional analysis.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Physical World and Measurement, part of the 23 marks of units 1 to 3"
+      },
+      {
+        "label": "Base quantities",
+        "value": "Seven in the SI"
+      },
+      {
+        "label": "Percentage error of Zⁿ",
+        "value": "n times that of Z"
+      },
+      {
+        "label": "Dimensions of force",
+        "value": "M L T⁻²"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "units",
+      "title": "Units, the SI system and the special units",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A measurement is expressed as a number with a unit. The SI uses seven base units: metre, kilogram, second, ampere, kelvin, mole and candela. Other systems are the cgs (centimetre, gram, second), the fps (foot, pound, second) and the mksa (metre, kilogram, second, ampere). Derived units are formed from the base units, for example the newton (kg m s⁻²) and the joule (kg m² s⁻²). Prefixes such as nano (10⁻⁹), micro (10⁻⁶), milli (10⁻³), kilo (10³), mega (10⁶) and giga (10⁹) are used for the multiples. For very small and very large sizes there are special units: 1 fermi = 10⁻¹⁵ m, 1 astronomical unit = 1.496 × 10¹¹ m, 1 light year = 9.46 × 10¹⁵ m, 1 parsec = 3.08 × 10¹⁶ m and 1 unified atomic mass unit = 1.66 × 10⁻²⁷ kg."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Base unit",
+              "meaning": "The unit of a base quantity, defined independently of the others."
+            },
+            {
+              "term": "Derived unit",
+              "meaning": "A unit obtained by combining the base units."
+            },
+            {
+              "term": "Light year",
+              "meaning": "The distance travelled by light in vacuum in one year."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The ampere, kelvin, mole and candela are base units along with the metre, kilogram and second.",
+            "The power of ten in the scientific form does not change the number of significant figures."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Express 1 light year in metres.",
+              "note": "1 year = 3.1536 × 10⁷ s, so 1 light year = 3 × 10⁸ × 3.1536 × 10⁷ = 9.46 × 10¹⁵ m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "errors",
+      "title": "Errors, significant figures and the order of magnitude",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every measurement has some error. The absolute error is |a_mean − a_i|, the relative error is Δa divided by a_mean and the percentage error is the relative error × 100. Systematic errors are in one direction and random errors are in both; the zero error and the personal error are systematic. For the combination of errors, the absolute errors are added in a sum or a difference, the relative errors are added in a product or a quotient, and for Aⁿ the relative error is multiplied by n. Significant figures show the precision of a result: all non-zero digits, the zeros between them and the trailing zeros after a decimal point are significant. When the digit dropped is more than 5 the preceding digit is raised by one, if less than 5 it is unchanged, and if it is 5 the preceding digit is raised by one only if it is odd. In the result of a multiplication or a division the number of significant figures is that of the least precise factor."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The maximum error in a difference is the sum of the absolute errors.",
+            "The order of magnitude of 3 × 10⁸ is 10⁸.",
+            "Taking the mean of many readings reduces the random errors."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "The side of a cube has a 2 per cent error. Find the percentage error in the volume.",
+              "note": "V = a³, so the error is 3 × 2 = 6 per cent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dimensions",
+      "title": "Dimensions and dimensional analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The dimensions of a quantity are the powers to which the base quantities must be raised to represent it, for example force = M L T⁻². The principle of homogeneity states that all terms of a correct equation have the same dimensions. It is used to check an equation, to derive a relation between quantities and to convert the units from one system into another. Its limitations are that it cannot give dimensionless constants such as 2π, cannot handle trigonometric, logarithmic or exponential functions, cannot distinguish quantities of the same dimensions, and gives only a necessary condition for the correctness of an equation."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Dimensional formula",
+              "meaning": "An expression which shows the powers of M, L and T that give the quantity."
+            },
+            {
+              "term": "Dimensionless quantity",
+              "meaning": "A quantity with no dimensions, such as an angle or a strain."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Dimensions of force: M L T⁻²; of energy and work: M L² T⁻²; of pressure: M L⁻¹ T⁻²; of G: M⁻¹ L³ T⁻².",
+            "Quantities can be added or subtracted only if they have the same dimensions."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Derive the form of T for a simple pendulum.",
+              "note": "T = k mᵃ lᵇ gᶜ gives a = 0, b = 1/2 and c = −1/2, so T = k√(l divided by g)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The SI has seven base units; the cgs and fps are older systems.",
+    "1 light year = 9.46 × 10¹⁵ m, 1 AU = 1.496 × 10¹¹ m, 1 parsec = 3.08 × 10¹⁶ m.",
+    "The absolute errors add in a sum or a difference and the relative errors add in a product or a quotient; for Aⁿ the relative error is multiplied by n.",
+    "Zeros between digits and trailing zeros after the decimal point are significant, leading zeros are not.",
+    "A correct equation has the same dimensions in all terms, but dimensional analysis cannot find dimensionless constants."
+  ],
+  "examFocus": [
+    "Show each step in the combination of errors, with percentages for the quotient and the power cases.",
+    "Always check the dimensions of both sides before using a formula in a numerical.",
+    "Write the final answers with the correct number of significant figures and the unit.",
+    "Learn the dimensional formulae of the common quantities, including G and the viscosity."
+  ],
+  "vocabulary": [
+    {
+      "word": "Absolute error",
+      "meaning": "The difference between a reading and the mean value."
+    },
+    {
+      "word": "Relative error",
+      "meaning": "The absolute error divided by the mean value."
+    },
+    {
+      "word": "Significant figures",
+      "meaning": "The digits in a result which are known reliably together with the first uncertain one."
+    },
+    {
+      "word": "Dimension",
+      "meaning": "The power of a base quantity in the expression of a physical quantity."
+    },
+    {
+      "word": "Order of magnitude",
+      "meaning": "The power of ten nearest to the value of a quantity."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-pm-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The number of base quantities in the SI system of units is:",
+      "options": [
+        "five",
+        "six",
+        "seven",
+        "nine"
+      ],
+      "correctIndex": 2,
+      "answer": "seven",
+      "explanation": "The SI has seven base quantities: length (metre), mass (kilogram), time (second), electric current (ampere), temperature (kelvin), amount of substance (mole) and luminous intensity (candela).",
+      "commonMistake": "Choosing six, by leaving out the mole or the candela."
+    },
+    {
+      "id": "isc-11-phy-q-pm-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The dimensional formula of pressure is:",
+      "options": [
+        "M L T^-2",
+        "M L^-1 T^-2",
+        "M L^2 T^-2",
+        "M L^-2 T^-2"
+      ],
+      "correctIndex": 1,
+      "answer": "M L^-1 T^-2",
+      "explanation": "Pressure = force divided by area = M L T⁻² divided by L² = M L⁻¹ T⁻².",
+      "commonMistake": "Choosing the dimensions of force, forgetting to divide by the area."
+    },
+    {
+      "id": "isc-11-phy-q-pm-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The number of significant figures in the measurement 0.00450 m is:",
+      "options": [
+        "two",
+        "three",
+        "five",
+        "six"
+      ],
+      "correctIndex": 1,
+      "answer": "three",
+      "explanation": "The zeros before the first non-zero digit are not significant. The figures 4, 5 and the final 0 after the decimal point are significant, so there are three.",
+      "commonMistake": "Counting the zeros after the decimal point and before the 4, which gives five."
+    },
+    {
+      "id": "isc-11-phy-q-pm-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The light year is a unit of:",
+      "options": [
+        "time",
+        "distance",
+        "speed",
+        "energy"
+      ],
+      "correctIndex": 1,
+      "answer": "distance",
+      "explanation": "A light year is the distance travelled by light in vacuum in one year, about 9.46 × 10¹⁵ m, so it is a unit of distance and not of time.",
+      "commonMistake": "Choosing time, because of the word year."
+    },
+    {
+      "id": "isc-11-phy-q-pm-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following has the same dimensions as work?",
+      "options": [
+        "torque",
+        "power",
+        "momentum",
+        "force"
+      ],
+      "correctIndex": 0,
+      "answer": "torque",
+      "explanation": "Work has the dimensions of force × distance = M L² T⁻², and torque = force × perpendicular distance has the same dimensions, even though they are different physical quantities. Power is M L² T⁻³, momentum M L T⁻¹ and force M L T⁻².",
+      "commonMistake": "Choosing power, which is work done per unit time."
+    },
+    {
+      "id": "isc-11-phy-q-pm-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The side of a cube is measured with a percentage error of 2 per cent. The percentage error in its volume is:",
+      "options": [
+        "2 per cent",
+        "3 per cent",
+        "6 per cent",
+        "8 per cent"
+      ],
+      "correctIndex": 2,
+      "answer": "6 per cent",
+      "explanation": "The volume is V = a³, so the percentage error in V is 3 times that in a: 3 × 2 = 6 per cent.",
+      "commonMistake": "Choosing 8 per cent, by cubing the 2 per cent as a number instead of multiplying by the power."
+    },
+    {
+      "id": "isc-11-phy-q-pm-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The ratio of the absolute error to the true (or mean) value of a quantity is called its ______ error.",
+      "answer": "relative",
+      "explanation": "Relative error = Δa divided by a_mean. Multiplying it by 100 gives the percentage error.",
+      "commonMistake": "Writing absolute error, which has the unit of the quantity."
+    },
+    {
+      "id": "isc-11-phy-q-pm-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The method of dimensional analysis cannot give the value of a ______ constant such as 2π in a formula.",
+      "answer": "dimensionless",
+      "explanation": "A dimensionless constant has no dimensions, so it does not appear in a check of dimensions and must be found by experiment or by a derivation.",
+      "commonMistake": "Writing dimensional, which would be found by dimensions."
+    },
+    {
+      "id": "isc-11-phy-q-pm-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Name the seven base quantities of the SI with their units and symbols.",
+      "answer": "Length, metre (m); mass, kilogram (kg); time, second (s); electric current, ampere (A); thermodynamic temperature, kelvin (K); amount of substance, mole (mol); luminous intensity, candela (cd).",
+      "explanation": "Two supplementary units, the radian and the steradian, are not base units.",
+      "commonMistake": "Listing the newton or the joule, which are derived units."
+    },
+    {
+      "id": "isc-11-phy-q-pm-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Write the units fermi, light year, astronomical unit, parsec and unified atomic mass unit with their values in SI.",
+      "answer": "1 fermi = 10⁻¹⁵ m; 1 light year = 9.46 × 10¹⁵ m, the distance light travels in vacuum in one year; 1 astronomical unit = 1.496 × 10¹¹ m, the mean distance of the Earth from the Sun; 1 parsec = 3.08 × 10¹⁶ m, which is about 3.26 light years; 1 unified atomic mass unit = 1.66 × 10⁻²⁷ kg.",
+      "explanation": "The fermi is used for nuclear sizes, the others for astronomical distances and for the masses of atoms.",
+      "commonMistake": "Confusing the parsec, which is a unit of distance, with a unit of time."
+    },
+    {
+      "id": "isc-11-phy-q-pm-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the absolute error, the relative error and the percentage error in a measurement. A length is found to be (50.0 ± 0.1) cm. Find the percentage error.",
+      "answer": "The absolute error is the magnitude of the difference between the measured value and the true value (or the mean value) and is expressed in the unit of the quantity. The relative error is the absolute error divided by the mean value, and the percentage error is the relative error multiplied by 100. For the given length the percentage error is 0.1 divided by 50.0 × 100 = 0.2 per cent.",
+      "explanation": "The percentage error has no unit.",
+      "commonMistake": "Giving the percentage error with the unit of length."
+    },
+    {
+      "id": "isc-11-phy-q-pm-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between systematic errors and random errors. Give two sources of systematic errors.",
+      "answer": "Systematic errors tend to be in one direction, always positive or always negative, and can in principle be reduced; random errors vary in size and sign from one reading to the next and are reduced by taking the mean of many readings. Sources of systematic errors are the zero error of an instrument, an instrument which is not calibrated correctly, the personal error of the observer and the effect of the surroundings, such as temperature.",
+      "explanation": "Repeating a measurement and taking the mean reduces the random errors, but not a zero error.",
+      "commonMistake": "Saying that taking the mean removes all errors."
+    },
+    {
+      "id": "isc-11-phy-q-pm-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the rules for counting the significant figures in a number and give one example for each rule.",
+      "answer": "(1) All non-zero digits are significant: 2.54 has three. (2) Zeros between non-zero digits are significant: 2.05 has three. (3) Zeros to the left of the first non-zero digit are not significant: 0.0025 has two. (4) Trailing zeros after the decimal point are significant: 3.200 has four. (5) The trailing zeros in a number without a decimal point are not definite: 4500 may have two to four figures, so it is written in the powers of ten, 4.50 × 10³ with three. The power of ten does not change the number of significant figures.",
+      "explanation": "Changing the unit of a measurement does not change its number of significant figures.",
+      "commonMistake": "Counting the leading zeros in 0.0025 as significant."
+    },
+    {
+      "id": "isc-11-phy-q-pm-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the principle of homogeneity of dimensions. Give two uses of dimensional analysis.",
+      "answer": "The principle states that in a correct physical equation, the dimensions of every term on the two sides are the same, so that only quantities of the same dimensions can be added, subtracted or equated. The uses are (1) to check whether a given equation is dimensionally correct; (2) to derive a relation between physical quantities, when the dependence is by a product of powers; and (3) to convert the units of a quantity from one system into another.",
+      "explanation": "A dimensionally correct equation can still be physically wrong.",
+      "commonMistake": "Saying that a dimensionally correct equation is always correct."
+    },
+    {
+      "id": "isc-11-phy-q-pm-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State three limitations of dimensional analysis.",
+      "answer": "(1) It cannot give the values of dimensionless constants, such as 2π or 1/2. (2) It cannot be used to derive relations containing trigonometric, logarithmic or exponential functions, or the sum of terms, such as s = ut + ½at². (3) It cannot distinguish between quantities which have the same dimensions, such as work and torque, and it fails if a quantity depends on more than three variables of the base quantities in a product.",
+      "explanation": "The check of dimensions is a necessary condition for an equation to be correct, but not a sufficient one.",
+      "commonMistake": "Saying that dimensional analysis can find the numerical constant."
+    },
+    {
+      "id": "isc-11-phy-q-pm-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the combination of errors. Derive the maximum error in (a) the sum or the difference of two quantities, (b) the product or the quotient of two quantities, and (c) a quantity raised to a power.",
+      "answer": "Let A = a ± Δa and B = b ± Δb. (a) For Z = A + B, Z + ΔZ = (a + b) + (Δa + Δb) in the worst case, so ΔZ = Δa + Δb; for Z = A − B the maximum error is also ΔZ = Δa + Δb, since the errors add up in the worst case. The absolute errors add. (b) For Z = AB, Z ± ΔZ = (a ± Δa)(b ± Δb) = ab ± bΔa ± aΔb ± ΔaΔb; the last term is very small and is neglected. Dividing by Z = ab gives ΔZ divided by Z = Δa divided by a + Δb divided by b. For Z = A divided by B the result is the same: the relative errors add. (c) For Z = Aⁿ, the relative error is ΔZ divided by Z = n × Δa divided by a, since Z is the product of n equal factors. In the general case Z = Aᵖ Bᵠ divided by Cʳ gives ΔZ divided by Z = p Δa divided by a + q Δb divided by b + r Δc divided by c.",
+      "explanation": "The errors are always added, even in a difference, since the maximum possible error is required.",
+      "commonMistake": "Subtracting the errors for a difference."
+    },
+    {
+      "id": "isc-11-phy-q-pm-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain how dimensional analysis can be used (a) to check an equation, (b) to derive the formula for the time period of a simple pendulum, assuming that it depends on the length l, the mass m and the acceleration due to gravity g, and (c) to convert the newton into the dyne.",
+      "answer": "(a) Every term of the equation is written in dimensions; for v² = u² + 2as each term is L² T⁻², so the equation is dimensionally correct. (b) Let T = k mᵃ lᵇ gᶜ. The dimensions are T = Mᵃ Lᵇ (L T⁻²)ᶜ = Mᵃ L^(b+c) T^(−2c). Comparing the powers: a = 0, b + c = 0 and −2c = 1, so c = −1/2 and b = 1/2. Hence T = k √(l divided by g), the mass does not appear, and the constant k = 2π must be found by a method other than dimensions. (c) 1 N = 1 kg m s⁻² = 1000 g × 100 cm s⁻² = 10⁵ g cm s⁻² = 10⁵ dyne.",
+      "explanation": "The unknown powers are found by equating the powers of M, L and T on the two sides.",
+      "commonMistake": "Taking the dimensions of g as L T instead of L T⁻²."
+    },
+    {
+      "id": "isc-11-phy-q-pm-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Write the dimensional formulae of force, work, power, pressure, momentum, impulse and universal gravitational constant G with the SI units of each.",
+      "answer": "Force, M L T⁻², newton. Work (or energy), M L² T⁻², joule. Power, M L² T⁻³, watt. Pressure, M L⁻¹ T⁻², pascal. Momentum, M L T⁻¹, kg m s⁻¹. Impulse = force × time, M L T⁻¹, newton second (same as momentum). Universal gravitational constant: from F = Gm₁m₂ divided by r², G = F r² divided by m², so its dimensions are M L T⁻² × L² divided by M² = M⁻¹ L³ T⁻², with the unit N m² kg⁻².",
+      "explanation": "Impulse and momentum have the same dimensions.",
+      "commonMistake": "Writing the dimensions of power as those of work."
+    },
+    {
+      "id": "isc-11-phy-q-pm-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain the order of magnitude of a quantity with two examples. Describe how the distance of a nearby star is measured by the parallax method.",
+      "answer": "The order of magnitude of a quantity is the power of ten nearest to its value when it is written in scientific form a × 10ⁿ with 1 ≤ a < 10; for a smaller than about 3 it is 10ⁿ, as for the speed of light, 3 × 10⁸ m per s, which is of order 10⁸. For a larger than about 3, it is 10ⁿ⁺¹. It is used to compare the sizes of the quantities. In the parallax method, a star is viewed from two positions of the Earth six months apart, which are the ends of a baseline of 2 AU. The apparent shift of the star against the background of the far away stars is the angle 2θ, and the distance of the star is d = (baseline) divided by (angle in radians), with θ as the parallax angle for a baseline of 1 AU. For a parallax angle of 1 second of arc the distance is 1 parsec.",
+      "explanation": "The shift of the star is very small, and so an accurate measurement of the angle is needed.",
+      "commonMistake": "Using a baseline of 1 AU for the whole shift between the two positions."
+    },
+    {
+      "id": "isc-11-phy-q-pm-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The mass of a body is measured as (20.0 ± 0.1) g and its volume as (5.0 ± 0.1) cm³. Find the density with its absolute and percentage error.",
+      "answer": "ρ = m divided by V = 20.0 divided by 5.0 = 4.0 g per cm³. The relative errors are 0.1 divided by 20.0 = 0.5 per cent and 0.1 divided by 5.0 = 2 per cent, so the percentage error in ρ is 0.5 + 2 = 2.5 per cent. The absolute error is 4.0 × 0.025 = 0.1 g per cm³, so ρ = (4.0 ± 0.1) g per cm³.",
+      "explanation": "In a quotient the percentage errors are added.",
+      "commonMistake": "Subtracting the percentage errors, which gives 1.5 per cent."
+    },
+    {
+      "id": "isc-11-phy-q-pm-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "In an experiment for finding g with a simple pendulum, the length is measured with an error of 1 per cent and the time period with an error of 0.5 per cent. Find the percentage error in g. Use g = 4π²l divided by T².",
+      "answer": "g = 4π²l divided by T², so the percentage error in g = (percentage error in l) + 2 × (percentage error in T) = 1 + 2 × 0.5 = 2 per cent.",
+      "explanation": "The power of T is 2, so its relative error is multiplied by 2.",
+      "commonMistake": "Adding the 0.5 per cent without multiplying by 2, which gives 1.5 per cent."
+    },
+    {
+      "id": "isc-11-phy-q-pm-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "The nearest star outside the Solar System is at a distance of 4.3 light years. Express this in metres. Use 1 light year = 9.46 × 10¹⁵ m. Show that 1 light year is nearly this value using c = 3 × 10⁸ m per s and 1 year = 365 days.",
+      "answer": "1 year = 365 × 24 × 3600 = 3.1536 × 10⁷ s, so 1 light year = 3 × 10⁸ × 3.1536 × 10⁷ = 9.4608 × 10¹⁵ m, which is 9.46 × 10¹⁵ m. The distance is 4.3 × 9.46 × 10¹⁵ = 4.07 × 10¹⁶ m.",
+      "explanation": "The distance of light in one year is the speed of light multiplied by the number of seconds in a year.",
+      "commonMistake": "Using the number of days in place of the number of seconds."
+    },
+    {
+      "id": "isc-11-phy-q-pm-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The time period of a pendulum was measured five times as 2.63 s, 2.56 s, 2.42 s, 2.71 s and 2.80 s. Find the mean value, the mean absolute error and the percentage error.",
+      "answer": "The mean is (2.63 + 2.56 + 2.42 + 2.71 + 2.80) divided by 5 = 13.12 divided by 5 = 2.624 s, i.e. 2.62 s. The absolute errors are 0.006, 0.064, 0.204, 0.086 and 0.176 s, which add up to 0.536 s, so the mean absolute error is 0.536 divided by 5 = 0.107 s, about 0.11 s. The result is T = (2.62 ± 0.11) s, and the percentage error is 0.107 divided by 2.624 × 100 = 4.1 per cent.",
+      "explanation": "The absolute error is taken as a positive value for each reading before the mean is found.",
+      "commonMistake": "Adding the errors with their signs, which cancel."
+    },
+    {
+      "id": "isc-11-phy-q-pm-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Convert the energy of 1 joule into erg, using the dimensional formula of energy and the relations 1 kg = 1000 g and 1 m = 100 cm.",
+      "answer": "The dimensional formula of energy is M L² T⁻². So 1 J = 1 kg m² s⁻² = 1000 g × (100 cm)² s⁻² = 1000 × 10⁴ g cm² s⁻² = 10⁷ erg.",
+      "explanation": "The conversion factor is 10³ × (10²)² = 10⁷.",
+      "commonMistake": "Taking the factor for length as 10² and not (10²)²."
+    },
+    {
+      "id": "isc-11-phy-q-pm-25",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Using the dimensional method, find the dimensions of the coefficient of viscosity η from Stokes' law F = 6πηrv, and check the dimensional correctness of the relation v² = u² + 2as.",
+      "answer": "From F = 6πηrv, η = F divided by (6π r v), so the dimensions are [η] = M L T⁻² divided by (L × L T⁻¹) = M L⁻¹ T⁻¹. For v² = u² + 2as: [v²] = L² T⁻², [u²] = L² T⁻², [as] = L T⁻² × L = L² T⁻², so every term has the same dimensions and the equation is dimensionally correct. The factor 6π and the 2 are dimensionless and do not enter.",
+      "explanation": "The pure numbers like 6π carry no dimensions.",
+      "commonMistake": "Including 6π in the dimensions of η."
+    }
+  ]
+}

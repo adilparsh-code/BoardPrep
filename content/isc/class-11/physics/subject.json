@@ -11,7 +11,7 @@
       "examYear": 2027,
       "status": "official-verified",
       "source": "CISCE, ISC Examination Year 2027 Regulations and Syllabuses - Physics (www.cisce.org), corroborated by Oswal Publishers' 2026-27 reproduction.",
-      "note": "Verified October 2026. Units: Physical World and Measurement; Kinematics; Laws of Motion; Work, Energy and Power; Motion of System of Particles and Rigid Body; Gravitation; Properties of Bulk Matter; Heat and Thermodynamics; Oscillations and Waves; Friction, Circular Motion, Rotational Dynamics (as mapped in scope)."
+      "note": "Verified October 2026. Units: Physical World and Measurement; Kinematics; Laws of Motion; Work, Energy and Power; Motion of System of Particles and Rigid Body; Gravitation; Properties of Bulk Matter; Heat and Thermodynamics; Oscillations and Waves; Friction, Circular Motion, Rotational Dynamics (as mapped in scope). Content written in December 2026 follows the unit and sub-topic list in Oswal Publishers' 2026-27 reproduction (theory 70 marks: units 1-3 23, units 4-6 17, units 7-9 20, unit 10 10 marks, as inferred from a garbled table); Behaviour of Perfect Gases and Kinetic Theory is listed there as a separate unit and was added as a chapter. The cisce.org PDF was not re-read for this class."
     }
   ],
   "sections": [
@@ -27,28 +27,29 @@
           "id": "isc-11-phy-mechanics",
           "title": "Mechanics",
           "chapters": [
-            { "id": "isc-11-phy-measurement", "slug": "physical-world-and-measurement", "title": "Physical World and Measurement", "kind": "physics", "status": "planned", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Units, dimensions, dimensional analysis, significant figures and errors." },
-            { "id": "isc-11-phy-kinematics", "slug": "kinematics", "title": "Kinematics", "kind": "physics", "status": "planned", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Motion in one and two dimensions, projectile motion, relative velocity." },
-            { "id": "isc-11-phy-laws-of-motion", "slug": "laws-of-motion", "title": "Laws of Motion", "kind": "physics", "status": "planned", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Inertia, force, momentum, friction, circular dynamics, connected bodies." },
-            { "id": "isc-11-phy-work-energy", "slug": "work-energy-and-power", "title": "Work, Energy and Power", "kind": "physics", "status": "planned", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Work-energy theorem, conservative forces, collisions in one dimension." },
-            { "id": "isc-11-phy-rotational", "slug": "system-of-particles-and-rotational-motion", "title": "System of Particles and Rotational Motion", "kind": "physics", "status": "planned", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Centre of mass, torque, angular momentum, moment of inertia, rolling." },
-            { "id": "isc-11-phy-gravitation", "slug": "gravitation", "title": "Gravitation", "kind": "physics", "status": "planned", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Newton's law, acceleration due to gravity, satellites, escape and orbital velocities." }
+            { "id": "isc-11-phy-measurement", "slug": "physical-world-and-measurement", "title": "Physical World and Measurement", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Units, dimensions, dimensional analysis, significant figures and errors.", "file": "chapters/physical-world-and-measurement.json" },
+            { "id": "isc-11-phy-kinematics", "slug": "kinematics", "title": "Kinematics", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Motion in one and two dimensions, projectile motion, relative velocity.", "file": "chapters/kinematics.json" },
+            { "id": "isc-11-phy-laws-of-motion", "slug": "laws-of-motion", "title": "Laws of Motion", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Inertia, force, momentum, friction, circular dynamics, connected bodies.", "file": "chapters/laws-of-motion.json" },
+            { "id": "isc-11-phy-work-energy", "slug": "work-energy-and-power", "title": "Work, Energy and Power", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Work-energy theorem, conservative forces, collisions in one dimension.", "file": "chapters/work-energy-and-power.json" },
+            { "id": "isc-11-phy-rotational", "slug": "system-of-particles-and-rotational-motion", "title": "System of Particles and Rotational Motion", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Centre of mass, torque, angular momentum, moment of inertia, rolling.", "file": "chapters/system-of-particles-and-rotational-motion.json" },
+            { "id": "isc-11-phy-gravitation", "slug": "gravitation", "title": "Gravitation", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Newton's law, acceleration due to gravity, satellites, escape and orbital velocities.", "file": "chapters/gravitation.json" }
           ]
         },
         {
           "id": "isc-11-phy-matter-heat",
           "title": "Matter & Heat",
           "chapters": [
-            { "id": "isc-11-phy-bulk-matter", "slug": "properties-of-bulk-matter", "title": "Properties of Bulk Matter", "kind": "physics", "status": "planned", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Elasticity, pressure in fluids, viscosity, surface tension, Bernoulli's principle." },
-            { "id": "isc-11-phy-thermodynamics", "slug": "heat-and-thermodynamics", "title": "Heat and Thermodynamics", "kind": "physics", "status": "planned", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Thermal expansion, calorimetry, transfer of heat, first law, specific heats of gases." }
+            { "id": "isc-11-phy-bulk-matter", "slug": "properties-of-bulk-matter", "title": "Properties of Bulk Matter", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Elasticity, pressure in fluids, viscosity, surface tension, Bernoulli's principle.", "file": "chapters/properties-of-bulk-matter.json" },
+            { "id": "isc-11-phy-thermodynamics", "slug": "heat-and-thermodynamics", "title": "Heat and Thermodynamics", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Thermal expansion, calorimetry, transfer of heat, first law, specific heats of gases.", "file": "chapters/heat-and-thermodynamics.json" },
+            { "id": "isc-11-phy-kinetic-theory", "slug": "kinetic-theory-of-gases", "title": "Behaviour of Perfect Gases and Kinetic Theory", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Ideal gas equation, kinetic theory, rms speed, degrees of freedom, mean free path.", "file": "chapters/kinetic-theory-of-gases.json" }
           ]
         },
         {
           "id": "isc-11-phy-waves",
           "title": "Oscillations & Waves",
           "chapters": [
-            { "id": "isc-11-phy-oscillations", "slug": "oscillations", "title": "Oscillations", "kind": "physics", "status": "planned", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Simple harmonic motion, energy in SHM, simple pendulum, springs." },
-            { "id": "isc-11-phy-waves", "slug": "waves", "title": "Waves", "kind": "physics", "status": "planned", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Progressive waves, superposition, beats, stationary waves, Doppler effect." }
+            { "id": "isc-11-phy-oscillations", "slug": "oscillations", "title": "Oscillations", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Simple harmonic motion, energy in SHM, simple pendulum, springs.", "file": "chapters/oscillations.json" },
+            { "id": "isc-11-phy-waves", "slug": "waves", "title": "Waves", "kind": "physics", "status": "published", "syllabusStatus": "listed", "examYears": [2027], "blurb": "Progressive waves, superposition, beats, stationary waves, Doppler effect.", "file": "chapters/waves.json" }
           ]
         }
       ]

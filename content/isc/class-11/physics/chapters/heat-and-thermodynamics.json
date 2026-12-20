@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-thermodynamics",
+  "title": "Heat and Thermodynamics",
+  "kind": "physics",
+  "tagline": "Temperature, specific heat, the laws of thermodynamics, heat engines and heat transfer",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers the temperature scales and the zeroth law, thermal expansion, specific heat capacity and latent heat, Newton's law of cooling, the first law of thermodynamics with the isothermal, adiabatic, isochoric and isobaric processes, C_p − C_v = R, the second law, reversible and irreversible processes, the Carnot cycle and the refrigerator, and the conduction, convection and radiation with Stefan's law and Wien's law.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Thermodynamics, part of the 20 marks of units 7 to 9"
+      },
+      {
+        "label": "First law",
+        "value": "Q = ΔU + W"
+      },
+      {
+        "label": "Carnot efficiency",
+        "value": "η = 1 − T₂ divided by T₁"
+      },
+      {
+        "label": "Stefan's law",
+        "value": "E = σT⁴"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "temp",
+      "title": "Temperature, expansion and calorimetry",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The zeroth law shows that bodies in thermal equilibrium have a common temperature. The scales are related by F = 1.8C + 32 and K = C + 273. A solid expands, with ΔL = αLΔT and γ = 3α, β = 2α. The heat needed for a temperature change is Q = mcΔT and for a change of state is Q = mL. When the bodies exchange heat only with each other, heat lost = heat gained. The cooling of a body follows Newton's law, dT/dt = −k(T − T₀), for small differences of temperature."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The specific heat capacity of water is 4200 J per kg K.",
+            "The temperature of a substance does not change during a change of state."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Mix 200 g of water at 80°C with 300 g at 30°C.",
+              "note": "200(80 − T) = 300(T − 30), so T = 50°C."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "title": "First law and the processes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The first law is Q = ΔU + W. For an ideal gas, ΔU depends on the temperature only. In an isothermal process ΔU = 0 and Q = W = nRT ln(V₂/V₁); in an adiabatic process Q = 0 and PV^γ is constant; in an isochoric process W = 0; in an isobaric process W = PΔV. For an ideal gas C_p − C_v = R, with γ = C_p/C_v = 5/3 for a monatomic gas and 7/5 for a diatomic gas."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The area under the P-V curve is the work.",
+            "In an adiabatic compression the temperature rises."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A gas absorbs 200 J and does 150 J of work. Find ΔU.",
+              "note": "ΔU = 50 J."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "title": "Second law, heat engines and heat transfer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Kelvin-Planck and the Clausius statements describe the second law. A reversible process is quasi-static and free of dissipation. A Carnot engine between T₁ and T₂ has the efficiency η = 1 − T₂/T₁ and a Carnot refrigerator has a coefficient of performance T₂/(T₁ − T₂). Heat is transferred by conduction, Q = KA(T₁ − T₂)t/d, by convection and by radiation. A black body radiates E = σT⁴ and has λ_m T = 2.9 × 10⁻³ m K."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "No engine can be more efficient than a Carnot engine between the same temperatures.",
+            "Temperatures are in kelvin in all the formulae."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the efficiency of an engine between 500 K and 300 K.",
+              "note": "η = 1 − 300/500 = 40 per cent."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "F = 1.8C + 32 and K = C + 273; γ = 3α and β = 2α.",
+    "Q = mcΔT and Q = mL; heat lost = heat gained in mixing.",
+    "Q = ΔU + W; isothermal ΔU = 0; adiabatic Q = 0 with PV^γ = constant; C_p − C_v = R.",
+    "η = 1 − T₂/T₁ for a Carnot engine; the coefficient of performance of a refrigerator is T₂/(T₁ − T₂).",
+    "Q = KA ΔT t/d; E = σT⁴; λ_m T = 2.9 × 10⁻³ m K."
+  ],
+  "examFocus": [
+    "Use the temperature in kelvin for the efficiency and for the radiation laws.",
+    "Write the sign convention of Q and W before using the first law.",
+    "Draw the P-V diagrams of the processes and the Carnot cycle neatly.",
+    "State the second law in both forms when asked."
+  ],
+  "vocabulary": [
+    {
+      "word": "Specific heat capacity",
+      "meaning": "The heat needed to raise the temperature of 1 kg of a substance by 1 K."
+    },
+    {
+      "word": "Latent heat",
+      "meaning": "The heat absorbed or released per unit mass during a change of state."
+    },
+    {
+      "word": "Adiabatic process",
+      "meaning": "A process in which no heat is exchanged with the surroundings."
+    },
+    {
+      "word": "Carnot engine",
+      "meaning": "A reversible engine working between two temperatures."
+    },
+    {
+      "word": "Black body",
+      "meaning": "A body which absorbs all the radiation falling on it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-ht-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The zeroth law of thermodynamics leads to the concept of:",
+      "options": [
+        "energy",
+        "temperature",
+        "pressure",
+        "entropy"
+      ],
+      "correctIndex": 1,
+      "answer": "temperature",
+      "explanation": "If A and B are each in thermal equilibrium with C, then A and B are in thermal equilibrium with each other. This shows that there is a property which is the same for all bodies in thermal equilibrium, which is the temperature.",
+      "commonMistake": "Choosing energy, which is the subject of the first law."
+    },
+    {
+      "id": "isc-11-phy-q-ht-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In an isothermal expansion of an ideal gas, the heat absorbed by the gas is equal to:",
+      "options": [
+        "the change in its internal energy",
+        "the work done by the gas",
+        "zero",
+        "the product of the pressure and the temperature"
+      ],
+      "correctIndex": 1,
+      "answer": "the work done by the gas",
+      "explanation": "In an isothermal process the temperature is constant, so ΔU = 0 for an ideal gas, and by the first law Q = ΔU + W = W: all the heat absorbed is converted into work.",
+      "commonMistake": "Choosing the change in the internal energy, which is zero here."
+    },
+    {
+      "id": "isc-11-phy-q-ht-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "When a gas is compressed adiabatically, its temperature:",
+      "options": [
+        "rises",
+        "falls",
+        "remains constant",
+        "becomes zero"
+      ],
+      "correctIndex": 0,
+      "answer": "rises",
+      "explanation": "In an adiabatic process Q = 0, so ΔU = −W. The work is done on the gas, so W is negative, ΔU is positive and the temperature rises.",
+      "commonMistake": "Choosing constant, which is for an isothermal compression."
+    },
+    {
+      "id": "isc-11-phy-q-ht-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The efficiency of a Carnot engine working between the temperatures T₁ (source) and T₂ (sink) depends on:",
+      "options": [
+        "the working substance",
+        "the temperatures of the source and the sink only",
+        "the quantity of the working substance",
+        "the speed of the piston"
+      ],
+      "correctIndex": 1,
+      "answer": "the temperatures of the source and the sink only",
+      "explanation": "η = 1 − T₂/T₁ depends only on the two temperatures, in kelvin, and not on the working substance. It is the maximum efficiency possible between these temperatures.",
+      "commonMistake": "Choosing the working substance, as in real engines, whose efficiency is lower."
+    },
+    {
+      "id": "isc-11-phy-q-ht-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "For an ideal gas, C_p is greater than C_v because at constant pressure:",
+      "options": [
+        "the temperature is constant",
+        "some of the heat is used to do work in the expansion",
+        "the volume decreases",
+        "there is no change of the internal energy"
+      ],
+      "correctIndex": 1,
+      "answer": "some of the heat is used to do work in the expansion",
+      "explanation": "At constant volume, all the heat goes to increase the internal energy. At constant pressure, the gas expands and also does work, so more heat is needed for the same rise of the temperature, and C_p − C_v = R per mole.",
+      "commonMistake": "Saying that the heat is lost to the surroundings."
+    },
+    {
+      "id": "isc-11-phy-q-ht-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "If the absolute temperature of a black body is doubled, the power radiated by it becomes:",
+      "options": [
+        "2 times",
+        "4 times",
+        "8 times",
+        "16 times"
+      ],
+      "correctIndex": 3,
+      "answer": "16 times",
+      "explanation": "By Stefan's law, P = σAT⁴, so the power is proportional to the fourth power of the absolute temperature: 2⁴ = 16 times.",
+      "commonMistake": "Choosing 4 times, which would be for T²."
+    },
+    {
+      "id": "isc-11-phy-q-ht-07",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "According to Wien's displacement law, as the temperature of a hot body increases, the wavelength of the maximum emission:",
+      "options": [
+        "increases",
+        "decreases",
+        "remains the same",
+        "becomes infinite"
+      ],
+      "correctIndex": 1,
+      "answer": "decreases",
+      "explanation": "λ_m T = constant (2.9 × 10⁻³ m K), so λ_m decreases as T increases: a body glows red, then orange, then white as it gets hotter.",
+      "commonMistake": "Choosing increases, as if the wavelength was proportional to the temperature."
+    },
+    {
+      "id": "isc-11-phy-q-ht-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The relation between the molar specific heats of an ideal gas is C_p − C_v = ______.",
+      "answer": "the universal gas constant",
+      "explanation": "For one mole at the constant pressure, the extra heat for the same rise of temperature is the work done, R ΔT, so C_p − C_v = R = 8.3 J per mol K.",
+      "commonMistake": "Writing the ratio C_p/C_v, which is γ."
+    },
+    {
+      "id": "isc-11-phy-q-ht-09",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In an adiabatic process there is no exchange of ______ between the system and its surroundings.",
+      "answer": "heat",
+      "explanation": "Q = 0, so the first law gives ΔU = −W; the process is fast, or the system is insulated.",
+      "commonMistake": "Writing work, which is exchanged."
+    },
+    {
+      "id": "isc-11-phy-q-ht-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the zeroth law of thermodynamics. Write the relation between the Celsius, the Fahrenheit and the Kelvin scales.",
+      "answer": "If two bodies A and B are separately in thermal equilibrium with a third body C, then A and B are in thermal equilibrium with each other. The relations: F = 1.8C + 32, or (F − 32)/9 = C/5, and K = C + 273 (more exactly 273.15). So 37°C = 98.6°F = 310 K, and −40° is the same in the Celsius and the Fahrenheit scales.",
+      "explanation": "The zeroth law is the basis of the use of a thermometer.",
+      "commonMistake": "Using K = C − 273."
+    },
+    {
+      "id": "isc-11-phy-q-ht-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the coefficients of linear, area and volume expansion. How are they related?",
+      "answer": "The coefficient of linear expansion α is the fractional increase in length per unit rise of temperature, α = ΔL/(L ΔT); the coefficient of the area expansion β = ΔA/(A ΔT) and that of the volume expansion γ = ΔV/(V ΔT), each in per kelvin. For an isotropic solid, β = 2α and γ = 3α, so α : β : γ = 1 : 2 : 3. The coefficient of volume expansion of an ideal gas at constant pressure is 1/273 per kelvin.",
+      "explanation": "These relations hold for small changes of the temperature.",
+      "commonMistake": "Writing γ = α/3."
+    },
+    {
+      "id": "isc-11-phy-q-ht-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the specific heat capacity and the latent heat. Write the heat needed to melt 50 g of ice at 0°C, if the latent heat of fusion is 3.36 × 10⁵ J per kg.",
+      "answer": "The specific heat capacity is the heat needed to raise the temperature of 1 kg of the substance by 1 K, c = Q/(mΔT), in J per kg K. The latent heat is the heat absorbed or given out per unit mass during a change of state at a constant temperature, L = Q/m. The heat to melt 50 g of ice is Q = mL = 0.05 × 3.36 × 10⁵ = 16 800 J.",
+      "explanation": "During a change of state the temperature of the substance does not change.",
+      "commonMistake": "Using the mass in grams with the latent heat in J per kg."
+    },
+    {
+      "id": "isc-11-phy-q-ht-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the first law of thermodynamics and explain the sign convention. What is the internal energy of an ideal gas?",
+      "answer": "The heat Q supplied to a system is used to increase its internal energy ΔU and to do the work W by the system: Q = ΔU + W. Q is positive if the heat is absorbed by the system, and W is positive if the work is done by the system; ΔU is positive for an increase of the internal energy. The internal energy is the sum of the kinetic and the potential energy of the molecules; for an ideal gas there are no intermolecular forces, so it is the kinetic energy and depends only on the temperature.",
+      "explanation": "The law is the conservation of energy applied to heat and work.",
+      "commonMistake": "Taking W as positive when the work is done on the gas, without changing the form of the law."
+    },
+    {
+      "id": "isc-11-phy-q-ht-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Newton's law of cooling. Under what conditions is it valid?",
+      "answer": "The rate of loss of heat of a body is proportional to the difference between the temperature of the body and that of its surroundings, dT/dt = −k(T − T₀). It holds for a small difference of the temperature, nearly up to 30 K, and for the loss of heat by forced convection, with the surroundings at a constant temperature. The temperature falls exponentially towards that of the surroundings, so the rate of cooling is greater for a hotter body.",
+      "explanation": "A body cools faster when the difference of temperature is greater.",
+      "commonMistake": "Applying it to a large difference of temperature, where radiation dominates."
+    },
+    {
+      "id": "isc-11-phy-q-ht-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the Kelvin-Planck and the Clausius statements of the second law of thermodynamics.",
+      "answer": "Kelvin-Planck statement: it is impossible to construct an engine which, working in a cycle, converts the whole of the heat taken from a single reservoir into work, without any other effect. Clausius statement: it is impossible for a self-acting machine, unaided by an external agency, to transfer heat from a body at a lower temperature to one at a higher temperature. The first says that the efficiency of an engine cannot be 100 per cent; the second says that a refrigerator needs work.",
+      "explanation": "The two statements are equivalent.",
+      "commonMistake": "Saying that heat can never pass from a cold to a hot body, even with the work done by an external agent."
+    },
+    {
+      "id": "isc-11-phy-q-ht-16",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between reversible and irreversible processes with an example of each. State the conditions for the reversibility.",
+      "answer": "A reversible process can be reversed so that the system and the surroundings are restored exactly to the initial states, without any change in the universe. For this, the process must be quasi-static (infinitely slow) and free of friction, turbulence and dissipation, and the temperatures must differ by a small amount during the heat transfer. An example is the isothermal expansion of an ideal gas, done infinitely slowly. A process like the free expansion of a gas, the conduction of heat through a temperature difference, the sliding of a body with friction or the mixing of two gases is irreversible. All natural processes are irreversible.",
+      "explanation": "No real process is perfectly reversible; it is an ideal.",
+      "commonMistake": "Saying that any process which can run in the backward direction is reversible."
+    },
+    {
+      "id": "isc-11-phy-q-ht-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the relation C_p − C_v = R for an ideal gas. Define γ and find its values for a monatomic and a diatomic gas.",
+      "answer": "At a constant volume, the heat for one mole for a rise ΔT is C_v ΔT, with W = 0, so by the first law ΔU = C_v ΔT, and for an ideal gas this ΔU is the same for any process with the same ΔT. At a constant pressure, the heat is C_p ΔT, and the work done is P ΔV = R ΔT (from PV = RT at constant P). So C_p ΔT = ΔU + P ΔV = C_v ΔT + R ΔT, giving C_p − C_v = R. The ratio γ = C_p/C_v is greater than 1. For a monatomic gas C_v = 3R/2 and C_p = 5R/2, so γ = 5/3 ≈ 1.67; for a diatomic gas (at room temperature) C_v = 5R/2 and C_p = 7R/2, so γ = 7/5 = 1.4.",
+      "explanation": "C_p is always greater than C_v for a gas.",
+      "commonMistake": "Using the heat for the constant volume with a non-zero work term."
+    },
+    {
+      "id": "isc-11-phy-q-ht-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the isothermal and the adiabatic processes with the P-V graphs. Derive the work done in an isothermal expansion of n moles of an ideal gas from V₁ to V₂, and write the relation between P and V in an adiabatic process, with the work done.",
+      "answer": "In an isothermal process the temperature is constant, so PV = constant (Boyle's law), ΔU = 0 and Q = W. The work done by the gas, with P = nRT/V, is W = ∫P dV = nRT ∫ from V₁ to V₂ of dV/V = nRT ln(V₂/V₁). In an adiabatic process Q = 0, so ΔU = −W. For an ideal gas the relation is PV^γ = constant (stated without proof), and the work done in expanding from (P₁, V₁) to (P₂, V₂) is W = (P₁V₁ − P₂V₂)/(γ − 1) = nR(T₁ − T₂)/(γ − 1). The adiabatic curve is steeper than the isothermal curve on a P-V graph through the same point, as γ is greater than 1, and in an adiabatic expansion the temperature falls.",
+      "explanation": "The area under the P-V curve is the work done by the gas.",
+      "commonMistake": "Using PV = constant for an adiabatic process."
+    },
+    {
+      "id": "isc-11-phy-q-ht-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Describe the Carnot cycle with its four stages and the P-V diagram. Derive the efficiency of a Carnot engine and state the Carnot theorem.",
+      "answer": "The Carnot engine works with an ideal gas between a source at T₁ and a sink at T₂. (1) Isothermal expansion at T₁: the gas absorbs the heat Q₁ from the source and does work, Q₁ = nRT₁ ln(V₂/V₁). (2) Adiabatic expansion: the temperature falls from T₁ to T₂. (3) Isothermal compression at T₂: the gas gives out the heat Q₂ to the sink, Q₂ = nRT₂ ln(V₃/V₄). (4) Adiabatic compression: the temperature rises from T₂ back to T₁. For the adiabatic stages, V₂/V₁ = V₃/V₄, so Q₁/Q₂ = T₁/T₂. The net work is W = Q₁ − Q₂ and the efficiency is η = W/Q₁ = 1 − Q₂/Q₁ = 1 − T₂/T₁. Carnot's theorem: no engine working between two given temperatures can have a greater efficiency than a reversible (Carnot) engine, and all reversible engines between them have the same efficiency, independent of the working substance. The efficiency is 100 per cent only if T₂ = 0 K, which cannot be attained.",
+      "explanation": "The temperatures must be in kelvin.",
+      "commonMistake": "Using the temperatures in the Celsius scale."
+    },
+    {
+      "id": "isc-11-phy-q-ht-20",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Describe the three modes of the transfer of heat. Derive the expression for the rate of the conduction through a slab and define the coefficient of thermal conductivity.",
+      "answer": "Conduction is the transfer of heat through a body from the hotter to the colder part without the movement of the matter, as in a metal rod. Convection is the transfer by the actual movement of the fluid particles, as in a sea breeze. Radiation is the transfer by the electromagnetic waves, which needs no medium, as the heat from the Sun. For a slab of thickness d and area A, with the faces at the temperatures T₁ and T₂ (T₁ greater), the heat flowing in time t in the steady state is proportional to A, to the temperature difference and to the time, and inversely proportional to d: Q = K A (T₁ − T₂) t/d. The constant K is the coefficient of thermal conductivity, the heat flowing per second through a unit area for a unit temperature gradient, in W per m K. Metals have a high K and the gases and the wood, a low K.",
+      "explanation": "In the steady state, the temperature does not change with the time at a point of the slab.",
+      "commonMistake": "Saying that the heat in convection is transferred without the motion of the matter."
+    },
+    {
+      "id": "isc-11-phy-q-ht-21",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "State Stefan's law and Wien's displacement law. What is a black body? Explain the use of these laws in finding the temperature of the Sun.",
+      "answer": "A perfect black body absorbs all the radiation falling on it, and when heated it emits the radiation of all the wavelengths, with the maximum emissive power for the given temperature. Stefan's law: the total energy radiated per second per unit area by a black body is proportional to the fourth power of its absolute temperature, E = σT⁴, with σ = 5.67 × 10⁻⁸ W per m² K⁴; for a body of area A in the surroundings at T₀, the net power is σA(T⁴ − T₀⁴). Wien's law: the wavelength λ_m at which the emission is the greatest is inversely proportional to the temperature, λ_m T = b = 2.9 × 10⁻³ m K. The Sun's radiation has its maximum near 500 nm, so by Wien's law its surface temperature is T = 2.9 × 10⁻³/(5 × 10⁻⁷) = 5800 K. Stefan's law gives the temperature from the power radiated per unit area.",
+      "explanation": "A black body is a good emitter as well as a good absorber.",
+      "commonMistake": "Using the temperature in the Celsius scale in Stefan's law."
+    },
+    {
+      "id": "isc-11-phy-q-ht-22",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Define a heat engine and a refrigerator. Obtain the coefficient of performance of a refrigerator working on a reversed Carnot cycle.",
+      "answer": "A heat engine takes the heat Q₁ from a hot source, converts a part W into the work, and rejects the rest Q₂ to a cold sink; its efficiency is η = W/Q₁ = 1 − Q₂/Q₁. A refrigerator is a device which takes the heat Q₂ from a cold body (the inside) with the work W done on it, and rejects Q₁ = Q₂ + W to the hot surroundings. The coefficient of performance is α = Q₂/W = Q₂/(Q₁ − Q₂). For the reversed Carnot cycle Q₁/Q₂ = T₁/T₂, so α = T₂/(T₁ − T₂). It is greater when the temperature difference is small, and the refrigerator cannot work without the work being done on it, according to the Clausius statement.",
+      "explanation": "The coefficient of performance can be greater than 1, unlike the efficiency.",
+      "commonMistake": "Taking the coefficient of performance as W/Q₂."
+    },
+    {
+      "id": "isc-11-phy-q-ht-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Convert 37°C into the Fahrenheit and the Kelvin scales. At what temperature are the readings on the Celsius and the Fahrenheit scales equal?",
+      "answer": "F = 1.8 × 37 + 32 = 66.6 + 32 = 98.6°F and K = 37 + 273 = 310 K. For equal readings, x = 1.8x + 32, so −0.8x = 32 and x = −40, i.e. −40°C = −40°F.",
+      "explanation": "The Kelvin scale has the same size of degree as the Celsius scale.",
+      "commonMistake": "Using F = C + 32."
+    },
+    {
+      "id": "isc-11-phy-q-ht-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A steel rod 1 m long is heated through 100 K. Find the increase in its length and the coefficient of the volume expansion. Take α = 1.2 × 10⁻⁵ per K.",
+      "answer": "ΔL = αLΔT = 1.2 × 10⁻⁵ × 1 × 100 = 1.2 × 10⁻³ m = 1.2 mm. γ = 3α = 3.6 × 10⁻⁵ per K.",
+      "explanation": "The coefficient of the volume expansion of a solid is three times that of the linear expansion.",
+      "commonMistake": "Using γ = 2α, which is the coefficient of the area expansion."
+    },
+    {
+      "id": "isc-11-phy-q-ht-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "200 g of water at 80°C is mixed with 300 g of water at 30°C in an insulated container. Find the final temperature. Find the heat needed to raise the temperature of 2 kg of water by 10 K. Take the specific heat of water as 4200 J per kg K.",
+      "answer": "Heat lost = heat gained: 200(80 − T) = 300(T − 30), so 16 000 − 200T = 300T − 9000 and 500T = 25 000, so T = 50°C. Q = mcΔT = 2 × 4200 × 10 = 84 000 J.",
+      "explanation": "The specific heat of water cancels in the mixing of the same liquid.",
+      "commonMistake": "Taking the average of 80 and 30, which gives 55°C and ignores the masses."
+    },
+    {
+      "id": "isc-11-phy-q-ht-26",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A gas absorbs 200 J of heat and does 150 J of work. Find the change in its internal energy. Find the work done by a gas which expands at a constant pressure of 10⁵ N per m² from 1 litre to 3 litres.",
+      "answer": "By the first law, ΔU = Q − W = 200 − 150 = 50 J, an increase. The work at the constant pressure is W = PΔV = 10⁵ × (3 − 1) × 10⁻³ = 10⁵ × 2 × 10⁻³ = 200 J.",
+      "explanation": "1 litre = 10⁻³ m³.",
+      "commonMistake": "Using the volume in litres in the formula."
+    },
+    {
+      "id": "isc-11-phy-q-ht-27",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "For a gas, C_v = 20.8 J per mol K and R = 8.3 J per mol K. Find C_p and γ. State the type of the gas.",
+      "answer": "C_p = C_v + R = 20.8 + 8.3 = 29.1 J per mol K. γ = C_p/C_v = 29.1/20.8 = 1.40, which is the value for a diatomic gas, as C_v = 5R/2 = 20.75 J per mol K.",
+      "explanation": "γ is about 1.67 for a monatomic gas and about 1.4 for a diatomic gas.",
+      "commonMistake": "Subtracting R from C_v."
+    },
+    {
+      "id": "isc-11-phy-q-ht-28",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A Carnot engine works between 500 K and 300 K and takes 1000 J of heat from the source per cycle. Find its efficiency, the work done and the heat rejected. A Carnot refrigerator works between 270 K and 300 K. Find its coefficient of performance.",
+      "answer": "η = 1 − T₂/T₁ = 1 − 300/500 = 0.4, i.e. 40 per cent. W = ηQ₁ = 0.4 × 1000 = 400 J and Q₂ = Q₁ − W = 600 J. For the refrigerator, α = T₂/(T₁ − T₂) = 270/(300 − 270) = 270/30 = 9.",
+      "explanation": "In the refrigerator, T₂ is the temperature of the cold space and T₁ that of the surroundings.",
+      "commonMistake": "Using the Celsius temperatures in the efficiency."
+    },
+    {
+      "id": "isc-11-phy-q-ht-29",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A copper rod of area of cross-section 10⁻⁴ m² and length 0.5 m has its ends at 100°C and 0°C. Find the rate of the flow of the heat in the steady state. Take K = 400 W per m K.",
+      "answer": "H = Q/t = K A ΔT/d = 400 × 10⁻⁴ × 100/0.5 = 4/0.5 = 8 W.",
+      "explanation": "The temperature difference is 100 K, the same in °C or in K.",
+      "commonMistake": "Multiplying by the length in place of dividing by it."
+    },
+    {
+      "id": "isc-11-phy-q-ht-30",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "By what factor does the power radiated by a black body change when its temperature is doubled? The wavelength of the maximum emission of a star is 500 nm. Find its surface temperature, with b = 2.9 × 10⁻³ m K.",
+      "answer": "P ∝ T⁴, so the power becomes 2⁴ = 16 times. T = b/λ_m = 2.9 × 10⁻³/(5 × 10⁻⁷) = 5800 K.",
+      "explanation": "The fourth power of the temperature is used, and the temperature in kelvin.",
+      "commonMistake": "Using T² and getting a factor of 4."
+    }
+  ]
+}
