@@ -160,6 +160,50 @@
           ]
         }
       ]
+    },
+    {
+      "id": "force-types-gravitational-units",
+      "title": "Contact and non-contact forces, and gravitational units of force",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Forces which act only when the bodies touch each other are contact forces, such as the push and pull of a hand, friction and the force of a stretched spring. Forces which act without the bodies touching are non-contact forces, such as gravitational, magnetic and electrostatic forces. The SI unit of force is the newton. The weight of a body is also measured in gravitational units: one kilogram force (kgf) is the weight of a mass of 1 kg and one gram force (gf) is the weight of a mass of 1 g, so 1 kgf = 9.8 N and 1 gf = 9.8 × 10⁻³ N."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Contact force",
+              "meaning": "A force which acts between bodies only when they are in contact."
+            },
+            {
+              "term": "Non-contact force",
+              "meaning": "A force which acts between bodies without their being in contact, like gravity."
+            },
+            {
+              "term": "Kilogram force",
+              "meaning": "The force with which the Earth attracts a mass of 1 kg; 1 kgf = 9.8 N."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Gravitational, magnetic and electrostatic forces are non-contact forces; friction, tension and the normal reaction are contact forces.",
+            "Weight in newton = mass in kg × 9.8, and the weight in kgf has the same number as the mass in kg.",
+            "A kgf is a gravitational unit and its value depends on g, while the newton is an absolute unit and does not depend on g."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the weight of a body of mass 5 kg in kgf and in newton.",
+              "note": "The weight is 5 kgf = 5 × 9.8 = 49 N."
+            }
+          ]
+        }
+      ]
     }
   ],
   "keyPoints": [
@@ -526,6 +570,68 @@
       "answer": "Only two forces act on the body: its weight mg acting vertically downwards, and the normal reaction of the plane acting perpendicular to the surface of the plane. Because the plane is inclined, these two forces are not in the same straight line, so they cannot be equal and opposite and therefore cannot cancel. Resolving the weight along the slope gives a component mg sin(theta) pulling the body down the incline, and since the plane is smooth there is no friction to oppose it. The body therefore slides down the plane. The description of the body being at rest can hold only if it is held by an additional external force, which is a third force not mentioned in the question.",
       "explanation": "Weight and normal reaction are not collinear on an incline, so they cannot balance, and a smooth plane supplies no friction to hold the body.",
       "commonMistake": "Saying the normal reaction equals the weight on an incline, which is true only for a horizontal surface where the two forces are collinear and vertical."
+    },
+    {
+      "id": "icse-9-phy-q-law-27",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which one of the following is a non-contact force?",
+      "options": [
+        "the force of friction on a sliding box",
+        "the tension in a stretched string",
+        "the force of gravity on a stone",
+        "the push of a hand on a wall"
+      ],
+      "correctIndex": 2,
+      "answer": "the force of gravity on a stone",
+      "explanation": "Gravity acts on a stone without any contact between the stone and the Earth. Friction, tension and the push of a hand all need contact.",
+      "commonMistake": "Choosing tension, which acts only through the string in contact with the body."
+    },
+    {
+      "id": "icse-9-phy-q-law-28",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Distinguish between a contact force and a non-contact force, with one example of each.",
+      "answer": "A contact force acts between bodies only when they touch, for example friction, or the push of a hand on a box. A non-contact force acts between bodies without any contact, for example the force of gravity between the Earth and the Moon, or the force between two magnets.",
+      "explanation": "The test is whether the bodies must touch for the force to act.",
+      "commonMistake": "Calling the weight of a body a contact force because the body rests on the ground."
+    },
+    {
+      "id": "icse-9-phy-q-law-29",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Define one kilogram force. Write its value in newton.",
+      "answer": "One kilogram force is the force with which the Earth attracts a body of mass 1 kg, that is the weight of 1 kg of mass. Its value is 1 kgf = 9.8 N.",
+      "explanation": "Weight = mg, so for m = 1 kg and g = 9.8 m per second squared, the weight is 9.8 N.",
+      "commonMistake": "Saying that 1 kgf = 1 N."
+    },
+    {
+      "id": "icse-9-phy-q-law-30",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A body has a mass of 5 kg. Find its weight in kgf and in newton. Find also the force in kgf which equals 29.4 N. Take g = 9.8 m per second squared.",
+      "answer": "The weight of the 5 kg body is 5 kgf. In newton, W = mg = 5 × 9.8 = 49 N. A force of 29.4 N equals 29.4/9.8 = 3 kgf.",
+      "explanation": "To change newton into kgf, divide by 9.8, and to change kgf into newton, multiply by 9.8.",
+      "commonMistake": "Multiplying when changing newton into kgf."
+    },
+    {
+      "id": "icse-9-phy-q-law-31",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "The mass of a book is 250 g. Find its weight in gf and in newton. Take g = 9.8 m per second squared.",
+      "answer": "The weight of the book is 250 gf. In newton, the mass is 0.25 kg so W = mg = 0.25 × 9.8 = 2.45 N.",
+      "explanation": "A mass of 1 g has a weight of 1 gf, and the mass must be changed to kg before using W = mg in SI units.",
+      "commonMistake": "Using the mass 250 g directly in W = mg and getting 2450 N."
     }
   ]
 }

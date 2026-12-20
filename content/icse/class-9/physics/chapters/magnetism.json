@@ -165,6 +165,52 @@
           ]
         }
       ]
+    },
+    {
+      "id": "earth-neutral-electromagnet",
+      "title": "The Earth's magnetic field, neutral points and electromagnets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Earth behaves like a huge bar magnet whose magnetic south pole is near the geographical north and whose magnetic north pole is near the geographical south. Its field acts on a compass needle, which is why the needle comes to rest along the north and south direction. When a bar magnet is placed in the Earth's field, there are points where the field of the magnet is equal and opposite to the horizontal field of the Earth, so that the resultant magnetic field is zero. These are called neutral points. An electromagnet is a temporary magnet made by passing an electric current through a coil of insulated wire wound on a soft iron core."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Neutral point",
+              "meaning": "A point where the resultant of the magnetic field of a magnet and the magnetic field of the Earth is zero."
+            },
+            {
+              "term": "Electromagnet",
+              "meaning": "A coil of wire wound on a soft iron core which becomes a strong magnet only while a current flows in the coil."
+            },
+            {
+              "term": "Soft iron",
+              "meaning": "Iron which is easily magnetised and loses its magnetism when the current is switched off, so it is used as the core of electromagnets."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "If the north pole of the bar magnet points towards the geographical north, the two neutral points lie on the equatorial line of the magnet, on either side of its centre.",
+            "If the south pole of the bar magnet points towards the geographical north, the two neutral points lie on the axial line of the magnet, one near each end.",
+            "The strength of an electromagnet is increased by increasing the current, by increasing the number of turns and by using a soft iron core.",
+            "The polarity of an electromagnet is reversed by reversing the direction of the current.",
+            "Electromagnets are used in electric bells, cranes for lifting scrap iron, relays and loudspeakers, since they can be switched on and off and their strength can be changed."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Why is soft iron and not steel used as the core of an electromagnet?",
+              "note": "Soft iron is easily magnetised when the current flows and loses almost all of its magnetism when the current is switched off, which is needed in a crane or a bell. Steel would stay magnetised and become a permanent magnet."
+            }
+          ]
+        }
+      ]
     }
   ],
   "keyPoints": [
@@ -574,6 +620,79 @@
       "answer": "A scientifically acceptable rewrite is: 'A magnet attracts an iron nail, which is consistent with the nail being a magnetic material, but the attraction alone does not prove that the nail is a magnet.' A further sentence that makes it testable is: 'To test it, bring another magnet near to the nail, and if the two repel, the nail is a magnet, whereas if they attract, the nail is only a magnetic material that has been magnetised by induction.'",
       "explanation": "Rewriting the claim correctly requires separating what was observed from what was concluded. Adding a testable sentence then forces the distinction between a magnetic material and a magnet, which is the real content of the original claim.",
       "commonMistake": "Rewriting it as 'A magnet attracts a nail, so the nail is magnetic, but not necessarily a magnet', which stops short of the observation that actually distinguishes the two cases."
+    },
+    {
+      "id": "icse-9-phy-q-mag-27",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A neutral point of a magnet is a point at which:",
+      "options": [
+        "the magnetic field of the magnet is zero",
+        "the resultant magnetic field is zero",
+        "the Earth's magnetic field is zero",
+        "the magnet attracts iron most strongly"
+      ],
+      "correctIndex": 1,
+      "answer": "the resultant magnetic field is zero",
+      "explanation": "At a neutral point the field of the magnet is equal and opposite to the horizontal component of the Earth's field, so a compass needle placed there can rest in any direction, as no net force acts on it.",
+      "commonMistake": "Thinking that the field of the magnet itself is zero there, while only the resultant field is zero."
+    },
+    {
+      "id": "icse-9-phy-q-mag-28",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why does a freely suspended bar magnet come to rest along the north and south direction?",
+      "answer": "The Earth behaves like a large bar magnet and has a magnetic field. This field exerts forces on the poles of the suspended magnet and turns it until it lies along the field, with its north pole pointing towards the geographical north.",
+      "explanation": "The magnetic south pole of the Earth is near the geographical north, which attracts the north pole of the magnet.",
+      "commonMistake": "Saying that the magnet is attracted by the Sun or by the geographical poles as such, and not by the magnetic field of the Earth."
+    },
+    {
+      "id": "icse-9-phy-q-mag-29",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is a neutral point? Where are the neutral points found when a bar magnet is placed with its north pole pointing towards the geographical north?",
+      "answer": "A neutral point is a point at which the resultant magnetic field of the magnet and the Earth is zero, because the two fields are equal and opposite. When the north pole of the magnet points towards the geographical north, there are two neutral points, on the equatorial line of the magnet, one on each side of the centre of the magnet.",
+      "explanation": "In this position the field of the magnet on the equatorial line points to the south, and the horizontal field of the Earth points to the north.",
+      "commonMistake": "Placing the neutral points on the axial line, which is the result for the opposite position of the magnet."
+    },
+    {
+      "id": "icse-9-phy-q-mag-30",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State two ways of increasing the strength of an electromagnet.",
+      "answer": "The strength of an electromagnet can be increased (1) by increasing the current passing through the coil and (2) by increasing the number of turns of the coil. It is also increased by using a soft iron core.",
+      "explanation": "More current and more turns each give a stronger field in the coil.",
+      "commonMistake": "Increasing the resistance of the circuit, which reduces the current and weakens the magnet."
+    },
+    {
+      "id": "icse-9-phy-q-mag-31",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Describe how an electromagnet is made. State three differences between an electromagnet and a permanent magnet and give two uses of electromagnets.",
+      "answer": "An electromagnet is made by winding many turns of insulated copper wire on a soft iron core, in the form of a solenoid, and passing a direct current through the coil. The core becomes strongly magnetised while the current flows. Differences: (1) an electromagnet is temporary, as it loses its magnetism when the current is stopped, while a permanent magnet keeps it; (2) the strength of an electromagnet can be changed by changing the current or the number of turns, while that of a permanent magnet is fixed; (3) the polarity of an electromagnet can be reversed by reversing the current, while that of a permanent magnet cannot. Uses: lifting scrap iron with a crane, and in an electric bell.",
+      "explanation": "The temporary nature is the property that makes the electromagnet useful for lifting and releasing loads.",
+      "commonMistake": "Using a steel core and then finding that the magnet cannot be switched off."
+    },
+    {
+      "id": "icse-9-phy-q-mag-32",
+      "type": "hots",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A bar magnet is placed on a table with its south pole pointing towards the geographical north. A compass needle is moved along the line joining the poles of the magnet. Where will the neutral points be found, how does the compass needle behave at a neutral point, and in which direction does it point when the magnet is removed?",
+      "answer": "With the south pole of the magnet pointing towards the geographical north, the neutral points are on the axial line, one near each end of the magnet, since there the field of the magnet points to the south, opposite to the horizontal field of the Earth. At a neutral point the resultant field of the magnet and the Earth is zero, so the compass needle can rest in any direction. When the magnet is removed, only the field of the Earth acts, so the needle points along the north and south direction.",
+      "explanation": "A compass needle shows the direction of the resultant field, and when this is zero the needle has no preferred direction.",
+      "commonMistake": "Saying that the needle points north at the neutral point because the Earth's field is zero there."
     }
   ]
 }
