@@ -194,6 +194,52 @@
           ]
         }
       ]
+    },
+    {
+      "id": "degradation-greenhouse",
+      "title": "Energy degradation, the greenhouse effect and global warming",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Whenever energy changes from one form to another, the total energy stays the same, but some of it becomes heat spread out in the surroundings, which cannot be gathered again for useful work. This loss in the usefulness of energy is called degradation of energy. The greenhouse effect is a natural warming of the Earth: sunlight passes through the atmosphere and warms the ground, and the ground gives out longer wavelength infrared radiation, which is absorbed and sent back by greenhouse gases such as carbon dioxide, methane, water vapour and nitrous oxide. Without it the average temperature of the Earth would be about 33 degrees Celsius lower. Burning fossil fuels and cutting down forests increase the carbon dioxide in the air, which strengthens the effect and causes global warming."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Degradation of energy",
+              "meaning": "The change of useful energy into heat which spreads into the surroundings and cannot be used again."
+            },
+            {
+              "term": "Greenhouse gas",
+              "meaning": "A gas in the atmosphere, such as carbon dioxide or methane, which traps the infrared radiation given out by the Earth."
+            },
+            {
+              "term": "Global warming",
+              "meaning": "The rise in the average temperature of the Earth caused by the increase in greenhouse gases."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Energy is never lost, since it is conserved, but it becomes less useful as it is degraded.",
+            "In a lamp, a motor or a car engine, a large part of the input energy ends up as heat in the surroundings.",
+            "The greenhouse effect is needed for life on the Earth; the danger is its enhancement by human activity.",
+            "Effects of global warming include the melting of glaciers and ice caps, the rise of sea level and a change of climate with more extreme weather.",
+            "Measures to reduce it: use less fossil fuel, use renewable sources such as solar and wind energy, plant trees and use energy more efficiently."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "An electric lamp takes 100 J of electrical energy and gives out 10 J of light. What happens to the other 90 J?",
+              "note": "It becomes heat, which warms the lamp and the surroundings. It is degraded energy and cannot be used again to run the lamp, but the total energy is still 100 J."
+            }
+          ]
+        }
+      ]
     }
   ],
   "keyPoints": [
@@ -536,6 +582,74 @@
       "answer": "The fall in temperature is 90 minus 60 = 30 K. Rearranging Q = m c delta T gives c = Q/(m delta T) = 63000/(3 x 30) = 63000/90 = 700 J per kg per K.",
       "explanation": "The specific heat capacity is the energy lost per kilogram per kelvin, so both the mass and the fall in temperature must be divided out.",
       "commonMistake": "Using the final temperature of 60 instead of the fall of 30, which would give 350 J per kg per K."
+    },
+    {
+      "id": "icse-9-phy-q-hea-27",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The gas which contributes the most to the enhanced greenhouse effect because of burning fossil fuels is:",
+      "options": ["nitrogen", "oxygen", "carbon dioxide", "argon"],
+      "correctIndex": 2,
+      "answer": "carbon dioxide",
+      "explanation": "Burning coal, petrol and diesel releases a large amount of carbon dioxide, which absorbs infrared radiation from the Earth and increases the greenhouse effect. Nitrogen and oxygen, the main gases of the air, are not greenhouse gases.",
+      "commonMistake": "Choosing oxygen, because it is released by burning in the popular idea. Burning uses up oxygen."
+    },
+    {
+      "id": "icse-9-phy-q-hea-28",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The change of useful energy into heat which spreads into the surroundings and cannot be used again is called ______ of energy.",
+      "answer": "degradation",
+      "explanation": "In every energy conversion some energy is converted into heat of the surroundings. The total energy is conserved, but this part is no longer available for useful work, so the energy is said to be degraded.",
+      "commonMistake": "Saying that the energy is destroyed, which would break the law of conservation of energy."
+    },
+    {
+      "id": "icse-9-phy-q-hea-29",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is the greenhouse effect? Name two greenhouse gases.",
+      "answer": "Sunlight passes through the atmosphere and warms the surface of the Earth. The warm Earth gives out infrared radiation, which is absorbed by the greenhouse gases in the atmosphere and sent back to the Earth. This keeps the Earth warmer than it would be without them. Two greenhouse gases are carbon dioxide and methane.",
+      "explanation": "The effect is a trapping of the infrared radiation emitted by the Earth, which warms the lower atmosphere.",
+      "commonMistake": "Saying that the radiation from the Sun is trapped in the atmosphere, when it is the radiation from the Earth that is trapped."
+    },
+    {
+      "id": "icse-9-phy-q-hea-30",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is meant by global warming? State two of its effects and one measure to reduce it.",
+      "answer": "Global warming is the rise in the average temperature of the Earth because the greenhouse gases such as carbon dioxide have increased in the atmosphere, mainly because of burning fossil fuels and cutting down forests. Two effects are the melting of glaciers and polar ice, which raises the sea level and floods coastal areas, and a change in the climate with more floods, droughts and storms. One measure is the use of renewable sources of energy such as solar and wind energy in place of fossil fuels, and planting more trees.",
+      "explanation": "Fossil fuels give carbon dioxide on burning, while renewable sources do not.",
+      "commonMistake": "Confusing global warming with the depletion of the ozone layer, which is a separate problem."
+    },
+    {
+      "id": "icse-9-phy-q-hea-31",
+      "type": "long",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain what is meant by the degradation of energy. Give two examples and explain why the total energy is conserved even though it is said to be degraded.",
+      "answer": "In each energy conversion some of the energy is changed into heat, which spreads into the surroundings, and this heat is of no further use for doing work. This is the degradation of energy. In an electric lamp, only a small part of the electrical energy becomes light and the rest is heat. In a car engine, the chemical energy of the fuel becomes the kinetic energy of the car but a large part is lost as heat through the exhaust and the engine, and the brakes change the kinetic energy of the car into heat. The energy is not destroyed in any of these: the total energy before and after is the same, in accordance with the law of conservation of energy, but the part which has become heat of the surroundings is no longer available for useful work.",
+      "explanation": "Conservation of energy means that the total amount is constant, while degradation means that its usefulness falls.",
+      "commonMistake": "Saying that degraded energy is lost from the universe."
+    },
+    {
+      "id": "icse-9-phy-q-hea-32",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "An electric lamp takes 100 J of electrical energy and gives out 10 J of light. Find the efficiency of the lamp and the energy which is degraded into heat.",
+      "answer": "Efficiency = useful output divided by the total input = 10/100 = 0.1, i.e. 10 per cent. The energy which becomes heat = 100 − 10 = 90 J.",
+      "explanation": "Efficiency is the fraction of the input energy which becomes useful output energy, and the rest is the degraded energy.",
+      "commonMistake": "Taking the heat as 10 J, which is the useful output."
     }
   ]
 }

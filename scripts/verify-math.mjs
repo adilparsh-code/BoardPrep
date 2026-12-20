@@ -934,6 +934,16 @@ const CHECKS = [
     feq(4n * 2n, 1n, 8n, 1n) && adeq(4n, 1n, 4n, 1n, 8n, 1n), "physics"],
   ["magnetism", "24 field lines leaving the north pole must enter the south pole, so none begin or end in between", () =>
     sbeq(24n, 1n, 24n, 1n, 0n, 1n) && 24n > 0n, "physics"],
+  /* ICSE Class IX Physics: syllabus gap additions */
+  ["heat-and-energy", "a lamp taking 100 J and giving 10 J of light has an efficiency of 1/10 and degrades 90 J into heat", () =>
+    sbeq(100n, 1n, 10n, 1n, 90n, 1n) && deq(10n, 1n, 100n, 1n, 1n, 10n), "physics"],
+  ["laws-of-motion", "5 kgf is 5 x 9.8 = 49 N; 29.4 N is 3 kgf; 250 g weighs 0.25 x 9.8 = 2.45 N", () =>
+    meq(5n, 1n, 98n, 10n, 49n, 1n) && deq(294n, 10n, 98n, 10n, 3n, 1n) && meq(25n, 100n, 98n, 10n, 245n, 100n), "physics"],
+  ["measurements-and-experimentation", "10 ft = 304.8 cm = 3.048 m; 5 g per cm3 = 5000 kg per m3", () =>
+    meq(10n, 1n, 3048n, 100n, 3048n, 10n) && deq(3048n, 10n, 100n, 1n, 3048n, 1000n) && deq(5n, 1000n, 1n, 10n ** 6n, 5000n, 1n), "physics"],
+  ["measurements-and-experimentation", "slope 0.25 with pi = 3.14: g = 4 x 3.14^2 x 0.25 = 3.14^2 = 9.8596 m per s squared", () =>
+    peq(314n, 100n, 2, 98596n, 10000n) && meq(4n, 1n, 98596n, 10000n, 98596n, 2500n) && meq(98596n, 2500n, 25n, 100n, 98596n, 10000n), "physics"],
+
 
   /* ICSE Class X Physics: Force (5th element names the class directory) */
   ["force", "20 N at 0.3 m from the hinge gives a moment of 6 N m", () =>

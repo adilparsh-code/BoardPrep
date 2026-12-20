@@ -208,6 +208,50 @@
           ]
         }
       ]
+    },
+    {
+      "id": "unit-systems-pendulum-graph",
+      "title": "The cgs and fps systems of units, and the l against T squared graph",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three systems of units have been used for the fundamental quantities. The SI system uses the metre, kilogram and second; the cgs system uses the centimetre, gram and second; and the fps system uses the foot, pound and second. In this course SI units are used unless stated otherwise, and 1 m = 100 cm, 1 kg = 1000 g and 1 ft = 30.48 cm. For a simple pendulum, T squared = (4π²/g) l, so the graph of the length l against T² is a straight line through the origin. Its slope is l/T² = g/(4π²), and therefore g = 4π² multiplied by the slope."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "cgs system",
+              "meaning": "The system of units based on the centimetre, the gram and the second."
+            },
+            {
+              "term": "fps system",
+              "meaning": "The system of units based on the foot, the pound and the second."
+            },
+            {
+              "term": "Slope of the l against T² graph",
+              "meaning": "The ratio l/T² of the length to the square of the time period, equal to g/(4π²)."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "To change a density from g per cm³ to kg per m³, multiply by 1000.",
+            "A straight line through the origin shows that T² is proportional to l.",
+            "Plot l along the x-axis or the y-axis consistently and take the slope from the points of the line, not from the experimental points."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Convert 5 g per cm³ into kg per m³.",
+              "note": "5 g per cm³ = 5 × 10⁻³ kg divided by 10⁻⁶ m³ = 5000 kg per m³."
+            }
+          ]
+        }
+      ]
     }
   ],
   "keyPoints": [
@@ -577,6 +621,68 @@
       "answer": "The acceleration due to gravity at the Earth's surface is 9.8 m per second squared, often rounded to 10 m per second squared. The weight of a body depends on the mass of the body, since W = mg, and on the strength of the gravitational field at the place, so the same body weighs less on the Moon than on the Earth.",
       "explanation": "Weight is the product of mass and the local value of g, so it changes with place even though mass does not.",
       "commonMistake": "Saying weight depends only on mass, forgetting that the value of g is not the same everywhere."
+    },
+    {
+      "id": "icse-9-phy-q-mea-27",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The graph of the length of a simple pendulum against the square of its time period is:",
+      "options": [
+        "a straight line through the origin",
+        "a straight line with an intercept on the length axis",
+        "a parabola",
+        "a circle"
+      ],
+      "correctIndex": 0,
+      "answer": "a straight line through the origin",
+      "explanation": "As T² = (4π²/g) l, the length is proportional to T² and the graph of l against T² is a straight line through the origin, with slope g/(4π²).",
+      "commonMistake": "Choosing a curve, because the time period itself is not proportional to the length."
+    },
+    {
+      "id": "icse-9-phy-q-mea-28",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The cgs system of units uses the centimetre, the gram and the ______ as the fundamental units.",
+      "answer": "second",
+      "explanation": "In the SI, cgs and fps systems, the unit of time is the second; the systems differ in the units of length and mass.",
+      "commonMistake": "Writing the minute, which is not a fundamental unit of any of the three systems."
+    },
+    {
+      "id": "icse-9-phy-q-mea-29",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Write the fundamental units of length and of mass in the SI, cgs and fps systems.",
+      "answer": "SI: metre and kilogram. cgs: centimetre and gram. fps: foot and pound. The unit of time is the second in all three.",
+      "explanation": "The names cgs and fps are the initials of the units: centimetre, gram, second and foot, pound, second.",
+      "commonMistake": "Writing the gram as the SI unit of mass."
+    },
+    {
+      "id": "icse-9-phy-q-mea-30",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Convert a length of 10 ft into centimetre and metre, using 1 ft = 30.48 cm. Convert a density of 5 g per cm³ into kg per m³.",
+      "answer": "10 ft = 10 × 30.48 = 304.8 cm = 3.048 m. For the density, 5 g per cm³ = 5 × 10⁻³ kg divided by 10⁻⁶ m³ = 5000 kg per m³.",
+      "explanation": "Change the length to metres by dividing by 100, and a density in g per cm³ is multiplied by 1000 to get kg per m³.",
+      "commonMistake": "Multiplying by 100 and not by 1000 for the density."
+    },
+    {
+      "id": "icse-9-phy-q-mea-31",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The graph of l against T² for a simple pendulum is a straight line of slope 0.25 m per second squared. Find the value of g, taking π = 3.14. Why is the line drawn through the origin?",
+      "answer": "The slope = l/T² = g/(4π²), so g = 4π² × slope = 4 × (3.14)² × 0.25 = (3.14)² = 9.8596, which is nearly 9.86 m per second squared. The line passes through the origin because for l = 0 the time period is zero, as T² is proportional to l.",
+      "explanation": "g = 4π² multiplied by the slope of the graph of l against T².",
+      "commonMistake": "Using the slope of the T² against l graph in the same formula, which gives g = 4π² divided by the slope."
     }
   ]
 }

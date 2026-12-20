@@ -7,7 +7,7 @@ The point of this file is that "a subject page exists" is **not** the same as "a
 ready to study". Only Tier 1 has content a student can actually use.
 
 Current totals: **3 boards · 6 classes · 75 registered subjects · 63 published chapters ·
-135 planned chapters · 59 subjects awaiting syllabus verification · 1232 questions · 0 errors.**
+135 planned chapters · 59 subjects awaiting syllabus verification · 1254 questions · 0 errors.**
 (Every Tier 1 chapter is published, so no Tier 1 subject has a planned chapter left; the table
 below covers all 135 remaining planned chapters.)
 
@@ -18,7 +18,7 @@ below covers all 135 remaining planned chapters.)
 | ICSE | IX | Mathematics | 14 | 372 |
 | ICSE | IX | English | 15 | 173 |
 | ICSE | IX | History & Civics | 14 | 168 |
-| ICSE | IX | Physics | 9 | 234 |
+| ICSE | IX | Physics | 9 | 256 |
 | ICSE | X | Physics | 11 (8 baseline + 3 supplementary) | 285 |
 
 All of the above carry recorded syllabus baselines in their `subject.json`. The History & Civics,
@@ -45,10 +45,10 @@ year if its `origin` is `pyq`, and every Mathematics and Physics question is
 
 | Group | Chapters | Questions |
 |---|---|---|
-| Measurement & Mechanics | 3 | 78 |
-| Fluids, Heat & Energy | 2 | 52 |
+| Measurement & Mechanics | 3 | 88 |
+| Fluids, Heat & Energy | 2 | 58 |
 | Light & Sound | 2 | 52 |
-| Electricity & Magnetism | 2 | 52 |
+| Electricity & Magnetism | 2 | 58 |
 
 Every chapter carries a full learn track (paragraphs, defined terms, bullet rules, worked
 numericals with the substitution shown), a key-points revision list, exam-focus notes and a
@@ -56,6 +56,8 @@ glossary. Questions mix MCQ, short, long, analytical, extract, fill-blank, trans
 higher-order-thinking items, weighted 33% easy / 51% medium / 16% hard. Ray diagrams and
 field-line patterns are given as labelled textual descriptions, because the content schema is
 plain text by design and no image infrastructure exists to abuse.
+
+A later gap check against a reproduction of the ICSE 2027 syllabus (not the cisce.org PDF itself) added the greenhouse effect, global warming and energy degradation (Heat and Energy), the Earth's field, neutral points and electromagnets (Magnetism), contact and non-contact forces and kgf/gf (Laws of Motion), and the cgs/fps systems and the l against T squared graph (Measurements): 22 questions. The 12 internal-assessment experiments are not covered.
 
 The numeric claims in all nine chapters are recomputed exactly by
 `npm run verify:math` (115 Physics claims alongside 196 Mathematics claims).
