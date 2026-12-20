@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-laws-of-motion",
+  "title": "Laws of Motion",
+  "kind": "physics",
+  "tagline": "Newton's laws, momentum, friction and circular motion",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers Newton's three laws, momentum and impulse, the conservation of linear momentum, the equilibrium of concurrent forces and of a ladder, static, kinetic and rolling friction with the angle of friction and the angle of repose, motion on a rough incline, the angular quantities, the centripetal acceleration, the banking of roads and railway tracks, and the motion in a vertical circle.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Laws of Motion, part of the 23 marks of units 1 to 3"
+      },
+      {
+        "label": "Second law",
+        "value": "F = dp/dt"
+      },
+      {
+        "label": "Friction",
+        "value": "f = μN"
+      },
+      {
+        "label": "Centripetal acceleration",
+        "value": "a = v² divided by r"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "laws",
+      "title": "Newton's laws, momentum and impulse",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The first law defines inertia and force. The second law is F = dp/dt, which gives F = ma for a constant mass, with the newton as the unit. Impulse FΔt equals the change in momentum Δp. The law of conservation of linear momentum, which applies when the net external force on a system is zero, explains the recoil of a gun and gives the third law, F_AB = −F_BA, where the two forces act on different bodies. For concurrent forces, equilibrium needs ΣF = 0; a rigid body under three coplanar forces needs the lines of action to meet at a point."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "term": "Inertia",
+              "meaning": "The property of a body to resist a change in its state of rest or of uniform motion."
+            },
+            {
+              "term": "Impulse",
+              "meaning": "The product of a force and the time for which it acts; the change in momentum."
+            },
+            {
+              "term": "Linear momentum",
+              "meaning": "The product of mass and velocity, p = mv."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The action and the reaction act on two different bodies.",
+            "A longer time of stopping reduces the average force for the same change in momentum."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A 5 kg body is acted on by 20 N from rest. Find v after 3 s.",
+              "note": "a = 4 m/s² and v = 12 m/s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "friction",
+      "title": "Friction",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The limiting friction is f_s = μ_s N, the kinetic friction is f_k = μ_k N and μ_k is less than μ_s. Friction is independent of the area of contact, and rolling friction is less than the sliding friction. On a rough incline, a body begins to slide at the angle of repose, tan θ = μ_s, which equals the angle of friction; the acceleration when sliding is g (sin θ − μ_k cos θ). Friction is reduced by lubrication and by bearings."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Static friction adjusts itself, up to the limiting value.",
+            "On a horizontal surface the normal reaction is mg when no other vertical force acts."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the acceleration of a block on a 37° incline with μ_k = 0.5.",
+              "note": "a = g(0.6 − 0.5 × 0.8) = 2 m/s²."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circular",
+      "title": "Circular motion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In uniform circular motion, v = ωr, ω = 2π/T, and the centripetal acceleration is a = v²/r = ω²r, directed to the centre, which needs a force mv²/r. A level road gives the safe speed √(μrg); a road banked at θ gives v = √(rg tan θ) with no friction. For a vertical circle, T = mg + mv²/r at the bottom, the minimum speed at the top is √(gr) and at the bottom √(5gr). The conical pendulum is not required."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The centripetal force is not a new force; it is the net force towards the centre.",
+            "The safe speed on a banked road does not depend on the mass."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the tension at the bottom for m = 1 kg, v = 10 m/s and r = 5 m.",
+              "note": "T = 10 + 20 = 30 N."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "F = dp/dt, F = ma for a constant mass, and impulse FΔt = Δp.",
+    "Momentum is conserved when the net external force is zero; Newton's third law follows from it.",
+    "Limiting friction f = μ_s N, with tan (angle of repose) = μ_s.",
+    "Centripetal acceleration a = v²/r = ω²r, towards the centre.",
+    "On a banked road, tan θ = v²/(rg); in a vertical circle the minimum speeds are √(gr) at the top and √(5gr) at the bottom."
+  ],
+  "examFocus": [
+    "Draw a free body diagram for every numerical on friction, inclines and circular motion.",
+    "Derive the centripetal acceleration and the banking formula with the figures.",
+    "The action and reaction pair are always on different bodies.",
+    "The conical pendulum is outside the syllabus."
+  ],
+  "vocabulary": [
+    {
+      "word": "Impulse",
+      "meaning": "The change in momentum caused by a force acting for a time."
+    },
+    {
+      "word": "Limiting friction",
+      "meaning": "The maximum value of static friction."
+    },
+    {
+      "word": "Angle of repose",
+      "meaning": "The angle of an incline at which a body begins to slide."
+    },
+    {
+      "word": "Centripetal force",
+      "meaning": "The net force towards the centre in circular motion."
+    },
+    {
+      "word": "Banking",
+      "meaning": "Raising the outer edge of a curved road or track."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-lm-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The inertia of a body is measured by its:",
+      "options": [
+        "mass",
+        "volume",
+        "speed",
+        "weight on the Moon only"
+      ],
+      "correctIndex": 0,
+      "answer": "mass",
+      "explanation": "Inertia is the property of a body to resist a change in its state of rest or of uniform motion. A larger mass resists the change more, so mass is the measure of inertia, at any place.",
+      "commonMistake": "Choosing the weight, which depends on the place, while inertia does not."
+    },
+    {
+      "id": "isc-11-phy-q-lm-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The impulse of a force acting on a body is equal to the change in its:",
+      "options": [
+        "kinetic energy",
+        "linear momentum",
+        "angular momentum",
+        "potential energy"
+      ],
+      "correctIndex": 1,
+      "answer": "linear momentum",
+      "explanation": "Impulse = F Δt = Δp, the change in the linear momentum of the body (the impulse-momentum theorem), which follows from F = dp/dt.",
+      "commonMistake": "Choosing kinetic energy, which is related to work and not to impulse."
+    },
+    {
+      "id": "isc-11-phy-q-lm-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A gun recoils on firing a bullet because of the conservation of:",
+      "options": [
+        "linear momentum",
+        "kinetic energy",
+        "mass only",
+        "angular momentum"
+      ],
+      "correctIndex": 0,
+      "answer": "linear momentum",
+      "explanation": "The gun and the bullet are at rest initially, so the total momentum is zero. After firing, the bullet has a momentum forward, so the gun must have an equal momentum backward, to keep the total zero.",
+      "commonMistake": "Choosing the conservation of kinetic energy, which is not conserved in the explosion."
+    },
+    {
+      "id": "isc-11-phy-q-lm-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The limiting value of static friction between two surfaces compared with the kinetic friction is:",
+      "options": [
+        "less",
+        "greater",
+        "equal",
+        "zero"
+      ],
+      "correctIndex": 1,
+      "answer": "greater",
+      "explanation": "The limiting static friction μ_s N is slightly greater than the kinetic friction μ_k N, as μ_s is greater than μ_k, which is why a little more force is needed to start a body sliding than to keep it moving.",
+      "commonMistake": "Choosing equal, which is the approximation often made in numericals."
+    },
+    {
+      "id": "isc-11-phy-q-lm-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The angle of repose of a rough inclined plane is:",
+      "options": [
+        "equal to the angle of friction",
+        "twice the angle of friction",
+        "half the angle of friction",
+        "not related to the angle of friction"
+      ],
+      "correctIndex": 0,
+      "answer": "equal to the angle of friction",
+      "explanation": "The angle of repose is the angle of the incline at which a body just begins to slide. At that angle, mg sin θ = μ mg cos θ, so tan θ = μ, which is the same as the tangent of the angle of friction.",
+      "commonMistake": "Thinking that the two angles are different because they are defined by different experiments."
+    },
+    {
+      "id": "isc-11-phy-q-lm-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "For a car moving round a banked road with no friction needed, the safe speed v = √(rg tan θ) depends on:",
+      "options": [
+        "the mass of the car",
+        "the radius of the road and the angle of banking",
+        "the area of the tyres",
+        "the kind of the road surface"
+      ],
+      "correctIndex": 1,
+      "answer": "the radius of the road and the angle of banking",
+      "explanation": "The ideal speed follows from N sin θ = mv²/r and N cos θ = mg, which gives v² = rg tan θ. The mass cancels, and the speed depends on r, g and θ only.",
+      "commonMistake": "Choosing the mass of the car, which cancels in the equations."
+    },
+    {
+      "id": "isc-11-phy-q-lm-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The product of the mass and the velocity of a body is called its linear ______.",
+      "answer": "momentum",
+      "explanation": "p = mv is a vector in the direction of the velocity, with the SI unit kg m per s. The second law is F = dp/dt.",
+      "commonMistake": "Writing energy, which is a scalar."
+    },
+    {
+      "id": "isc-11-phy-q-lm-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "In uniform circular motion of speed v and radius r, the magnitude of the centripetal acceleration is v² divided by ______ (name the quantity).",
+      "answer": "the radius of the circle",
+      "explanation": "a = v²/r = ω²r, and it is directed towards the centre, along the radius.",
+      "commonMistake": "Writing the speed, which would give a = v."
+    },
+    {
+      "id": "isc-11-phy-q-lm-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Newton's three laws of motion. Explain how the first law defines force and inertia.",
+      "answer": "First law: a body continues in its state of rest or of uniform motion in a straight line unless a net external force acts on it. Second law: the rate of change of the momentum of a body is proportional to the net force and is in the direction of the force, F = dp/dt, which becomes F = ma for a constant mass. Third law: to every action there is an equal and opposite reaction, acting on two different bodies. The first law shows that a force is that which changes the state of rest or of uniform motion, and the property of a body to resist such a change is its inertia.",
+      "explanation": "The action and the reaction act on different bodies, so they do not cancel each other.",
+      "commonMistake": "Saying that action and reaction cancel because they are equal and opposite."
+    },
+    {
+      "id": "isc-11-phy-q-lm-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Show that the second law of motion gives F = ma. Define the SI unit of force.",
+      "answer": "By the second law F is proportional to dp/dt, so F = k d(mv)/dt = k m dv/dt = k m a for a constant mass. The unit of force is chosen so that k = 1, so F = ma. One newton is the force which gives an acceleration of 1 m per s² to a body of mass 1 kg: 1 N = 1 kg m s⁻².",
+      "explanation": "For a variable mass, as in a rocket, the equation F = dp/dt must be used.",
+      "commonMistake": "Using F = ma when the mass of the body changes."
+    },
+    {
+      "id": "isc-11-phy-q-lm-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the impulse of a force and state the impulse-momentum theorem. Why does a cricketer draw his hands back while catching a fast ball?",
+      "answer": "The impulse is the product of the force and the time for which it acts, J = FΔt, or the integral of F dt for a variable force. The impulse-momentum theorem states that the impulse equals the change in the momentum, FΔt = Δp. While catching a ball the change of momentum Δp is fixed, so moving the hands back increases the time Δt of the stopping, which reduces the force F on the hands, and so avoids an injury.",
+      "explanation": "The same momentum change in a longer time needs a smaller average force.",
+      "commonMistake": "Saying that the change in the momentum is less when the hands move back."
+    },
+    {
+      "id": "isc-11-phy-q-lm-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the law of conservation of linear momentum. Deduce Newton's third law from it.",
+      "answer": "If the net external force on a system is zero, the total linear momentum of the system remains constant. Consider two bodies A and B which interact only with each other. The total momentum is constant, so d(p_A)/dt + d(p_B)/dt = 0, i.e. F_AB + F_BA = 0 and F_AB = −F_BA, which is the third law: the force of B on A is equal and opposite to that of A on B.",
+      "explanation": "The conservation law holds for the system, when the total external force is zero.",
+      "commonMistake": "Applying the conservation of momentum to a single body acted on by an external force."
+    },
+    {
+      "id": "isc-11-phy-q-lm-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the laws of limiting friction. Define the coefficient of static and kinetic friction.",
+      "answer": "(1) The force of friction is parallel to the surfaces in contact and opposes the (tendency of) motion. (2) The limiting friction is proportional to the normal reaction, f_s = μ_s N. (3) It does not depend on the area of contact, as long as the normal reaction is constant. (4) It depends on the nature of the surfaces. (5) The kinetic friction f_k = μ_k N is nearly independent of the speed and is less than the limiting friction. The coefficient μ_s = f_s (limiting) divided by N and μ_k = f_k divided by N are pure numbers.",
+      "explanation": "Friction is a self-adjusting force up to its limiting value.",
+      "commonMistake": "Saying that friction increases with the area of contact."
+    },
+    {
+      "id": "isc-11-phy-q-lm-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between static, sliding and rolling friction. Why is rolling friction less than sliding friction? State two methods of reducing friction.",
+      "answer": "Static friction acts between surfaces at rest with respect to each other and prevents the start of the motion; sliding (kinetic) friction acts when one surface slides over another; rolling friction acts when a body rolls over a surface. The order of magnitudes is static greater than sliding greater than rolling. In rolling, the contact point is momentarily at rest and does not slide, and the deformation is small, so the force is less. Friction is reduced by lubrication, which puts a film of oil between the surfaces, and by using ball bearings or wheels, which replace sliding by rolling.",
+      "explanation": "The force of friction opposes the relative motion of the surfaces and not the motion of the body as such.",
+      "commonMistake": "Saying that friction is always a disadvantage."
+    },
+    {
+      "id": "isc-11-phy-q-lm-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A body of mass m rests on a rough inclined plane of angle θ. Derive the condition for the body to be at rest, to just slide, and its acceleration when it slides. Define the angle of friction and the angle of repose and show that they are equal.",
+      "answer": "The forces on the body are the weight mg, the normal reaction N = mg cos θ and the friction f along the plane. Along the plane, mg sin θ is the force down the plane. The body is at rest as long as f = mg sin θ is not more than the limiting value μ_s mg cos θ, i.e. tan θ is not more than μ_s. The body just begins to slide when tan θ = μ_s, and the angle is the angle of repose, α = tan⁻¹ μ_s. If θ is larger, the body slides with the acceleration a = g (sin θ − μ_k cos θ). The angle of friction λ is the angle between the normal reaction N and the resultant of N and the limiting friction f_s, with tan λ = f_s/N = μ_s. So λ = tan⁻¹ μ_s, which is the same as the angle of repose. For a body pushed up the plane, the friction is down the plane and the retardation is g(sin θ + μ cos θ).",
+      "explanation": "The acceleration down the plane is independent of the mass of the body.",
+      "commonMistake": "Taking the normal reaction as mg sin θ."
+    },
+    {
+      "id": "isc-11-phy-q-lm-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Define the angular displacement, the angular velocity and the angular acceleration. Derive an expression for the centripetal acceleration of a body in uniform circular motion.",
+      "answer": "The angular displacement θ is the angle swept by the radius vector, in radian; the angular velocity ω = dθ/dt, in rad per s, and the angular acceleration α = dω/dt; for a uniform circular motion ω = 2π/T = 2πf and v = ωr. Let a particle move on a circle of radius r with a constant speed v, and let the velocity change from v₁ to v₂ in a time Δt, as the particle goes from P to Q through a small angle Δθ. The change in velocity Δv = v₂ − v₁ has magnitude v Δθ (as the triangle of the velocities is similar to the triangle OPQ) and is directed towards the centre. The arc PQ = v Δt = r Δθ, so Δθ = vΔt/r. The acceleration is a = Δv/Δt = v Δθ/Δt = v²/r = ω²r, directed along the radius towards the centre, so it is called the centripetal acceleration. The force needed is F = mv²/r.",
+      "explanation": "The speed is constant but the velocity changes, as its direction changes.",
+      "commonMistake": "Taking the acceleration as zero because the speed is constant."
+    },
+    {
+      "id": "isc-11-phy-q-lm-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the banking of roads. Derive the expression for the maximum safe speed of a vehicle on a banked road without friction, and explain how the friction extends the limit. State the advantage of banking a railway track.",
+      "answer": "On a level curve the friction between the tyres and the road alone provides the centripetal force, and the safe speed is limited to v = √(μ r g). On a banked road of angle θ, the normal reaction N has a horizontal component N sin θ towards the centre and a vertical component N cos θ. For no sideways friction, N cos θ = mg and N sin θ = mv²/r; dividing, tan θ = v²/(rg) and v = √(rg tan θ). If the friction coefficient is μ, the maximum speed becomes v_max = √(rg (tan θ + μ)/(1 − μ tan θ)), which is greater. In a railway track the outer rail is raised above the inner rail, and the normal reaction on the rails gives the centripetal force, so the flanges of the wheels do not press against the rails and the wear and the risk of derailing are reduced.",
+      "explanation": "The mass of the vehicle cancels, so the safe speed does not depend on it.",
+      "commonMistake": "Using the weight mg in place of its component in the horizontal direction."
+    },
+    {
+      "id": "isc-11-phy-q-lm-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Discuss the motion of a body of mass m tied to a string and whirled in a vertical circle of radius r. Find the tension at the lowest and highest points and the minimum speeds needed to complete the circle.",
+      "answer": "Let the speed at the lowest point be v₁ and at the highest point v₂. At the lowest point the tension T₁ is upward and the weight downward: T₁ − mg = mv₁²/r, so T₁ = mg + mv₁²/r. At the highest point both the tension and the weight are downward: T₂ + mg = mv₂²/r, so T₂ = mv₂²/r − mg. The string just remains taut at the top if T₂ = 0, so the minimum speed at the top is v₂ = √(gr). By the conservation of energy, ½mv₁² = ½mv₂² + mg(2r), so the minimum speed at the bottom is v₁² = gr + 4gr = 5gr, i.e. v₁ = √(5gr). The tension is greatest at the lowest point and least at the highest point.",
+      "explanation": "At the minimum speed at the top, the weight alone provides the centripetal force.",
+      "commonMistake": "Using a minimum speed of √(gr) at the bottom instead of √(5gr)."
+    },
+    {
+      "id": "isc-11-phy-q-lm-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "State the conditions of equilibrium of a body acted on by concurrent forces and by three coplanar forces. Explain the equilibrium of a uniform ladder resting against a smooth wall.",
+      "answer": "For concurrent forces the vector sum must be zero, ΣF = 0, so that there is no acceleration. A rigid body acted on by three coplanar forces is in equilibrium only if the three lines of action meet at one point and the vector sum is zero (and the moments about any point are zero). A uniform ladder leans against a smooth wall, with its foot on rough ground. The forces are the weight W at the centre, the normal reaction N_w of the wall (horizontal, as the wall is smooth), the normal reaction N of the ground (vertical) and the friction f of the ground (horizontal, away from the wall). For the translational equilibrium, N = W and f = N_w. For the rotational equilibrium, the moments are taken about the foot: N_w × (height of the top) = W × (horizontal distance of the centre of the ladder from the foot). The friction needed is f = N_w, and the ladder is safe if f ≤ μ N.",
+      "explanation": "Moments are taken about the point where two of the unknown forces act, to remove them from the equation.",
+      "commonMistake": "Taking the reaction of a smooth wall as perpendicular to the ladder."
+    },
+    {
+      "id": "isc-11-phy-q-lm-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A force of 20 N acts on a body of mass 5 kg initially at rest. Find the acceleration, the velocity after 3 s and the distance travelled in 3 s.",
+      "answer": "a = F/m = 20/5 = 4 m per s². v = at = 4 × 3 = 12 m per s. s = ½at² = ½ × 4 × 9 = 18 m.",
+      "explanation": "The acceleration is the net force divided by the mass.",
+      "commonMistake": "Using the weight instead of the mass."
+    },
+    {
+      "id": "isc-11-phy-q-lm-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A ball of mass 0.2 kg moving at 20 m per s hits a wall normally and rebounds with the same speed. Find the change in its momentum, and the average force on the ball if the contact time is 0.01 s.",
+      "answer": "Taking the direction towards the wall as positive, the initial momentum is 0.2 × 20 = +4 kg m per s and the final momentum is −4 kg m per s, so the change is Δp = −8 kg m per s, a magnitude of 8 N s. The average force is F = Δp/Δt = 8/0.01 = 800 N, in the direction away from the wall.",
+      "explanation": "The velocity reverses, so the change in the momentum is twice the initial momentum.",
+      "commonMistake": "Taking the change in the momentum as zero because the speed is unchanged."
+    },
+    {
+      "id": "isc-11-phy-q-lm-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A gun of mass 5 kg fires a bullet of mass 20 g with a speed of 300 m per s. Find the recoil speed of the gun.",
+      "answer": "The total initial momentum is zero. After firing, 0.020 × 300 − 5V = 0, so V = 6/5 = 1.2 m per s, in the opposite direction.",
+      "explanation": "The momentum of the gun is equal and opposite to that of the bullet.",
+      "commonMistake": "Using the mass of the bullet in grams without converting to kg."
+    },
+    {
+      "id": "isc-11-phy-q-lm-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A block of mass 10 kg rests on a rough horizontal floor with μ_s = 0.4 and μ_k = 0.3. Take g = 10 m per s². Find the limiting friction. Find the friction when a force of 30 N acts, and the acceleration when a force of 50 N acts.",
+      "answer": "N = mg = 100 N, and the limiting friction is μ_s N = 0.4 × 100 = 40 N. For a force of 30 N, which is less than 40 N, the block does not move and the static friction is 30 N. For a force of 50 N, the block slides and the kinetic friction is μ_k N = 0.3 × 100 = 30 N, so a = (50 − 30)/10 = 2 m per s².",
+      "explanation": "Static friction equals the applied force, until the limiting value is reached.",
+      "commonMistake": "Using the limiting friction of 40 N when the block is sliding."
+    },
+    {
+      "id": "isc-11-phy-q-lm-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A block slides down a rough plane inclined at 37° to the horizontal with μ_k = 0.5. Take sin 37° = 0.6, cos 37° = 0.8 and g = 10 m per s². Find its acceleration. Also find the angle of repose if μ_s = 0.75.",
+      "answer": "a = g (sin θ − μ_k cos θ) = 10 (0.6 − 0.5 × 0.8) = 10 (0.6 − 0.4) = 2 m per s². The angle of repose is given by tan θ = μ_s = 0.75, which corresponds to 37°.",
+      "explanation": "The mass does not appear in the acceleration.",
+      "commonMistake": "Using the cosine for the component of the weight along the plane."
+    },
+    {
+      "id": "isc-11-phy-q-lm-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A car of mass 1000 kg goes round a circular road of radius 50 m at 10 m per s. Find the centripetal acceleration and the force needed. Find the greatest speed on a level road of radius 20 m with μ = 0.5, and the angle of banking needed for a speed of 10 m per s without friction on a road of radius 20 m. Take g = 10 m per s².",
+      "answer": "a = v²/r = 100/50 = 2 m per s², and F = ma = 1000 × 2 = 2000 N. On the level road v_max = √(μ r g) = √(0.5 × 20 × 10) = √100 = 10 m per s. For banking, tan θ = v²/(rg) = 100/(20 × 10) = 1/2, so θ = tan⁻¹ (0.5), about 27°.",
+      "explanation": "The friction on the level road gives the centripetal force.",
+      "commonMistake": "Using the mass in the expression for the safe speed."
+    },
+    {
+      "id": "isc-11-phy-q-lm-26",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A stone of mass 1 kg is whirled in a vertical circle of radius 5 m with a speed of 10 m per s at the lowest point. Find the tension at the lowest point. Find the minimum speed at the highest point for a circle of radius 2.5 m. Take g = 10 m per s².",
+      "answer": "At the lowest point T = mg + mv²/r = 10 + 1 × 100/5 = 10 + 20 = 30 N. At the top the minimum speed is √(gr) = √(10 × 2.5) = √25 = 5 m per s.",
+      "explanation": "At the lowest point the tension has to support the weight and give the centripetal force.",
+      "commonMistake": "Subtracting the weight at the lowest point."
+    },
+    {
+      "id": "isc-11-phy-q-lm-27",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "A uniform ladder of length 5 m and weight 100 N rests with its upper end against a smooth vertical wall at a height of 4 m. The foot is on rough ground 3 m from the wall. Find the reaction of the wall, the normal reaction and the friction at the ground, and the least coefficient of friction needed.",
+      "answer": "The vertical balance gives N = W = 100 N. Taking moments about the foot, the wall's reaction N_w acts horizontally at a height of 4 m, and the weight acts at the centre, a horizontal distance of 1.5 m from the foot: N_w × 4 = 100 × 1.5 = 150, so N_w = 37.5 N. The horizontal balance gives the friction f = N_w = 37.5 N. The least coefficient of friction is μ = f/N = 37.5/100 = 0.375.",
+      "explanation": "The wall is smooth, so its reaction is perpendicular to the wall, with no friction there.",
+      "commonMistake": "Taking the lever arm of the weight as 3 m."
+    }
+  ]
+}

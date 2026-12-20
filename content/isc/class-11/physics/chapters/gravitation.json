@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-gravitation",
+  "title": "Gravitation",
+  "kind": "physics",
+  "tagline": "Kepler's laws, gravitation, escape velocity and satellites",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers Kepler's three laws, Newton's law of universal gravitation and the gravitational constant, the acceleration due to gravity and its variation with the altitude, the depth and the latitude, the gravitational field, potential and potential energy and the relation between them, the escape velocity and the orbital velocity, the geostationary and the polar satellites, the parking orbit and weightlessness.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Gravitation, part of the 17 marks of units 4 to 6"
+      },
+      {
+        "label": "Universal law",
+        "value": "F = G m₁ m₂ divided by r²"
+      },
+      {
+        "label": "Escape velocity",
+        "value": "v_e = √(2gR) = 11.2 km per s"
+      },
+      {
+        "label": "Kepler's third law",
+        "value": "T² ∝ r³"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "laws",
+      "title": "Kepler's laws and universal gravitation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kepler's laws state that planets move in ellipses with the Sun at a focus, that the line joining the planet to the Sun sweeps equal areas in equal times (conservation of angular momentum) and that T² ∝ a³. Newton's law of gravitation, F = Gm₁m₂/r², with G = 6.67 × 10⁻¹¹ N m² kg⁻², explains them; for a circular orbit the third law follows from GMm/r² = mv²/r, T² = 4π²r³/GM. The acceleration due to gravity is g = GM/R². It decreases with the height as gR²/(R + h)², decreases linearly with the depth as g(1 − d/R), and is smaller at the equator than at the poles."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "G is a universal constant and g is not.",
+            "g is zero at the centre of the Earth.",
+            "The Cavendish experiment is not required."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find g at a height R above the surface.",
+              "note": "g/4 = 2.45 m per s²."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potential",
+      "title": "Gravitational field, potential and energy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The gravitational field intensity is I = GM/r² and the potential is V = −GM/r, with I = −dV/dr. The potential energy of a mass m is U = −GMm/r, which is negative, and between a height h and the surface the difference is mgh for h much less than R. The escape velocity is v_e = √(2gR) = 11.2 km per s, and the orbital velocity near the surface is √(gR) = 7.9 km per s, with v_e = √2 v_o."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The total energy of a satellite is −GMm/2r.",
+            "The escape velocity does not depend on the mass of the body."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find v_e for g = 9.8 and R = 6.4 × 10⁶ m.",
+              "note": "√(1.2544 × 10⁸) = 11 200 m/s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satellites",
+      "title": "Satellites and weightlessness",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A satellite of orbital radius r has v = √(GM/r) and T = 2π√(r³/GM). A geostationary (parking orbit) satellite has T = 24 h, is in the equatorial plane and is used for communication. A polar satellite is in a low orbit over the poles and is used for remote sensing. In a satellite the apparent weight is zero, as the satellite and the astronaut are in free fall, but gravity is still acting."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The speed decreases and the period increases as the radius increases.",
+            "Weightlessness is the zero normal reaction in free fall."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "An orbit has radius 4 times that of the Earth's. Find its period in years.",
+              "note": "T² ∝ r³ gives 8 years."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "F = Gm₁m₂/r², G = 6.67 × 10⁻¹¹ N m² kg⁻²; g = GM/R².",
+    "g_h = gR²/(R + h)² and g_d = g(1 − d/R); g is zero at the centre.",
+    "V = −GM/r, U = −GMm/r and I = −dV/dr.",
+    "v_o = √(GM/r), v_e = √(2GM/R) = √2 v_o; T² = 4π²r³/GM.",
+    "A geostationary satellite has a period of 24 h and a polar satellite is in a low polar orbit."
+  ],
+  "examFocus": [
+    "Derive g at a height and at a depth, the escape velocity and the orbital velocity with the complete steps.",
+    "Prove Kepler's third law for a circular orbit only.",
+    "Write the values of G, g, R and the escape velocity in numericals.",
+    "Explain weightlessness as free fall and not as the absence of gravity."
+  ],
+  "vocabulary": [
+    {
+      "word": "Gravitational constant",
+      "meaning": "The force between two unit masses at unit distance."
+    },
+    {
+      "word": "Escape velocity",
+      "meaning": "The least speed needed to leave the gravitational pull of a planet."
+    },
+    {
+      "word": "Orbital velocity",
+      "meaning": "The speed of a satellite in a circular orbit."
+    },
+    {
+      "word": "Geostationary satellite",
+      "meaning": "A satellite with a period of 24 h in the equatorial plane."
+    },
+    {
+      "word": "Weightlessness",
+      "meaning": "The state of zero apparent weight in free fall."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-gr-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Kepler's second law, that the line joining a planet to the Sun sweeps out equal areas in equal times, is a consequence of the conservation of:",
+      "options": [
+        "linear momentum",
+        "angular momentum",
+        "energy",
+        "mass"
+      ],
+      "correctIndex": 1,
+      "answer": "angular momentum",
+      "explanation": "The gravitational force on the planet is central, so its torque about the Sun is zero and the angular momentum is constant. The areal velocity is L/2m, so it is also constant.",
+      "commonMistake": "Choosing the linear momentum, which does not stay constant as the planet's direction changes."
+    },
+    {
+      "id": "isc-11-phy-q-gr-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The acceleration due to gravity at the centre of the Earth is:",
+      "options": [
+        "9.8 m per s squared",
+        "greater than 9.8 m per s squared",
+        "zero",
+        "infinite"
+      ],
+      "correctIndex": 2,
+      "answer": "zero",
+      "explanation": "Inside the Earth g' = g(1 − d/R), which falls to zero at the depth d = R, i.e. at the centre of the Earth.",
+      "commonMistake": "Choosing infinite, from the idea that r = 0 in the formula for the force."
+    },
+    {
+      "id": "isc-11-phy-q-gr-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The escape velocity of a body from the surface of the Earth does not depend on the:",
+      "options": [
+        "mass of the body",
+        "radius of the Earth",
+        "mass of the Earth",
+        "acceleration due to gravity at the surface"
+      ],
+      "correctIndex": 0,
+      "answer": "mass of the body",
+      "explanation": "v_e = √(2GM/R) = √(2gR); it depends on the mass and the radius of the planet but not on the mass of the body, nor on the direction of projection.",
+      "commonMistake": "Choosing the radius of the Earth, which does appear in the formula."
+    },
+    {
+      "id": "isc-11-phy-q-gr-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "For a satellite orbiting the Earth, the orbital speed:",
+      "options": [
+        "increases with the radius of the orbit",
+        "decreases with the radius of the orbit",
+        "does not depend on the radius",
+        "is equal to the escape velocity"
+      ],
+      "correctIndex": 1,
+      "answer": "decreases with the radius of the orbit",
+      "explanation": "v = √(GM/r), so the greater the radius, the lower the orbital speed; the escape velocity is √2 times the orbital speed for the same radius.",
+      "commonMistake": "Thinking that a higher satellite moves faster."
+    },
+    {
+      "id": "isc-11-phy-q-gr-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The time period of revolution of a geostationary satellite is:",
+      "options": [
+        "90 minutes",
+        "12 hours",
+        "24 hours",
+        "365 days"
+      ],
+      "correctIndex": 2,
+      "answer": "24 hours",
+      "explanation": "A geostationary satellite stays fixed over one point of the equator, so its period equals the period of rotation of the Earth about its axis, 24 hours, and its orbit is in the equatorial plane at a height of about 36 000 km.",
+      "commonMistake": "Choosing 90 minutes, which is nearly the period of a satellite close to the Earth's surface."
+    },
+    {
+      "id": "isc-11-phy-q-gr-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "An astronaut in a satellite orbiting the Earth feels weightless because:",
+      "options": [
+        "there is no gravity at that height",
+        "the astronaut and the satellite are in free fall with the same acceleration",
+        "the Earth's gravity is cancelled by the Moon",
+        "the satellite is moving very fast in a straight line"
+      ],
+      "correctIndex": 1,
+      "answer": "the astronaut and the satellite are in free fall with the same acceleration",
+      "explanation": "Gravity is still acting, and provides the centripetal force. The astronaut and the satellite both fall with the same acceleration, so there is no normal reaction between them, and the apparent weight is zero.",
+      "commonMistake": "Saying that the gravity is zero at the height of the satellite, when it is still nearly 90 per cent of its value on the ground for a low orbit."
+    },
+    {
+      "id": "isc-11-phy-q-gr-07",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "According to Kepler's third law, the square of the time period of a planet is proportional to the ______ of the semi-major axis of its orbit.",
+      "answer": "cube",
+      "explanation": "T² ∝ a³, so T²/a³ is the same for all the planets of the Sun; for a circular orbit it is T² ∝ r³.",
+      "commonMistake": "Writing square, which would give T proportional to r."
+    },
+    {
+      "id": "isc-11-phy-q-gr-08",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The gravitational potential energy of two masses, taken as zero at an infinite separation, is always ______.",
+      "answer": "negative",
+      "explanation": "U = −GMm/r is negative at any finite distance, since the force is attractive and work has to be done against it to take the masses to infinity.",
+      "commonMistake": "Writing positive."
+    },
+    {
+      "id": "isc-11-phy-q-gr-09",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Kepler's three laws of planetary motion.",
+      "answer": "(1) Law of orbits: every planet moves in an elliptical orbit with the Sun at one of its foci. (2) Law of areas: the line joining the planet to the Sun sweeps out equal areas in equal intervals of time, so the planet moves faster when it is nearer to the Sun. (3) Law of periods: the square of the time period of revolution of a planet is proportional to the cube of the semi-major axis of its orbit, T² ∝ a³.",
+      "explanation": "The second law follows from the conservation of angular momentum.",
+      "commonMistake": "Placing the Sun at the centre of the ellipse and not at a focus."
+    },
+    {
+      "id": "isc-11-phy-q-gr-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Newton's law of universal gravitation. Define the gravitational constant G, with its value, unit and dimensions.",
+      "answer": "Every particle attracts every other particle with a force which is proportional to the product of the masses and inversely proportional to the square of the distance between them, F = Gm₁m₂/r², along the line joining them. G is the force of attraction between two bodies of unit mass, 1 kg each, separated by a unit distance, 1 m. G = 6.67 × 10⁻¹¹ N m² kg⁻², with the dimensions M⁻¹ L³ T⁻². It is a universal constant, while g is not.",
+      "explanation": "G is a universal constant and does not depend on the masses or the medium.",
+      "commonMistake": "Confusing G with g."
+    },
+    {
+      "id": "isc-11-phy-q-gr-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Write the relation between g and G. How does g vary with the altitude, with the depth and with the latitude?",
+      "answer": "g = GM/R², with M and R the mass and the radius of the Earth. At a height h, g_h = g R²/(R + h)² ≈ g (1 − 2h/R) for h much less than R, so it decreases with height. At a depth d, g_d = g (1 − d/R), which decreases with depth and becomes zero at the centre. With the latitude, g is smallest at the equator and largest at the poles, because of the rotation of the Earth and since the Earth is flattened at the poles (a result stated without a derivation).",
+      "explanation": "The decrease with the depth is linear, while that with height is the inverse square.",
+      "commonMistake": "Saying that g increases with the depth."
+    },
+    {
+      "id": "isc-11-phy-q-gr-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the gravitational field intensity and the gravitational potential at a point. Write the relation between them.",
+      "answer": "The gravitational field intensity at a point is the force per unit mass on a small test mass placed there, I = F/m, with the unit N per kg; for a mass M at distance r, I = GM/r², directed towards M. The gravitational potential at a point is the work done in bringing a unit mass from infinity to the point, V = −GM/r, in J per kg. The relation is I = −dV/dr, i.e. the intensity is the negative gradient of the potential.",
+      "explanation": "The potential is negative, as the force is attractive and the reference is infinity.",
+      "commonMistake": "Defining the potential as a positive quantity."
+    },
+    {
+      "id": "isc-11-phy-q-gr-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the orbital velocity and the escape velocity. Write the values for the Earth and the relation between them.",
+      "answer": "The orbital velocity is the speed of a satellite in a circular orbit, v_o = √(GM/r); close to the surface of the Earth v_o = √(gR) ≈ 7.9 km per s. The escape velocity is the minimum speed with which a body must be projected from the surface so that it never returns, v_e = √(2GM/R) = √(2gR) ≈ 11.2 km per s. The two are related by v_e = √2 v_o.",
+      "explanation": "At the escape velocity the total energy of the body is zero.",
+      "commonMistake": "Taking the escape velocity as twice the orbital velocity."
+    },
+    {
+      "id": "isc-11-phy-q-gr-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between a geostationary satellite and a polar satellite. Give one use of each.",
+      "answer": "A geostationary satellite moves in the equatorial plane with a period of 24 hours, in the same direction as the rotation of the Earth, and so appears fixed above a point on the equator at a height of about 36 000 km; it is used for communication and for television broadcasting. A polar satellite moves in an orbit passing over the poles, at a low height of 500 to 800 km, and takes about 100 minutes for an orbit; as the Earth turns beneath it, it scans the whole surface, so it is used for remote sensing, mapping and weather observation.",
+      "explanation": "The geostationary orbit is also called the parking orbit.",
+      "commonMistake": "Saying that a geostationary satellite can be placed above any point on the Earth."
+    },
+    {
+      "id": "isc-11-phy-q-gr-15",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive an expression for the variation of the acceleration due to gravity (a) with the height above the surface and (b) with the depth below the surface of the Earth. Assume the Earth to be a uniform sphere.",
+      "answer": "On the surface g = GM/R². (a) At the height h, g_h = GM/(R + h)² = g R²/(R + h)² = g (1 + h/R)⁻² ≈ g (1 − 2h/R) for h much less than R. So g decreases with the height. (b) At a depth d, the attraction is due only to the sphere of radius (R − d) below, the shell outside having no net effect. The mass of this sphere is M′ = M (R − d)³/R³ for a uniform density, so g_d = GM′/(R − d)² = GM (R − d)/R³ = g (1 − d/R). So g decreases linearly with the depth and is zero at the centre (d = R). The value of g is maximum at the surface.",
+      "explanation": "Only the mass within the radius counts when finding g inside a uniform sphere.",
+      "commonMistake": "Using g/(R − d)² for the value at a depth, which is the formula for a point outside."
+    },
+    {
+      "id": "isc-11-phy-q-gr-16",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the expressions for the orbital velocity and the time period of a satellite revolving at a height h above the surface of the Earth. Deduce Kepler's third law for a circular orbit and the relation between the orbital velocity and the escape velocity.",
+      "answer": "A satellite of mass m moves in a circle of radius r = R + h. The gravitational force provides the centripetal force: GMm/r² = mv²/r, so v_o = √(GM/r) = R √(g/(R + h)). Near the surface (h much less than R), v_o = √(gR). The time period is T = 2πr/v = 2π √(r³/GM), so T² = (4π²/GM) r³, which is Kepler's third law: T² is proportional to r³, with the constant 4π²/GM the same for all the satellites of the same planet. The escape velocity is v_e = √(2GM/R), so v_e = √2 × v_o for the same radius. The kinetic energy of the satellite is GMm/2r, the potential energy is −GMm/r and the total energy is −GMm/2r, which is negative, as the satellite is bound.",
+      "explanation": "The orbital speed does not depend on the mass of the satellite.",
+      "commonMistake": "Using h in place of R + h as the radius of the orbit."
+    },
+    {
+      "id": "isc-11-phy-q-gr-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the expression for the escape velocity of a body from the surface of the Earth by using the gravitational potential energy. Find its value.",
+      "answer": "The gravitational potential energy of a body of mass m at the distance r from the centre of the Earth is U = −GMm/r, with zero at infinity. At the surface, U = −GMm/R. For escape, the body must reach infinity with at least zero kinetic energy, so the least total energy is zero: ½mv_e² − GMm/R = 0. Therefore v_e = √(2GM/R) = √(2gR), using GM = gR². With g = 9.8 m per s² and R = 6.4 × 10⁶ m, v_e = √(2 × 9.8 × 6.4 × 10⁶) = √(1.2544 × 10⁸) = 1.12 × 10⁴ m per s = 11.2 km per s. It does not depend on the mass of the body or on the direction of projection.",
+      "explanation": "The body reaches infinity with zero speed when it is projected at the escape velocity.",
+      "commonMistake": "Using the mass of the body in the final result."
+    },
+    {
+      "id": "isc-11-phy-q-gr-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Derive the expression for the gravitational potential at a point at the distance r from a mass M by integration. Show that the potential energy difference between a height h and the surface is mgh for h much less than R.",
+      "answer": "The potential at P is the work done by an external agent in bringing a unit mass from infinity to P. At the distance x, gravity pulls a unit mass towards M with the force GM/x², so the external force which brings it in slowly is GM/x², directed away from M, while the displacement is towards M, i.e. in the direction of decreasing x. The work done by this force is V = ∫ from ∞ to r of (GM/x²) dx = [−GM/x] from ∞ to r = −GM/r, which is negative, since the work is done by gravity and not against it. The potential energy of a mass m is U = mV = −GMm/r. The difference between a height h and the surface: ΔU = −GMm/(R + h) + GMm/R = GMm h/(R(R + h)). For h much less than R, R + h ≈ R, so ΔU ≈ GMm h/R² = mgh, since g = GM/R².",
+      "explanation": "The potential energy increases as a body goes up, since it becomes less negative.",
+      "commonMistake": "Dropping the minus sign of the potential."
+    },
+    {
+      "id": "isc-11-phy-q-gr-19",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Find the force of attraction between two bodies of masses 10 kg and 20 kg placed 1 m apart. Take G = 6.67 × 10⁻¹¹ N m² per kg².",
+      "answer": "F = G m₁m₂/r² = 6.67 × 10⁻¹¹ × 10 × 20/1² = 6.67 × 10⁻¹¹ × 200 = 1.334 × 10⁻⁸ N.",
+      "explanation": "The force is extremely small for everyday masses, as G is small.",
+      "commonMistake": "Using the sum of the masses instead of the product."
+    },
+    {
+      "id": "isc-11-phy-q-gr-20",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find g at a height equal to the radius of the Earth above its surface, and at a depth equal to half of the radius. Take g = 9.8 m per s² at the surface.",
+      "answer": "At the height h = R, g_h = g R²/(2R)² = g/4 = 9.8/4 = 2.45 m per s². At the depth d = R/2, g_d = g (1 − d/R) = 9.8 × (1 − 1/2) = 4.9 m per s².",
+      "explanation": "The distance in the formula for the height is from the centre of the Earth, R + h.",
+      "commonMistake": "Using R as the distance, which gives the surface value."
+    },
+    {
+      "id": "isc-11-phy-q-gr-21",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the escape velocity from the Earth, given g = 9.8 m per s² and R = 6.4 × 10⁶ m. Find also the orbital velocity of a satellite close to the surface and the energy needed to take 1 kg of mass to infinity.",
+      "answer": "v_e = √(2gR) = √(2 × 9.8 × 6.4 × 10⁶) = √(1.2544 × 10⁸) = 11 200 m per s. v_o = √(gR) = √(6.272 × 10⁷) ≈ 7.92 × 10³ m per s, i.e. about 7.9 km per s. The energy for 1 kg is gR = 9.8 × 6.4 × 10⁶ = 6.272 × 10⁷ J, the magnitude of its potential energy at the surface.",
+      "explanation": "The escape speed is √2 times the orbital speed near the surface.",
+      "commonMistake": "Using the radius in kilometres in the formula."
+    },
+    {
+      "id": "isc-11-phy-q-gr-22",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A planet has a radius half and a mass one eighth of the Earth. Find the acceleration due to gravity on its surface in terms of g. Find the weight of a body of mass 60 kg on a planet where the acceleration due to gravity is g/6, taking g = 9.8 m per s².",
+      "answer": "g′ = GM′/R′² = G(M/8)/(R/2)² = (1/8) × 4 × GM/R² = g/2. On the planet with g/6, the weight = 60 × 9.8/6 = 98 N.",
+      "explanation": "The mass of the body is the same everywhere, but its weight changes.",
+      "commonMistake": "Dividing by 8 and by 2 separately and forgetting that the radius is squared."
+    },
+    {
+      "id": "isc-11-phy-q-gr-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "The radius of the orbit of a planet is four times that of the Earth. Find the time period of its revolution in years, using Kepler's third law. Find also the ratio of the orbital speeds.",
+      "answer": "T² ∝ r³, so (T/T_E)² = 4³ = 64 and T = 8 years. The orbital speed v ∝ 1/√r, so v/v_E = 1/√4 = 1/2, so the planet moves at half the orbital speed of the Earth.",
+      "explanation": "The period is proportional to the power 3/2 of the radius.",
+      "commonMistake": "Taking the period as 4 years, proportional to the radius."
+    },
+    {
+      "id": "isc-11-phy-q-gr-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A body of mass 2 kg is raised through 10 m near the surface of the Earth. Find the increase in its potential energy, taking g = 9.8 m per s². A satellite orbits at a radius of four times the radius of the Earth. Compare its orbital speed with that near the surface.",
+      "answer": "ΔU = mgh = 2 × 9.8 × 10 = 196 J. The orbital speed v = √(GM/r), so v ∝ 1/√r; for r = 4R, v = v₀/2, i.e. half of the speed near the surface.",
+      "explanation": "For small heights the potential energy changes by mgh.",
+      "commonMistake": "Using the formula mgh at a height comparable with R."
+    },
+    {
+      "id": "isc-11-phy-q-gr-25",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A satellite revolves round the Earth in a circular orbit with the energy of 1000 J in kinetic form. Find its total energy and its potential energy. Show that its total energy is negative and explain what it means.",
+      "answer": "For a circular orbit K = GMm/2r, U = −GMm/r = −2K and E = K + U = −K. So U = −2000 J and E = −1000 J. The total energy is negative, which means that the satellite is bound to the Earth; energy of 1000 J has to be supplied to take it to infinity with zero speed.",
+      "explanation": "The kinetic energy is half the magnitude of the potential energy.",
+      "commonMistake": "Taking the total energy as +1000 J."
+    }
+  ]
+}

@@ -1250,13 +1250,139 @@ const CHECKS = [
   ["radioactivity-and-nuclear-energy", "1 g gives 0.001 x (3 x 10^8) squared = 9 x 10^13 J, which is 2.5 x 10^7 times 3.6 x 10^6 J", () =>
     meq(3n * 10n ** 8n, 1n, 3n * 10n ** 8n, 1n, 9n * 10n ** 16n, 1n) && meq(1n, 1000n, 9n * 10n ** 16n, 1n, 9n * 10n ** 13n, 1n) &&
     deq(9n * 10n ** 13n, 1n, 36n * 10n ** 5n, 1n, 25n * 10n ** 6n, 1n), "physics", "class-10"],
+  /* ISC11:physical-world-and-measurement */
+  ["physical-world-and-measurement", "density: 0.1/20 = 0.5% and 0.1/5 = 2% add to 2.5%; 4.0 x 0.025 = 0.1; side error 2% gives 6% in volume; g error 1 + 2 x 0.5 = 2%", () =>
+    feq(1n, 200n, 5n, 1000n) && feq(1n, 50n, 2n, 100n) && adeq(5n, 1000n, 2n, 100n, 25n, 1000n) && meq(4n, 1n, 25n, 1000n, 1n, 10n) && meq(3n, 1n, 2n, 1n, 6n, 1n) && adeq(1n, 1n, 2n * 5n, 10n, 2n, 1n), "physics", "isc/class-11"],
+  ["physical-world-and-measurement", "1 year = 365 x 24 x 3600 s; 3e8 x that = 9.4608e15 m; 4.3 ly = 4.0678e16 m", () =>
+    feq(365n * 24n * 3600n, 1n, 31536000n, 1n) && meq(3n * 10n ** 8n, 1n, 31536000n, 1n, 94608n * 10n ** 11n, 1n) && meq(43n, 10n, 946n, 100n, 40678n, 1000n), "physics", "isc/class-11"],
+  ["physical-world-and-measurement", "five periods sum to 13.12 s, mean 2.624 s; absolute errors sum to 0.536 s, mean 0.1072 s", () =>
+    feq(263n + 256n + 242n + 271n + 280n, 100n, 1312n, 100n) && feq(1312n, 500n, 2624n, 1000n) && feq(6n + 64n + 204n + 86n + 176n, 1000n, 536n, 1000n) && feq(536n, 5000n, 1072n, 10000n), "physics", "isc/class-11"],
+  ["physical-world-and-measurement", "1 N = 1000 x 100 = 10^5 dyne and 1 J = 1000 x 100^2 = 10^7 erg", () =>
+    meq(1000n, 1n, 100n, 1n, 10n ** 5n, 1n) && meq(1000n, 1n, 10000n, 1n, 10n ** 7n, 1n), "physics", "isc/class-11"],
+  ["physical-world-and-measurement", "pendulum by dimensions: b + c = 0 and -2c = 1 give c = -1/2 and b = 1/2", () =>
+    feq(-1n, 2n, -1n, 2n) && adeq(1n, 2n, -1n, 2n, 0n, 1n) && meq(-2n, 1n, -1n, 2n, 1n, 1n), "physics", "isc/class-11"],
+  /* ISC11:kinematics */
+  ["kinematics", "u = 10, a = 2, t = 5: v = 20, s = 75, fifth-second distance 10 + 2 x 9/2 = 19 m", () =>
+    adeq(10n, 1n, 10n, 1n, 20n, 1n) && adeq(50n, 1n, 25n, 1n, 75n, 1n) && adeq(10n, 1n, 9n, 1n, 19n, 1n), "physics", "isc/class-11"],
+  ["kinematics", "tower 80 m, g = 10: 80 = 5 t^2 gives t = 4 s, v = 40 m/s, last-second distance 80 - 45 = 35 m", () =>
+    feq(5n * 16n, 1n, 80n, 1n) && meq(10n, 1n, 4n, 1n, 40n, 1n) && sbeq(80n, 1n, 45n, 1n, 35n, 1n) && feq(10n * 9n, 2n, 45n, 1n), "physics", "isc/class-11"],
+  ["kinematics", "throw up at 20 m/s, g = 10: t = 2 s, H = 400/20 = 20 m, total 4 s", () =>
+    deq(20n, 1n, 10n, 1n, 2n, 1n) && deq(400n, 1n, 20n, 1n, 20n, 1n) && meq(2n, 1n, 2n, 1n, 4n, 1n), "physics", "isc/class-11"],
+  ["kinematics", "u = 50 at sin 53 = 0.8, cos 53 = 0.6: ux = 30, uy = 40, T = 8 s, H = 80 m, R = 240 m; 20 m/s at 45 deg: R = 40 m, H = 10 m", () =>
+    meq(50n, 1n, 6n, 10n, 30n, 1n) && meq(50n, 1n, 8n, 10n, 40n, 1n) && deq(80n, 1n, 10n, 1n, 8n, 1n) && deq(1600n, 1n, 20n, 1n, 80n, 1n) && meq(30n, 1n, 8n, 1n, 240n, 1n) && deq(400n, 1n, 10n, 1n, 40n, 1n) && meq(400n, 1n, 1n, 2n, 200n, 1n) && deq(200n, 1n, 20n, 1n, 10n, 1n), "physics", "isc/class-11"],
+  ["kinematics", "trapezium graph: 50 + 200 + 50 = 300 m in 20 s gives 15 m/s", () =>
+    feq(5n * 20n, 2n, 50n, 1n) && feq(10n * 20n, 1n, 200n, 1n) && adeq(50n, 1n, 250n, 1n, 300n, 1n) && deq(300n, 1n, 20n, 1n, 15n, 1n), "physics", "isc/class-11"],
+  ["kinematics", "x = 3t^2 + 2t + 5: v(2) = 6 x 2 + 2 = 14, a = 6; A.B = 3 x 2 + 4 x (-1) = 2; z of AxB = 3 x (-1) - 4 x 2 = -11", () =>
+    adeq(12n, 1n, 2n, 1n, 14n, 1n) && adeq(6n, 1n, -4n, 1n, 2n, 1n) && sbeq(-3n, 1n, 8n, 1n, -11n, 1n), "physics", "isc/class-11"],
+  /* ISC11:laws-of-motion */
+  ["laws-of-motion", "20 N on 5 kg: a = 4, v = 12 after 3 s, s = 18 m; ball 0.2 kg at 20 m/s reverses: dp = 8 N s, F = 800 N; recoil 6/5 = 1.2 m/s", () =>
+    deq(20n, 1n, 5n, 1n, 4n, 1n) && meq(4n, 1n, 3n, 1n, 12n, 1n) && feq(4n * 9n, 2n, 18n, 1n) && meq(2n, 1n, 4n, 1n, 8n, 1n) && deq(8n, 1n, 1n, 100n, 800n, 1n) && meq(2n, 100n, 300n, 1n, 6n, 1n) && deq(6n, 1n, 5n, 1n, 12n, 10n), "physics", "isc/class-11"],
+  ["laws-of-motion", "10 kg block: limiting friction 0.4 x 100 = 40 N, kinetic 0.3 x 100 = 30 N, a = (50 - 30)/10 = 2 m/s2", () =>
+    meq(4n, 10n, 100n, 1n, 40n, 1n) && meq(3n, 10n, 100n, 1n, 30n, 1n) && deq(50n - 30n, 1n, 10n, 1n, 2n, 1n), "physics", "isc/class-11"],
+  ["laws-of-motion", "37 degree incline (0.6, 0.8): a = 10(0.6 - 0.5 x 0.8) = 2 m/s2", () =>
+    meq(5n, 10n, 8n, 10n, 4n, 10n) && sbeq(6n, 10n, 4n, 10n, 2n, 10n) && meq(10n, 1n, 2n, 10n, 2n, 1n), "physics", "isc/class-11"],
+  ["laws-of-motion", "car 1000 kg, 10 m/s, r = 50: a = 2, F = 2000 N; level curve v^2 = 0.5 x 20 x 10 = 100; banking tan = 100/200 = 1/2", () =>
+    deq(100n, 1n, 50n, 1n, 2n, 1n) && meq(1000n, 1n, 2n, 1n, 2000n, 1n) && meq(5n * 20n, 10n, 10n, 1n, 100n, 1n) && peq(10n, 1n, 2, 100n, 1n) && deq(100n, 1n, 200n, 1n, 1n, 2n), "physics", "isc/class-11"],
+  ["laws-of-motion", "vertical circle: T = 10 + 100/5 = 30 N; r = 2.5 gives top speed squared 25 so 5 m/s", () =>
+    adeq(10n, 1n, 20n, 1n, 30n, 1n) && deq(100n, 1n, 5n, 1n, 20n, 1n) && meq(10n, 1n, 25n, 10n, 25n, 1n) && peq(5n, 1n, 2, 25n, 1n), "physics", "isc/class-11"],
+  ["laws-of-motion", "ladder 5 m, base 3 m, top 4 m, W = 100 N: Nw x 4 = 150 so Nw = 37.5 N, mu = 0.375", () =>
+    peq(3n, 1n, 2, 9n, 1n) && adeq(9n, 1n, 16n, 1n, 25n, 1n) && meq(100n, 1n, 3n, 2n, 150n, 1n) && deq(150n, 1n, 4n, 1n, 375n, 10n) && deq(375n, 10n, 100n, 1n, 375n, 1000n), "physics", "isc/class-11"],
+  /* ISC11:work-energy-and-power */
+  ["work-energy-and-power", "10 N at 60 deg over 5 m gives 25 J; F = 3x from 0 to 4 m gives 24 J; 20 N over 10 m on 4 kg gives v = 10 m/s", () =>
+    meq(10n, 1n, 5n, 1n, 50n, 1n) && meq(50n, 1n, 1n, 2n, 25n, 1n) && feq(3n * 16n, 2n, 24n, 1n) && meq(20n, 1n, 10n, 1n, 200n, 1n) && deq(2n * 200n, 1n, 4n, 1n, 100n, 1n) && peq(10n, 1n, 2, 100n, 1n), "physics", "isc/class-11"],
+  ["work-energy-and-power", "spring k = 200: U at 0.1 m = 1 J; stretch 0.1 to 0.2 m takes 3 J", () =>
+    meq(200n, 2n, 1n, 100n, 1n, 1n) && meq(200n, 2n, 3n, 100n, 3n, 1n) && sbeq(4n, 100n, 1n, 100n, 3n, 100n), "physics", "isc/class-11"],
+  ["work-energy-and-power", "lift 100 kg x 10 x 20 m = 20000 J in 10 s is 2000 W; 20 kW at 10 m/s gives 2000 N; 1 kWh = 3.6e6 J; 1 g gives 9e13 J", () =>
+    prod3(100n, 10n, 20n, 20000n) && deq(20000n, 1n, 10n, 1n, 2000n, 1n) && deq(20000n, 1n, 10n, 1n, 2000n, 1n) && meq(1000n, 1n, 3600n, 1n, 36n * 10n ** 5n, 1n) && meq(1n, 1000n, 9n * 10n ** 16n, 1n, 9n * 10n ** 13n, 1n), "physics", "isc/class-11"],
+  ["work-energy-and-power", "dropped from 20 m: v^2 = 2 x 10 x 20 = 400 so 20 m/s; at 10 m U = K = 100 J out of 200 J", () =>
+    prod3(2n, 10n, 20n, 400n) && peq(20n, 1n, 2, 400n, 1n) && prod3(1n, 10n, 10n, 100n) && sbeq(200n, 1n, 100n, 1n, 100n, 1n), "physics", "isc/class-11"],
+  ["work-energy-and-power", "elastic: 2 kg at 6 m/s hits 1 kg: v1 = 2, v2 = 8, momentum 12 = 12, KE 36 = 36 J", () =>
+    meq(1n, 3n, 6n, 1n, 2n, 1n) && meq(4n, 3n, 6n, 1n, 8n, 1n) && adeq(4n, 1n, 8n, 1n, 12n, 1n) && adeq(4n, 1n, 32n, 1n, 36n, 1n) && feq(2n * 36n, 2n, 36n, 1n), "physics", "isc/class-11"],
+  ["work-energy-and-power", "3 kg at 4 m/s sticks to 1 kg: V = 3 m/s, KE 24 J to 18 J, loss 6 J; rebound 2.5 of 10 m gives e = 1/2", () =>
+    deq(12n, 1n, 4n, 1n, 3n, 1n) && feq(3n * 16n, 2n, 24n, 1n) && feq(4n * 9n, 2n, 18n, 1n) && sbeq(24n, 1n, 18n, 1n, 6n, 1n) && deq(25n, 10n, 10n, 1n, 1n, 4n) && peq(1n, 2n, 2, 1n, 4n), "physics", "isc/class-11"],
+  /* ISC11:system-of-particles-and-rotational-motion */
+  ["system-of-particles-and-rotational-motion", "centre of mass: 15/5 = 3 m; (4/6, 9/6) = (2/3, 3/2) for masses 1, 2, 3", () =>
+    feq(15n, 5n, 3n, 1n) && feq(4n, 6n, 2n, 3n) && feq(9n, 6n, 3n, 2n), "physics", "isc/class-11"],
+  ["system-of-particles-and-rotational-motion", "torque 0.5 x 10 = 5 N m, 2.5 N m at 30 deg; disc I = 0.5 x 4 x 0.25 = 0.5, alpha = 2/0.5 = 4", () =>
+    meq(5n, 10n, 10n, 1n, 5n, 1n) && meq(5n, 1n, 1n, 2n, 5n, 2n) && meq(1n, 2n, 4n, 1n, 2n, 1n) && meq(2n, 1n, 1n, 4n, 1n, 2n) && deq(2n, 1n, 1n, 2n, 4n, 1n), "physics", "isc/class-11"],
+  ["system-of-particles-and-rotational-motion", "skater: 4 x 2 / 2 = 4 rad/s; KE 8 J to 16 J", () =>
+    deq(8n, 1n, 2n, 1n, 4n, 1n) && feq(4n * 4n, 2n, 8n, 1n) && feq(2n * 16n, 2n, 16n, 1n), "physics", "isc/class-11"],
+  ["system-of-particles-and-rotational-motion", "rod 3 kg, 2 m: I_cm = 1, end = 1 + 3 = 4 = ML^2/3", () =>
+    feq(3n * 4n, 12n, 1n, 1n) && adeq(1n, 1n, 3n, 1n, 4n, 1n) && feq(3n * 4n, 3n, 4n, 1n), "physics", "isc/class-11"],
+  ["system-of-particles-and-rotational-motion", "ring 2 kg, 0.5 m: I = 0.5, diameter 0.25, k = sqrt(0.25) = 0.5 m", () =>
+    meq(2n, 1n, 25n, 100n, 1n, 2n) && meq(1n, 2n, 1n, 2n, 1n, 4n) && deq(1n, 2n, 2n, 1n, 1n, 4n) && peq(1n, 2n, 2, 1n, 4n), "physics", "isc/class-11"],
+  ["system-of-particles-and-rotational-motion", "flywheel I = 2, w = 10: KE 100 J, L = 20; ladder W = 200 N: Nw = 300/4 = 75 N, mu = 75/200 = 0.375", () =>
+    feq(2n * 100n, 2n, 100n, 1n) && meq(2n, 1n, 10n, 1n, 20n, 1n) && meq(200n, 1n, 3n, 2n, 300n, 1n) && deq(300n, 1n, 4n, 1n, 75n, 1n) && deq(75n, 1n, 200n, 1n, 3n, 8n), "physics", "isc/class-11"],
+  /* ISC11:gravitation */
+  ["gravitation", "G m1 m2 / r^2 = 6.67e-11 x 200 = 1.334e-8 N; g at height R is 9.8/4 = 2.45; at depth R/2 is 4.9", () =>
+    meq(667n, 10n ** 13n, 200n, 1n, 1334n, 10n ** 11n) && deq(98n, 10n, 4n, 1n, 245n, 100n) && meq(98n, 10n, 1n, 2n, 49n, 10n), "physics", "isc/class-11"],
+  ["gravitation", "gR = 9.8 x 6.4e6 = 6.272e7; 2gR = 1.2544e8 = 11200^2; 7910^2 < gR < 7920^2 so v_o is about 7.92 km/s", () =>
+    meq(98n, 10n, 64n * 10n ** 5n, 1n, 6272n * 10n ** 4n, 1n) && meq(2n, 1n, 6272n * 10n ** 4n, 1n, 12544n * 10n ** 4n, 1n) && peq(11200n, 1n, 2, 12544n * 10n ** 4n, 1n) && (7910n * 7910n < 6272n * 10n ** 4n) && (7920n * 7920n > 6272n * 10n ** 4n), "physics", "isc/class-11"],
+  ["gravitation", "radius R/2 and mass M/8 give g/2; 60 kg at g/6 weighs 98 N", () =>
+    deq(1n, 8n, 1n, 4n, 1n, 2n) && deq(588n, 1n, 6n, 1n, 98n, 1n) && meq(60n, 1n, 98n, 10n, 588n, 1n), "physics", "isc/class-11"],
+  ["gravitation", "orbit radius 4 times: T^2 = 64 so 8 years; speed ratio 1/sqrt(4) = 1/2", () =>
+    peq(4n, 1n, 3, 64n, 1n) && peq(8n, 1n, 2, 64n, 1n) && peq(1n, 2n, 2, 1n, 4n), "physics", "isc/class-11"],
+  ["gravitation", "mgh = 2 x 9.8 x 10 = 196 J; satellite K = 1000 J, U = -2000 J, E = -1000 J", () =>
+    meq(196n, 10n, 10n, 1n, 196n, 1n) && meq(2n, 1n, 98n, 10n, 196n, 10n) && adeq(1000n, 1n, -2000n, 1n, -1000n, 1n), "physics", "isc/class-11"],
+  /* ISC11:properties-of-bulk-matter */
+  ["properties-of-bulk-matter", "wire 2 m, 1 mm2, 100 N, Y = 2e11: extension 1 mm; strain energy 0.05 J; B = 1e7 / 1e-3 = 1e10; lift 100 N x 100 = 1e4 N", () =>
+    deq(200n, 1n, 2n * 10n ** 5n, 1n, 1n, 1000n) && meq(1n, 2n, 100n, 1n, 50n, 1n) && feq(50n, 1000n, 5n, 100n) && deq(10n ** 7n, 1n, 1n, 1000n, 10n ** 10n, 1n) && meq(100n, 1n, 100n, 1n, 10n ** 4n, 1n), "physics", "isc/class-11"],
+  ["properties-of-bulk-matter", "2 kg, 5e-4 m3 in water: buoyant 5 N, apparent weight 15 N, density 4000; terminal velocity 0.018/0.09 = 0.2 m/s", () =>
+    meq(5n, 10000n, 10000n, 1n, 5n, 1n) && sbeq(20n, 1n, 5n, 1n, 15n, 1n) && deq(2n, 1n, 5n, 10000n, 4000n, 1n) && meq(2n, 10n ** 6n, 9000n, 1n, 18n, 1000n) && deq(18n, 1000n, 9n, 100n, 1n, 5n), "physics", "isc/class-11"],
+  ["properties-of-bulk-matter", "pipe 4 cm2 to 1 cm2: v2 = 4 m/s, dP = 500 x 15 = 7500 Pa; efflux 2 x 10 x 5 = 100 so 10 m/s; Re = 1000 x 0.1 x 0.01 / 0.001 = 1000", () =>
+    deq(4n, 1n, 1n, 1n, 4n, 1n) && sbeq(16n, 1n, 1n, 1n, 15n, 1n) && meq(500n, 1n, 15n, 1n, 7500n, 1n) && prod3(2n, 10n, 5n, 100n) && peq(10n, 1n, 2, 100n, 1n) && meq(1000n, 1n, 1n, 10n, 100n, 1n) && meq(100n, 1n, 1n, 100n, 1n, 1n) && deq(1n, 1n, 1n, 1000n, 1000n, 1n), "physics", "isc/class-11"],
+  ["properties-of-bulk-matter", "capillary 0.5 mm, T = 0.07: h = 0.14/5 = 0.028 m; bubble 4 x 0.03 / 0.01 = 12 Pa; film work 0.03 x 2 x 0.1 x 0.02 = 1.2e-4 J", () =>
+    deq(14n, 100n, 5n, 1n, 28n, 1000n) && deq(12n, 100n, 1n, 100n, 12n, 1n) && meq(3n, 100n, 2n, 1n, 6n, 100n) && meq(6n, 100n, 1n, 10n, 6n, 1000n) && meq(6n, 1000n, 2n, 100n, 12n, 100000n), "physics", "isc/class-11"],
+  /* ISC11:heat-and-thermodynamics */
+  ["heat-and-thermodynamics", "37 C = 1.8 x 37 + 32 = 98.6 F; -40 gives equal scales; ice 0.05 kg x 3.36e5 = 16800 J; water 2 x 4200 x 10 = 84000 J", () =>
+    adeq(18n * 37n, 10n, 32n, 1n, 986n, 10n) && adeq(18n * -40n, 10n, 32n, 1n, -40n, 1n) && meq(5n, 100n, 336n * 10n ** 3n, 1n, 16800n, 1n) && prod3(2n, 4200n, 10n, 84000n), "physics", "isc/class-11"],
+  ["heat-and-thermodynamics", "mixing 200 g at 80 C and 300 g at 30 C: (16000 + 9000)/500 = 50 C; rod: 1.2e-5 x 1 x 100 = 1.2e-3 m, gamma = 3.6e-5", () =>
+    deq(200n * 80n + 300n * 30n, 1n, 500n, 1n, 50n, 1n) && meq(12n, 10n ** 6n, 100n, 1n, 12n, 10n ** 4n) && meq(3n, 1n, 12n, 10n ** 6n, 36n, 10n ** 6n), "physics", "isc/class-11"],
+  ["heat-and-thermodynamics", "dU = 200 - 150 = 50 J; isobaric W = 1e5 x 2e-3 = 200 J; Cp = 20.8 + 8.3 = 29.1, gamma = 29.1/20.8 lies between 1.39 and 1.41", () =>
+    sbeq(200n, 1n, 150n, 1n, 50n, 1n) && meq(10n ** 5n, 1n, 2n, 1000n, 200n, 1n) && adeq(208n, 10n, 83n, 10n, 291n, 10n) && (291n * 100n > 139n * 208n) && (291n * 100n < 141n * 208n), "physics", "isc/class-11"],
+  ["heat-and-thermodynamics", "Carnot 500 K and 300 K: 1 - 300/500 = 2/5; W = 400 J; Q2 = 600 J; refrigerator 270/(300 - 270) = 9", () =>
+    sbeq(1n, 1n, 300n, 500n, 2n, 5n) && meq(2n, 5n, 1000n, 1n, 400n, 1n) && sbeq(1000n, 1n, 400n, 1n, 600n, 1n) && deq(270n, 1n, 30n, 1n, 9n, 1n), "physics", "isc/class-11"],
+  ["heat-and-thermodynamics", "conduction 400 x 1e-4 x 100 / 0.5 = 8 W; doubling T gives 2^4 = 16; Wien 2.9e-3 / 5e-7 = 5800 K", () =>
+    deq(400n * 100n, 10n ** 4n, 1n, 2n, 8n, 1n) && peq(2n, 1n, 4, 16n, 1n) && deq(29n, 10n ** 4n, 5n, 10n ** 7n, 5800n, 1n), "physics", "isc/class-11"],
+  /* ISC11:kinetic-theory-of-gases */
+  ["kinetic-theory-of-gases", "P = nRT/V = 2 x 8.3 x 300 / 0.01 = 498000 Pa; mean KE (3/2) x 1.38e-23 x 300 = 6.21e-21 J; U = 1.5 x 8.3 x 300 = 3735 J", () =>
+    deq(2n * 83n * 300n, 10n, 1n, 100n, 498000n, 1n) && meq(3n, 2n, 138n * 300n, 100n, 621n, 1n) && meq(3n, 2n, 83n * 300n, 10n, 3735n, 1n), "physics", "isc/class-11"],
+  ["kinetic-theory-of-gases", "v_rms^2 = 3 x 8.3 x 300 / 0.032 = 233437.5 lies between 483^2 and 484^2; 4x temperature gives 2x speed", () =>
+    (7470n * 1000n > 483n * 483n * 32n) && (7470n * 1000n < 484n * 484n * 32n) && peq(2n, 1n, 2, 4n, 1n), "physics", "isc/class-11"],
+  ["kinetic-theory-of-gases", "Dalton: 2/5 x 5 = 2 atm and 3/5 x 5 = 3 atm; Graham: sqrt(32/2) = 4", () =>
+    meq(2n, 5n, 5n, 1n, 2n, 1n) && meq(3n, 5n, 5n, 1n, 3n, 1n) && peq(4n, 1n, 2, 16n, 1n), "physics", "isc/class-11"],
+  ["kinetic-theory-of-gases", "diatomic gamma = (7/2)/(5/2) = 7/5; Q = 2 x 2.5 x 8.3 x 10 = 415 J; mixture gamma = 6R/4R = 3/2", () =>
+    deq(7n, 2n, 5n, 2n, 7n, 5n) && feq(2n * 5n * 83n * 10n, 2n * 10n, 415n, 1n) && deq(6n, 1n, 4n, 1n, 3n, 2n), "physics", "isc/class-11"],
+  /* ISC11:oscillations */
+  ["oscillations", "k/m = 200/0.5 = 400 = 20^2; v_max = 0.05 x 20 = 1 m/s; a_max = 0.05 x 400 = 20 m/s^2", () =>
+    deq(200n, 1n, 1n, 2n, 400n, 1n) && peq(20n, 1n, 2, 400n, 1n) && meq(5n, 100n, 20n, 1n, 1n, 1n) && meq(5n, 100n, 400n, 1n, 20n, 1n), "physics", "isc/class-11"],
+  ["oscillations", "E = 1/2 x 200 x 0.05^2 = 0.25 J; at A/2 the potential energy is 1/4 and kinetic 3/4 of E", () =>
+    meq(1n, 2n, 200n * 25n, 10000n, 1n, 4n) && peq(1n, 2n, 2, 1n, 4n) && sbeq(1n, 1n, 1n, 4n, 3n, 4n), "physics", "isc/class-11"],
+  ["oscillations", "parallel 100 + 300 = 400 N/m; series 100 x 300 / 400 = 75 N/m; 4x length gives 2x period", () =>
+    adeq(100n, 1n, 300n, 1n, 400n, 1n) && deq(100n * 300n, 1n, 400n, 1n, 75n, 1n) && peq(2n, 1n, 2, 4n, 1n), "physics", "isc/class-11"],
+  ["oscillations", "second's pendulum L = 9.8 x 4 / (4 x 9.8696) lies between 0.99 and 1 m; sqrt(0.01 - 0.0036) = 0.08 (0.08^2 = 0.0064); sin(pi/6) = 1/2 gives x = 0.05 m", () =>
+    (980000n * 100n > 99n * 986960n) && (980000n < 986960n) && sbeq(1n, 100n, 36n, 10000n, 64n, 10000n) && peq(8n, 100n, 2, 64n, 10000n) && meq(1n, 10n, 1n, 2n, 1n, 20n), "physics", "isc/class-11"],
+  /* ISC11:waves */
+  ["waves", "v = 500 x 0.68 = 340 m/s; lambda = 340/1000 = 0.34 m; wave y = 0.05 sin(10 pi t - 2 pi x): v = 10/2 = 5", () =>
+    meq(500n, 1n, 68n, 100n, 340n, 1n) && deq(340n, 1n, 1000n, 1n, 34n, 100n) && deq(10n, 1n, 2n, 1n, 5n, 1n), "physics", "isc/class-11"],
+  ["waves", "string v = sqrt(100/0.01) = 100 m/s; fundamental 100/(2 x 0.5) = 100 Hz; open pipe 340/1.7 = 200 Hz; closed pipe 340/3.4 = 100 Hz", () =>
+    deq(100n, 1n, 1n, 100n, 10000n, 1n) && peq(100n, 1n, 2, 10000n, 1n) && deq(100n, 1n, 2n, 2n, 100n, 1n) && deq(340n, 1n, 2n * 85n, 100n, 200n, 1n) && deq(340n, 1n, 4n * 85n, 100n, 100n, 1n), "physics", "isc/class-11"],
+  ["waves", "beats 260 - 256 = 4; Doppler 400 x 340/320 = 425 Hz approaching; 400 x 340/400 = 340 Hz receding", () =>
+    sbeq(260n, 1n, 256n, 1n, 4n, 1n) && meq(400n, 1n, 340n, 320n, 425n, 1n) && meq(400n, 1n, 340n, 400n, 340n, 1n), "physics", "isc/class-11"],
+  ["waves", "Laplace: 1.4e5/1.2 = 116667 lies between 341^2 and 342^2; Newton: 1e5/1.2 = 83333 lies between 288^2 and 289^2", () =>
+    (1400000n > 341n * 341n * 12n) && (1400000n < 342n * 342n * 12n) && (1000000n > 288n * 288n * 12n) && (1000000n < 289n * 289n * 12n), "physics", "isc/class-11"],
 ];
 
 /* ---------- run ---------- */
 
 const base = process.argv[2] ? path.dirname(process.argv[2]) : path.join(process.cwd(), "content", "icse", "class-9");
+// cls is a class directory under the same board ("class-10"), or "board/class" ("isc/class-11").
 const rootFor = (subject, cls) =>
-  cls ? path.join(path.dirname(base), cls, subject) : path.join(base, subject);
+  !cls
+    ? path.join(base, subject)
+    : cls.includes("/")
+      ? path.join(path.dirname(path.dirname(base)), cls, subject)
+      : path.join(path.dirname(base), cls, subject);
 let pass = 0;
 const failures = [];
 

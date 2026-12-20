@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 1,
+  "id": "isc-11-phy-bulk-matter",
+  "title": "Properties of Bulk Matter",
+  "kind": "physics",
+  "tagline": "Elasticity, fluids, viscosity, Bernoulli's theorem and surface tension",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ISC Class XI Physics, following the unit headings and sub-topics of the CISCE ISC Physics syllabus as reproduced by Oswal Publishers for 2026-27; the cisce.org PDF itself was not read for this class. Every numerical result in this chapter was independently recomputed by scripts/verify-math.mjs. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "This chapter covers elasticity, with Hooke's law, Young's modulus, the bulk modulus, the modulus of rigidity, Poisson's ratio and the strain energy; the pressure in fluids, Pascal's law and Archimedes' principle; viscosity with Stokes' law and the terminal velocity, streamline and turbulent flow, the Reynolds number and Poiseuille's formula; the equation of continuity and Bernoulli's theorem with its applications; and the surface tension, the surface energy, the angle of contact, the excess pressure and the capillary rise.",
+    "facts": [
+      {
+        "label": "Unit",
+        "value": "Properties of Bulk Matter, part of the 20 marks of units 7 to 9"
+      },
+      {
+        "label": "Young's modulus",
+        "value": "Y = (F/A) divided by (ΔL/L)"
+      },
+      {
+        "label": "Bernoulli's theorem",
+        "value": "P + ½ρv² + ρgh = constant"
+      },
+      {
+        "label": "Capillary rise",
+        "value": "h = 2T cos θ divided by (rρg)"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "elasticity",
+      "title": "Elasticity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stress is the restoring force per unit area and strain is the fractional change in the dimension. Within the elastic limit, stress is proportional to strain (Hooke's law). The moduli are Young's modulus Y = (F/A)/(ΔL/L), the bulk modulus B = −ΔP/(ΔV/V) and the modulus of rigidity S = (F/A)/θ. Poisson's ratio is the lateral strain divided by the longitudinal strain. The strain energy per unit volume is ½ × stress × strain. Searle's method for Young's modulus is a demonstration experiment."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The elongation is ΔL = FL/(AY).",
+            "The area under the stress-strain graph is the energy per unit volume.",
+            "A wire of a smaller radius extends more for the same load."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the extension of a 2 m steel wire (1 mm², Y = 2 × 10¹¹) under 100 N.",
+              "note": "ΔL = 1 mm and the energy stored is 0.05 J."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fluids",
+      "title": "Fluids at rest and in motion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The pressure at a depth h is P = P_a + ρgh. Pascal's law is used in the hydraulic lift and the brake. By Archimedes' principle the buoyant force equals the weight of the fluid displaced, and a body floats when it displaces a weight of liquid equal to its own. Viscous force F = ηA dv/dx, with η in N s per m² or poise. Stokes' law F = 6πηrv gives the terminal velocity v_t = 2r²(ρ − σ)g/9η. The flow is streamline for Re less than 1000 and turbulent for Re above 2000. Poiseuille's formula is V/t = πPr⁴/8ηl. The continuity equation A v = constant, and Bernoulli's theorem P + ½ρv² + ρgh = constant, explain the venturimeter, the atomiser, the Magnus effect and dynamic lift."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The speed of efflux is √(2gh).",
+            "The viscosity of a liquid decreases and that of a gas increases with the temperature."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "A pipe narrows from 4 cm² to 1 cm² with v₁ = 1 m/s. Find v₂ and the fall in pressure.",
+              "note": "v₂ = 4 m/s and P₁ − P₂ = 7500 Pa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surface",
+      "title": "Surface tension",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Surface tension T is the force per unit length in the surface, and also the surface energy per unit area. The angle of contact is less than 90° for a liquid which wets the surface and more than 90° for mercury. The excess pressure is 2T/R in a drop and 4T/R in a soap bubble. In a capillary tube the liquid rises to h = 2T cos θ/(rρg)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "A narrower tube gives a greater rise of the liquid.",
+            "A soap film has two surfaces."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "text": "Find the rise of water in a capillary of radius 0.5 mm with T = 0.07 N/m.",
+              "note": "h = 2.8 cm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hooke's law: stress is proportional to strain within the elastic limit; the energy per unit volume is ½ × stress × strain.",
+    "The pressure at a depth h is P_a + ρgh; Pascal's law gives the hydraulic lift.",
+    "F = ηA dv/dx; Stokes' law F = 6πηrv; v_t = 2r²(ρ − σ)g/9η.",
+    "A₁v₁ = A₂v₂ and P + ½ρv² + ρgh is constant along a streamline.",
+    "Excess pressure is 2T/R in a drop and 4T/R in a soap bubble; h = 2T cos θ/(rρg)."
+  ],
+  "examFocus": [
+    "Write the units of every quantity and convert mm², cm and the diameters to the SI units before substituting.",
+    "Derive Bernoulli's equation and the excess pressure in the drop and the bubble in full.",
+    "State the limitations of Bernoulli's theorem: it needs a steady, non-viscous, incompressible flow.",
+    "Searle's method, the capillary rise experiment and the viscosity experiment are demonstration experiments."
+  ],
+  "vocabulary": [
+    {
+      "word": "Stress",
+      "meaning": "The restoring force per unit area."
+    },
+    {
+      "word": "Strain",
+      "meaning": "The fractional change in a dimension."
+    },
+    {
+      "word": "Terminal velocity",
+      "meaning": "The constant velocity of a body falling in a fluid when the net force on it is zero."
+    },
+    {
+      "word": "Surface tension",
+      "meaning": "The force per unit length on a line in the surface of a liquid."
+    },
+    {
+      "word": "Reynolds number",
+      "meaning": "A pure number which decides whether a flow is streamline or turbulent."
+    }
+  ],
+  "questions": [
+    {
+      "id": "isc-11-phy-q-bm-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Hooke's law states that within the elastic limit:",
+      "options": [
+        "stress is proportional to strain",
+        "stress is inversely proportional to strain",
+        "strain is independent of stress",
+        "stress is proportional to the square of the strain"
+      ],
+      "correctIndex": 0,
+      "answer": "stress is proportional to strain",
+      "explanation": "For small deformations the stress is directly proportional to the strain, and the ratio is a constant, the modulus of elasticity of the material.",
+      "commonMistake": "Choosing the inverse relation, as a larger stress produces a larger strain and not a smaller one."
+    },
+    {
+      "id": "isc-11-phy-q-bm-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The SI unit of the coefficient of viscosity is:",
+      "options": [
+        "N per m",
+        "N s per m squared",
+        "N per m squared",
+        "N m per s"
+      ],
+      "correctIndex": 1,
+      "answer": "N s per m squared",
+      "explanation": "From F = ηA dv/dx, η = F/(A dv/dx), whose unit is N per m² × s = N s per m², which is the same as the pascal second. The CGS unit is the poise.",
+      "commonMistake": "Choosing N per m squared, which is the unit of pressure."
+    },
+    {
+      "id": "isc-11-phy-q-bm-03",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A wire is stretched by a force F. A second wire of the same material and length, but of half the radius, is stretched by the same force. Compared with the first wire, the extension of the second is:",
+      "options": [
+        "half",
+        "the same",
+        "four times",
+        "double"
+      ],
+      "correctIndex": 2,
+      "answer": "four times",
+      "explanation": "ΔL = FL/(AY) and A ∝ r². With half the radius the area is one quarter, so the extension is four times, for the same force, length and material.",
+      "commonMistake": "Choosing double, which would be for the halved area as if A ∝ r."
+    },
+    {
+      "id": "isc-11-phy-q-bm-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Water flows through a horizontal pipe whose cross-section narrows. In the narrow part, the speed of the water and its pressure are respectively:",
+      "options": [
+        "greater and lower",
+        "greater and greater",
+        "lower and lower",
+        "lower and greater"
+      ],
+      "correctIndex": 0,
+      "answer": "greater and lower",
+      "explanation": "By the equation of continuity A v is constant, so the speed is greater in the narrow part. By Bernoulli's theorem, as the speed increases the pressure falls for a horizontal flow.",
+      "commonMistake": "Choosing greater and greater, as if a higher speed gave a higher pressure."
+    },
+    {
+      "id": "isc-11-phy-q-bm-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The excess pressure inside a soap bubble of radius r and surface tension T in air is:",
+      "options": [
+        "2T divided by r",
+        "4T divided by r",
+        "T divided by 2r",
+        "T divided by r"
+      ],
+      "correctIndex": 1,
+      "answer": "4T divided by r",
+      "explanation": "A soap bubble has two free surfaces, inside and outside, so the excess pressure is 2 × (2T/r) = 4T/r. For a liquid drop with one surface it is 2T/r.",
+      "commonMistake": "Choosing 2T divided by r, which is the value for a drop with one free surface."
+    },
+    {
+      "id": "isc-11-phy-q-bm-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A liquid rises in a capillary tube when the angle of contact is:",
+      "options": [
+        "greater than 90 degrees",
+        "less than 90 degrees",
+        "equal to 90 degrees",
+        "equal to 180 degrees"
+      ],
+      "correctIndex": 1,
+      "answer": "less than 90 degrees",
+      "explanation": "For an angle of contact less than 90° the liquid wets the glass, the meniscus is concave and the liquid rises, h = 2T cos θ/(rρg). For an angle greater than 90°, as for mercury, the liquid is depressed.",
+      "commonMistake": "Choosing greater than 90°, which is for the liquids like mercury which are depressed."
+    },
+    {
+      "id": "isc-11-phy-q-bm-07",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The terminal velocity of a small sphere falling in a viscous liquid is proportional to:",
+      "options": [
+        "the radius of the sphere",
+        "the square of the radius of the sphere",
+        "the cube of the radius",
+        "the inverse of the radius"
+      ],
+      "correctIndex": 1,
+      "answer": "the square of the radius of the sphere",
+      "explanation": "v_t = 2r²(ρ − σ)g/(9η), so it is proportional to r². A larger sphere falls faster in the same liquid.",
+      "commonMistake": "Choosing the radius, forgetting that the weight is proportional to r³ and the drag to r."
+    },
+    {
+      "id": "isc-11-phy-q-bm-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The ratio of the lateral strain to the longitudinal strain of a stretched wire is called the ______ ratio.",
+      "answer": "Poisson's",
+      "explanation": "σ = (Δd/d)/(ΔL/L). It is a pure number, positive for most of the common materials, and lies between 0 and 0.5.",
+      "commonMistake": "Writing Young's, which is the ratio of the stress to the strain."
+    },
+    {
+      "id": "isc-11-phy-q-bm-09",
+      "type": "fill-blank",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Pascal's law states that the pressure applied to an enclosed fluid is ______ undiminished to every part of the fluid and to the walls of the container.",
+      "answer": "transmitted",
+      "explanation": "This is used in the hydraulic lift and in the hydraulic brakes, where a small force on a small piston gives a large force on a large piston.",
+      "commonMistake": "Writing reduced."
+    },
+    {
+      "id": "isc-11-phy-q-bm-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define stress and strain. Name the three types of strain with the corresponding moduli of elasticity.",
+      "answer": "Stress is the restoring force per unit area set up in a deformed body, F/A, in N per m². Strain is the fractional change in the dimension: ΔL/L for the longitudinal strain, ΔV/V for the volume strain, and the angle θ of the shear for the shearing strain, which has no unit. The corresponding moduli: Young's modulus Y = (F/A)/(ΔL/L); bulk modulus B = −ΔP/(ΔV/V); modulus of rigidity (shear modulus) S = (F/A)/θ.",
+      "explanation": "The moduli have the same unit as the stress.",
+      "commonMistake": "Giving the unit of strain as N per m squared."
+    },
+    {
+      "id": "isc-11-phy-q-bm-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Hooke's law. Draw and explain the stress-strain graph of a metallic wire, marking the elastic limit, the yield point and the breaking point.",
+      "answer": "Within the elastic limit the stress is proportional to the strain. In the graph, the part OA is a straight line, the region of Hooke's law, whose slope is Young's modulus. Beyond A, up to the elastic limit B, the strain is still elastic but not proportional; if the load is removed the wire returns to its original length. Beyond B the wire is permanently deformed; at the yield point C the strain increases rapidly with little increase in the stress, and the wire shows plastic flow. The stress is greatest at D, the ultimate tensile strength, and at the breaking point E the wire fractures.",
+      "explanation": "The wire is no longer elastic beyond the elastic limit.",
+      "commonMistake": "Taking the breaking point as the point of the greatest stress."
+    },
+    {
+      "id": "isc-11-phy-q-bm-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define the Poisson's ratio. State the limiting values. Write the expression for the elastic potential energy per unit volume of a stretched wire.",
+      "answer": "Poisson's ratio is the ratio of the lateral strain to the longitudinal strain, σ = (Δd/d)/(ΔL/L); the theoretical limits are −1 and 0.5, and for most materials it is between 0 and 0.5. The strain energy stored per unit volume is u = ½ × stress × strain = ½Y (strain)² = (stress)²/(2Y), which is the area under the stress-strain graph.",
+      "explanation": "The energy stored in the whole wire is the energy per unit volume multiplied by its volume.",
+      "commonMistake": "Omitting the factor ½."
+    },
+    {
+      "id": "isc-11-phy-q-bm-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Archimedes' principle. State the law of floatation and the condition for a body to float or sink.",
+      "answer": "When a body is wholly or partly immersed in a fluid, it experiences an upward force, the buoyant force, equal to the weight of the fluid displaced. A body floats if the weight of the fluid it displaces equals its own weight, so a floating body displaces a weight of liquid equal to its own weight. It floats if its average density is less than that of the liquid, and sinks if it is greater; it is in neutral equilibrium if they are equal. Its apparent weight in a liquid is the weight minus the buoyant force.",
+      "explanation": "The buoyant force depends on the volume immersed and the density of the liquid.",
+      "commonMistake": "Saying that the buoyant force depends on the density of the body."
+    },
+    {
+      "id": "isc-11-phy-q-bm-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Define viscosity and write Newton's formula for the viscous force. State the units of the coefficient of viscosity.",
+      "answer": "Viscosity is the property of a fluid by which it opposes the relative motion between its layers. For two layers at a distance dx with the velocity gradient dv/dx, the viscous force is F = ηA dv/dx, where A is the area of the layer and η is the coefficient of viscosity. The SI unit is N s per m² (the pascal second) and the CGS unit is the poise, 1 poise = 0.1 N s per m². The viscosity of the liquids decreases as the temperature rises, and that of the gases increases.",
+      "explanation": "The viscous force acts to reduce the relative velocity of the layers.",
+      "commonMistake": "Saying that the viscosity of a liquid increases with the temperature."
+    },
+    {
+      "id": "isc-11-phy-q-bm-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State Stokes' law. Explain what is meant by the terminal velocity and write the expression for it.",
+      "answer": "The viscous drag on a small sphere of radius r moving with the speed v in a fluid of coefficient of viscosity η is F = 6πηrv. A sphere falling in a fluid is acted on by its weight downward and by the buoyant force and the drag upward. As the speed increases, the drag increases until the net force is zero; the sphere then falls with a constant speed, the terminal velocity, v_t = 2r²(ρ − σ)g/(9η), where ρ and σ are the densities of the sphere and of the fluid.",
+      "explanation": "At the terminal velocity, the weight equals the sum of the buoyant force and the drag.",
+      "commonMistake": "Saying that the sphere has no force acting on it at the terminal velocity."
+    },
+    {
+      "id": "isc-11-phy-q-bm-16",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between the streamline flow and the turbulent flow. State the significance of the Reynolds number.",
+      "answer": "In the streamline (laminar) flow, each particle follows the path of the particle before it, with a velocity which is steady at each point, so the layers slide smoothly; in the turbulent flow the motion is irregular, with eddies. The Reynolds number Re = ρvD/η, a pure number, decides the nature of the flow: for Re less than about 1000 the flow is streamline, for Re above about 2000 it is turbulent and between them it is unstable. A larger viscosity decreases Re and favours the streamline flow.",
+      "explanation": "The Reynolds number is the ratio of the inertial force to the viscous force.",
+      "commonMistake": "Saying that the Reynolds number has a unit."
+    },
+    {
+      "id": "isc-11-phy-q-bm-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "Explain the determination of Young's modulus of a wire by Searle's method (demonstration). Derive the expression for the extension of a wire under a load and the strain energy stored.",
+      "answer": "In Searle's apparatus two identical wires, a reference wire and an experimental wire, are hung from a rigid support. The reference wire carries a constant weight to keep it straight and eliminates the effect of changes in temperature and the sagging of the support. The experimental wire is loaded in steps with the load M, and the extension is read by a spirit level with a micrometer screw. For a wire of the length L and the radius r, with the load Mg, Y = (F/A)/(ΔL/L) = MgL/(πr²ΔL). The graph of the load against the extension is a straight line within the elastic limit and the slope gives F/ΔL. The extension is ΔL = FL/(AY). The work done in the stretching is the area under the force-extension graph, W = ½FΔL = ½ × (F/A)(ΔL/L) × AL = ½ × stress × strain × volume, which is stored as the strain energy.",
+      "explanation": "The use of a reference wire cancels the common changes of temperature.",
+      "commonMistake": "Using the diameter of the wire in place of the radius in the area."
+    },
+    {
+      "id": "isc-11-phy-q-bm-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "State Pascal's law and explain the working of a hydraulic lift. Obtain the pressure at the depth h below the surface of a liquid and explain the working of a hydraulic brake.",
+      "answer": "Pascal's law: the pressure applied to an enclosed fluid is transmitted undiminished to every part of the fluid and to the walls. In a hydraulic lift, a small piston of area a and a large piston of area A are connected by a liquid. A force f on the small piston gives the pressure f/a, which is transmitted to the large piston, so the force on it is F = f × A/a, a large force from a small one; the work is conserved, as the small piston moves through a larger distance. For the pressure at a depth h, consider a vertical column of the area A of the liquid of density ρ: the weight of the column is ρAhg, so the pressure is P = P_a + ρgh, with P_a the atmospheric pressure. In a hydraulic brake, the force of the foot on the pedal piston is transmitted through the brake fluid to the pistons at the wheels, which press the brake shoes against the drums with a larger force on all the four wheels equally.",
+      "explanation": "A larger force is obtained but not a gain of energy.",
+      "commonMistake": "Saying that the hydraulic lift gives a gain in work."
+    },
+    {
+      "id": "isc-11-phy-q-bm-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 5,
+      "origin": "practice",
+      "prompt": "State the equation of continuity and Bernoulli's theorem. Derive Bernoulli's equation for the streamline flow of an ideal fluid. Describe the working of the venturimeter and the atomiser.",
+      "answer": "Equation of continuity: for an incompressible fluid in a streamline flow, A₁v₁ = A₂v₂, so the speed is greater where the pipe is narrower. Bernoulli's theorem: for the steady, non-viscous, incompressible flow, P + ½ρv² + ρgh is constant along a streamline. Derivation: for the fluid between two sections of the pipe at the heights h₁ and h₂, the work done by the pressure forces in moving a small volume V is (P₁ − P₂)V; this equals the change in the kinetic and the potential energy, ½ρV(v₂² − v₁²) + ρVg(h₂ − h₁). So P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂. In a venturimeter, the pressure is lower at the narrow throat, P₁ − P₂ = ½ρ(v₂² − v₁²), and the difference in the levels of the liquid in the two tubes gives the speed of the flow. In an atomiser, the air blown at a high speed over the top of a vertical tube dipped in the liquid reduces the pressure there, and the liquid rises up the tube and is sprayed out.",
+      "explanation": "In a horizontal pipe the pressure is lower where the speed is higher.",
+      "commonMistake": "Using the formula for a fluid with viscosity as if it had no friction losses."
+    },
+    {
+      "id": "isc-11-phy-q-bm-20",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain the Magnus effect and the dynamic lift on the wing of an aeroplane using Bernoulli's principle. Derive the speed of efflux of a liquid from a hole at a depth h.",
+      "answer": "A spinning ball in the air drags the air round with it, so on one side the speed of the air relative to the ball is greater and on the other side it is smaller; by Bernoulli's theorem the pressure is lower on the side of the greater speed, so a force acts sideways on the ball and it curves; this is the Magnus effect, as for a spinning cricket or tennis ball. The wing of an aeroplane is shaped so that the air above it moves faster than the air below; the pressure above is lower, giving an upward force, the dynamic lift. For the efflux from a hole at the depth h below the open surface of a tank, the pressure at the surface and at the hole is atmospheric and the speed at the surface is negligible, so ρgh = ½ρv², and v = √(2gh), which is Torricelli's law, the speed gained by a body falling freely through h.",
+      "explanation": "The ball curves towards the side of the lower pressure.",
+      "commonMistake": "Using the speed at the surface of the liquid as equal to that at the hole."
+    },
+    {
+      "id": "isc-11-phy-q-bm-21",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Define the surface tension, the surface energy and the angle of contact. Derive the expression for the excess pressure inside a liquid drop and a soap bubble, and the expression for the height of the rise of a liquid in a capillary tube.",
+      "answer": "Surface tension T is the force per unit length acting on a line drawn on the surface, perpendicular to it, in N per m; it is also the surface energy per unit area, in J per m². The angle of contact is the angle between the tangent to the liquid surface at the point of contact and the solid surface, measured inside the liquid. For a spherical drop of radius R, if the radius increases by dR the work done is (P_i − P_o) 4πR² dR = T × (the increase of the surface area) = T × 8πR dR, so the excess pressure P_i − P_o = 2T/R. A soap bubble has two surfaces, so the excess pressure is 4T/R. In a capillary tube of radius r the meniscus, with the angle of contact θ, supports the weight of the liquid column: the vertical force of the surface tension is 2πrT cos θ, which equals the weight πr²hρg. So h = 2T cos θ/(rρg), which is greater for a narrower tube; for mercury θ is greater than 90°, so cos θ is negative and the level falls.",
+      "explanation": "The soap bubble has two free surfaces.",
+      "commonMistake": "Using the diameter of the tube in place of the radius."
+    },
+    {
+      "id": "isc-11-phy-q-bm-22",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "State Poiseuille's formula for the rate of flow of a viscous liquid through a narrow tube. Use dimensions to show how the rate depends on the pressure difference and the viscosity, and state its dependence on the radius.",
+      "answer": "Poiseuille's formula gives the volume of the liquid flowing per second through a tube of radius r and length l with a pressure difference P across it: V/t = πPr⁴/(8ηl). To see the dependence on P and η by dimensions, let V/t ∝ Pᵃ ηᶜ rᵇ lᵈ. The dimensions are L³T⁻¹ = (M L⁻¹T⁻²)ᵃ (M L⁻¹T⁻¹)ᶜ Lᵇ Lᵈ. Equating the powers of M, a + c = 0; of T, −2a − c = −1, so a = 1 and c = −1; of L, −a − c + b + d = 3, so b + d = 3. The rate is thus proportional to P and inversely proportional to η, and b = 4, d = −1 satisfy the condition. Dimensions cannot fix b and d separately, nor the constant π/8, which come from the experiment and the derivation. As V/t ∝ r⁴, doubling the radius increases the rate of flow 16 times.",
+      "explanation": "The fourth power of the radius makes a narrow tube offer a very large resistance to the flow.",
+      "commonMistake": "Taking the rate of flow as proportional to the radius."
+    },
+    {
+      "id": "isc-11-phy-q-bm-23",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A steel wire of length 2 m and cross-section 1 mm² is stretched by a force of 100 N. Find the extension and the strain energy stored. Take Y = 2 × 10¹¹ N per m².",
+      "answer": "ΔL = FL/(AY) = 100 × 2/(10⁻⁶ × 2 × 10¹¹) = 200/(2 × 10⁵) = 10⁻³ m = 1 mm. The strain energy U = ½FΔL = ½ × 100 × 10⁻³ = 0.05 J.",
+      "explanation": "The area must be taken in m², 1 mm² = 10⁻⁶ m².",
+      "commonMistake": "Using 1 mm² = 10⁻³ m², which gives a wrong extension by 1000 times."
+    },
+    {
+      "id": "isc-11-phy-q-bm-24",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A pressure increase of 10⁷ N per m² reduces the volume of a liquid by 0.1 per cent. Find the bulk modulus. In a hydraulic lift the areas of the pistons are in the ratio 1 : 100. Find the load lifted by a force of 100 N.",
+      "answer": "B = ΔP/(ΔV/V) = 10⁷/10⁻³ = 10¹⁰ N per m². The force on the large piston is F = 100 × 100 = 10⁴ N, so a load of 10 000 N, which is about 1000 kg weight.",
+      "explanation": "0.1 per cent is 10⁻³ as a fraction.",
+      "commonMistake": "Using 0.1 as the fraction instead of 0.001."
+    },
+    {
+      "id": "isc-11-phy-q-bm-25",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "A body of mass 2 kg and volume 5 × 10⁻⁴ m³ is completely immersed in water of density 1000 kg per m³. Find the buoyant force and the apparent weight. Does the body float? Take g = 10 m per s².",
+      "answer": "The buoyant force = V ρ g = 5 × 10⁻⁴ × 1000 × 10 = 5 N. The weight is 2 × 10 = 20 N, so the apparent weight is 20 − 5 = 15 N. The density of the body is 2/(5 × 10⁻⁴) = 4000 kg per m³, which is greater than that of water, so it sinks.",
+      "explanation": "The apparent weight is the real weight minus the buoyant force.",
+      "commonMistake": "Taking the buoyant force as the weight of the body."
+    },
+    {
+      "id": "isc-11-phy-q-bm-26",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "A sphere of radius 1 mm and density 1900 kg per m³ falls in a liquid of density 1000 kg per m³ and viscosity 0.01 N s per m². Find its terminal velocity. Take g = 10 m per s².",
+      "answer": "v_t = 2r²(ρ − σ)g/(9η) = 2 × (10⁻³)² × (1900 − 1000) × 10/(9 × 0.01) = 2 × 10⁻⁶ × 900 × 10/0.09 = 0.018/0.09 = 0.2 m per s.",
+      "explanation": "The difference of the densities is used, as the buoyancy is subtracted.",
+      "commonMistake": "Using the density of the sphere alone in the formula."
+    },
+    {
+      "id": "isc-11-phy-q-bm-27",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Water flows through a horizontal pipe whose cross-section changes from 4 cm² to 1 cm². The speed in the wide part is 1 m per s. Find the speed in the narrow part and the difference in the pressure. The density of water is 1000 kg per m³.",
+      "answer": "By the continuity equation, 4 × 1 = 1 × v₂, so v₂ = 4 m per s. By Bernoulli's theorem for a horizontal pipe, P₁ − P₂ = ½ρ(v₂² − v₁²) = ½ × 1000 × (16 − 1) = 7500 N per m².",
+      "explanation": "The pressure is lower in the narrow part.",
+      "commonMistake": "Using the speeds without squaring them."
+    },
+    {
+      "id": "isc-11-phy-q-bm-28",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Find the speed with which water flows out of a hole at a depth of 5 m below the free surface of the water in a large tank. Take g = 10 m per s². Find the Reynolds number for water (η = 10⁻³ N s per m²) flowing at 0.1 m per s through a tube of diameter 1 cm and say what kind of flow it is.",
+      "answer": "v = √(2gh) = √(2 × 10 × 5) = √100 = 10 m per s. Re = ρvD/η = 1000 × 0.1 × 0.01/10⁻³ = 1000, which is at the upper end of the streamline flow, so the flow is streamline or on the border of being unstable; with a smaller speed it is more clearly streamline.",
+      "explanation": "Re below 1000 is streamline, above 2000 turbulent.",
+      "commonMistake": "Using the radius in place of the diameter."
+    },
+    {
+      "id": "isc-11-phy-q-bm-29",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the height to which water rises in a capillary tube of radius 0.5 mm. The surface tension of water is 0.07 N per m, the angle of contact is zero and the density is 1000 kg per m³. Take g = 10 m per s².",
+      "answer": "h = 2T cos θ/(rρg) = 2 × 0.07 × 1/(5 × 10⁻⁴ × 1000 × 10) = 0.14/5 = 0.028 m = 2.8 cm.",
+      "explanation": "The radius of the tube is 0.5 mm = 5 × 10⁻⁴ m.",
+      "commonMistake": "Using the diameter of the tube, which gives half the correct height."
+    },
+    {
+      "id": "isc-11-phy-q-bm-30",
+      "type": "analytical",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Find the excess pressure inside a soap bubble of radius 1 cm if the surface tension of the soap solution is 0.03 N per m. Find the work done in pulling a movable wire of length 10 cm through 2 cm on a soap film with this surface tension. How does the surface energy change?",
+      "answer": "The excess pressure in the bubble is 4T/r = 4 × 0.03/0.01 = 12 N per m². The film has two surfaces, so the work is W = T × (2 l x) = 0.03 × 2 × 0.1 × 0.02 = 1.2 × 10⁻⁴ J, which is the increase in the surface energy of the film.",
+      "explanation": "There are two surfaces of a soap film, so the area is doubled.",
+      "commonMistake": "Taking only one surface of the film."
+    }
+  ]
+}
