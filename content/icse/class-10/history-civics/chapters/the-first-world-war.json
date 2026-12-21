@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-hc-the-first-world-war",
+  "title": "The First World War",
+  "kind": "history",
+  "tagline": "History - ICSE Examination Year 2027 - Unit 3",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ICSE Class X History and Civics, following the unit headings of the ICSE Class X syllabus as reproduced by Oswal Publishers and Educart for 2026-27; the cisce.org PDF itself could not be fetched. Notes, timelines, distinctions and all questions are original and no textbook passage is reproduced. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "The First World War (1914-1918) was the first world-wide war. This chapter studies the causes (long-term and immediate), a brief course, the results, the Treaty of Versailles, and the origin, organs, work and failure of the League of Nations.",
+    "facts": [
+      {
+        "label": "Section",
+        "value": "History (H.C.G. Paper 1, Section B)"
+      },
+      {
+        "label": "Syllabus unit",
+        "value": "History Unit 3 - The Contemporary World: the First World War"
+      },
+      {
+        "label": "Syllabus basis",
+        "value": "ICSE Examination Year 2027, taken from two published reproductions of the syllabus; not yet checked against the cisce.org document"
+      },
+      {
+        "label": "Key dates",
+        "value": "28 June 1914 (Sarajevo); 11 November 1918 (Armistice); 28 June 1919 (Versailles); 1920 (League)"
+      },
+      {
+        "label": "Key people",
+        "value": "Franz Ferdinand, Gavrilo Princip, Woodrow Wilson, Clemenceau, Lloyd George"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "background",
+      "title": "Background",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The First World War (1914-1918) was fought between the Allied Powers and the Central Powers and was the first total war, with the armies of millions, the machine guns, tanks, aircraft, poison gas and submarines. It ended four empires and changed the map of the world, and its settlement helped to bring about the Second World War."
+        }
+      ]
+    },
+    {
+      "id": "causes",
+      "title": "Causes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Imperialism: the rivalry for colonies and markets, e.g. Germany against Britain and France.",
+            "Alliance system: the Triple Alliance (Germany, Austria-Hungary, Italy) and the Triple Entente (Britain, France, Russia).",
+            "Militarism: the arms race, especially the naval race of Britain and Germany.",
+            "Nationalism: Pan-Slavism, Pan-Germanism, Alsace-Lorraine, the Balkan nationalities.",
+            "Lack of an international body to settle the disputes.",
+            "Immediate cause: the assassination of Archduke Franz Ferdinand at Sarajevo, 28 June 1914."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course",
+      "title": "Course of the war",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Austria declared war on Serbia on 28 July 1914. Germany declared war on Russia and France, and invaded Belgium; Britain entered on 4 August. The Western Front became a stalemate of trenches (the Marne, Verdun and the Somme); Turkey joined the Central Powers; Italy joined the Allies in 1915 (Treaty of London); the sinking of the Lusitania in 1915 and the unrestricted submarine warfare brought the USA into the war in April 1917. In 1917, the Russian Revolution took Russia out of the war (Treaty of Brest-Litovsk, March 1918). The Allies, with the fresh American forces, defeated Germany in 1918, and the Armistice was signed on 11 November 1918."
+        }
+      ]
+    },
+    {
+      "id": "versailles",
+      "title": "The peace settlement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Treaty of Versailles, signed on 28 June 1919, imposed on Germany: the war guilt (Article 231) and the reparations, which were fixed in 1921 at 132 billion gold marks; the return of Alsace-Lorraine to France; the Saar under the League for 15 years; the demilitarisation of the Rhineland; the limit of the army at 100,000 men, no air force and a small navy; the loss of the colonies as the mandates; and the Polish Corridor. The other treaties were with Austria (St Germain), Hungary (Trianon), Bulgaria (Neuilly) and Turkey (Sevres, later replaced by Lausanne in 1923). The Allies' leaders were Wilson, Clemenceau, Lloyd George and Orlando."
+        }
+      ]
+    },
+    {
+      "id": "league",
+      "title": "The League of Nations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Proposed by Woodrow Wilson in his Fourteen Points, the League was founded in January 1920, with its headquarters at Geneva; India was a founding member. Aims: to prevent wars by collective security, to reduce the armaments, to settle the disputes by arbitration and to improve the social and economic conditions. Organs: the Assembly, the Council, the Secretariat, the Permanent Court of International Justice and the International Labour Organisation. Failures: the USA did not join; no army; the decisions needed unanimity; it could not check Japan in Manchuria (1931), Italy in Abyssinia (1935) or Hitler. It was replaced by the United Nations in 1945, though some of its bodies, like the ILO, continued."
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "28 June 1914 - Assassination at Sarajevo.",
+            "28 July 1914 - Austria declares war on Serbia.",
+            "4 August 1914 - Britain enters the war.",
+            "1915 - Sinking of the Lusitania; Italy joins the Allies.",
+            "April 1917 - The USA enters the war.",
+            "March 1918 - Treaty of Brest-Litovsk.",
+            "11 November 1918 - Armistice.",
+            "28 June 1919 - Treaty of Versailles.",
+            "January 1920 - The League of Nations begins."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distinctions",
+      "title": "Important distinctions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Allied Powers and Central Powers: Britain, France, Russia and later the USA, Italy and Japan, versus Germany, Austria-Hungary, Turkey and Bulgaria."
+        },
+        {
+          "type": "paragraph",
+          "text": "Armistice and treaty: the ceasefire of 11 November 1918, versus the peace settlement at Versailles in 1919."
+        },
+        {
+          "type": "paragraph",
+          "text": "League of Nations and United Nations: a body without the USA and army, with the unanimity rule, versus a body with the Security Council which can use force."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes to avoid",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Saying that Archduke Franz Ferdinand was killed in Belgrade; it was Sarajevo.",
+            "Writing 1918 for the Treaty of Versailles; the Armistice was in 1918, the Treaty in 1919.",
+            "Saying that the USA joined the League of Nations.",
+            "Placing Italy in the Central Powers during the war.",
+            "Saying that the war began with the invasion of Poland."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Causes: imperialism, alliances, militarism, nationalism; Sarajevo was the immediate cause.",
+    "The Triple Alliance against the Triple Entente.",
+    "The USA entered in 1917; Russia left in 1918.",
+    "The Armistice: 11 November 1918; Versailles: 28 June 1919.",
+    "The war guilt clause, reparations, and the loss of territory were the main terms.",
+    "The League of Nations was formed in 1920, but failed to stop aggression."
+  ],
+  "examFocus": [
+    "Write the causes in points: four long-term and one immediate.",
+    "Know the terms of the Treaty of Versailles.",
+    "Give the organs of the League and the reasons for its failure.",
+    "Be careful with the dates: 1914, 1917, 1918, 1919, 1920."
+  ],
+  "vocabulary": [
+    {
+      "word": "Militarism",
+      "meaning": "The build-up of armed forces and a belief in their use."
+    },
+    {
+      "word": "Alliance",
+      "meaning": "A pact between countries to help each other."
+    },
+    {
+      "word": "Armistice",
+      "meaning": "An agreement to stop fighting."
+    },
+    {
+      "word": "Reparations",
+      "meaning": "Payments made by a defeated country for the war damage."
+    },
+    {
+      "word": "Mandate",
+      "meaning": "A territory governed on behalf of the League by a Great Power."
+    },
+    {
+      "word": "Collective security",
+      "meaning": "The idea that the members would act together against an aggressor."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-hc-q-w1-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The immediate cause of the First World War was:",
+      "options": [
+        "the Treaty of Versailles",
+        "the assassination of Archduke Franz Ferdinand at Sarajevo",
+        "the invasion of Poland",
+        "the Russian Revolution"
+      ],
+      "correctIndex": 1,
+      "answer": "the assassination of Archduke Franz Ferdinand at Sarajevo",
+      "explanation": "On 28 June 1914, the heir to the Austro-Hungarian throne was shot at Sarajevo by Gavrilo Princip, a Serbian nationalist; this led to the war.",
+      "commonMistake": "Choosing the invasion of Poland, the cause of the Second World War."
+    },
+    {
+      "id": "icse-10-hc-q-w1-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The two rival alliances before 1914 were the Triple Alliance and the:",
+      "options": [
+        "Triple Entente",
+        "Axis",
+        "League of Nations",
+        "Warsaw Pact"
+      ],
+      "correctIndex": 0,
+      "answer": "Triple Entente",
+      "explanation": "The Triple Alliance had Germany, Austria-Hungary and Italy; the Triple Entente was formed by Britain, France and Russia.",
+      "commonMistake": "Choosing the Axis, the alliance of the Second World War."
+    },
+    {
+      "id": "icse-10-hc-q-w1-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The First World War ended with the Armistice on:",
+      "options": [
+        "28 June 1914",
+        "11 November 1918",
+        "28 June 1919",
+        "1 September 1939"
+      ],
+      "correctIndex": 1,
+      "answer": "11 November 1918",
+      "explanation": "Germany signed the Armistice with the Allies at Compiegne on 11 November 1918, and the peace treaty followed at Versailles in 1919.",
+      "commonMistake": "Choosing 28 June 1919, the date of the Treaty of Versailles."
+    },
+    {
+      "id": "icse-10-hc-q-w1-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Britain declared war on Germany in August 1914 because Germany:",
+      "options": [
+        "invaded Belgium",
+        "attacked India",
+        "bombed London",
+        "sank the Lusitania"
+      ],
+      "correctIndex": 0,
+      "answer": "invaded Belgium",
+      "explanation": "Britain had guaranteed Belgian neutrality, and Germany's invasion of Belgium under the Schlieffen Plan brought Britain into the war on 4 August 1914.",
+      "commonMistake": "Choosing the Lusitania, which was sunk in 1915."
+    },
+    {
+      "id": "icse-10-hc-q-w1-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The United States entered the war on the side of the Allies in:",
+      "options": [
+        "1914",
+        "1915",
+        "1917",
+        "1919"
+      ],
+      "correctIndex": 2,
+      "answer": "1917",
+      "explanation": "The unrestricted submarine warfare of Germany and the Zimmermann telegram brought the USA into the war in April 1917.",
+      "commonMistake": "Choosing 1915, when the Lusitania was sunk."
+    },
+    {
+      "id": "icse-10-hc-q-w1-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The League of Nations was based on the ideas of the American President:",
+      "options": [
+        "Franklin Roosevelt",
+        "Woodrow Wilson",
+        "Theodore Roosevelt",
+        "Harry Truman"
+      ],
+      "correctIndex": 1,
+      "answer": "Woodrow Wilson",
+      "explanation": "Wilson's Fourteen Points of January 1918 proposed a general association of nations, which became the League of Nations.",
+      "commonMistake": "Choosing Roosevelt, who supported the United Nations."
+    },
+    {
+      "id": "icse-10-hc-q-w1-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The 'War Guilt Clause' of the Treaty of Versailles was:",
+      "options": [
+        "Article 231",
+        "Article 10",
+        "Article 51",
+        "Article 1"
+      ],
+      "correctIndex": 0,
+      "answer": "Article 231",
+      "explanation": "Article 231 declared that Germany and her allies were responsible for the loss and damage of the war, and was the basis for the reparations.",
+      "commonMistake": "Choosing Article 10, which was the League Covenant's article on aggression."
+    },
+    {
+      "id": "icse-10-hc-q-w1-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The headquarters of the League of Nations was at ______.",
+      "answer": "Geneva",
+      "explanation": "The League, set up in 1920, had its headquarters in Geneva in Switzerland. The United Nations is headquartered in New York.",
+      "commonMistake": "Writing New York."
+    },
+    {
+      "id": "icse-10-hc-q-w1-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Name the countries of the Triple Entente and of the Triple Alliance.",
+      "answer": "The Triple Entente: Britain, France and Russia. The Triple Alliance: Germany, Austria-Hungary and Italy (Italy later joined the Allies in 1915).",
+      "explanation": "The groups were called the Allied Powers and the Central Powers during the war.",
+      "commonMistake": "Placing Italy with the Entente in 1914."
+    },
+    {
+      "id": "icse-10-hc-q-w1-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How did the system of alliances and militarism cause the war?",
+      "answer": "The Europe was divided into two armed camps, so that a conflict between two states could involve all the others: when Austria-Hungary attacked Serbia, Russia came to Serbia's help, Germany to Austria's, and France and Britain to Russia's. The countries also built large armies and navies, such as the rivalry between the British and German navies, and made war plans which were hard to change.",
+      "explanation": "The arms race made the countries ready to fight.",
+      "commonMistake": "Mentioning only the Sarajevo assassination."
+    },
+    {
+      "id": "icse-10-hc-q-w1-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain the role of imperialism and nationalism in causing the First World War.",
+      "answer": "The European powers competed for colonies, markets and raw materials in Africa and Asia, as in the Moroccan crises between Germany and France, which created the tension and hostility. Extreme nationalism, such as the Pan-Slav movement of Russia and Serbia, the Pan-German feeling and the French desire to regain Alsace-Lorraine, and the demands of the subject nationalities in the Balkans and Austria-Hungary, made the states aggressive.",
+      "explanation": "The Balkans were called the 'powder keg of Europe'.",
+      "commonMistake": "Writing the causes of the Second World War."
+    },
+    {
+      "id": "icse-10-hc-q-w1-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any three terms of the Treaty of Versailles (1919).",
+      "answer": "Germany had to accept the responsibility for the war (Article 231) and pay the reparations; Alsace-Lorraine returned to France and the Saar coalfield was placed under the League for 15 years; the German army was limited to 100,000 men, without the air force, tanks or a general staff, and the Rhineland was demilitarised; Germany lost all its colonies as the League mandates; and the territory went to Poland, giving it the access to the sea by the 'Polish Corridor'.",
+      "explanation": "The Germans called it a 'dictated peace'.",
+      "commonMistake": "Saying that Germany was treated generously."
+    },
+    {
+      "id": "icse-10-hc-q-w1-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any three consequences of the First World War.",
+      "answer": "About 8-10 million soldiers were killed and a great deal of property was destroyed; the German, Austro-Hungarian, Russian and Ottoman empires collapsed and new states, such as Poland and Czechoslovakia, were formed; the economies of Europe were ruined, while the USA became the leading creditor; the League of Nations was created; and the harsh peace with Germany sowed the seeds of the Second World War.",
+      "explanation": "The war changed the map of Europe.",
+      "commonMistake": "Saying that the war improved the European economy."
+    },
+    {
+      "id": "icse-10-hc-q-w1-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the objectives of the League of Nations.",
+      "answer": "To maintain world peace through collective security, by acting together against an aggressor; to reduce the armaments; to settle the international disputes by arbitration and negotiation and not by war; to enforce the Treaty of Versailles; and to promote the international co-operation in economic and social matters, such as the health and the labour.",
+      "explanation": "The Covenant of the League was a part of the peace treaty.",
+      "commonMistake": "Saying that the League had its own army."
+    },
+    {
+      "id": "icse-10-hc-q-w1-15",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Describe the organs of the League of Nations.",
+      "answer": "The Assembly, in which every member state had one vote, met once a year and discussed the general policy; the Council had permanent members (Britain, France, Italy, Japan, and later Germany and the USSR) and non-permanent ones, and dealt with the disputes; the Secretariat under the Secretary-General carried out the routine work; the Permanent Court of International Justice at The Hague gave the legal decisions; and the International Labour Organisation looked into the conditions of the workers. Most decisions needed the unanimous vote.",
+      "explanation": "The ILO survived the League as the agency of the UN.",
+      "commonMistake": "Saying that the League had a permanent army."
+    },
+    {
+      "id": "icse-10-hc-q-w1-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Why did the League of Nations fail to prevent the Second World War?",
+      "answer": "The United States never joined the League, Germany and Russia were kept out at first, and Japan, Germany and Italy later left it; it had no army of its own and depended on the members, who would not use force; the decisions needed the unanimous vote; the Great Powers, Britain and France, followed their national interests and the policy of appeasement; and it failed in the crises, such as the Japanese attack on Manchuria (1931), the Italian conquest of Abyssinia (1935-36) and Hitler's actions.",
+      "explanation": "The League could condemn but could not act.",
+      "commonMistake": "Saying that the League was never active."
+    },
+    {
+      "id": "icse-10-hc-q-w1-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Discuss the causes of the First World War.",
+      "answer": "Long-term: (i) The imperial rivalry of the powers for colonies and markets, such as the German challenge to Britain and France. (ii) The system of alliances, the Triple Alliance and the Triple Entente, which divided Europe into two hostile camps. (iii) Militarism and the arms race, in particular the naval race between Britain and Germany. (iv) The aggressive nationalism: Pan-Slavism, Pan-Germanism, the French desire for revenge for 1871, and the demands of the subject peoples in the Balkans. (v) The lack of an international body to settle the disputes. Immediate: the assassination of Archduke Franz Ferdinand and his wife at Sarajevo on 28 June 1914 by Gavrilo Princip; Austria's ultimatum to Serbia on 23 July and the declaration of war on 28 July; Russia mobilised to support Serbia; Germany declared war on Russia and France; and the German attack on Belgium brought Britain in on 4 August.",
+      "explanation": "The war was the result of many causes, with the Sarajevo incident only as the spark.",
+      "commonMistake": "Writing only the immediate cause."
+    },
+    {
+      "id": "icse-10-hc-q-w1-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe the course and the results of the First World War.",
+      "answer": "The war began in the summer of 1914 between the Allied Powers (Britain, France, Russia, later Italy, Japan and the USA) and the Central Powers (Germany, Austria-Hungary, Turkey and Bulgaria). The German attack through Belgium was stopped at the Marne, and the Western Front became a deadlock of the trench warfare in battles such as Verdun and the Somme. Turkey joined Germany in 1914, Italy joined the Allies in 1915. The German submarine warfare brought the USA in 1917; after the revolution in Russia, the new Soviet government made peace by the Treaty of Brest-Litovsk in March 1918. The Allied victories in 1918 brought Germany to the armistice on 11 November 1918. Results: the loss of about 8-10 million soldiers, the fall of four empires, the new states of Europe, the Treaty of Versailles with the reparations, the League of Nations, and the economic crisis; the harshness of the treaty prepared the way for Hitler.",
+      "explanation": "India sent over a million soldiers to the war.",
+      "commonMistake": "Saying that the USA joined in 1914."
+    },
+    {
+      "id": "icse-10-hc-q-w1-19",
+      "type": "hots",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The Treaty of Versailles has been called a 'peace that failed'. Give two reasons to support this view.",
+      "answer": "The treaty treated Germany harshly, with the war guilt clause, huge reparations, the loss of territory and the limits on its army, which created a feeling of humiliation and a wish for revenge, that Hitler used later. It also left out Germany and Russia from the settlement and the League, and the USA did not ratify it, so the new order lacked the support of the Great Powers. The economic ruin of Germany led to the political instability.",
+      "explanation": "Compare with the argument that it was not harsh enough to prevent Germany's recovery.",
+      "commonMistake": "Saying that the treaty was perfect."
+    }
+  ]
+}

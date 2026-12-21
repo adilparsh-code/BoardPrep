@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-hc-the-non-aligned-movement",
+  "title": "The Non-Aligned Movement",
+  "kind": "history",
+  "tagline": "History - ICSE Examination Year 2027 - Unit 3",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ICSE Class X History and Civics, following the unit headings of the ICSE Class X syllabus as reproduced by Oswal Publishers and Educart for 2026-27; the cisce.org PDF itself could not be fetched. Notes, timelines, distinctions and all questions are original and no textbook passage is reproduced. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "The Non-Aligned Movement brought together the countries that chose not to join either power bloc during the Cold War. This chapter studies its origin, the founders and the Belgrade summit, its aims and principles, the Panchsheel, India's role, its achievements and its relevance after the Cold War.",
+    "facts": [
+      {
+        "label": "Section",
+        "value": "History (H.C.G. Paper 1, Section B)"
+      },
+      {
+        "label": "Syllabus unit",
+        "value": "History Unit 3 - The Contemporary World: the Non-Aligned Movement"
+      },
+      {
+        "label": "Syllabus basis",
+        "value": "ICSE Examination Year 2027, taken from two published reproductions of the syllabus; not yet checked against the cisce.org document"
+      },
+      {
+        "label": "Key dates",
+        "value": "April 1955 (Bandung); 1-6 September 1961 (Belgrade summit)"
+      },
+      {
+        "label": "Founders",
+        "value": "Nehru, Tito, Nasser, Nkrumah, Sukarno"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "background",
+      "title": "Background",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Second World War was followed by the Cold War between the USA-led Western bloc and the USSR-led Eastern bloc. The newly independent countries of Asia and Africa, many of them poor, did not want to be drawn into the military alliances. They developed the policy of non-alignment, which was organised as the Non-Aligned Movement (NAM) in 1961."
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "title": "Origin and founders",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Steps: Panchsheel (India-China, 1954); the Bandung Conference of 29 Asian and African countries (April 1955); the meeting of Nehru, Tito and Nasser at Brioni (1956); the first summit at Belgrade (1-6 September 1961) with 25 members. The founders: Jawaharlal Nehru of India, Josip Broz Tito of Yugoslavia, Gamal Abdel Nasser of Egypt, Kwame Nkrumah of Ghana and Sukarno of Indonesia. The summits are held about every three years; the New Delhi summit of 1983 was the seventh, with Indira Gandhi as the chair. The movement now has about 120 members."
+        }
+      ]
+    },
+    {
+      "id": "principles",
+      "title": "Aims and principles",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "To keep away from the military blocs (NATO and the Warsaw Pact) and the foreign military bases.",
+            "To follow an independent foreign policy, judging each issue on its merits.",
+            "To oppose the colonialism, imperialism, racism and the apartheid.",
+            "To work for the peace, the disarmament and the peaceful settlement of the disputes.",
+            "To respect the sovereignty and territorial integrity of the states, the non-interference and equality (Panchsheel).",
+            "To promote the development, the South-South co-operation and a new fair international economic order.",
+            "To strengthen the United Nations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panchsheel",
+      "title": "The Panchsheel",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Mutual respect for each other's territorial integrity and sovereignty.",
+            "Mutual non-aggression.",
+            "Mutual non-interference in the internal affairs.",
+            "Equality and mutual benefit.",
+            "Peaceful co-existence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "role",
+      "title": "Role and relevance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The NAM gave the developing nations a collective voice, helped in the decolonisation and the struggle against the apartheid, worked for the disarmament and the lessening of the Cold War tension, and demanded a New International Economic Order. After the Cold War ended in 1991, its critics asked about its relevance, but its supporters hold that it still serves in the matters of development, the UN reform, the fair trade, and the independence of the smaller states. India, a founder, regards non-alignment as the basis of its independent foreign policy."
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "1949 - NATO; 1955 - the Warsaw Pact.",
+            "1954 - Panchsheel.",
+            "April 1955 - Bandung Conference.",
+            "1956 - Brioni meeting of Nehru, Tito and Nasser.",
+            "September 1961 - First NAM summit, Belgrade.",
+            "1983 - Seventh summit, New Delhi.",
+            "1991 - End of the Cold War."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distinctions",
+      "title": "Important distinctions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Non-alignment and neutrality: an active independent policy without joining a bloc, versus a refusal to take part in wars and the world affairs."
+        },
+        {
+          "type": "paragraph",
+          "text": "NAM and the military blocs: a loose movement with no military alliance, versus NATO and the Warsaw Pact."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bandung Conference and Belgrade Summit: the Afro-Asian meeting of 1955, versus the first NAM summit of 1961."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes to avoid",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Saying that non-alignment means neutrality or isolation.",
+            "Placing the first summit in New Delhi or Bandung.",
+            "Writing that Mao Zedong was a founder of the NAM.",
+            "Saying that the NAM was against the UN.",
+            "Giving 1947 as the year of the NAM."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "NAM was formed as a reaction to the Cold War blocs; first summit at Belgrade in September 1961.",
+    "Founders: Nehru, Tito, Nasser, Nkrumah and Sukarno.",
+    "Non-alignment is not neutrality and not isolation.",
+    "Panchsheel (1954) and Bandung (1955) were the stepping stones.",
+    "Aims: peace, independence, the end of colonialism and racism, the development.",
+    "The movement has about 120 members."
+  ],
+  "examFocus": [
+    "Know the five founders and the first summit.",
+    "State the aims and principles in points.",
+    "Distinguish clearly between non-alignment and neutrality.",
+    "Give the reasons for India's adoption of the policy."
+  ],
+  "vocabulary": [
+    {
+      "word": "Non-alignment",
+      "meaning": "The policy of not joining any of the military blocs."
+    },
+    {
+      "word": "Neutrality",
+      "meaning": "Taking no part in a war between other states."
+    },
+    {
+      "word": "Panchsheel",
+      "meaning": "The five principles of the peaceful co-existence."
+    },
+    {
+      "word": "Apartheid",
+      "meaning": "The racial discrimination system in South Africa."
+    },
+    {
+      "word": "Decolonisation",
+      "meaning": "The end of the colonial rule and the independence of the colonies."
+    },
+    {
+      "word": "Bloc",
+      "meaning": "A group of countries with a common alliance or interest."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-hc-q-na-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The first summit of the Non-Aligned Movement was held in 1961 at:",
+      "options": [
+        "Bandung",
+        "Belgrade",
+        "New Delhi",
+        "Cairo"
+      ],
+      "correctIndex": 1,
+      "answer": "Belgrade",
+      "explanation": "The first NAM summit took place in Belgrade, Yugoslavia, from 1 to 6 September 1961, with 25 member countries.",
+      "commonMistake": "Choosing Bandung, where the Asian-African Conference of 1955 was held."
+    },
+    {
+      "id": "icse-10-hc-q-na-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following was NOT a founder of the Non-Aligned Movement?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Josip Broz Tito",
+        "Gamal Abdel Nasser",
+        "Winston Churchill"
+      ],
+      "correctIndex": 3,
+      "answer": "Winston Churchill",
+      "explanation": "The founders were Nehru of India, Tito of Yugoslavia, Nasser of Egypt, Nkrumah of Ghana and Sukarno of Indonesia. Churchill was a British leader.",
+      "commonMistake": "Choosing Nasser, who was a founder."
+    },
+    {
+      "id": "icse-10-hc-q-na-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Non-Aligned Movement stood for:",
+      "options": [
+        "joining the Western bloc",
+        "joining the Soviet bloc",
+        "not joining any of the power blocs",
+        "neutrality in all the matters"
+      ],
+      "correctIndex": 2,
+      "answer": "not joining any of the power blocs",
+      "explanation": "The members decided not to join either of the military blocs led by the USA or the USSR, and to follow an independent foreign policy.",
+      "commonMistake": "Choosing neutrality, which means taking no part and no stand, unlike the non-alignment."
+    },
+    {
+      "id": "icse-10-hc-q-na-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Bandung Conference was held in:",
+      "options": [
+        "1945",
+        "1955",
+        "1961",
+        "1975"
+      ],
+      "correctIndex": 1,
+      "answer": "1955",
+      "explanation": "The Afro-Asian Conference at Bandung in Indonesia in April 1955, with 29 countries, was an important step towards the NAM.",
+      "commonMistake": "Choosing 1961, the first summit of the NAM."
+    },
+    {
+      "id": "icse-10-hc-q-na-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Panchsheel, or the five principles of the peaceful co-existence, was signed in 1954 between India and:",
+      "options": [
+        "Pakistan",
+        "China",
+        "Yugoslavia",
+        "Egypt"
+      ],
+      "correctIndex": 1,
+      "answer": "China",
+      "explanation": "India and China signed the agreement on Tibet in April 1954, with the five principles, which became the basis of India's foreign policy and the NAM.",
+      "commonMistake": "Choosing Yugoslavia, with whom the NAM was founded."
+    },
+    {
+      "id": "icse-10-hc-q-na-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The seventh summit of the NAM in 1983 was held at:",
+      "options": [
+        "Havana",
+        "New Delhi",
+        "Harare",
+        "Jakarta"
+      ],
+      "correctIndex": 1,
+      "answer": "New Delhi",
+      "explanation": "The Non-Aligned Summit of 1983 was held at New Delhi, and Indira Gandhi became the Chairperson of the movement.",
+      "commonMistake": "Choosing Harare, the 1986 summit."
+    },
+    {
+      "id": "icse-10-hc-q-na-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Cold War rivalry between the two blocs led to the formation of the NAM because the new nations:",
+      "options": [
+        "wanted to be protected by both the blocs",
+        "wanted to keep their independence and focus on development",
+        "wanted to start a third bloc",
+        "wanted to take sides with the stronger one"
+      ],
+      "correctIndex": 1,
+      "answer": "wanted to keep their independence and focus on development",
+      "explanation": "The newly freed countries needed peace and resources for their development, and feared losing their freedom if they joined a bloc.",
+      "commonMistake": "Believing that the NAM was a third military bloc."
+    },
+    {
+      "id": "icse-10-hc-q-na-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The movement of the nations that did not join any of the power blocs during the Cold War is called the ______ Movement.",
+      "answer": "Non-Aligned",
+      "explanation": "The name was used for the countries which kept away from the NATO and the Warsaw Pact.",
+      "commonMistake": "Writing 'Neutral', which has a different meaning."
+    },
+    {
+      "id": "icse-10-hc-q-na-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Name the five founders of the Non-Aligned Movement.",
+      "answer": "Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt), Kwame Nkrumah (Ghana) and Sukarno (Indonesia).",
+      "explanation": "Nehru, Tito and Nasser met at Brioni in 1956.",
+      "commonMistake": "Including Mao Zedong or Ho Chi Minh."
+    },
+    {
+      "id": "icse-10-hc-q-na-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What led to the birth of the Non-Aligned Movement?",
+      "answer": "After the Second World War, the world was split into the two power blocs, one led by the USA with NATO, and the other by the USSR with the Warsaw Pact. The newly independent countries of Asia and Africa did not want to join the military alliances, which could threaten their freedom and use their resources, and wanted to concentrate on their economic and social development. The Bandung Conference of 1955 and the Brioni meeting of 1956 led to the first summit at Belgrade in 1961.",
+      "explanation": "The movement started as a reaction to the Cold War.",
+      "commonMistake": "Saying that it was founded by the USA."
+    },
+    {
+      "id": "icse-10-hc-q-na-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the objectives of the Non-Aligned Movement.",
+      "answer": "To stay out of the military blocs and to follow an independent foreign policy; to oppose the colonialism, imperialism, racism and apartheid; to work for the world peace and the disarmament; to promote the peaceful co-existence and the settlement of the disputes by peaceful means; to support the economic development of the developing countries and a fair international economic order; and to strengthen the United Nations.",
+      "explanation": "The members respect the sovereignty and the territorial integrity of the others.",
+      "commonMistake": "Saying that the aim was to join the Soviet bloc."
+    },
+    {
+      "id": "icse-10-hc-q-na-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Distinguish between non-alignment and neutrality.",
+      "answer": "Neutrality means to take no part in a war between other states, and often to stay out of the international affairs, like Switzerland. Non-alignment means not joining any military bloc, but taking an active part in the world affairs, judging each issue on its merits, and being able to make or take a stand in a war, for peace, against colonialism, and for development. The non-aligned countries were not passive.",
+      "explanation": "India's policy was not an isolation.",
+      "commonMistake": "Saying that they are the same."
+    },
+    {
+      "id": "icse-10-hc-q-na-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the Panchsheel principles.",
+      "answer": "The five principles are: mutual respect for each other's territorial integrity and sovereignty; mutual non-aggression; mutual non-interference in each other's internal affairs; equality and mutual benefit; and peaceful co-existence.",
+      "explanation": "They were the basis for the Bandung principles.",
+      "commonMistake": "Listing the principles of the UN."
+    },
+    {
+      "id": "icse-10-hc-q-na-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any three achievements of the Non-Aligned Movement.",
+      "answer": "It gave a voice to the developing nations; it helped the process of decolonisation and the independence of the colonies, and opposed the apartheid in South Africa; it reduced the tension between the blocs and worked for the disarmament; it helped to the demand for a New International Economic Order and the South-South co-operation; and it increased the strength of the developing countries in the United Nations.",
+      "explanation": "The membership grew to over 100 countries.",
+      "commonMistake": "Saying that it ended the Cold War by itself."
+    },
+    {
+      "id": "icse-10-hc-q-na-15",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Why did India choose the policy of non-alignment? Give four reasons.",
+      "answer": "India, newly independent in 1947, needed peace and resources for its economic development, and could not afford the arms race. Joining a bloc would limit its independence in foreign affairs, which it had just won after a long struggle. India's own interests, geography and history led it to wish to be friends with all the nations. The policy let it keep good relations with both sides and obtain help from both, and it enabled it to support the freedom of the other colonies.",
+      "explanation": "Nehru called it a policy of independent judgement.",
+      "commonMistake": "Saying that India was pro-Soviet from the beginning."
+    },
+    {
+      "id": "icse-10-hc-q-na-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Is the Non-Aligned Movement relevant today after the end of the Cold War? Give two arguments for and one against.",
+      "answer": "For: the movement continues to work for the issues that are still important, such as the development, the fair world economic order, the reform of the UN, disarmament, and the South-South co-operation; it also gives the developing countries a common platform. It stands for the independent policy of the states in a world of the major powers. Against: the original reason, the two blocs, has disappeared after the collapse of the USSR in 1991; the members have divergent interests; and the movement has little power to make decisions.",
+      "explanation": "The movement has about 120 members.",
+      "commonMistake": "Saying that it has ended."
+    },
+    {
+      "id": "icse-10-hc-q-na-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe the origin and the principles of the Non-Aligned Movement.",
+      "answer": "After 1945, the Cold War divided the world between the capitalist bloc under the USA, which formed NATO in 1949, and the communist bloc under the USSR, with the Warsaw Pact of 1955. Many newly independent countries in Asia and Africa decided to stay away. Nehru's policy of independent judgement, and the Panchsheel of 1954, the Bandung Conference of 1955 and the meeting of Nehru, Tito and Nasser in 1956 laid the ground. The first summit at Belgrade in September 1961 formed the movement with 25 countries, and it has met about every three years. The principles: respect for the sovereignty and the territorial integrity of all the nations; non-aggression and non-interference; equality; peaceful co-existence; opposition to the colonialism, racism and the military blocs; no joining of the military alliances or the bases of the Great Powers; and the support for the UN and the development.",
+      "explanation": "The NAM had 25 members at first and about 120 today.",
+      "commonMistake": "Writing that the NAM was started in 1947."
+    },
+    {
+      "id": "icse-10-hc-q-na-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Discuss the role of the Non-Aligned Movement in the world after 1961 and the criticisms of it.",
+      "answer": "The NAM raised the voice of the third-world countries in international affairs. It supported the freedom of the colonies, as the countries of Africa won their independence in the 1960s, and was a strong opponent of the apartheid; it sought to reduce the tension of the Cold War and to promote the disarmament; it pushed in the UN the demand for a New International Economic Order, with fairer trade; and encouraged co-operation among the developing countries. The summits, such as the one in New Delhi in 1983, gave attention to these causes. Criticisms: the movement was divided, since some members were close to a bloc, and it could not settle the conflicts between its members (Iran-Iraq, India-China); it did not respond strongly to the Soviet action in Afghanistan in 1979; it had no permanent secretariat or the power to enforce the decisions; and after the end of the Cold War, its purpose is said to be less clear.",
+      "explanation": "The movement now works for the economic and the social issues.",
+      "commonMistake": "Saying that the NAM had its own army."
+    },
+    {
+      "id": "icse-10-hc-q-na-19",
+      "type": "hots",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Non-alignment is sometimes wrongly described as 'sitting on the fence'. Explain why this description is wrong.",
+      "answer": "The description is wrong because the non-aligned countries do not remain passive or silent on the world events. They judge every issue on its merits, take an independent decision, support the causes of the peace, freedom and the justice wherever they are, and take part in the work of the UN. The non-aligned policy does not mean that a country has no policy or no principles.",
+      "explanation": "Nehru described the policy as one of independent judgement on each issue.",
+      "commonMistake": "Saying that non-alignment means staying away from the world affairs."
+    }
+  ]
+}

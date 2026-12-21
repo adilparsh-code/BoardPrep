@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-hc-the-non-cooperation-movement",
+  "title": "The Non-Cooperation Movement",
+  "kind": "history",
+  "tagline": "History - ICSE Examination Year 2027 - Unit 2",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ICSE Class X History and Civics, following the unit headings of the ICSE Class X syllabus as reproduced by Oswal Publishers and Educart for 2026-27; the cisce.org PDF itself could not be fetched. Notes, timelines, distinctions and all questions are original and no textbook passage is reproduced. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "Under Mahatma Gandhi, the national movement became a mass movement. This chapter studies the background of 1919-1920 (the Rowlatt Act, Jallianwala Bagh and the Khilafat issue), the programme of the Non-Cooperation Movement, the Chauri Chaura incident and its suspension, and the importance of the movement.",
+    "facts": [
+      {
+        "label": "Section",
+        "value": "History (H.C.G. Paper 1, Section B)"
+      },
+      {
+        "label": "Syllabus unit",
+        "value": "History Unit 2 - The Mass Phase of the National Movement (1915-1947): the Non-Cooperation Movement"
+      },
+      {
+        "label": "Syllabus basis",
+        "value": "ICSE Examination Year 2027, taken from two published reproductions of the syllabus; not yet checked against the cisce.org document"
+      },
+      {
+        "label": "Key dates",
+        "value": "13 April 1919 (Jallianwala Bagh); 1920-22 (Non-Cooperation); 5 February 1922 (Chauri Chaura)"
+      },
+      {
+        "label": "Key people",
+        "value": "Gandhi, the Ali brothers, C.R. Das, Motilal Nehru, General Dyer"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "background",
+      "title": "Background",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mahatma Gandhi returned from South Africa in 1915 and, after the Satyagraha at Champaran (1917), Ahmedabad (1918) and Kheda (1918), became the leader of the national movement. The events of 1919 and 1920 turned him from a loyal subject into a critic of the British rule, and he launched the first all-India mass movement, the Non-Cooperation Movement."
+        }
+      ]
+    },
+    {
+      "id": "causes",
+      "title": "Causes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Disappointment with the Government of India Act of 1919, which gave only dyarchy.",
+            "The Rowlatt Act of March 1919: detention without a trial.",
+            "Jallianwala Bagh, 13 April 1919: General Dyer fires on a peaceful crowd; martial law in the Punjab.",
+            "The Hunter Committee's mild treatment of Dyer.",
+            "The Khilafat issue: the harsh Treaty of Sevres (1920) against Turkey.",
+            "Economic distress: high prices, taxes, and unemployment after the war."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "programme",
+      "title": "Programme of the movement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Congress sessions at Calcutta (September 1920, special session under Lala Lajpat Rai) and Nagpur (December 1920) approved the plan. Negative: surrender of the titles and honorary posts, the boycott of the legislative councils, the courts, schools and colleges, the foreign cloth, and the government functions; refusal to join the army or serve as clerks. Constructive: the national schools and colleges, the panchayat courts, spinning and wearing of Khadi, Hindu-Muslim unity and the removal of untouchability."
+        }
+      ]
+    },
+    {
+      "id": "progress",
+      "title": "Progress and end",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many lawyers (Motilal Nehru, C.R. Das, Rajendra Prasad), students and teachers left the institutions; Subhas Chandra Bose resigned from the ICS; the foreign cloth was burnt; the Prince of Wales's visit of November 1921 was met with hartals. The government arrested the leaders. On 5 February 1922, at Chauri Chaura in Gorakhpur district, a mob set fire to the police station killing 22 policemen. Gandhi suspended the movement at Bardoli on 12 February 1922; he was arrested on 10 March 1922 and was sentenced to six years in prison (released in 1924)."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": "Results and importance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "It was the first country-wide mass movement, which drew the peasants, workers, women, students and the middle class.",
+            "It produced the Hindu-Muslim unity for a time and made the Congress a mass organisation.",
+            "The boycott of the foreign cloth and the use of Khadi hurt the British trade and gave the people self-reliance.",
+            "It gave the people courage and a spirit of sacrifice.",
+            "After its end, the Swaraj Party was formed in 1923 by C.R. Das and Motilal Nehru to enter the councils.",
+            "The Khilafat issue ended in 1924 when Turkey abolished the Caliphate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "1915 - Gandhi returns to India.",
+            "1917-18 - Champaran, Ahmedabad, Kheda.",
+            "March 1919 - Rowlatt Act.",
+            "6 April 1919 - Hartal and Satyagraha.",
+            "13 April 1919 - Jallianwala Bagh.",
+            "1920 - Treaty of Sevres; Non-Cooperation approved at Calcutta and Nagpur.",
+            "1921 - The Prince of Wales visits; hartals.",
+            "5 February 1922 - Chauri Chaura; 12 February - suspension.",
+            "January 1923 - Swaraj Party."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distinctions",
+      "title": "Important distinctions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Non-Cooperation and Civil Disobedience: the refusal to co-operate with the government, versus the deliberate breaking of the laws."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pro-changers and no-changers: those who wanted to enter the councils, versus those who wanted the constructive work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rowlatt Act and the Government of India Act 1919: the repressive law of detention, versus the constitutional reform with dyarchy."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes to avoid",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Putting Jallianwala Bagh in Delhi or Lahore.",
+            "Saying that Gandhi launched the movement after the Dandi March.",
+            "Mixing Chauri Chaura with Bardoli.",
+            "Writing that the Khilafat was a Hindu movement.",
+            "Giving 1919 as the year of the Non-Cooperation Movement."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Rowlatt Act (1919): detention without a trial.",
+    "Jallianwala Bagh: 13 April 1919 at Amritsar under General Dyer.",
+    "Khilafat: led by the Ali brothers; Gandhi allied with it.",
+    "Non-Cooperation: boycott of the councils, courts, schools and foreign cloth; constructive work.",
+    "Chauri Chaura (5 February 1922): the movement was called off.",
+    "The Swaraj Party was formed in 1923."
+  ],
+  "examFocus": [
+    "Know the causes in a clear order: Government of India Act 1919, Rowlatt Act, Jallianwala Bagh, Khilafat.",
+    "State the programme in two parts: negative and constructive.",
+    "Explain why Gandhi called off the movement.",
+    "Mention the results with the Swaraj Party."
+  ],
+  "vocabulary": [
+    {
+      "word": "Satyagraha",
+      "meaning": "Gandhi's method of non-violent resistance through truth."
+    },
+    {
+      "word": "Hartal",
+      "meaning": "A general strike or closing of the shops as a protest."
+    },
+    {
+      "word": "Khilafat",
+      "meaning": "The office of the Caliph, the Muslim religious head."
+    },
+    {
+      "word": "Dyarchy",
+      "meaning": "The rule by two authorities, used in the provinces by the Act of 1919."
+    },
+    {
+      "word": "Khadi",
+      "meaning": "Hand-spun and hand-woven cloth."
+    },
+    {
+      "word": "Martial law",
+      "meaning": "Rule by the military in a disturbed area."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-hc-q-nc-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Jallianwala Bagh massacre took place at:",
+      "options": [
+        "Delhi",
+        "Amritsar",
+        "Lahore",
+        "Meerut"
+      ],
+      "correctIndex": 1,
+      "answer": "Amritsar",
+      "explanation": "On 13 April 1919, the day of Baisakhi, General Dyer fired on an unarmed crowd in the Jallianwala Bagh at Amritsar.",
+      "commonMistake": "Choosing Lahore, the capital of Punjab."
+    },
+    {
+      "id": "icse-10-hc-q-nc-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Non-Cooperation Movement was launched by Mahatma Gandhi in:",
+      "options": [
+        "1917",
+        "1920",
+        "1930",
+        "1942"
+      ],
+      "correctIndex": 1,
+      "answer": "1920",
+      "explanation": "Gandhi launched it on 1 August 1920; the Congress approved it at Calcutta in September 1920 and at Nagpur in December 1920.",
+      "commonMistake": "Choosing 1930, the year of the Civil Disobedience."
+    },
+    {
+      "id": "icse-10-hc-q-nc-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The movement was suspended after the incident at:",
+      "options": [
+        "Dandi",
+        "Chauri Chaura",
+        "Bardoli",
+        "Champaran"
+      ],
+      "correctIndex": 1,
+      "answer": "Chauri Chaura",
+      "explanation": "On 5 February 1922, a mob at Chauri Chaura in Uttar Pradesh burnt a police station and killed 22 policemen, and Gandhi, shocked by the violence, called off the movement.",
+      "commonMistake": "Choosing Bardoli, where he drew up the resolution of suspension."
+    },
+    {
+      "id": "icse-10-hc-q-nc-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Rowlatt Act of 1919 allowed the government to:",
+      "options": [
+        "tax the peasants more",
+        "arrest and detain a person without a trial",
+        "control the press only",
+        "ban the Congress"
+      ],
+      "correctIndex": 1,
+      "answer": "arrest and detain a person without a trial",
+      "explanation": "The Act permitted the detention of suspects for two years without a trial, and trial by special courts without a jury or the right of appeal.",
+      "commonMistake": "Confusing it with the Vernacular Press Act."
+    },
+    {
+      "id": "icse-10-hc-q-nc-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Khilafat Movement in India was led by:",
+      "options": [
+        "Maulana Azad only",
+        "Muhammad Ali and Shaukat Ali",
+        "Jinnah",
+        "Sir Syed Ahmad Khan"
+      ],
+      "correctIndex": 1,
+      "answer": "Muhammad Ali and Shaukat Ali",
+      "explanation": "The Ali brothers, Muhammad Ali and Shaukat Ali, led the Khilafat movement, which asked that the Sultan of Turkey, the Caliph, should keep his position and the holy places after the First World War.",
+      "commonMistake": "Choosing Jinnah, who stayed away from the movement."
+    },
+    {
+      "id": "icse-10-hc-q-nc-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Hunter Committee was appointed to:",
+      "options": [
+        "investigate the Jallianwala Bagh and Punjab disorders",
+        "draft the Constitution",
+        "suggest the partition of Bengal",
+        "study the Simon proposals"
+      ],
+      "correctIndex": 0,
+      "answer": "investigate the Jallianwala Bagh and Punjab disorders",
+      "explanation": "The Disorders Inquiry Committee under Lord Hunter was set up in 1919 to inquire into the Punjab disturbances and the firing.",
+      "commonMistake": "Thinking it was a committee for constitutional reform."
+    },
+    {
+      "id": "icse-10-hc-q-nc-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which party was formed in 1923 by C.R. Das and Motilal Nehru after the withdrawal of the Non-Cooperation Movement?",
+      "options": [
+        "the Forward Bloc",
+        "the Swaraj Party",
+        "the Muslim League",
+        "the Justice Party"
+      ],
+      "correctIndex": 1,
+      "answer": "the Swaraj Party",
+      "explanation": "The Swaraj Party, the group within the Congress in favour of entering the legislative councils to oppose the government from inside, was formed in January 1923.",
+      "commonMistake": "Choosing the Forward Bloc, which was founded in 1939 by Subhas Bose."
+    },
+    {
+      "id": "icse-10-hc-q-nc-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Gandhi gave up the title of 'Kaiser-i-Hind' as a protest against the ______ and the Punjab wrongs.",
+      "answer": "Khilafat",
+      "explanation": "He returned the Kaiser-i-Hind gold medal that he had received for his ambulance work in South Africa, in protest against the Khilafat wrong and the Punjab atrocities.",
+      "commonMistake": "Writing the Rowlatt Act, which is a related cause."
+    },
+    {
+      "id": "icse-10-hc-q-nc-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Why was the Rowlatt Act opposed by the Indians?",
+      "answer": "It allowed the government to arrest any person without a warrant and to keep him in jail for two years without a trial, with the trial by special courts without any right of appeal. All the Indian members of the Imperial Legislative Council opposed it, but it was passed in March 1919. It was seen as a betrayal of the hopes of the Indians after their help in the First World War.",
+      "explanation": "Gandhi called it the 'Black Act' and called a nationwide hartal.",
+      "commonMistake": "Saying that it increased the land revenue."
+    },
+    {
+      "id": "icse-10-hc-q-nc-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Describe the Jallianwala Bagh massacre.",
+      "answer": "On 13 April 1919, thousands of people gathered at the Jallianwala Bagh in Amritsar, a walled park with narrow exits, to protest peacefully against the arrest of Dr Satyapal and Dr Kitchlew and the Rowlatt Act. General Dyer, without any warning, ordered his troops to fire on the crowd for about ten minutes, till the ammunition was nearly used up. According to the official count, 379 people were killed, but the Indian estimates were more than a thousand. Martial law was then imposed in the Punjab.",
+      "explanation": "The massacre turned Gandhi against the British rule.",
+      "commonMistake": "Saying that the crowd was armed."
+    },
+    {
+      "id": "icse-10-hc-q-nc-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any three effects of the Jallianwala Bagh massacre.",
+      "answer": "The Indians were shocked and angry, and the faith in the British justice was lost; Rabindranath Tagore gave up his knighthood and Gandhi returned the Kaiser-i-Hind medal; the government appointed the Hunter Committee, which did not punish Dyer severely; and Gandhi decided to launch the Non-Cooperation Movement.",
+      "explanation": "The massacre made the national movement a mass movement.",
+      "commonMistake": "Saying that it ended the Rowlatt Satyagraha successfully."
+    },
+    {
+      "id": "icse-10-hc-q-nc-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What was the Khilafat Movement? Why did Gandhi support it?",
+      "answer": "After the First World War, the British were going to dismantle the Turkish empire and treat the Sultan of Turkey, the Caliph, the religious head of the Muslims, harshly under the Treaty of Sevres (1920). The Indian Muslims, led by the Ali brothers, started the Khilafat Movement to save the Caliphate. Gandhi supported it to win the Muslim support and bring about the Hindu-Muslim unity in the fight against the British.",
+      "explanation": "The Khilafat issue helped to link the two communities.",
+      "commonMistake": "Saying that it was a movement to start a Muslim State."
+    },
+    {
+      "id": "icse-10-hc-q-nc-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any three items of the programme of the Non-Cooperation Movement.",
+      "answer": "To surrender the titles and honours and resign from the nominated posts in the local bodies; to boycott the legislative councils, the law courts, the government schools and colleges and the foreign cloth; to refuse to join the government service and the army; to set up the national schools and arbitration courts (panchayats); to promote the spinning of the charkha and the wearing of Khadi; and to remove the untouchability.",
+      "explanation": "The movement was to be non-violent.",
+      "commonMistake": "Giving the breaking of the salt law, which belongs to the Civil Disobedience."
+    },
+    {
+      "id": "icse-10-hc-q-nc-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Why did Gandhi suspend the Non-Cooperation Movement in 1922?",
+      "answer": "On 5 February 1922, a procession of the peasants at Chauri Chaura in Gorakhpur district, after police firing, burnt the police station, and 22 policemen were killed. Gandhi felt that the people were not ready for non-violence and called off the movement on 12 February, in a resolution at Bardoli, even though many leaders objected. He was arrested in March 1922 and sentenced to six years in prison.",
+      "explanation": "The movement had to be non-violent to continue.",
+      "commonMistake": "Saying that the British banned the Congress."
+    },
+    {
+      "id": "icse-10-hc-q-nc-15",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain the importance of the Non-Cooperation Movement.",
+      "answer": "It was the first mass movement under Gandhi, which drew the peasants, workers, students, women and the middle class, and took the national movement to the small towns and villages. It created the Hindu-Muslim unity for a time. It made the people fearless, the leaders gave up their legal practice, and the students left the colleges. The use of Khadi and the boycott of foreign cloth hurt the British trade, and the programme of the constructive work was started. The Congress became a mass party with the goal of Swaraj.",
+      "explanation": "Gandhi's leadership gave the movement its character.",
+      "commonMistake": "Saying that the movement succeeded in gaining independence."
+    },
+    {
+      "id": "icse-10-hc-q-nc-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "What was the Swaraj Party? State its aims.",
+      "answer": "The Swaraj Party was formed in January 1923 by C.R. Das and Motilal Nehru, who wanted the Congress to enter the Legislative Councils to oppose the government from within, after the end of the Non-Cooperation Movement. They were called the 'pro-changers', and those like Rajendra Prasad and C. Rajagopalachari, who wanted to continue the constructive work, were the 'no-changers'. The party won many seats in the 1923 elections and obstructed the government's measures.",
+      "explanation": "The Swaraj Party stayed within the Congress.",
+      "commonMistake": "Saying that it was an anti-Congress party."
+    },
+    {
+      "id": "icse-10-hc-q-nc-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe the events which led to the Non-Cooperation Movement of 1920.",
+      "answer": "After the First World War, the Indians expected self-government in return for their help, but the Government of India Act of 1919 (the Montagu-Chelmsford reforms), with its dyarchy in the provinces, was disappointing. The Rowlatt Act of 1919 allowed detention without trial, and Gandhi's call for a satyagraha on 6 April 1919 was answered by a hartal throughout the country. The arrest of Satyapal and Kitchlew at Amritsar led to the protests and the Jallianwala Bagh massacre of 13 April 1919, followed by the martial law in the Punjab and the leniency to Dyer. At the same time, the Muslims were angry at the Treaty of Sevres, which humiliated the Caliph of Turkey. Gandhi joined with the Khilafat leaders. The Congress at a special session at Calcutta in September 1920 and then at Nagpur in December approved the Non-Cooperation as the programme to win Swaraj within a year.",
+      "explanation": "Several causes came together in 1919-1920.",
+      "commonMistake": "Mentioning only the Rowlatt Act."
+    },
+    {
+      "id": "icse-10-hc-q-nc-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Explain the programme and the progress of the Non-Cooperation Movement. Why did it end?",
+      "answer": "The programme had a negative side (boycott of the councils, courts, schools, foreign cloth and the titles) and a constructive side (the national schools, the panchayat courts, Khadi, the charkha, Hindu-Muslim unity and the removal of untouchability). It spread rapidly: many lawyers such as Motilal Nehru and C.R. Das gave up their practice, thousands of students left the schools, the foreign cloth was burnt, and a hartal marked the visit of the Prince of Wales in November 1921. In some places, the peasants and workers took a militant turn. The government arrested thousands, including the Ali brothers and C.R. Das. After the violent incident of Chauri Chaura on 5 February 1922, Gandhi suspended it. Though it ended abruptly, the national movement had become a movement of the masses.",
+      "explanation": "The movement lasted for about two years.",
+      "commonMistake": "Saying that it ended with a pact with the British."
+    },
+    {
+      "id": "icse-10-hc-q-nc-19",
+      "type": "hots",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Gandhi's decision to withdraw the Non-Cooperation Movement after Chauri Chaura was criticised by many leaders. Give one reason for the criticism and one for Gandhi's decision.",
+      "answer": "Criticism: the movement was at its height, and the violence of a small group in one village should not have stopped the national movement; Motilal Nehru and others felt that the people's enthusiasm was lost and the Hindu-Muslim unity also got weaker. Gandhi's reason: non-violence was the basis of his method, a movement that turned violent could be crushed by the government with a heavy loss, and the people needed to be trained in non-violence first.",
+      "explanation": "Both sides can be supported with the evidence.",
+      "commonMistake": "Saying that Gandhi gave in to the British."
+    }
+  ]
+}

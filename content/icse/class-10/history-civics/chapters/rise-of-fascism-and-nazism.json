@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-hc-rise-of-fascism-and-nazism",
+  "title": "The Rise of Fascism and Nazism",
+  "kind": "history",
+  "tagline": "History - ICSE Examination Year 2027 - Unit 3",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ICSE Class X History and Civics, following the unit headings of the ICSE Class X syllabus as reproduced by Oswal Publishers and Educart for 2026-27; the cisce.org PDF itself could not be fetched. Notes, timelines, distinctions and all questions are original and no textbook passage is reproduced. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "After the First World War, dictatorships arose in Italy and Germany. This chapter studies the causes and the nature of Fascism under Mussolini and of Nazism under Hitler, the methods by which they came to power and their policies at home and abroad.",
+    "facts": [
+      {
+        "label": "Section",
+        "value": "History (H.C.G. Paper 1, Section B)"
+      },
+      {
+        "label": "Syllabus unit",
+        "value": "History Unit 3 - The Contemporary World: the rise of Fascism and Nazism"
+      },
+      {
+        "label": "Syllabus basis",
+        "value": "ICSE Examination Year 2027, taken from two published reproductions of the syllabus; not yet checked against the cisce.org document"
+      },
+      {
+        "label": "Key dates",
+        "value": "October 1922 (March on Rome); 30 January 1933 (Hitler Chancellor); 1938 (Munich)"
+      },
+      {
+        "label": "Key people",
+        "value": "Mussolini, Hitler, Hindenburg, Goebbels"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "background",
+      "title": "Background",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The First World War and the peace treaties left Europe with the unstable governments and the economic problems. The Great Depression of 1929 made it worse. In Italy and Germany, people turned to the dictators who promised order, jobs and national glory. Fascism in Italy and Nazism in Germany were the extreme forms of the nationalism and the dictatorship."
+        }
+      ]
+    },
+    {
+      "id": "fascism",
+      "title": "Fascism in Italy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Benito Mussolini formed the Fascist movement in 1919. Causes: the dissatisfaction with the Treaty of Versailles ('mutilated victory'), the economic crisis, the fear of the communism and the weak governments. The Black Shirts fought the socialists. In October 1922 came the March on Rome, and the King invited Mussolini to form the government. He became the 'Duce' and the dictator by 1926. Policies: one party, no free press, a corporate State, the Lateran Treaty (1929) with the Pope, the glorification of the war, and the conquest of Abyssinia (1935-36). Its features: extreme nationalism, the cult of the leader, militarism, anti-communism and the denial of democracy."
+        }
+      ]
+    },
+    {
+      "id": "nazism",
+      "title": "Nazism in Germany",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Adolf Hitler led the National Socialist German Workers' (Nazi) Party. After the failed Beer Hall Putsch of 1923 he wrote Mein Kampf in the prison. Causes of the rise: the Versailles humiliation; the weak Weimar Republic; the inflation of 1923 and the Depression of 1929; the fear of the Communists; and the Nazi propaganda. He was appointed the Chancellor on 30 January 1933. Steps to dictatorship: the Reichstag fire (27 February 1933); the Enabling Act (March 1933); the ban on the other parties and the trade unions; the Gestapo, the SS and the concentration camps; he became the Fuhrer in August 1934. Ideas: the superiority of the Aryan race, anti-Semitism, Lebensraum, the revenge on Versailles and the union of all the Germans."
+        }
+      ]
+    },
+    {
+      "id": "policies",
+      "title": "Policies of Hitler",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "The totalitarian State, with the propaganda by Goebbels and the control of the press, the radio, education and youth.",
+            "Persecution of the Jews: the Nuremberg Laws (1935), Kristallnacht (November 1938) and the Holocaust (about six million Jews killed).",
+            "Economy: rearmament, public works such as the Autobahns, and the full employment.",
+            "Foreign policy: left the League (1933); the conscription (1935); the Rhineland (1936); the Anschluss with Austria (March 1938); Sudetenland (Munich, September 1938); Czechoslovakia (March 1939); the Nazi-Soviet Pact (August 1939); the invasion of Poland (1 September 1939).",
+            "The Rome-Berlin Axis (1936) with Italy, and the Anti-Comintern Pact with Japan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "1919 - Mussolini founds the Fascist movement.",
+            "October 1922 - March on Rome.",
+            "November 1923 - Beer Hall Putsch; 1924 - Mein Kampf.",
+            "1929 - Lateran Treaty; the Great Depression begins.",
+            "30 January 1933 - Hitler becomes the Chancellor.",
+            "August 1934 - Hitler becomes the Fuhrer.",
+            "1935-36 - Italy conquers Abyssinia.",
+            "1938 - Anschluss; Munich Agreement.",
+            "1 September 1939 - Invasion of Poland."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distinctions",
+      "title": "Important distinctions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fascism and Nazism: extreme nationalism and the supremacy of the State in Italy, versus the same with the racial theory and anti-Semitism in Germany."
+        },
+        {
+          "type": "paragraph",
+          "text": "Duce and Fuhrer: the titles of Mussolini and of Hitler; both mean 'leader'."
+        },
+        {
+          "type": "paragraph",
+          "text": "Appeasement and collective security: giving in to the aggressor's demands, versus acting together against him."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes to avoid",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Writing that Hitler was elected as the Fuhrer by a free vote.",
+            "Mixing the Reichstag fire with the Beer Hall Putsch.",
+            "Saying that Mussolini was the leader of Germany.",
+            "Writing the Munich Agreement as 1939 instead of 1938.",
+            "Saying that the Nazi Party was founded by Hitler in 1933."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Fascism: Mussolini, 1919; the March on Rome 1922; one party, the Duce.",
+    "Nazism: Hitler, Mein Kampf; Chancellor on 30 January 1933; Fuhrer in 1934.",
+    "Causes: the Versailles resentment, the economic crisis, the fear of the Communists and the weak governments.",
+    "The Nazi methods: the Reichstag fire, the Enabling Act, Gestapo, SS and the propaganda.",
+    "The Holocaust: about six million Jews murdered.",
+    "The aggression and the appeasement led to the war in 1939."
+  ],
+  "examFocus": [
+    "Compare Fascism and Nazism in points.",
+    "Learn the steps by which Hitler took the power.",
+    "Know the sequence of the foreign policy actions up to 1939.",
+    "Write the causes under the head of the treaty, economy and politics."
+  ],
+  "vocabulary": [
+    {
+      "word": "Fascism",
+      "meaning": "An extreme nationalist dictatorship that glorifies the state and the leader."
+    },
+    {
+      "word": "Nazism",
+      "meaning": "The ideology of the Nazi Party in Germany, based on race and nationalism."
+    },
+    {
+      "word": "Totalitarian",
+      "meaning": "A system in which the State controls all aspects of life."
+    },
+    {
+      "word": "Lebensraum",
+      "meaning": "Living space for the Germans in the East."
+    },
+    {
+      "word": "Appeasement",
+      "meaning": "Giving in to the demands of the aggressor to avoid a war."
+    },
+    {
+      "word": "Holocaust",
+      "meaning": "The mass murder of the Jews by the Nazis."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-hc-q-fn-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The founder of the Fascist Party in Italy was:",
+      "options": [
+        "Adolf Hitler",
+        "Benito Mussolini",
+        "Joseph Stalin",
+        "Francisco Franco"
+      ],
+      "correctIndex": 1,
+      "answer": "Benito Mussolini",
+      "explanation": "Benito Mussolini founded the Fascist movement in 1919 and became the 'Duce' (leader) of Italy in 1922.",
+      "commonMistake": "Choosing Hitler, the leader of the Nazis."
+    },
+    {
+      "id": "icse-10-hc-q-fn-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The 'March on Rome' took place in:",
+      "options": [
+        "1919",
+        "1922",
+        "1933",
+        "1939"
+      ],
+      "correctIndex": 1,
+      "answer": "1922",
+      "explanation": "In October 1922, the Fascists marched on Rome, and King Victor Emmanuel III invited Mussolini to form the government.",
+      "commonMistake": "Choosing 1933, the year when Hitler came to power."
+    },
+    {
+      "id": "icse-10-hc-q-fn-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Hitler wrote his autobiography and the Nazi creed in the book:",
+      "options": [
+        "Das Kapital",
+        "Mein Kampf",
+        "The Prince",
+        "The Republic"
+      ],
+      "correctIndex": 1,
+      "answer": "Mein Kampf",
+      "explanation": "He dictated 'Mein Kampf' (My Struggle) in prison in 1924, after the failure of the Beer Hall Putsch of 1923.",
+      "commonMistake": "Choosing Das Kapital, by Karl Marx."
+    },
+    {
+      "id": "icse-10-hc-q-fn-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Hitler became the Chancellor of Germany in:",
+      "options": [
+        "January 1933",
+        "August 1934",
+        "March 1938",
+        "September 1939"
+      ],
+      "correctIndex": 0,
+      "answer": "January 1933",
+      "explanation": "President Hindenburg appointed Hitler as the Chancellor on 30 January 1933.",
+      "commonMistake": "Choosing 1934, when he became the Fuhrer after Hindenburg's death."
+    },
+    {
+      "id": "icse-10-hc-q-fn-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The German Parliament building was set on fire in February 1933. This event was used by the Nazis to:",
+      "options": [
+        "win a war with Poland",
+        "suspend the civil liberties and arrest the Communists",
+        "dissolve the Nazi Party",
+        "restore the monarchy"
+      ],
+      "correctIndex": 1,
+      "answer": "suspend the civil liberties and arrest the Communists",
+      "explanation": "The Reichstag fire of 27 February 1933 was blamed on the Communists, and Hitler secured the emergency decree which ended the civil rights, followed by the Enabling Act.",
+      "commonMistake": "Thinking that it was used against the Jews directly."
+    },
+    {
+      "id": "icse-10-hc-q-fn-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Nazi secret police was called the:",
+      "options": [
+        "Gestapo",
+        "Black Hand",
+        "OGPU",
+        "Carabinieri"
+      ],
+      "correctIndex": 0,
+      "answer": "Gestapo",
+      "explanation": "The Gestapo, and the SS, were the instruments of terror, which crushed any opposition.",
+      "commonMistake": "Choosing the OGPU, the Soviet secret police."
+    },
+    {
+      "id": "icse-10-hc-q-fn-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Munich Agreement of September 1938 allowed Hitler to annex the:",
+      "options": [
+        "Rhineland",
+        "Sudetenland",
+        "Saar",
+        "Polish Corridor"
+      ],
+      "correctIndex": 1,
+      "answer": "Sudetenland",
+      "explanation": "Britain and France, following the policy of appeasement, agreed that Germany could take the Sudetenland of Czechoslovakia, with a German population.",
+      "commonMistake": "Choosing the Rhineland, which was remilitarised in 1936."
+    },
+    {
+      "id": "icse-10-hc-q-fn-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The policy of Hitler of acquiring more land in the East for the Germans was called ______.",
+      "answer": "Lebensraum",
+      "explanation": "'Lebensraum' means 'living space', and it was used to justify the attack on Poland and the Soviet Union.",
+      "commonMistake": "Writing 'appeasement', which was the British policy."
+    },
+    {
+      "id": "icse-10-hc-q-fn-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State any two causes of the rise of Fascism in Italy.",
+      "answer": "The Italians felt cheated by the Treaty of Versailles, which gave them little territory after the war; the post-war economic crisis, with the unemployment, inflation and strikes; the fear of the communism among the middle class and the landlords; and the weakness of the democratic governments.",
+      "explanation": "Italy was on the winning side but was dissatisfied.",
+      "commonMistake": "Saying that Italy lost the war."
+    },
+    {
+      "id": "icse-10-hc-q-fn-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any three features of Fascism.",
+      "answer": "Extreme nationalism and the glorification of the state; a dictatorship of one leader and one party; the end of democracy and civil liberties; militarism and war as a glory; opposition to the communism and socialism; control of the press and education by the state; and the cult of the leader, with a corporate economy.",
+      "explanation": "The slogan was 'Believe, Obey, Fight'.",
+      "commonMistake": "Saying that Fascism believed in democracy."
+    },
+    {
+      "id": "icse-10-hc-q-fn-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What were the policies of Mussolini in Italy?",
+      "answer": "He made a one-party state, banned the other parties and the trade unions, controlled the press and the schools and used the secret police and the Black Shirts. He set up the Corporate State in which the employers and workers were organised by the State. In 1929, he made the Lateran Treaty with the Pope, which created the Vatican City as a State. Abroad, he followed an aggressive policy: the conquest of Abyssinia (Ethiopia) in 1935-36 and the occupation of Albania in 1939.",
+      "explanation": "The League did not stop the conquest of Abyssinia.",
+      "commonMistake": "Saying that he gave freedom to the press."
+    },
+    {
+      "id": "icse-10-hc-q-fn-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any three causes of the rise of Hitler and the Nazi Party in Germany.",
+      "answer": "The humiliation of the Treaty of Versailles; the weakness and instability of the Weimar Republic; the hyperinflation of 1923 and the Great Depression, which left about six million Germans without a job; the fear of the Communists among the middle class and the industrialists; and the appeal of Hitler's oratory, the propaganda by Goebbels and the promises of jobs and national revival.",
+      "explanation": "The Depression made the Nazi vote rise sharply after 1929.",
+      "commonMistake": "Saying that Hitler came to power by a military coup."
+    },
+    {
+      "id": "icse-10-hc-q-fn-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How did Hitler establish a dictatorship in Germany?",
+      "answer": "After becoming the Chancellor in January 1933, he used the Reichstag fire of 27 February to get the decree suspending the civil liberties, and in March 1933 the Enabling Act gave him the power to make the laws without the Reichstag. The other political parties and trade unions were banned, and the Gestapo, the SS and the concentration camps crushed the opponents. After Hindenburg died in August 1934, he combined the posts of the Chancellor and the President and became the Fuhrer.",
+      "explanation": "The press, radio and schools were controlled by the State.",
+      "commonMistake": "Saying that he was elected the Fuhrer by a free vote."
+    },
+    {
+      "id": "icse-10-hc-q-fn-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What was the Nazi policy towards the Jews?",
+      "answer": "The Nazis, believing in the superiority of the 'Aryan' race, blamed the Jews for Germany's problems. The Nuremberg Laws of 1935 took away the German citizenship of the Jews and banned marriage with the Germans; the Jewish shops were boycotted; on the night of 9-10 November 1938 (Kristallnacht) the synagogues and shops were destroyed. During the war, the 'Final Solution' led to the murder of about six million Jews in the concentration and the death camps, which is called the Holocaust.",
+      "explanation": "The persecution extended to the Roma, the disabled and the political opponents.",
+      "commonMistake": "Saying that the Nazis protected the minorities."
+    },
+    {
+      "id": "icse-10-hc-q-fn-15",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Compare Fascism and Nazism. Give two similarities and two differences.",
+      "answer": "Similarities: both were extreme, aggressive nationalism with a one-party dictatorship, a single leader (Duce or Fuhrer), the use of terror and propaganda, anti-communism, and militarism; both opposed democracy. Differences: Nazism was based on a racial theory of Aryan superiority and extreme anti-Semitism, while Fascism put the State above all; Nazism wanted the living space (Lebensraum) for the Germans in the East, and its dictatorship was more total and brutal.",
+      "explanation": "Both were totalitarian movements born from the discontent after the First World War.",
+      "commonMistake": "Saying that Fascism was born in Germany."
+    },
+    {
+      "id": "icse-10-hc-q-fn-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Describe the aggressive foreign policy of Hitler up to 1939.",
+      "answer": "Hitler left the League of Nations and the Disarmament Conference in 1933 and began to rearm. In 1935, he introduced conscription and in 1936 sent his army into the demilitarised Rhineland, which broke the Treaty of Versailles. He made the Rome-Berlin Axis with Mussolini in 1936. In March 1938, he annexed Austria (Anschluss), and in September 1938 he got the Sudetenland by the Munich Agreement; he occupied the rest of Czechoslovakia in March 1939. In August 1939, he signed the Non-Aggression Pact with the Soviet Union, and attacked Poland on 1 September 1939. Britain and France, following the policy of appeasement, did not stop him till then.",
+      "explanation": "Each step was a break of the Versailles treaty.",
+      "commonMistake": "Saying that the League stopped him."
+    },
+    {
+      "id": "icse-10-hc-q-fn-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe the rise of Fascism in Italy under Mussolini. What were its effects?",
+      "answer": "Italy emerged from the war on the Allied side, but felt that it had been denied the promised territories, which was called a 'mutilated victory'. The post-war economy was in crisis, with unemployment and inflation, strikes and the occupation of the factories; the middle class feared a communist revolution and the governments were weak. Mussolini, a former socialist, formed the Fascist movement in 1919, and used the Black Shirts to attack the socialists and the unions. He won the support of the landlords, industrialists, army and the Church. In October 1922, the 'March on Rome' made the King call him to form a government. By 1926, all other parties were banned, and he became the dictator, with the title of Il Duce. Effects: the end of democracy, a control of the press and education, a corporate economy, the Lateran Treaty of 1929, an aggressive foreign policy, the conquest of Abyssinia, and the alliance with Hitler, which led Italy to the Second World War and its defeat.",
+      "explanation": "He remained in power till 1943.",
+      "commonMistake": "Saying that Mussolini was elected by a majority in 1922."
+    },
+    {
+      "id": "icse-10-hc-q-fn-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Explain the causes of the rise of Nazism in Germany and the methods by which Hitler established his dictatorship.",
+      "answer": "Causes: the Treaty of Versailles had humiliated the Germans, with the war guilt, reparations and the loss of land; the Weimar Republic seemed weak and was blamed for the defeat; the hyperinflation of 1923 destroyed the savings of the middle class; the Great Depression of 1929 threw millions out of work, and the extreme parties grew; the fear of the Communists made the businessmen and the army support Hitler; and Hitler's oratory and Goebbels' propaganda promised a strong Germany, jobs and revenge. The Nazi Party, with the SA storm troopers, became the largest party in the 1932 elections. Hitler was made the Chancellor on 30 January 1933. Methods: the Reichstag fire and the emergency decree; the Enabling Act of March 1933; the banning of the other parties and the trade unions; the Gestapo, the SS and the concentration camps; control of the press, radio and schools; the Nuremberg Laws against the Jews; and the death of Hindenburg in 1934, after which he became the Fuhrer.",
+      "explanation": "Hitler came to power by legal means and then destroyed the democracy.",
+      "commonMistake": "Saying that the Nazi Party won a majority of the votes in 1933."
+    },
+    {
+      "id": "icse-10-hc-q-fn-19",
+      "type": "hots",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Why did the democratic countries follow the policy of appeasement towards Hitler? Give two reasons.",
+      "answer": "Britain and France were afraid of another terrible war, as the memory of the First World War was fresh; they thought that Germany had some just grievances against the Treaty of Versailles; they feared the spread of the communism and saw Germany as a barrier; and they were not fully ready militarily. The policy encouraged Hitler to make more demands, and failed in 1939.",
+      "explanation": "The Munich Agreement is the best example.",
+      "commonMistake": "Saying that appeasement was a policy of war."
+    }
+  ]
+}

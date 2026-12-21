@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-hc-major-agencies-of-the-united-nations",
+  "title": "Major Agencies of the United Nations",
+  "kind": "history",
+  "tagline": "History - ICSE Examination Year 2027 - Unit 3",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ICSE Class X History and Civics, following the unit headings of the ICSE Class X syllabus as reproduced by Oswal Publishers and Educart for 2026-27; the cisce.org PDF itself could not be fetched. Notes, timelines, distinctions and all questions are original and no textbook passage is reproduced. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "The United Nations works through many agencies for the economic and social welfare of the world. This chapter describes the major specialised agencies, UNESCO, WHO, FAO, ILO, the IMF and the World Bank, and programmes such as UNICEF, UNHCR, UNDP and UNEP, with their headquarters, aims and functions.",
+    "facts": [
+      {
+        "label": "Section",
+        "value": "History (H.C.G. Paper 1, Section B)"
+      },
+      {
+        "label": "Syllabus unit",
+        "value": "History Unit 3 - The Contemporary World: the major agencies of the United Nations"
+      },
+      {
+        "label": "Syllabus basis",
+        "value": "ICSE Examination Year 2027, taken from two published reproductions of the syllabus; not yet checked against the cisce.org document"
+      },
+      {
+        "label": "Agencies covered",
+        "value": "UNESCO, WHO, FAO, ILO, IMF, World Bank, UNICEF, UNHCR, UNDP, UNEP"
+      },
+      {
+        "label": "Note",
+        "value": "The syllabus lists the major agencies of the UN; the exact agencies examined are not specified in the sources used, so the main ones are covered"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "background",
+      "title": "Background",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The United Nations works for peace through the six principal organs, but also for the economic and social well-being of the world through many agencies and programmes. The specialised agencies are autonomous bodies, linked to the UN through the Economic and Social Council. The funds and programmes, such as UNICEF and UNDP, are set up by the UN itself."
+        }
+      ]
+    },
+    {
+      "id": "agencies",
+      "title": "The main specialised agencies",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "UNESCO (Paris): education, science and culture; the World Heritage Sites; literacy.",
+            "WHO (Geneva; founded 7 April 1948): health; the vaccination; the eradication of smallpox (1980).",
+            "FAO (Rome; 16 October 1945): food, agriculture, forestry, fisheries; nutrition and the rural development.",
+            "ILO (Geneva; 1919): the labour standards, working conditions and the social justice; the representation of the governments, the employers and the workers.",
+            "IMF (Washington; Bretton Woods 1944): the monetary co-operation, the exchange rate stability, the loans for the balance of payments.",
+            "World Bank (IBRD, Washington): the long-term loans for development and the reduction of poverty.",
+            "Also: ICAO (aviation), UPU (postal), ITU (telecommunications), WMO (weather), IMO (shipping)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "programmes",
+      "title": "Funds and programmes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "UNICEF (New York; 1946): the child welfare, nutrition, health and education; Nobel Peace Prize 1965.",
+            "UNHCR (Geneva; 1950): the protection of the refugees.",
+            "UNDP (New York; 1965): the development and the fight against poverty; the Human Development Report.",
+            "UNEP (Nairobi; 1972): the protection of the environment.",
+            "The IAEA (Vienna; 1957) is an autonomous body in the UN family working for the peaceful use of the atomic energy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distinctions",
+      "title": "Important distinctions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Specialised agency and programme: an autonomous body linked by an agreement (WHO, FAO), versus a body created by the General Assembly and reporting to it (UNICEF, UNEP)."
+        },
+        {
+          "type": "paragraph",
+          "text": "IMF and World Bank: short-term help for the balance of payments, versus long-term loans for the development projects."
+        },
+        {
+          "type": "paragraph",
+          "text": "UNESCO and UNICEF: education, science and culture, versus child welfare."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes to avoid",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Writing that the WHO is at New York.",
+            "Saying that the ILO was formed in 1945.",
+            "Mixing up UNESCO with UNICEF.",
+            "Placing UNEP's headquarters in Geneva; it is at Nairobi.",
+            "Treating the IMF as the agency for the children."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "UNESCO (Paris): education, science, culture.",
+    "WHO (Geneva): health; smallpox eradicated 1980.",
+    "FAO (Rome): food and agriculture.",
+    "ILO (Geneva): labour standards, founded in 1919.",
+    "IMF and the World Bank (Washington): finance and development.",
+    "UNICEF, UNHCR, UNDP and UNEP are the programmes."
+  ],
+  "examFocus": [
+    "Learn the full forms, the headquarters and the year of each agency.",
+    "State two functions of each in a sentence.",
+    "Know the difference between a specialised agency and a programme.",
+    "Link each agency with the problem it handles."
+  ],
+  "vocabulary": [
+    {
+      "word": "Specialised agency",
+      "meaning": "An autonomous international body linked to the UN by an agreement."
+    },
+    {
+      "word": "Heritage site",
+      "meaning": "A place of the outstanding cultural or natural value, protected by UNESCO."
+    },
+    {
+      "word": "Refugee",
+      "meaning": "A person forced to flee his country, and who cannot return safely."
+    },
+    {
+      "word": "Balance of payments",
+      "meaning": "The record of a country's payments to and receipts from the rest of the world."
+    },
+    {
+      "word": "Convention",
+      "meaning": "An international agreement or treaty."
+    },
+    {
+      "word": "Sustainable development",
+      "meaning": "Development that meets the present needs without harming the future generations."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-hc-q-ag-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The headquarters of the World Health Organisation (WHO) is at:",
+      "options": [
+        "Rome",
+        "Geneva",
+        "Paris",
+        "Nairobi"
+      ],
+      "correctIndex": 1,
+      "answer": "Geneva",
+      "explanation": "The WHO, founded in 1948, has its headquarters at Geneva in Switzerland.",
+      "commonMistake": "Choosing Rome, where the FAO is based."
+    },
+    {
+      "id": "icse-10-hc-q-ag-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Food and Agriculture Organisation (FAO) has its headquarters at:",
+      "options": [
+        "Rome",
+        "New York",
+        "Washington",
+        "Vienna"
+      ],
+      "correctIndex": 0,
+      "answer": "Rome",
+      "explanation": "The FAO, founded in 1945, works from Rome to raise the nutrition and the farm output.",
+      "commonMistake": "Choosing Washington, the seat of the IMF and the World Bank."
+    },
+    {
+      "id": "icse-10-hc-q-ag-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The UN agency which works for the education, science and culture is:",
+      "options": [
+        "UNICEF",
+        "UNESCO",
+        "ILO",
+        "IMF"
+      ],
+      "correctIndex": 1,
+      "answer": "UNESCO",
+      "explanation": "UNESCO, the United Nations Educational, Scientific and Cultural Organisation, has its headquarters in Paris.",
+      "commonMistake": "Choosing UNICEF, which is for the children."
+    },
+    {
+      "id": "icse-10-hc-q-ag-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The International Labour Organisation (ILO) was established in:",
+      "options": [
+        "1919",
+        "1945",
+        "1948",
+        "1965"
+      ],
+      "correctIndex": 0,
+      "answer": "1919",
+      "explanation": "The ILO was founded in 1919 under the Treaty of Versailles along with the League of Nations, and became the first specialised agency of the UN in 1946.",
+      "commonMistake": "Choosing 1945, the year of the UN."
+    },
+    {
+      "id": "icse-10-hc-q-ag-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following is a UN programme, and not a specialised agency?",
+      "options": [
+        "UNICEF",
+        "WHO",
+        "FAO",
+        "UNESCO"
+      ],
+      "correctIndex": 0,
+      "answer": "UNICEF",
+      "explanation": "UNICEF, UNDP, UNHCR and UNEP are the funds and programmes created by the General Assembly; the WHO, FAO, UNESCO and ILO are the specialised agencies which are independent bodies linked with the UN by agreements.",
+      "commonMistake": "Treating all the UN bodies as specialised agencies."
+    },
+    {
+      "id": "icse-10-hc-q-ag-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The disease declared to have been eradicated from the world in 1980 by the WHO was:",
+      "options": [
+        "polio",
+        "smallpox",
+        "malaria",
+        "tuberculosis"
+      ],
+      "correctIndex": 1,
+      "answer": "smallpox",
+      "explanation": "After a world-wide vaccination campaign, the WHO declared the world free from smallpox in 1980.",
+      "commonMistake": "Choosing polio, which is not yet fully eradicated."
+    },
+    {
+      "id": "icse-10-hc-q-ag-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The World Bank and the IMF were created at the conference at:",
+      "options": [
+        "San Francisco",
+        "Bretton Woods",
+        "Yalta",
+        "Dumbarton Oaks"
+      ],
+      "correctIndex": 1,
+      "answer": "Bretton Woods",
+      "explanation": "The United Nations Monetary and Financial Conference at Bretton Woods, USA, in 1944 set up the IMF and the International Bank for Reconstruction and Development, called the World Bank.",
+      "commonMistake": "Choosing San Francisco, the conference for the UN Charter."
+    },
+    {
+      "id": "icse-10-hc-q-ag-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The UN agency that looks after the welfare of the children is ______.",
+      "answer": "UNICEF",
+      "explanation": "The United Nations Children's Fund was set up in 1946 to help the children after the war, and now works for their health, nutrition and education.",
+      "commonMistake": "Writing UNESCO, which works for education and culture."
+    },
+    {
+      "id": "icse-10-hc-q-ag-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State any two functions of the UNESCO.",
+      "answer": "It promotes the international co-operation in education, science and culture; spreads literacy and the education for all; protects the world's cultural and natural heritage by listing the World Heritage Sites; and encourages the free flow of ideas and the freedom of the press.",
+      "explanation": "UNESCO has its headquarters in Paris.",
+      "commonMistake": "Saying that it gives loans."
+    },
+    {
+      "id": "icse-10-hc-q-ag-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What are the functions of the World Health Organisation?",
+      "answer": "The WHO works to bring the highest possible level of health to all the people. It directs and co-ordinates the international health work, fights the diseases by the vaccination campaigns (such as the eradication of smallpox in 1980 and the efforts against polio), provides information and help in epidemics, sets the standards for drugs and the vaccines, and helps the countries in building their health systems. It was founded on 7 April 1948, which is celebrated as the World Health Day.",
+      "explanation": "Its headquarters is at Geneva.",
+      "commonMistake": "Saying that it only builds hospitals."
+    },
+    {
+      "id": "icse-10-hc-q-ag-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the functions of the Food and Agriculture Organisation.",
+      "answer": "The FAO works to raise the level of nutrition and the standards of living, to improve the production and distribution of the food and agricultural products, and to better the condition of the rural people. It helps the member countries with the advice on the new methods of farming, forestry and fisheries, gives early warning of food shortages and famines, and runs the programmes against hunger. It was founded on 16 October 1945, and has its headquarters at Rome.",
+      "explanation": "World Food Day is celebrated on 16 October.",
+      "commonMistake": "Saying that the FAO supplies the food free of cost to everyone."
+    },
+    {
+      "id": "icse-10-hc-q-ag-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What does the International Labour Organisation do?",
+      "answer": "The ILO works for the social justice and the improvement of the working conditions of the labourers all over the world. It sets the international labour standards through the conventions and the recommendations, on the matters like the hours of work, the wages, safety, child labour and the right to form unions, and gives the technical help. It is unique in that its governing body has the representatives of the governments, the employers and the workers. It has its headquarters at Geneva and it won the Nobel Peace Prize in 1969.",
+      "explanation": "The ILO was formed in 1919.",
+      "commonMistake": "Saying that it looks after only the factory owners."
+    },
+    {
+      "id": "icse-10-hc-q-ag-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the functions of the International Monetary Fund and the World Bank.",
+      "answer": "The IMF promotes the international monetary co-operation and the stability of the exchange rates, helps the member countries which have the balance of payments difficulties by short-term loans, and advises them on the economic policies. The World Bank (IBRD) gives the long-term loans and the technical help to the developing countries for the projects such as dams, roads, schools and health, to reduce the poverty. Both have their headquarters in Washington DC.",
+      "explanation": "The two came from the Bretton Woods conference of 1944.",
+      "commonMistake": "Mixing up the roles of the IMF and the World Bank."
+    },
+    {
+      "id": "icse-10-hc-q-ag-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Write short notes on UNHCR and UNEP.",
+      "answer": "The UN High Commissioner for Refugees (UNHCR), set up in 1950, with headquarters at Geneva, protects and helps the refugees, finds them shelter, and helps them to return home or settle elsewhere. The United Nations Environment Programme (UNEP), established in 1972 after the Stockholm Conference with its headquarters at Nairobi, promotes the protection of the environment, the sustainable development and the work against pollution and climate change.",
+      "explanation": "Both are programmes and not the specialised agencies.",
+      "commonMistake": "Saying that UNEP has its headquarters at New York."
+    },
+    {
+      "id": "icse-10-hc-q-ag-15",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Distinguish between the specialised agencies and the funds and programmes of the UN. Give two examples of each.",
+      "answer": "The specialised agencies are autonomous international organisations with their own members, budgets and governing bodies, which are linked to the UN by the agreements through ECOSOC; examples are the WHO, FAO, UNESCO, ILO, IMF and the World Bank. The funds and programmes are the bodies created by the General Assembly or the Security Council, which report to the UN and are financed largely by the voluntary contributions; examples are UNICEF, UNDP, UNHCR and UNEP.",
+      "explanation": "The distinction is based on the origin and the independence.",
+      "commonMistake": "Writing that the specialised agencies are the main organs of the UN."
+    },
+    {
+      "id": "icse-10-hc-q-ag-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain the contribution of UNICEF and the UNDP.",
+      "answer": "UNICEF, created in 1946, helps the children, especially in the poor countries, in the health, nutrition, clean water, education and protection, with the immunisation programmes and the emergency aid; it received the Nobel Peace Prize in 1965. The UN Development Programme (UNDP), with the headquarters in New York, helps the developing countries to fight poverty, build their institutions and plan the development, and publishes the Human Development Report.",
+      "explanation": "UNICEF is funded mainly by the voluntary contributions.",
+      "commonMistake": "Saying that the UNDP is a bank."
+    },
+    {
+      "id": "icse-10-hc-q-ag-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe the work of any four agencies of the United Nations.",
+      "answer": "UNESCO, in Paris, promotes the education, science and culture, the literacy and the protection of the World Heritage Sites, such as the Taj Mahal and Ajanta Caves in India. WHO, in Geneva, co-ordinates the health work in the world, runs the vaccination campaigns, has eradicated smallpox and leads the fight against the epidemics. FAO, in Rome, raises the agricultural production and nutrition, helps the farmers with the new techniques and warns of famine. ILO, in Geneva, makes the international labour standards for the wages, hours, safety and the rights of the workers, with the representatives of the governments, employers and workers. Others: UNICEF for the children, UNHCR for the refugees, IMF and the World Bank for the financial help, and UNEP for the environment.",
+      "explanation": "Each agency should be given with the headquarters and the main function.",
+      "commonMistake": "Giving the agencies without any function."
+    },
+    {
+      "id": "icse-10-hc-q-ag-18",
+      "type": "hots",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "How do the specialised agencies of the UN help a developing country like India? Give three examples.",
+      "answer": "The WHO supported the campaigns of the vaccination, such as the eradication of smallpox and the polio-free status of India (declared in 2014); the FAO has helped with the agricultural development and the food security; the World Bank has given the loans for the development projects; UNESCO has listed the Indian heritage sites and supported education; the UNICEF has helped the programmes for the child health and the nutrition; and the ILO has helped on the labour conditions.",
+      "explanation": "India is a founding member of the UN and takes part in all the agencies.",
+      "commonMistake": "Saying that India gets no help from the UN."
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-hc-the-united-nations",
+  "title": "The United Nations",
+  "kind": "history",
+  "tagline": "History - ICSE Examination Year 2027 - Unit 3",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ICSE Class X History and Civics, following the unit headings of the ICSE Class X syllabus as reproduced by Oswal Publishers and Educart for 2026-27; the cisce.org PDF itself could not be fetched. Notes, timelines, distinctions and all questions are original and no textbook passage is reproduced. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "The United Nations was founded in 1945 to keep the peace after the Second World War. This chapter studies its origin, objectives and principles, the six principal organs and their functions, and its achievements and limitations.",
+    "facts": [
+      {
+        "label": "Section",
+        "value": "History (H.C.G. Paper 1, Section B)"
+      },
+      {
+        "label": "Syllabus unit",
+        "value": "History Unit 3 - The Contemporary World: the United Nations"
+      },
+      {
+        "label": "Syllabus basis",
+        "value": "ICSE Examination Year 2027, taken from two published reproductions of the syllabus; not yet checked against the cisce.org document"
+      },
+      {
+        "label": "Key dates",
+        "value": "26 June 1945 (Charter signed); 24 October 1945 (UN founded)"
+      },
+      {
+        "label": "Headquarters",
+        "value": "New York"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "background",
+      "title": "Background",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The League of Nations had failed to prevent the Second World War. Even before the war ended, the Allies planned a stronger world body. The Atlantic Charter (1941), the Dumbarton Oaks Conference (1944) and the San Francisco Conference (April-June 1945) led to the Charter of the United Nations, which came into force on 24 October 1945, with 51 original members, including India. Its headquarters is at New York."
+        }
+      ]
+    },
+    {
+      "id": "aims",
+      "title": "Objectives and principles",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Objectives: maintain international peace and security; develop friendly relations based on equal rights and self-determination; international co-operation on the economic, social, cultural and humanitarian problems, and respect for human rights; be a centre for harmonising the actions of the nations.",
+            "Principles: sovereign equality of all the members; fulfilling the Charter obligations in good faith; peaceful settlement of the disputes; no threat or use of force; the help to the UN in its actions; no interference in the domestic matters of the States, except the enforcement measures."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "organs",
+      "title": "The six principal organs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. General Assembly: all the members, one vote each; meets every year from September; discusses, recommends, passes the budget, elects the non-permanent members of the Security Council, ECOSOC members and with the Council the ICJ judges, and appoints the Secretary-General. 2. Security Council: 15 members; five permanent (the USA, Russia, China, the UK and France) with the veto, and ten non-permanent elected for two years; it has the primary responsibility for peace; nine votes, including those of the five permanent members, are needed for a substantive decision. 3. Economic and Social Council: 54 members elected for three years; it works for the development, health, education and human rights and co-ordinates the specialised agencies. 4. Trusteeship Council: looked after the trust territories; suspended in 1994. 5. International Court of Justice: 15 judges, nine-year term, at The Hague; it settles the legal disputes between the States and gives the advisory opinions. 6. Secretariat: the Secretary-General, appointed for five years by the Assembly on the Council's recommendation, and the international staff."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Work, achievements and limits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Peacekeeping (Blue Helmets) and the settling of disputes.",
+            "The decolonisation, the Universal Declaration of Human Rights (1948).",
+            "The work of the specialised agencies for health, food, education, labour and refugees.",
+            "Limits: the veto; no army of its own; dependence on the members; the unequal Council; the shortage of funds."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "1941 - Atlantic Charter.",
+            "1944 - Dumbarton Oaks Conference.",
+            "April-June 1945 - San Francisco Conference; Charter signed on 26 June.",
+            "24 October 1945 - The UN comes into existence.",
+            "1946 - The first General Assembly session.",
+            "10 December 1948 - The Universal Declaration of Human Rights.",
+            "1994 - The Trusteeship Council suspends operations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distinctions",
+      "title": "Important distinctions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "League of Nations and United Nations: Geneva, no USA, decisions by unanimity and no army, versus New York, with all the Great Powers, the Security Council which can use force."
+        },
+        {
+          "type": "paragraph",
+          "text": "General Assembly and Security Council: the one with the equal vote of all the members and the recommendatory powers, versus the 15 members with the binding decisions and the veto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Permanent and non-permanent members: the five with the veto and with no term limit, versus the ten elected for two years."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes to avoid",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Saying that the UN headquarters is in Geneva.",
+            "Writing the Security Council has 10 members.",
+            "Saying that the ICJ is in New York.",
+            "Saying that the General Assembly's resolutions are binding.",
+            "Giving the UN's date as 1919 or 1948."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "UN came into being on 24 October 1945; headquarters in New York.",
+    "Objectives: peace, friendly relations, co-operation, human rights.",
+    "Six organs: General Assembly, Security Council, ECOSOC, Trusteeship Council, ICJ, Secretariat.",
+    "The Security Council: 5 permanent members with the veto, 10 elected for two years.",
+    "The ICJ at The Hague: 15 judges.",
+    "The Secretary-General: five-year term."
+  ],
+  "examFocus": [
+    "Memorise the six organs with the composition, the terms and the main functions.",
+    "Be able to explain the veto and its effect.",
+    "Compare the UN with the League of Nations.",
+    "Give two achievements and two limitations."
+  ],
+  "vocabulary": [
+    {
+      "word": "Charter",
+      "meaning": "The founding document of the UN."
+    },
+    {
+      "word": "Veto",
+      "meaning": "The power to block a decision by a negative vote."
+    },
+    {
+      "word": "Sanctions",
+      "meaning": "Penalties, usually economic, imposed on a State that breaks the international law."
+    },
+    {
+      "word": "Peacekeeping",
+      "meaning": "The use of the UN forces to keep peace in a conflict zone."
+    },
+    {
+      "word": "Trust territory",
+      "meaning": "A territory placed under UN supervision until independence."
+    },
+    {
+      "word": "Advisory opinion",
+      "meaning": "A legal view given by the ICJ at the request of a UN organ."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-hc-q-un-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The United Nations came into existence on:",
+      "options": [
+        "24 October 1945",
+        "15 August 1947",
+        "10 December 1948",
+        "1 January 1946"
+      ],
+      "correctIndex": 0,
+      "answer": "24 October 1945",
+      "explanation": "The Charter came into force on 24 October 1945, which is observed as United Nations Day.",
+      "commonMistake": "Choosing 10 December 1948, the date of the Universal Declaration of Human Rights."
+    },
+    {
+      "id": "icse-10-hc-q-un-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The headquarters of the United Nations is at:",
+      "options": [
+        "Geneva",
+        "New York",
+        "The Hague",
+        "Paris"
+      ],
+      "correctIndex": 1,
+      "answer": "New York",
+      "explanation": "The UN headquarters is in New York, USA. The International Court of Justice sits at The Hague, and the League had its headquarters at Geneva.",
+      "commonMistake": "Choosing Geneva, the seat of the League of Nations."
+    },
+    {
+      "id": "icse-10-hc-q-un-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "How many permanent members are there in the Security Council?",
+      "options": [
+        "three",
+        "five",
+        "ten",
+        "fifteen"
+      ],
+      "correctIndex": 1,
+      "answer": "five",
+      "explanation": "The five permanent members are the USA, Russia, China, the United Kingdom and France, and each has the veto power.",
+      "commonMistake": "Choosing ten, which is the number of non-permanent members."
+    },
+    {
+      "id": "icse-10-hc-q-un-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The non-permanent members of the Security Council are elected for a term of:",
+      "options": [
+        "one year",
+        "two years",
+        "five years",
+        "nine years"
+      ],
+      "correctIndex": 1,
+      "answer": "two years",
+      "explanation": "The General Assembly elects the ten non-permanent members for two years, and a retiring member cannot be re-elected immediately.",
+      "commonMistake": "Choosing nine years, the term of a judge of the ICJ."
+    },
+    {
+      "id": "icse-10-hc-q-un-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The International Court of Justice has how many judges?",
+      "options": [
+        "fifteen",
+        "twelve",
+        "five",
+        "fifty"
+      ],
+      "correctIndex": 0,
+      "answer": "fifteen",
+      "explanation": "The ICJ at The Hague has 15 judges, elected for nine years by the General Assembly and the Security Council, and no two of them can be from the same country.",
+      "commonMistake": "Choosing five, the permanent members of the Security Council."
+    },
+    {
+      "id": "icse-10-hc-q-un-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which organ of the UN is NOT functioning at present because its work is over?",
+      "options": [
+        "Trusteeship Council",
+        "Economic and Social Council",
+        "Secretariat",
+        "General Assembly"
+      ],
+      "correctIndex": 0,
+      "answer": "Trusteeship Council",
+      "explanation": "The Trusteeship Council suspended its operations in 1994, when the last trust territory, Palau, became independent.",
+      "commonMistake": "Choosing ECOSOC, which is active."
+    },
+    {
+      "id": "icse-10-hc-q-un-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A resolution of the Security Council on a substantive matter needs:",
+      "options": [
+        "a simple majority of the Assembly",
+        "9 votes out of 15, including all the five permanent members",
+        "unanimity of all the 15 members",
+        "the approval of the Secretary-General"
+      ],
+      "correctIndex": 1,
+      "answer": "9 votes out of 15, including all the five permanent members",
+      "explanation": "At least nine members must vote in favour, with no negative vote (veto) from any of the five permanent members; an abstention is not a veto.",
+      "commonMistake": "Thinking that a majority of 8 is enough."
+    },
+    {
+      "id": "icse-10-hc-q-un-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The chief administrative officer of the United Nations is the ______.",
+      "answer": "Secretary-General",
+      "explanation": "The Secretary-General is appointed by the General Assembly on the recommendation of the Security Council for a term of five years, which can be renewed.",
+      "commonMistake": "Writing 'President of the General Assembly', who is elected every year and presides over the Assembly."
+    },
+    {
+      "id": "icse-10-hc-q-un-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State any two objectives of the United Nations.",
+      "answer": "To maintain the international peace and security; to develop friendly relations among the nations based on the equal rights and the self-determination of the peoples; to achieve the international co-operation in solving the economic, social, cultural and humanitarian problems; and to promote the respect for the human rights and fundamental freedoms.",
+      "explanation": "They are given in Article 1 of the Charter.",
+      "commonMistake": "Saying that the UN was formed to make the world government."
+    },
+    {
+      "id": "icse-10-hc-q-un-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any three principles on which the United Nations works.",
+      "answer": "All the members are equal in the sovereignty; the members fulfil in good faith the obligations they accept under the Charter; the international disputes are settled by peaceful means; the members avoid the threat or use of force against another State; and the UN does not interfere in the matters which are within the domestic jurisdiction of a State, except for the enforcement measures against a threat to peace.",
+      "explanation": "These are in Article 2 of the Charter.",
+      "commonMistake": "Saying that the UN can interfere in all the internal affairs."
+    },
+    {
+      "id": "icse-10-hc-q-un-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Name the six principal organs of the United Nations.",
+      "answer": "The General Assembly, the Security Council, the Economic and Social Council (ECOSOC), the Trusteeship Council, the International Court of Justice and the Secretariat.",
+      "explanation": "The Trusteeship Council has suspended its work since 1994.",
+      "commonMistake": "Including the UNESCO or the WHO, which are specialised agencies."
+    },
+    {
+      "id": "icse-10-hc-q-un-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What are the functions of the General Assembly?",
+      "answer": "It is the main deliberative body, in which all the member states have one vote each, and meets once a year from September. It discusses and makes recommendations on any matter of the Charter; it approves the budget and fixes the contributions of the members; it elects the non-permanent members of the Security Council, the members of ECOSOC and, with the Security Council, the judges of the ICJ; and it appoints the Secretary-General on the recommendation of the Security Council. Important decisions need a two-thirds majority.",
+      "explanation": "The Assembly's resolutions are recommendations, not binding on the members.",
+      "commonMistake": "Saying that its resolutions are binding like the Security Council's."
+    },
+    {
+      "id": "icse-10-hc-q-un-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is the veto power? Which countries enjoy it?",
+      "answer": "The veto is the power of a permanent member of the Security Council to block any substantive resolution by voting against it, even if all the others support it. The USA, Russia (earlier the USSR), China, the UK and France have this power. It helps to avoid the action against a Great Power but it has often paralysed the Council.",
+      "explanation": "Abstention is not a veto.",
+      "commonMistake": "Saying that all members of the Security Council have the veto."
+    },
+    {
+      "id": "icse-10-hc-q-un-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the functions of the International Court of Justice.",
+      "answer": "It settles the legal disputes between the States which agree to bring them to it, in accordance with the international law, and gives the advisory opinions on the legal questions referred to it by the General Assembly, the Security Council and the other UN organs and agencies. Individuals cannot bring a case to it. Its seat is at The Hague in the Netherlands.",
+      "explanation": "Its decisions are binding on the parties, but the enforcement depends on the Security Council.",
+      "commonMistake": "Saying that it tries individuals for crimes."
+    },
+    {
+      "id": "icse-10-hc-q-un-15",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Describe the composition and the functions of the Security Council.",
+      "answer": "The Security Council has fifteen members, five permanent (the USA, Russia, China, the UK and France) with the veto, and ten non-permanent members elected by the General Assembly for two years. The presidency rotates monthly. It has the primary responsibility for maintaining the international peace and security. It investigates the disputes, can recommend the methods of settlement, and can take action against the aggressor such as the economic sanctions, and in the last resort the military force. It sends the peacekeeping forces, the Blue Helmets, to the conflict areas, and recommends the new members and the Secretary-General to the General Assembly.",
+      "explanation": "Its decisions on the peace and security are binding on all the members.",
+      "commonMistake": "Saying that the Security Council has five members only."
+    },
+    {
+      "id": "icse-10-hc-q-un-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "What are the functions of the Economic and Social Council and the Secretariat?",
+      "answer": "ECOSOC has 54 members elected by the General Assembly for three years. It studies the world economic and social problems, such as trade, development, health and education, makes recommendations, promotes the human rights, and co-ordinates the work of the specialised agencies like the UNESCO, WHO and FAO. The Secretariat is headed by the Secretary-General and is the administrative body which carries out the day-to-day work, prepares the reports and the studies, and arranges the meetings. The staff is international, and owes loyalty to the UN alone.",
+      "explanation": "ECOSOC works through its commissions and committees.",
+      "commonMistake": "Saying that ECOSOC has the powers of the Security Council."
+    },
+    {
+      "id": "icse-10-hc-q-un-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe how the United Nations was formed. Compare it with the League of Nations.",
+      "answer": "During the war, the Atlantic Charter (1941) and the Declaration by the United Nations (1942) set out the aims, and the Dumbarton Oaks conference (1944) and Yalta (1945) prepared the plan. The San Francisco Conference of 50 nations in April-June 1945 drew up the Charter, signed on 26 June, which came into force on 24 October 1945 with 51 original members, including India. The UN is stronger than the League: the USA and the USSR are its members; the Security Council can use military force and sanctions, while the League could only advise; the UN has a wider scope, with ECOSOC and the specialised agencies; the General Assembly decides by a majority, while the League needed unanimity. But the veto of the permanent members is a weakness. The League's headquarters were in Geneva, the UN's are in New York.",
+      "explanation": "Both bodies were formed after a world war to prevent another.",
+      "commonMistake": "Saying that the UN was formed in 1919."
+    },
+    {
+      "id": "icse-10-hc-q-un-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Evaluate the achievements and the limitations of the United Nations.",
+      "answer": "Achievements: it has helped to settle many disputes and sent the peacekeeping forces to many areas of conflict; it supported the end of colonialism and the independence of the many nations; the Universal Declaration of Human Rights (10 December 1948) and the many human rights treaties; the work of the specialised agencies on health, food, education and refugees; the efforts for the disarmament and the environment. Limitations: the veto of the permanent members, which has blocked action in the crises during the Cold War and later; no army of its own, so it depends on the members; the unequal power of the big states; shortage of funds; the failure to prevent some wars and genocides; and the Assembly's resolutions are only recommendations.",
+      "explanation": "The UN is a forum which works only as well as the members allow.",
+      "commonMistake": "Giving only the achievements."
+    },
+    {
+      "id": "icse-10-hc-q-un-19",
+      "type": "hots",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The Security Council is often criticised as not representing the world today. State two reasons for the criticism and one suggestion.",
+      "answer": "The five permanent members were the victors of the Second World War in 1945, and the Council has not changed to reflect the present world: no permanent seat for Africa or Latin America, and for big countries like India, Japan, Germany and Brazil. The veto power of the few can block the action even when all others agree. The suggestion is to add new permanent and non-permanent members, and to limit the use of the veto, for example in the case of mass atrocities.",
+      "explanation": "India has been asking for a permanent seat.",
+      "commonMistake": "Saying that the Security Council has been reformed completely."
+    }
+  ]
+}

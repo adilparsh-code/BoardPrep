@@ -9,10 +9,276 @@
   "syllabusBaselines": [
     {
       "examYear": 2027,
-      "status": "pending",
-      "source": "To be verified against the official board syllabus document.",
-      "note": "Syllabus structure not yet verified against an official source. No chapter titles are listed, so no unverified content is presented to students."
+      "status": "repository-baseline",
+      "source": "Oswal Publishers ICSE Class 10 History and Civics syllabus 2026-27 and Educart ICSE Class 10 History and Civics syllabus 2026-27 (two independent reproductions that agree on all six units).",
+      "note": "Written December 2026. The cisce.org syllabus PDFs could not be fetched, so this has not been checked against the official document. Scope: Civics - the Union Legislature, the Union Executive, the Judiciary; History - the Indian National Movement (1857-1917), the Mass Phase of the National Movement (1915-1947), the Contemporary World. The theory paper is reported as 2 hours and 80 marks plus 20 marks internal assessment; the internal assessment project is not covered here."
     }
   ],
-  "sections": []
+  "sections": [
+    {
+      "id": "icse-10-hc-civics",
+      "slug": "civics",
+      "title": "Civics",
+      "paperLabel": "H.C.G. Paper 1 · Section A",
+      "kind": "civics",
+      "description": "The Union Government: the Legislature, the Executive and the Judiciary.",
+      "groups": [
+        {
+          "id": "icse-10-hc-union-government",
+          "title": "The Union Government",
+          "chapters": [
+            {
+              "id": "icse-10-hc-the-union-legislature",
+              "slug": "the-union-legislature",
+              "title": "The Union Legislature",
+              "kind": "civics",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Federal structure, Lok Sabha, Rajya Sabha, parliamentary procedure, law-making and powers of Parliament.",
+              "file": "chapters/the-union-legislature.json"
+            },
+            {
+              "id": "icse-10-hc-the-union-executive",
+              "slug": "the-union-executive",
+              "title": "The Union Executive",
+              "kind": "civics",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "The President, the Vice-President, the Prime Minister and the Council of Ministers.",
+              "file": "chapters/the-union-executive.json"
+            },
+            {
+              "id": "icse-10-hc-the-judiciary",
+              "slug": "the-judiciary",
+              "title": "The Judiciary",
+              "kind": "civics",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "The Supreme Court, the High Courts, subordinate courts and Lok Adalats.",
+              "file": "chapters/the-judiciary.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "icse-10-hc-history",
+      "slug": "history",
+      "title": "History",
+      "paperLabel": "H.C.G. Paper 1 · Section B",
+      "kind": "history",
+      "description": "From the revolt of 1857 to Independence, and the contemporary world.",
+      "groups": [
+        {
+          "id": "icse-10-hc-national-movement-early",
+          "title": "The Indian National Movement (1857-1917)",
+          "chapters": [
+            {
+              "id": "icse-10-hc-the-first-war-of-independence-1857",
+              "slug": "the-first-war-of-independence-1857",
+              "title": "The First War of Independence, 1857",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Causes and consequences of the revolt of 1857.",
+              "file": "chapters/the-first-war-of-independence-1857.json"
+            },
+            {
+              "id": "icse-10-hc-growth-of-nationalism-and-the-indian-national-congress",
+              "slug": "growth-of-nationalism-and-the-indian-national-congress",
+              "title": "Growth of Nationalism and the Indian National Congress",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Reformers, the press, other factors and the founding of the Indian National Congress.",
+              "file": "chapters/growth-of-nationalism-and-the-indian-national-congress.json"
+            },
+            {
+              "id": "icse-10-hc-early-and-assertive-nationalism",
+              "slug": "early-and-assertive-nationalism",
+              "title": "Early and Assertive Nationalism, 1885-1917",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Moderates and Extremists, Partition of Bengal, Surat Split, the Muslim League and the Lucknow Pact.",
+              "file": "chapters/early-and-assertive-nationalism.json"
+            }
+          ]
+        },
+        {
+          "id": "icse-10-hc-national-movement-mass",
+          "title": "The Mass Phase of the National Movement (1915-1947)",
+          "chapters": [
+            {
+              "id": "icse-10-hc-the-non-cooperation-movement",
+              "slug": "the-non-cooperation-movement",
+              "title": "The Non-Cooperation Movement",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Gandhi's arrival, the Rowlatt Act, Jallianwala Bagh, Khilafat and Non-Cooperation.",
+              "file": "chapters/the-non-cooperation-movement.json"
+            },
+            {
+              "id": "icse-10-hc-the-civil-disobedience-movement",
+              "slug": "the-civil-disobedience-movement",
+              "title": "The Civil Disobedience Movement",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Simon Commission, Purna Swaraj, Dandi March and the Round Table Conferences.",
+              "file": "chapters/the-civil-disobedience-movement.json"
+            },
+            {
+              "id": "icse-10-hc-the-quit-india-movement",
+              "slug": "the-quit-india-movement",
+              "title": "The Quit India Movement",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Cripps Mission, 'Do or Die', the 1942 movement and its suppression.",
+              "file": "chapters/the-quit-india-movement.json"
+            },
+            {
+              "id": "icse-10-hc-the-forward-bloc-and-the-ina",
+              "slug": "the-forward-bloc-and-the-ina",
+              "title": "The Forward Bloc and the Indian National Army",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Subhas Chandra Bose, the Forward Bloc and the INA.",
+              "file": "chapters/the-forward-bloc-and-the-ina.json"
+            },
+            {
+              "id": "icse-10-hc-independence-and-partition",
+              "slug": "independence-and-partition",
+              "title": "Independence and Partition",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Cabinet Mission Plan, Mountbatten Plan and the Indian Independence Act, 1947.",
+              "file": "chapters/independence-and-partition.json"
+            }
+          ]
+        },
+        {
+          "id": "icse-10-hc-contemporary-world",
+          "title": "The Contemporary World",
+          "chapters": [
+            {
+              "id": "icse-10-hc-the-first-world-war",
+              "slug": "the-first-world-war",
+              "title": "The First World War",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Causes, course and results, including the League of Nations.",
+              "file": "chapters/the-first-world-war.json"
+            },
+            {
+              "id": "icse-10-hc-rise-of-fascism-and-nazism",
+              "slug": "rise-of-fascism-and-nazism",
+              "title": "The Rise of Fascism and Nazism",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Mussolini's Italy and Hitler's Germany.",
+              "file": "chapters/rise-of-fascism-and-nazism.json"
+            },
+            {
+              "id": "icse-10-hc-the-second-world-war",
+              "slug": "the-second-world-war",
+              "title": "The Second World War",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Causes, course, consequences and the Cold War.",
+              "file": "chapters/the-second-world-war.json"
+            },
+            {
+              "id": "icse-10-hc-the-united-nations",
+              "slug": "the-united-nations",
+              "title": "The United Nations",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Objectives, principles and the main organs.",
+              "file": "chapters/the-united-nations.json"
+            },
+            {
+              "id": "icse-10-hc-major-agencies-of-the-united-nations",
+              "slug": "major-agencies-of-the-united-nations",
+              "title": "Major Agencies of the United Nations",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "UNESCO, WHO, FAO, ILO, UNICEF and other agencies.",
+              "file": "chapters/major-agencies-of-the-united-nations.json"
+            },
+            {
+              "id": "icse-10-hc-the-non-aligned-movement",
+              "slug": "the-non-aligned-movement",
+              "title": "The Non-Aligned Movement",
+              "kind": "history",
+              "status": "published",
+              "syllabusStatus": "listed",
+              "examYears": [
+                2027
+              ],
+              "blurb": "Origin, aims, founders and role of NAM.",
+              "file": "chapters/the-non-aligned-movement.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

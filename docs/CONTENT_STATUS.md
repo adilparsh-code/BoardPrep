@@ -6,8 +6,8 @@ Figures below are measured from the content tree, not estimated. Regenerate with
 The point of this file is that "a subject page exists" is **not** the same as "a subject is
 ready to study". Only Tier 1 has content a student can actually use.
 
-Current totals: **3 boards · 6 classes · 75 registered subjects · 63 published chapters ·
-135 planned chapters · 59 subjects awaiting syllabus verification · 1232 questions · 0 errors.**
+Current totals: **3 boards · 6 classes · 75 registered subjects · 80 published chapters ·
+135 planned chapters · 58 subjects awaiting syllabus verification · 1563 questions · 0 errors.**
 (Every Tier 1 chapter is published, so no Tier 1 subject has a planned chapter left; the table
 below covers all 135 remaining planned chapters.)
 
@@ -20,6 +20,7 @@ below covers all 135 remaining planned chapters.)
 | ICSE | IX | History & Civics | 14 | 168 |
 | ICSE | IX | Physics | 9 | 234 |
 | ICSE | X | Physics | 11 (8 baseline + 3 supplementary) | 285 |
+| ICSE | X | History & Civics | 17 (draft) | 331 |
 
 All of the above carry recorded syllabus baselines in their `subject.json`. The History & Civics,
 Mathematics and Physics baselines are `official-verified` (CISCE ICSE Examination Year 2027).
@@ -40,6 +41,15 @@ past-year board questions.** No verified PYQ has been sourced for either, so the
 deliberately empty and says so. The validator enforces this: a question may only carry a
 year if its `origin` is `pyq`, and every Mathematics and Physics question is
 `origin: "practice"`.
+
+**ICSE X History & Civics is a draft.** All 17 chapters (3 Civics, 14 History) have `reviewStatus: "draft"` and need a
+subject teacher's read-through. The scope (Civics: the Union Legislature, the Union Executive, the Judiciary; History: the
+Indian National Movement 1857-1917, the Mass Phase 1915-1947, the Contemporary World) comes from the Oswal Publishers and
+Educart 2026-27 reproductions of the syllabus, which agree with each other. The syllabus baseline is therefore
+`repository-baseline`, not `official-verified`: the cisce.org PDFs could not be fetched. The chapter split inside each unit
+is BoardPrep's own, and the internal assessment project is not covered. All questions are original practice, not
+past-year questions. A separate read for factual errors found no definite error and four small wording points, which were
+fixed or judged acceptable.
 
 ### ICSE IX Physics in detail
 

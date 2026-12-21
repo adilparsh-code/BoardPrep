@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-hc-the-second-world-war",
+  "title": "The Second World War",
+  "kind": "history",
+  "tagline": "History - ICSE Examination Year 2027 - Unit 3",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ICSE Class X History and Civics, following the unit headings of the ICSE Class X syllabus as reproduced by Oswal Publishers and Educart for 2026-27; the cisce.org PDF itself could not be fetched. Notes, timelines, distinctions and all questions are original and no textbook passage is reproduced. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "The Second World War (1939-1945) was the most destructive war in history. This chapter studies its causes, a short account of the main events, its consequences for the world and the beginning of the Cold War.",
+    "facts": [
+      {
+        "label": "Section",
+        "value": "History (H.C.G. Paper 1, Section B)"
+      },
+      {
+        "label": "Syllabus unit",
+        "value": "History Unit 3 - The Contemporary World: the Second World War"
+      },
+      {
+        "label": "Syllabus basis",
+        "value": "ICSE Examination Year 2027, taken from two published reproductions of the syllabus; not yet checked against the cisce.org document"
+      },
+      {
+        "label": "Key dates",
+        "value": "1 September 1939 (Poland); 7 December 1941 (Pearl Harbor); 8 May 1945 (Germany surrenders); 15 August 1945 (Japan surrenders)"
+      },
+      {
+        "label": "Key people",
+        "value": "Hitler, Mussolini, Churchill, Roosevelt, Stalin, Truman"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "background",
+      "title": "Background",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Second World War (1939-1945) was the largest and the deadliest war in history. It was fought between the Allies (Britain, France, the USSR, the USA and China) and the Axis (Germany, Italy and Japan) on many continents and oceans, and it ended with the atomic bomb and the beginning of the Cold War."
+        }
+      ]
+    },
+    {
+      "id": "causes",
+      "title": "Causes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "The Treaty of Versailles: German resentment, with Hitler promising revenge.",
+            "The failure of the League of Nations: Manchuria (1931), Abyssinia (1935).",
+            "The rise of the dictators: Hitler, Mussolini, the Japanese militarists.",
+            "The Great Depression and the economic nationalism.",
+            "The appeasement: Rhineland (1936), Austria (1938), the Munich Agreement (1938), Czechoslovakia (1939).",
+            "The alliance system: Rome-Berlin Axis (1936) and the Anti-Comintern Pact; the Nazi-Soviet Pact (August 1939).",
+            "Immediate: the invasion of Poland on 1 September 1939; Britain and France declared war on 3 September."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course",
+      "title": "Course of the war",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1939-40: the blitzkrieg conquered Poland, then Denmark, Norway, the Netherlands, Belgium and France (June 1940); Italy joined the Axis; the Battle of Britain was won by the RAF. 1941: Germany invaded the USSR (22 June, Operation Barbarossa); Japan attacked Pearl Harbor (7 December), and the USA entered. 1942-43: the turning of the tide at Midway, El Alamein and Stalingrad; Italy surrendered in September 1943. 1944: D-Day (6 June) and the liberation of France. 1945: Hitler's suicide on 30 April; Germany's surrender on 7-8 May; the bombs on Hiroshima (6 August) and Nagasaki (9 August); Japan's surrender (15 August; signed on 2 September)."
+        }
+      ]
+    },
+    {
+      "id": "consequences",
+      "title": "Consequences",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Loss of about 60 million lives or more, including civilians; the Holocaust.",
+            "Devastation of Europe and parts of Asia.",
+            "The decline of Britain and France, and the rise of the USA and the USSR as the superpowers.",
+            "The division of Germany; the Nuremberg trials of the Nazi leaders.",
+            "The end of the colonial empires: independence for India, Pakistan, Burma, Indonesia and later many African countries.",
+            "The setting up of the United Nations (1945).",
+            "The nuclear age and the Cold War."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coldwar",
+      "title": "The Cold War",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After the war, the wartime allies became rivals. The USA led the capitalist West and the USSR the communist East. Churchill spoke of an 'Iron Curtain' in 1946. The Truman Doctrine (1947) and the Marshall Plan (1948) aided the Western Europe, the Berlin Blockade (1948-49) tested the sides, and the military blocs NATO (1949) and the Warsaw Pact (1955) were formed. The arms race and the space race, the propaganda, and the proxy wars in Korea and Vietnam marked it. It lasted till the break-up of the USSR in 1991. The newly independent countries formed the Non-Aligned Movement to stay out of the blocs."
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "1 September 1939 - Germany invades Poland; 3 September - Britain and France declare war.",
+            "June 1940 - Fall of France.",
+            "22 June 1941 - Operation Barbarossa.",
+            "7 December 1941 - Pearl Harbor.",
+            "1942-43 - Midway, El Alamein, Stalingrad.",
+            "6 June 1944 - D-Day.",
+            "30 April 1945 - Hitler's suicide; 8 May - V-E Day.",
+            "6 and 9 August 1945 - Hiroshima and Nagasaki.",
+            "2 September 1945 - Japan signs the surrender."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distinctions",
+      "title": "Important distinctions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Allies and Axis: Britain, France, the USSR, the USA and China, versus Germany, Italy and Japan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Blitzkrieg and trench warfare: fast mobile attacks with tanks and aircraft, versus the static trench battles of 1914-18."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cold War and hot war: rivalry without a direct fighting, versus an actual war."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes to avoid",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Giving the date of the beginning of the war as 1938 or 1941.",
+            "Writing that Pearl Harbor was attacked by Germany.",
+            "Saying that the atom bombs were dropped on Tokyo.",
+            "Writing that the USSR was an Axis power throughout the war.",
+            "Mixing up D-Day with the Dunkirk evacuation."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Causes: Versailles, failure of the League, dictators, appeasement, Depression; the Polish invasion was the immediate cause.",
+    "Axis: Germany, Italy, Japan; Allies: Britain, France, USSR, USA, China.",
+    "The war became global after Barbarossa and Pearl Harbor.",
+    "Turning points: Stalingrad, El Alamein, Midway; D-Day in 1944.",
+    "Ended with the surrender of Germany (May 1945) and of Japan (August-September 1945) after the atom bombs.",
+    "Results: the superpowers, the UN, decolonisation and the Cold War."
+  ],
+  "examFocus": [
+    "List the causes with the long-term and the immediate causes.",
+    "Learn the main events in order with the dates.",
+    "Give the consequences in points, including the Cold War.",
+    "Know the meaning of the Cold War, NATO and the Warsaw Pact."
+  ],
+  "vocabulary": [
+    {
+      "word": "Blitzkrieg",
+      "meaning": "The lightning war: fast attacks by tanks and planes."
+    },
+    {
+      "word": "Axis powers",
+      "meaning": "Germany, Italy and Japan."
+    },
+    {
+      "word": "Allies",
+      "meaning": "The countries that fought against the Axis."
+    },
+    {
+      "word": "Cold War",
+      "meaning": "The rivalry between the USA and the USSR without a direct war."
+    },
+    {
+      "word": "Superpower",
+      "meaning": "A country with the world-wide military and economic power."
+    },
+    {
+      "word": "Iron Curtain",
+      "meaning": "The division of Europe between the Western and the Soviet-dominated East."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-hc-q-w2-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Second World War began on 1 September 1939 with the German invasion of:",
+      "options": [
+        "Czechoslovakia",
+        "Poland",
+        "France",
+        "Austria"
+      ],
+      "correctIndex": 1,
+      "answer": "Poland",
+      "explanation": "Germany attacked Poland on 1 September 1939, and Britain and France declared war on Germany on 3 September.",
+      "commonMistake": "Choosing Czechoslovakia, which was occupied earlier in March 1939."
+    },
+    {
+      "id": "icse-10-hc-q-w2-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following were the Axis powers?",
+      "options": [
+        "Britain, France and the USA",
+        "Germany, Italy and Japan",
+        "Russia, China and India",
+        "Germany, Britain and Japan"
+      ],
+      "correctIndex": 1,
+      "answer": "Germany, Italy and Japan",
+      "explanation": "The Axis was formed by Germany, Italy and Japan, against the Allies, the main ones being Britain, France, the USSR, the USA and China.",
+      "commonMistake": "Placing Britain with the Axis."
+    },
+    {
+      "id": "icse-10-hc-q-w2-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Japanese attack which brought the USA into the war took place at:",
+      "options": [
+        "Hiroshima",
+        "Pearl Harbor",
+        "Midway",
+        "Singapore"
+      ],
+      "correctIndex": 1,
+      "answer": "Pearl Harbor",
+      "explanation": "On 7 December 1941, Japan attacked the American naval base of Pearl Harbor in Hawaii, and the USA declared war on Japan the next day.",
+      "commonMistake": "Choosing Hiroshima, which was bombed by the USA in 1945."
+    },
+    {
+      "id": "icse-10-hc-q-w2-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The atom bombs were dropped on Hiroshima and Nagasaki in:",
+      "options": [
+        "August 1945",
+        "December 1941",
+        "June 1944",
+        "May 1945"
+      ],
+      "correctIndex": 0,
+      "answer": "August 1945",
+      "explanation": "The USA dropped the bombs on Hiroshima on 6 August and on Nagasaki on 9 August 1945, and Japan announced its surrender on 15 August.",
+      "commonMistake": "Choosing May 1945, when Germany surrendered."
+    },
+    {
+      "id": "icse-10-hc-q-w2-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The German invasion of the Soviet Union in June 1941 is known by the code name:",
+      "options": [
+        "Operation Overlord",
+        "Operation Barbarossa",
+        "Operation Torch",
+        "Operation Sea Lion"
+      ],
+      "correctIndex": 1,
+      "answer": "Operation Barbarossa",
+      "explanation": "Operation Barbarossa, launched on 22 June 1941, broke the Nazi-Soviet Pact and opened the Eastern Front.",
+      "commonMistake": "Choosing Overlord, the Allied landing in Normandy."
+    },
+    {
+      "id": "icse-10-hc-q-w2-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Allied landing in Normandy on 6 June 1944 is known as:",
+      "options": [
+        "Dunkirk",
+        "D-Day",
+        "Blitz",
+        "Operation Barbarossa"
+      ],
+      "correctIndex": 1,
+      "answer": "D-Day",
+      "explanation": "D-Day began the liberation of the Western Europe, with the Allied forces landing on the beaches of Normandy in France.",
+      "commonMistake": "Confusing it with the Dunkirk evacuation of 1940."
+    },
+    {
+      "id": "icse-10-hc-q-w2-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The 'Cold War' between the USA and the USSR was mainly:",
+      "options": [
+        "a war fought on the borders of Europe",
+        "a rivalry of ideologies, without a direct fighting",
+        "a war over the atomic weapons",
+        "a naval war"
+      ],
+      "correctIndex": 1,
+      "answer": "a rivalry of ideologies, without a direct fighting",
+      "explanation": "The Cold War was a state of tension and competition between the two blocs, over the capitalism and the communism, shown by the arms race, alliances and propaganda, while the two sides did not fight directly.",
+      "commonMistake": "Thinking that the two sides were fighting directly."
+    },
+    {
+      "id": "icse-10-hc-q-w2-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The quick, massed attack by the tanks, aircraft and infantry used by the Germans was called ______.",
+      "answer": "Blitzkrieg",
+      "explanation": "'Blitzkrieg' means 'lightning war'; it let the Germans conquer Poland and France quickly.",
+      "commonMistake": "Writing 'trench warfare', the method of the First World War."
+    },
+    {
+      "id": "icse-10-hc-q-w2-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State any two causes of the Second World War.",
+      "answer": "The harsh Treaty of Versailles and the German wish to undo it; the rise of the dictators and their aggression; the failure of the League of Nations; the policy of appeasement by Britain and France; the Great Depression, which led to extreme nationalism; and the formation of the Rome-Berlin-Tokyo Axis.",
+      "explanation": "The war was the result of the unsolved problems of the First World War.",
+      "commonMistake": "Giving the assassination at Sarajevo."
+    },
+    {
+      "id": "icse-10-hc-q-w2-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What was the policy of appeasement? How did it contribute to the war?",
+      "answer": "Appeasement was the policy of Britain and France of giving in to the demands of the aggressor, in the hope of avoiding a war. They did not oppose Hitler when he remilitarised the Rhineland, annexed Austria, and took the Sudetenland at Munich (1938). This encouraged him to make more demands, and gave him time and strength, so the war was only delayed, and was fought in less favourable conditions.",
+      "explanation": "Neville Chamberlain is associated with it.",
+      "commonMistake": "Saying that it was a policy of preparing for war."
+    },
+    {
+      "id": "icse-10-hc-q-w2-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How did the aggression of Japan and Italy show the weakness of the League of Nations?",
+      "answer": "Japan invaded Manchuria in 1931, and the League's Lytton Commission condemned it, but Japan simply left the League. Italy attacked Abyssinia in 1935, and the League's economic sanctions were weak, without the oil and the Suez Canal closure, and the conquest went on. Germany also left the League in 1933. The League had no army and the powers would not act, so it lost its authority.",
+      "explanation": "The failure encouraged the dictators.",
+      "commonMistake": "Saying that the League stopped the aggression."
+    },
+    {
+      "id": "icse-10-hc-q-w2-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Name the immediate cause of the Second World War and state how the war spread.",
+      "answer": "Hitler's invasion of Poland on 1 September 1939 was the immediate cause; Britain and France, who had guaranteed Poland, declared war on 3 September. In 1940 Germany overran Denmark, Norway, the Netherlands, Belgium and France, and Italy joined. The war became a world war when Germany invaded the USSR in June 1941 and Japan attacked Pearl Harbor in December 1941, bringing in the USA.",
+      "explanation": "The war was fought in Europe, Africa, Asia and on the seas.",
+      "commonMistake": "Saying that Japan began the war in 1939."
+    },
+    {
+      "id": "icse-10-hc-q-w2-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State any three turning points of the war.",
+      "answer": "The Battle of Britain in 1940, in which the Royal Air Force defeated the German air force; the Battle of Stalingrad (1942-43), in which the Soviet army destroyed the German army; the Battle of El Alamein in North Africa (1942); the American victory at Midway (1942) against Japan; and the D-Day landings in June 1944.",
+      "explanation": "Stalingrad is seen as the major turning point in Europe.",
+      "commonMistake": "Giving only the atomic bombs."
+    },
+    {
+      "id": "icse-10-hc-q-w2-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "How did the war end in Europe and in Asia?",
+      "answer": "In Europe, the Soviet army reached Berlin, and Hitler committed suicide on 30 April 1945; Germany surrendered unconditionally on 7-8 May 1945 (V-E Day on 8 May). In Asia, the USA dropped the atom bombs on Hiroshima (6 August 1945) and Nagasaki (9 August), the USSR declared war on Japan, and Japan surrendered on 15 August, with the formal document signed on 2 September 1945.",
+      "explanation": "Italy had surrendered earlier in September 1943.",
+      "commonMistake": "Saying that the war ended in 1944."
+    },
+    {
+      "id": "icse-10-hc-q-w2-15",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Describe the effects of the Second World War on the world.",
+      "answer": "An estimated 60 million or more people were killed, a large part of them civilians, and a large part of Europe and Asia were destroyed; about six million Jews were murdered in the Holocaust. The European powers, Britain and France, lost their dominance, and the USA and the USSR became the two superpowers. The empires began to break up, and India, Pakistan, Burma, Indonesia and other colonies gained independence. The United Nations was formed in 1945. Germany was divided, and the Nuremberg trials punished the Nazi leaders. The atomic bomb began the nuclear age, and the Cold War started.",
+      "explanation": "The war changed the political order of the world.",
+      "commonMistake": "Saying that the war ended colonialism at once."
+    },
+    {
+      "id": "icse-10-hc-q-w2-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "What was the Cold War? State any three ways in which it was fought.",
+      "answer": "The Cold War was the state of hostility, from about 1945 to 1991, between the USA, which led the capitalist democratic bloc, and the USSR, which led the communist bloc, without a direct war. It was fought through the arms race and the nuclear weapons; the military alliances such as NATO (1949) and the Warsaw Pact (1955); the economic aid such as the Marshall Plan; propaganda; the space race; and the proxy wars, as in Korea and Vietnam. The Truman Doctrine and the Berlin Blockade (1948-49) were the early events.",
+      "explanation": "The Non-Aligned Movement was a reaction to the Cold War.",
+      "commonMistake": "Saying that the USA and the USSR fought directly."
+    },
+    {
+      "id": "icse-10-hc-q-w2-17",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Discuss the causes of the Second World War.",
+      "answer": "(i) The unfair Treaty of Versailles of 1919 left the Germans bitter and wanting revenge, and Hitler promised to undo it. (ii) The failure of the League of Nations in the Manchurian and the Abyssinian crises, and its lack of power. (iii) The rise of the aggressive dictators, Mussolini, Hitler and the militarists in Japan, with the policy of expansion. (iv) The Great Depression of 1929 ruined the economies and led to the extreme nationalism. (v) The policy of appeasement, which allowed Hitler to break the treaty at the Rhineland, Austria, the Sudetenland and Czechoslovakia. (vi) The Rome-Berlin Axis (1936) and the Anti-Comintern Pact, and the division of Europe into two hostile groups. (vii) The Nazi-Soviet Non-Aggression Pact of August 1939 secured Hitler's back. (viii) The immediate cause was the invasion of Poland on 1 September 1939.",
+      "explanation": "The causes were linked to the unresolved issues of the First World War.",
+      "commonMistake": "Giving only the invasion of Poland."
+    },
+    {
+      "id": "icse-10-hc-q-w2-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe the main events of the Second World War from 1939 to 1945.",
+      "answer": "In 1939, Germany invaded Poland, and the USSR occupied the eastern part. In 1940, by the 'blitzkrieg' Germany took Denmark, Norway, the Netherlands, Belgium and France (Paris fell in June 1940, after the evacuation at Dunkirk), and Italy joined. The Battle of Britain was won by the RAF, and the invasion was called off. In 1941 the Axis took the Balkans, and Germany attacked the USSR (Operation Barbarossa), while Japan attacked Pearl Harbor and overran South-East Asia. In 1942-43, the Allies turned the tide at Midway, El Alamein and Stalingrad. Italy surrendered in 1943. The Allies landed in Normandy in June 1944 and liberated France; the Soviets advanced from the East. Germany surrendered in May 1945. The US atom bombs on Hiroshima and Nagasaki and the Soviet entry led to Japan's surrender in August 1945.",
+      "explanation": "The Allies were led by Britain, the USSR and the USA, the 'Big Three'.",
+      "commonMistake": "Saying that the war in Europe ended with the atom bomb."
+    },
+    {
+      "id": "icse-10-hc-q-w2-19",
+      "type": "hots",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Was the use of the atomic bombs on Japan justified? Give one argument for and one against.",
+      "answer": "For: the bombs ended the war quickly and saved the lives of the Allied soldiers and of the Japanese who would have died in a prolonged invasion of Japan. Against: they killed over a hundred thousand civilians at once, many more later by radiation, and Japan was already weak and might have surrendered with a different assurance on its Emperor; it also began the nuclear arms race. A good answer gives both and a view.",
+      "explanation": "The question has no single accepted answer.",
+      "commonMistake": "Giving only one side without the reason."
+    }
+  ]
+}

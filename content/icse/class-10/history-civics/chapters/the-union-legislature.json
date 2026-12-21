@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-hc-the-union-legislature",
+  "title": "The Union Legislature",
+  "kind": "civics",
+  "tagline": "Civics - ICSE Examination Year 2027 - Unit 1",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ICSE Class X History and Civics, following the unit headings of the ICSE Class X syllabus as reproduced by Oswal Publishers and Educart for 2026-27; the cisce.org PDF itself could not be fetched. Notes, timelines, distinctions and all questions are original and no textbook passage is reproduced. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "The Union Parliament makes the laws of India, controls the money of the government and keeps the executive answerable. This chapter covers the federal structure, the composition, qualifications, terms and presiding officers of the Lok Sabha and the Rajya Sabha, the parliamentary procedure and the powers of Parliament.",
+    "facts": [
+      {
+        "label": "Section",
+        "value": "Civics (H.C.G. Paper 1, Section A)"
+      },
+      {
+        "label": "Syllabus unit",
+        "value": "Civics Unit 1 - The Union Legislature"
+      },
+      {
+        "label": "Syllabus basis",
+        "value": "ICSE Examination Year 2027, taken from two published reproductions of the syllabus; not yet checked against the cisce.org document"
+      },
+      {
+        "label": "Houses",
+        "value": "Lok Sabha (up to 550) and Rajya Sabha (up to 250)"
+      },
+      {
+        "label": "Key articles",
+        "value": "Article 79 (Parliament), Article 108 (joint sitting), Article 249"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "background",
+      "title": "Background",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India is a federation with a strong Centre, and the Union Parliament is the highest law-making body. Under Article 79, Parliament consists of the President and two Houses: the Lok Sabha, the House of the People, which is directly elected, and the Rajya Sabha, the Council of States, which represents the States. The Constitution gives India a parliamentary system, so the executive is drawn from the legislature and is answerable to it."
+        }
+      ]
+    },
+    {
+      "id": "lok-sabha",
+      "title": "The Lok Sabha",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Composition: up to 550 members, with up to 530 from the States and up to 20 from the Union Territories; the present strength is 543. Election: direct, by the voters aged 18 and above, in single-member territorial constituencies, with the seats reserved for the Scheduled Castes and the Scheduled Tribes. Term: five years, which can be extended by Parliament for one year at a time during a national Emergency, and the House can be dissolved earlier by the President on the advice of the Prime Minister. Qualifications: an Indian citizen, at least 25 years old, on the electoral roll, not of unsound mind, not an insolvent, and not holding an office of profit. Presiding officers: the Speaker and the Deputy Speaker, both elected by the House from among its members. The Speaker can be removed by a resolution passed by a majority of all the members, after 14 days' notice."
+        }
+      ]
+    },
+    {
+      "id": "rajya-sabha",
+      "title": "The Rajya Sabha",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Composition: at most 250 members; 238 are elected by the elected members of the State Legislative Assemblies and 12 are nominated by the President for their work in literature, science, art and social service. Election: indirect, by proportional representation using the single transferable vote. Term: six years; it is a permanent House, and one-third of the members retire every second year. Qualifications: citizen, at least 30 years old, plus the other conditions as for the Lok Sabha. Presiding officer: the Vice-President is the ex-officio Chairman, and the Deputy Chairman is elected by the members."
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "title": "Parliamentary procedure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sessions: the President summons Parliament, and there can be no more than six months between two sessions; there are usually three sessions in a year: Budget, Monsoon and Winter. Quorum: one-tenth of the members. The day begins with the Question Hour, with the starred questions (oral, with supplementaries), the unstarred questions (written) and the short-notice questions. After it comes the Zero Hour for urgent matters raised without notice. Motions include the adjournment motion, the calling attention notice, the no-confidence motion and the cut motions. Bills are of four kinds: ordinary, money, financial and constitution amendment bills. An ordinary bill has three readings in each House and needs the President's assent. If the Houses disagree, a joint sitting under Article 108 is called, presided over by the Speaker. A Money Bill is introduced only in the Lok Sabha, and the Rajya Sabha must return it within 14 days with or without recommendations."
+        }
+      ]
+    },
+    {
+      "id": "antidefection",
+      "title": "The anti-defection law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The 52nd Amendment (1985) added the Tenth Schedule, and the 91st Amendment (2003) tightened it. A member is disqualified if he voluntarily gives up the membership of his party or defies the party whip in a vote; a merger of the party needs two-thirds of the legislators. The Speaker or the Chairman decides, and the decision can be reviewed by the courts."
+        }
+      ]
+    },
+    {
+      "id": "powers",
+      "title": "Powers and functions of Parliament",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Legislative: laws on the Union and the Concurrent Lists, and on the State List in special cases such as Article 249 and an Emergency.",
+            "Financial: approves the Budget and all taxation; the Lok Sabha has the final say on the Money Bills.",
+            "Executive control: Question Hour, motions and committees; the Council of Ministers is responsible to the Lok Sabha.",
+            "Constituent: amends the Constitution by the special procedure.",
+            "Electoral: takes part in electing the President and the Vice-President.",
+            "Judicial: impeaches the President and can remove the judges of the Supreme Court and the High Courts by an address of both Houses.",
+            "Others: can create new States, change names and boundaries, and form All India Services (Article 312, by the Rajya Sabha resolution)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distinctions",
+      "title": "Important distinctions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lok Sabha and Rajya Sabha: directly elected, five years and can be dissolved, versus indirectly elected, six years and permanent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Starred and unstarred questions: oral answer with supplementaries, versus written answer only."
+        },
+        {
+          "type": "paragraph",
+          "text": "Money Bill and ordinary bill: introduced only in the Lok Sabha, with the Rajya Sabha limited to 14 days, versus either House with a joint sitting in a deadlock."
+        },
+        {
+          "type": "paragraph",
+          "text": "Adjournment and prorogation: the Speaker ends a sitting for the time being, versus the President ends a session."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dissolution and prorogation: the Lok Sabha comes to an end by dissolution, whereas the prorogation ends a session of a House that continues."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes to avoid",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Writing that the Rajya Sabha can be dissolved.",
+            "Giving 25 years as the minimum age for the Rajya Sabha; it is 30.",
+            "Saying that the Prime Minister presides over the Lok Sabha.",
+            "Forgetting the President as part of Parliament.",
+            "Saying that the Rajya Sabha can pass a no-confidence motion.",
+            "Mixing up the figures 550, 543 and 250, 245."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Parliament = the President + Lok Sabha + Rajya Sabha.",
+    "Lok Sabha: direct election, five years, age 25, Speaker presides.",
+    "Rajya Sabha: indirect election, six years, age 30, permanent, Vice-President presides.",
+    "Money Bill only in the Lok Sabha; the Rajya Sabha has 14 days.",
+    "The Council of Ministers is responsible to the Lok Sabha, which can pass a no-confidence motion.",
+    "Anti-defection: the Tenth Schedule; the presiding officer decides."
+  ],
+  "examFocus": [
+    "Compare the two Houses in a table: election, term, age, presiding officer.",
+    "Know the three readings and the role of the President's assent.",
+    "Learn the difference between starred and unstarred questions.",
+    "Explain why the Lok Sabha is considered more powerful."
+  ],
+  "vocabulary": [
+    {
+      "word": "Bicameral",
+      "meaning": "A legislature with two Houses."
+    },
+    {
+      "word": "Quorum",
+      "meaning": "The minimum number of members needed to conduct the business, one-tenth in Parliament."
+    },
+    {
+      "word": "Whip",
+      "meaning": "A direction from a party to its members on how to vote."
+    },
+    {
+      "word": "Prorogation",
+      "meaning": "The ending of a session by the President."
+    },
+    {
+      "word": "Money Bill",
+      "meaning": "A bill on taxation and expenditure, introduced only in the Lok Sabha."
+    },
+    {
+      "word": "Ex-officio",
+      "meaning": "By virtue of holding another office."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-hc-q-ul-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Union Parliament of India consists of:",
+      "options": [
+        "the President, the Lok Sabha and the Rajya Sabha",
+        "the Lok Sabha and the Rajya Sabha only",
+        "the Prime Minister and the Council of Ministers",
+        "the Lok Sabha and the Vidhan Sabha"
+      ],
+      "correctIndex": 0,
+      "answer": "the President, the Lok Sabha and the Rajya Sabha",
+      "explanation": "Under Article 79, Parliament is made up of the President and the two Houses, the Lok Sabha (House of the People) and the Rajya Sabha (Council of States).",
+      "commonMistake": "Leaving out the President, who is an integral part of Parliament."
+    },
+    {
+      "id": "icse-10-hc-q-ul-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "What is the normal term of the Lok Sabha?",
+      "options": [
+        "four years",
+        "five years",
+        "six years",
+        "it is a permanent House"
+      ],
+      "correctIndex": 1,
+      "answer": "five years",
+      "explanation": "The Lok Sabha has a normal term of five years from its first meeting, unless it is dissolved earlier.",
+      "commonMistake": "Choosing six years, which is the term of a Rajya Sabha member."
+    },
+    {
+      "id": "icse-10-hc-q-ul-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Who presides over the sittings of the Lok Sabha?",
+      "options": [
+        "the Vice-President",
+        "the Prime Minister",
+        "the Speaker",
+        "the Chief Justice of India"
+      ],
+      "correctIndex": 2,
+      "answer": "the Speaker",
+      "explanation": "The Speaker, elected by the members of the Lok Sabha from among themselves, presides over its sittings. The Vice-President presides over the Rajya Sabha.",
+      "commonMistake": "Confusing the Speaker with the ex-officio Chairman of the Rajya Sabha."
+    },
+    {
+      "id": "icse-10-hc-q-ul-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The minimum age for becoming a member of the Rajya Sabha is:",
+      "options": [
+        "21 years",
+        "25 years",
+        "30 years",
+        "35 years"
+      ],
+      "correctIndex": 2,
+      "answer": "30 years",
+      "explanation": "A candidate for the Rajya Sabha must be at least 30 years old; for the Lok Sabha the minimum age is 25 years.",
+      "commonMistake": "Giving 25 years, the age for the Lok Sabha."
+    },
+    {
+      "id": "icse-10-hc-q-ul-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following is true of the Rajya Sabha?",
+      "options": [
+        "it can be dissolved by the President",
+        "it is a permanent House, one-third of its members retiring every two years",
+        "its members are elected directly by the people",
+        "it has 550 members"
+      ],
+      "correctIndex": 1,
+      "answer": "it is a permanent House, one-third of its members retiring every two years",
+      "explanation": "The Rajya Sabha is never dissolved as a whole. A member serves for six years, and one-third of the members retire every second year.",
+      "commonMistake": "Believing that the Rajya Sabha can be dissolved like the Lok Sabha."
+    },
+    {
+      "id": "icse-10-hc-q-ul-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A Money Bill can be introduced only in:",
+      "options": [
+        "the Rajya Sabha",
+        "the Lok Sabha",
+        "either House",
+        "a joint sitting"
+      ],
+      "correctIndex": 1,
+      "answer": "the Lok Sabha",
+      "explanation": "A Money Bill can be introduced only in the Lok Sabha, on the recommendation of the President. The Rajya Sabha can only make recommendations within 14 days.",
+      "commonMistake": "Saying that either House can introduce it."
+    },
+    {
+      "id": "icse-10-hc-q-ul-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The quorum for a meeting of either House of Parliament is:",
+      "options": [
+        "one-half of its members",
+        "one-third of its members",
+        "one-tenth of its members",
+        "one-fourth of its members"
+      ],
+      "correctIndex": 2,
+      "answer": "one-tenth of its members",
+      "explanation": "The quorum is one-tenth of the total number of members of the House, including the presiding officer.",
+      "commonMistake": "Taking the quorum as a half, as in many other bodies."
+    },
+    {
+      "id": "icse-10-hc-q-ul-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The members of the Lok Sabha are elected directly by the people on the basis of adult ______.",
+      "answer": "franchise",
+      "explanation": "Every citizen who is 18 years of age or more and whose name is on the electoral roll can vote, which is called universal adult franchise.",
+      "commonMistake": "Writing 'literacy', as a voter need not be able to read or write."
+    },
+    {
+      "id": "icse-10-hc-q-ul-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State any two qualifications required to become a member of the Lok Sabha.",
+      "answer": "The person must be a citizen of India and at least 25 years of age. Also: must not be of unsound mind, not an undischarged insolvent, not holding an office of profit under the government, and must have their name in the electoral roll of some constituency.",
+      "explanation": "Qualifications are laid down in the Constitution and in the Representation of the People Act.",
+      "commonMistake": "Writing the qualifications for the Rajya Sabha, which needs 30 years."
+    },
+    {
+      "id": "icse-10-hc-q-ul-10",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "How is the Speaker of the Lok Sabha elected? State any two functions of the Speaker.",
+      "answer": "The Speaker is elected by the members of the Lok Sabha from among themselves, soon after a new House meets. Functions: presides over the sittings and maintains order; decides whether a bill is a Money Bill; has a casting vote in case of a tie; decides questions of disqualification under the anti-defection law.",
+      "explanation": "The Speaker is impartial and does not vote except to break a tie.",
+      "commonMistake": "Saying that the Speaker is appointed by the President."
+    },
+    {
+      "id": "icse-10-hc-q-ul-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "How is the Chairman of the Rajya Sabha chosen? Who presides when he is absent?",
+      "answer": "The Vice-President of India is the ex-officio Chairman of the Rajya Sabha. In his absence the Deputy Chairman, who is elected by the members of the Rajya Sabha from among themselves, presides.",
+      "explanation": "Ex-officio means by virtue of holding another office.",
+      "commonMistake": "Saying that the Chairman is elected by the Rajya Sabha members."
+    },
+    {
+      "id": "icse-10-hc-q-ul-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Explain how the members of the Rajya Sabha are chosen. How many can the President nominate?",
+      "answer": "The maximum strength is 250. Of these, 238 represent the States and Union Territories, and are elected by the elected members of the State Legislative Assemblies (and by an electoral college for the Union Territories that have one), using proportional representation by the single transferable vote. The President nominates 12 members with special knowledge or practical experience in literature, science, art and social service.",
+      "explanation": "The election is indirect, unlike the Lok Sabha.",
+      "commonMistake": "Saying that the Rajya Sabha members are directly elected by the voters."
+    },
+    {
+      "id": "icse-10-hc-q-ul-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is the anti-defection law? Under which Schedule is it placed, and who decides about disqualification?",
+      "answer": "The anti-defection law was added by the 52nd Amendment (1985) in the Tenth Schedule and strengthened by the 91st Amendment (2003). A member is disqualified if he voluntarily gives up the membership of the party on whose ticket he was elected or votes or abstains against the party whip. A merger needs two-thirds of the legislature party. The presiding officer, the Speaker or the Chairman, decides the question.",
+      "explanation": "The law was meant to stop floor-crossing for personal gain.",
+      "commonMistake": "Saying that the courts alone decide about disqualification."
+    },
+    {
+      "id": "icse-10-hc-q-ul-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "Distinguish between the starred and the unstarred question in Parliament.",
+      "answer": "A starred question needs an oral answer, and supplementary questions can be asked on it; it is marked with a star. An unstarred question needs a written answer only, which is laid on the table of the House, and no supplementary question is asked.",
+      "explanation": "Both are asked during the Question Hour.",
+      "commonMistake": "Saying that the starred question is the one asked on a holiday."
+    },
+    {
+      "id": "icse-10-hc-q-ul-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is a no-confidence motion? Which House can it be moved in, and what happens if it is passed?",
+      "answer": "It is a motion by which the members express that the Council of Ministers no longer has their confidence. It can be moved only in the Lok Sabha. If it is passed by a majority, the Council of Ministers, including the Prime Minister, must resign, because the Council is collectively responsible to the Lok Sabha.",
+      "explanation": "The Rajya Sabha cannot remove the government.",
+      "commonMistake": "Saying that it can be moved in the Rajya Sabha."
+    },
+    {
+      "id": "icse-10-hc-q-ul-16",
+      "type": "short",
+      "difficulty": "hard",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is a joint sitting of Parliament? When is it called and who presides?",
+      "answer": "If the two Houses disagree on an ordinary bill, and the bill is rejected by one House, or is not passed within six months, or there is a disagreement on amendments, the President can summon a joint sitting under Article 108. The Speaker of the Lok Sabha presides. The bill is decided by a majority of the total members present and voting, so the larger Lok Sabha usually prevails.",
+      "explanation": "A Money Bill and a Constitution Amendment Bill cannot be sent to a joint sitting.",
+      "commonMistake": "Saying that the Vice-President presides over the joint sitting."
+    },
+    {
+      "id": "icse-10-hc-q-ul-17",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Describe the composition of the Lok Sabha. How is its strength fixed?",
+      "answer": "The Lok Sabha can have at most 550 members: up to 530 from the States and up to 20 from the Union Territories. At present it has 543 elected members. The earlier provision for two nominated Anglo-Indian members was ended by the 104th Amendment in 2019-20. Each State is divided into territorial constituencies of about equal population, so that each member represents about the same number of people, and seats are reserved for the Scheduled Castes and the Scheduled Tribes.",
+      "explanation": "The size of the House is based on the population of the States.",
+      "commonMistake": "Saying that the House has 250 members, which is the maximum of the Rajya Sabha."
+    },
+    {
+      "id": "icse-10-hc-q-ul-18",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Explain the procedure by which an ordinary bill becomes a law.",
+      "answer": "An ordinary bill can start in either House. It has three readings: in the first, it is introduced; in the second, the general principles are discussed, it may go to a Select Committee, and clauses are voted; in the third, the final vote is taken. After one House passes it, it goes to the other, where the same stages follow. When both Houses have passed it, it goes to the President, who can give assent, or can return it once for reconsideration. If it is passed again, the President must give assent, and it becomes an Act.",
+      "explanation": "A Money Bill has a special procedure.",
+      "commonMistake": "Missing the President's assent as the last step."
+    },
+    {
+      "id": "icse-10-hc-q-ul-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Explain the legislative and the financial powers of Parliament.",
+      "answer": "Legislative: Parliament makes laws on the subjects in the Union List and the Concurrent List, and on the State List in special cases: when the Rajya Sabha passes a resolution by a two-thirds majority that this is in the national interest (Article 249), during a national Emergency, and when two or more States ask for it. Parliament also makes laws on the residuary subjects. Financial: no tax can be levied and no money spent without the approval of Parliament. The Budget is presented in the Lok Sabha every year. The Money Bills, the Appropriation Bill and the Finance Bill must be passed. The Lok Sabha has the greater power; the Rajya Sabha can only suggest changes within 14 days. Parliament also supervises the spending through the Public Accounts Committee and the report of the Comptroller and Auditor-General.",
+      "explanation": "Both powers rest on the control of the purse by the elected House.",
+      "commonMistake": "Saying that the Rajya Sabha can reject a Money Bill."
+    },
+    {
+      "id": "icse-10-hc-q-ul-20",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe how Parliament controls the executive.",
+      "answer": "India has a parliamentary system, in which the Council of Ministers is collectively responsible to the Lok Sabha. Parliament keeps control by: the Question Hour, in which ministers must answer; the Zero Hour for urgent matters; the adjournment motion and calling attention notices on urgent public matters; discussion on the President's address and the Budget; the cut motions; the committees such as the Public Accounts Committee; and, most importantly, the no-confidence motion, which can remove the government. The government must also get its bills and the budget passed, so it needs the support of a majority.",
+      "explanation": "The Council of Ministers stays in office only as long as it has the confidence of the Lok Sabha.",
+      "commonMistake": "Saying that the Rajya Sabha can pass a no-confidence motion."
+    },
+    {
+      "id": "icse-10-hc-q-ul-21",
+      "type": "hots",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "The Lok Sabha is more powerful than the Rajya Sabha. Give any four points in support of the statement.",
+      "answer": "(i) A Money Bill can be introduced only in the Lok Sabha and the Rajya Sabha can only recommend. (ii) The Council of Ministers is responsible only to the Lok Sabha. (iii) In a joint sitting the Lok Sabha, with its larger numbers, prevails. (iv) The Rajya Sabha can delay an ordinary bill for six months at most. (v) The Lok Sabha alone can pass a no-confidence motion or a motion on the budget demands.",
+      "explanation": "The Rajya Sabha has some special powers, such as Article 249, which the Lok Sabha does not have.",
+      "commonMistake": "Suggesting that the Rajya Sabha has no powers."
+    }
+  ]
+}

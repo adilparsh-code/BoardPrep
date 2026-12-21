@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "id": "icse-10-hc-the-judiciary",
+  "title": "The Judiciary",
+  "kind": "civics",
+  "tagline": "Civics - ICSE Examination Year 2027 - Unit 3",
+  "reviewStatus": "draft",
+  "sourceNote": {
+    "thirdParty": "",
+    "boardprep": "Original study material written by BoardPrep for ICSE Class X History and Civics, following the unit headings of the ICSE Class X syllabus as reproduced by Oswal Publishers and Educart for 2026-27; the cisce.org PDF itself could not be fetched. Notes, timelines, distinctions and all questions are original and no textbook passage is reproduced. No board examination paper was consulted, so every question is original practice and not a previous year question."
+  },
+  "overview": {
+    "intro": "The judiciary interprets the Constitution and the laws and protects the rights of the citizens. This chapter covers the composition, qualifications, appointment and jurisdiction of the Supreme Court and the High Courts, judicial review, the enforcement of the Fundamental Rights, the subordinate courts and the Lok Adalats.",
+    "facts": [
+      {
+        "label": "Section",
+        "value": "Civics (H.C.G. Paper 1, Section A)"
+      },
+      {
+        "label": "Syllabus unit",
+        "value": "Civics Unit 3 - The Judiciary"
+      },
+      {
+        "label": "Syllabus basis",
+        "value": "ICSE Examination Year 2027, taken from two published reproductions of the syllabus; not yet checked against the cisce.org document"
+      },
+      {
+        "label": "Key articles",
+        "value": "Articles 32, 124, 131, 136, 143, 214, 226, 227"
+      },
+      {
+        "label": "Writs",
+        "value": "Habeas corpus, mandamus, prohibition, certiorari, quo warranto"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "id": "background",
+      "title": "Background",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Constitution provides a single, integrated judiciary for the whole country, with the Supreme Court at the top, the High Courts in the States and the subordinate courts below. The judiciary interprets the Constitution, settles the disputes, protects the Fundamental Rights and is independent of the legislature and the executive."
+        }
+      ]
+    },
+    {
+      "id": "supreme-court",
+      "title": "The Supreme Court",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Composition: the Chief Justice of India and up to 33 other judges (34 in all at present). Qualifications: a citizen who has been a High Court judge for five years, or an advocate of a High Court for ten years, or, in the opinion of the President, a distinguished jurist. Appointment: by the President, after consulting the Chief Justice and the senior judges. Tenure: up to 65 years. Removal: for proved misbehaviour or incapacity by the President after an address in each House by a majority of the total membership and two-thirds of the members present and voting. The salary is charged on the Consolidated Fund and cannot be reduced except in a financial emergency."
+        }
+      ]
+    },
+    {
+      "id": "sc-jurisdiction",
+      "title": "Jurisdiction of the Supreme Court",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Original: disputes between the Union and the States or between States (Article 131); the petitions for the Fundamental Rights under Article 32.",
+            "Appellate: from the High Courts in constitutional, civil and criminal matters; special leave to appeal under Article 136.",
+            "Advisory: opinion to the President on a question of law or fact under Article 143.",
+            "Writs: habeas corpus, mandamus, prohibition, certiorari and quo warranto.",
+            "Court of record (Article 129), with the power to punish for contempt.",
+            "Judicial review of the laws and of the actions of the government.",
+            "Review of its own judgments (Article 137)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high-court",
+      "title": "The High Courts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each State has a High Court, though one court can serve two or more States. It has a Chief Justice and other judges. Qualifications: a citizen who has held a judicial office for ten years or has been a High Court advocate for ten years. Appointment: by the President after consulting the Chief Justice of India, the Governor and the Chief Justice of the High Court. Retirement: 62 years. Jurisdiction: original (writs under Article 226 and some special matters in the chartered High Courts), appellate (civil and criminal cases from the district courts; confirms the death sentences), supervisory (Article 227) and court of record."
+        }
+      ]
+    },
+    {
+      "id": "subordinate",
+      "title": "Subordinate courts and Lok Adalats",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In each district there is a District and Sessions Court. The District Judge hears the civil cases and the Sessions Judge the criminal cases. A Sessions Judge can pass any sentence, but a sentence of death must be confirmed by the High Court. Below them are the civil courts of the senior and junior civil judges and the criminal courts of the Chief Judicial Magistrate and the Judicial Magistrates. A Lok Adalat, set up under the Legal Services Authorities Act of 1987, settles disputes by conciliation without any court fee, and its award is final, with no appeal."
+        }
+      ]
+    },
+    {
+      "id": "distinctions",
+      "title": "Important distinctions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Supreme Court and High Court: the highest court of the country, with a retirement age of 65, versus the highest court of a State, with a retirement age of 62."
+        },
+        {
+          "type": "paragraph",
+          "text": "District Judge and Sessions Judge: the same officer hearing the civil cases or the criminal cases."
+        },
+        {
+          "type": "paragraph",
+          "text": "Original and appellate jurisdiction: the case begins in that court, versus the court hears an appeal from a lower court."
+        },
+        {
+          "type": "paragraph",
+          "text": "Court and Lok Adalat: a formal trial with a decision and an appeal, versus a compromise by consent with a final award."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Common mistakes to avoid",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Writing 60 as the retirement age of the Supreme Court judges.",
+            "Saying that the High Court judges are appointed by the Governor.",
+            "Mixing up the writs, especially mandamus and certiorari.",
+            "Writing that the Supreme Court advice under Article 143 is binding.",
+            "Saying that a Lok Adalat decision can be appealed.",
+            "Forgetting that Article 32 gives the right to go directly to the Supreme Court."
+          ]
+        }
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Supreme Court: CJI plus up to 33 judges; retire at 65.",
+    "High Court judges retire at 62.",
+    "Original, appellate and advisory jurisdiction of the Supreme Court.",
+    "Five writs under Articles 32 and 226.",
+    "Judicial review: the courts can strike down unconstitutional laws.",
+    "Lok Adalat: no court fee; award final."
+  ],
+  "examFocus": [
+    "Memorise the qualifications and the removal procedure.",
+    "Distinguish the original, appellate and advisory jurisdictions with the articles.",
+    "Explain the five writs with the examples.",
+    "State the independence of the judiciary in points."
+  ],
+  "vocabulary": [
+    {
+      "word": "Writ",
+      "meaning": "A formal order of a court to enforce a right."
+    },
+    {
+      "word": "Jurisdiction",
+      "meaning": "The authority of a court to hear and decide a case."
+    },
+    {
+      "word": "Judicial review",
+      "meaning": "The power of the courts to test the validity of laws."
+    },
+    {
+      "word": "Contempt",
+      "meaning": "Disobedience to or disrespect of the court."
+    },
+    {
+      "word": "Lok Adalat",
+      "meaning": "A people's court that settles the disputes by compromise."
+    },
+    {
+      "word": "Appeal",
+      "meaning": "A request to a higher court to review the decision of a lower court."
+    }
+  ],
+  "questions": [
+    {
+      "id": "icse-10-hc-q-ju-01",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The highest court of India is:",
+      "options": [
+        "the High Court",
+        "the Supreme Court",
+        "the Sessions Court",
+        "the Lok Adalat"
+      ],
+      "correctIndex": 1,
+      "answer": "the Supreme Court",
+      "explanation": "The Supreme Court at New Delhi is the highest court and the guardian of the Constitution.",
+      "commonMistake": "Choosing the High Court, which is the highest court of a State."
+    },
+    {
+      "id": "icse-10-hc-q-ju-02",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The retirement age of a judge of the Supreme Court is:",
+      "options": [
+        "60 years",
+        "62 years",
+        "65 years",
+        "70 years"
+      ],
+      "correctIndex": 2,
+      "answer": "65 years",
+      "explanation": "A Supreme Court judge retires at 65; a High Court judge retires at 62.",
+      "commonMistake": "Writing 62, which is the age for a High Court judge."
+    },
+    {
+      "id": "icse-10-hc-q-ju-03",
+      "type": "mcq",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Supreme Court consists of the Chief Justice of India and not more than how many other judges?",
+      "options": [
+        "twenty-four",
+        "thirty",
+        "thirty-three",
+        "forty"
+      ],
+      "correctIndex": 2,
+      "answer": "thirty-three",
+      "explanation": "Since 2019 the strength is fixed at 34, that is the Chief Justice and up to 33 other judges, unless Parliament changes it.",
+      "commonMistake": "Using the older figure of thirty, the strength fixed in 2008."
+    },
+    {
+      "id": "icse-10-hc-q-ju-04",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which writ is issued to produce a detained person before the court?",
+      "options": [
+        "mandamus",
+        "certiorari",
+        "habeas corpus",
+        "quo warranto"
+      ],
+      "correctIndex": 2,
+      "answer": "habeas corpus",
+      "explanation": "Habeas corpus, which means 'you may have the body', orders the authority to produce the detained person before the court to check the legality of the detention.",
+      "commonMistake": "Choosing mandamus, which is a command to perform a public duty."
+    },
+    {
+      "id": "icse-10-hc-q-ju-05",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "A judge of the Supreme Court can be removed by:",
+      "options": [
+        "the Chief Justice of India",
+        "the Prime Minister",
+        "the President, after an address by both Houses of Parliament",
+        "the Law Minister"
+      ],
+      "correctIndex": 2,
+      "answer": "the President, after an address by both Houses of Parliament",
+      "explanation": "A judge can be removed only for proved misbehaviour or incapacity, by the President after Parliament passes an address with a special majority in both Houses.",
+      "commonMistake": "Saying that the Prime Minister can remove the judges."
+    },
+    {
+      "id": "icse-10-hc-q-ju-06",
+      "type": "mcq",
+      "difficulty": "medium",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The power of the courts to declare a law unconstitutional is called:",
+      "options": [
+        "judicial review",
+        "judicial activism",
+        "an ordinance",
+        "a writ"
+      ],
+      "correctIndex": 0,
+      "answer": "judicial review",
+      "explanation": "Judicial review is the power to examine the laws and executive actions and to declare void those which violate the Constitution.",
+      "commonMistake": "Mixing it up with the writ jurisdiction."
+    },
+    {
+      "id": "icse-10-hc-q-ju-07",
+      "type": "mcq",
+      "difficulty": "hard",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "Which of the following is NOT a feature of the Lok Adalat?",
+      "options": [
+        "no court fee is charged",
+        "the award is binding on the parties",
+        "the decision can be appealed to the High Court",
+        "it settles the disputes by compromise"
+      ],
+      "correctIndex": 2,
+      "answer": "the decision can be appealed to the High Court",
+      "explanation": "The award of a Lok Adalat is treated as a decree of a civil court and is final; no appeal lies against it, though a party can go to court by filing a regular case.",
+      "commonMistake": "Assuming that every forum has an appeal."
+    },
+    {
+      "id": "icse-10-hc-q-ju-08",
+      "type": "fill-blank",
+      "difficulty": "easy",
+      "marks": 1,
+      "origin": "practice",
+      "prompt": "The Supreme Court can give advice to the President on a question of law or fact under Article ______.",
+      "answer": "143",
+      "explanation": "This is the advisory jurisdiction of the Supreme Court; the President can refer a question of public importance to it, and the Court may give its opinion, which is not binding.",
+      "commonMistake": "Writing Article 32, which deals with the Fundamental Rights writs."
+    },
+    {
+      "id": "icse-10-hc-q-ju-09",
+      "type": "short",
+      "difficulty": "easy",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "State any two qualifications for appointment as a judge of the Supreme Court.",
+      "answer": "The person must be a citizen of India and must have been a judge of a High Court for at least five years, or an advocate of a High Court for at least ten years, or, in the opinion of the President, a distinguished jurist.",
+      "explanation": "These are given in Article 124.",
+      "commonMistake": "Writing that he must be 65 years old at the time of appointment."
+    },
+    {
+      "id": "icse-10-hc-q-ju-10",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 2,
+      "origin": "practice",
+      "prompt": "What is meant by the Supreme Court as a 'Court of Record'?",
+      "answer": "Its judgments and proceedings are recorded and kept as evidence, and can be cited as precedents in the lower courts. It also has the power to punish for contempt of itself.",
+      "explanation": "The High Courts are also courts of record.",
+      "commonMistake": "Saying that it keeps only the birth records."
+    },
+    {
+      "id": "icse-10-hc-q-ju-11",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State three ways in which the independence of the judiciary is secured.",
+      "answer": "(i) The judges are appointed by the President after consultation with the senior judges, and not by the political parties; (ii) they have security of tenure and can be removed only by a special procedure of impeachment in Parliament; (iii) their salaries and allowances are charged on the Consolidated Fund of India and cannot be reduced, except in a financial emergency; (iv) the judges cannot practise after retirement before any court in India; (v) the executive is separated from the judiciary.",
+      "explanation": "An independent judiciary can protect the rights of the citizens even against the government.",
+      "commonMistake": "Saying that the Parliament can change the verdict of the Supreme Court at will."
+    },
+    {
+      "id": "icse-10-hc-q-ju-12",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Name and explain any three writs which the Supreme Court can issue for the enforcement of the Fundamental Rights.",
+      "answer": "Habeas corpus: to produce a detained person before the court. Mandamus: a command to a public official or a body to perform a public duty. Prohibition: orders a lower court not to go beyond its jurisdiction. Certiorari: orders a lower court to send up a case for review of an error of jurisdiction. Quo warranto: asks a person to show by what authority he holds a public office.",
+      "explanation": "The writs are issued under Article 32 of the Constitution.",
+      "commonMistake": "Mixing the meaning of mandamus and prohibition."
+    },
+    {
+      "id": "icse-10-hc-q-ju-13",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "What is the original jurisdiction of the Supreme Court? Give one example.",
+      "answer": "The cases which the Supreme Court hears first, as the only court. It decides the disputes between the Union and one or more States, between the Union and a State on one side and other States on the other, and between two or more States (Article 131). It also hears the petitions on the Fundamental Rights directly under Article 32.",
+      "explanation": "Original means that the case begins in this court.",
+      "commonMistake": "Saying that every case begins in the Supreme Court."
+    },
+    {
+      "id": "icse-10-hc-q-ju-14",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "State the advisory jurisdiction of the Supreme Court. Is the advice binding?",
+      "answer": "Under Article 143 the President may refer a question of law or fact of public importance to the Supreme Court. The Court may give its opinion, and the President is not bound to accept it, though the opinion carries high authority.",
+      "explanation": "The Court may also decline to answer in some cases.",
+      "commonMistake": "Saying that the advice of the Supreme Court is binding on the President."
+    },
+    {
+      "id": "icse-10-hc-q-ju-15",
+      "type": "short",
+      "difficulty": "medium",
+      "marks": 3,
+      "origin": "practice",
+      "prompt": "Differentiate between the District Judge and the Sessions Judge.",
+      "answer": "The head of the district judiciary is one officer. He is called the District Judge when he hears the civil cases, such as disputes about property or contracts, and the Sessions Judge when he hears the criminal cases, such as murder or theft. A Sessions Judge can pass any sentence including death, but a death sentence needs the confirmation of the High Court.",
+      "explanation": "The two are the same person in two capacities.",
+      "commonMistake": "Saying that the two are separate courts of equal rank at the top."
+    },
+    {
+      "id": "icse-10-hc-q-ju-16",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Describe the composition and the qualifications of a High Court. How are its judges appointed?",
+      "answer": "Each High Court has a Chief Justice and as many other judges as the President decides. The judge must be a citizen of India and must have held a judicial office for ten years or have been an advocate of a High Court for ten years. The President appoints the judges after consulting the Chief Justice of India, the Governor of the State and the Chief Justice of the High Court concerned. They retire at 62 and can be removed in the same way as the Supreme Court judges.",
+      "explanation": "Parliament can create a common High Court for two or more States.",
+      "commonMistake": "Writing that the Governor alone appoints the judges."
+    },
+    {
+      "id": "icse-10-hc-q-ju-17",
+      "type": "analytical",
+      "difficulty": "medium",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "What is a Lok Adalat? State its advantages.",
+      "answer": "Lok Adalat means 'people's court'. It is a forum under the Legal Services Authorities Act, 1987, where the disputes, pending in a court or before they are brought to one, are settled by conciliation and compromise. It is held by the retired judges or other persons. Advantages: no court fee; quick, informal and cheap; the parties settle by mutual agreement, so there is no winner or loser; the award is final and binding, with no appeal; it reduces the burden of the courts.",
+      "explanation": "It is suited to motor accident claims, family and money disputes.",
+      "commonMistake": "Saying that it can try the heinous criminal cases like murder."
+    },
+    {
+      "id": "icse-10-hc-q-ju-18",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Explain the original and appellate jurisdiction of the Supreme Court.",
+      "answer": "Original: the Supreme Court is the only court which can decide a dispute between the Union and States or between States (Article 131), and it can issue writs for the enforcement of the Fundamental Rights directly under Article 32. Appellate: it hears the appeals from the High Courts in civil cases which involve a substantial question of law, in criminal cases where the High Court has reversed an acquittal to a sentence of death, or has withdrawn a case to itself and sentenced to death, or certifies the fitness of the case; and in the constitutional cases involving the interpretation of the Constitution. In addition, under Article 136, it can grant special leave to appeal from any court or tribunal in the country, except the military tribunals.",
+      "explanation": "The Supreme Court is the final court of appeal.",
+      "commonMistake": "Writing that it hears the appeals from the Lok Adalats."
+    },
+    {
+      "id": "icse-10-hc-q-ju-19",
+      "type": "long",
+      "difficulty": "hard",
+      "marks": 6,
+      "origin": "practice",
+      "prompt": "Describe the jurisdiction of a High Court.",
+      "answer": "Original: a High Court issues the writs under Article 226, for the enforcement of the Fundamental Rights and for any other purpose, and the High Courts of Bombay, Calcutta, Madras and Delhi can try the civil cases of a high value on the original side, as well as matters like wills, marriage, divorce and company law. Appellate: in civil and criminal cases, it hears the appeals from the District and Sessions Courts, and confirms the death sentence given by a Sessions Judge. Supervisory: under Article 227 it supervises all the courts and tribunals within its territory, can call for records and issue rules. Court of record. It also controls the subordinate courts by transfers, postings and promotions of the judges. It is the guardian of the Fundamental Rights in the State and can review a law.",
+      "explanation": "The writ jurisdiction of the High Court is wider than that of the Supreme Court.",
+      "commonMistake": "Saying that the High Court can hear a dispute between two States."
+    },
+    {
+      "id": "icse-10-hc-q-ju-20",
+      "type": "hots",
+      "difficulty": "hard",
+      "marks": 4,
+      "origin": "practice",
+      "prompt": "Why is judicial review called the guardian of the Constitution? Explain with the help of two points.",
+      "answer": "The Constitution is the supreme law. The courts can test every law of the legislature and every action of the executive, and declare it void if it violates the Constitution or the Fundamental Rights (Article 13). So neither the legislature nor the executive can go beyond its powers. The judiciary also decides the disputes between the Union and the States, so it keeps the federal balance.",
+      "explanation": "Judicial review is the power of the courts, and not of the Parliament.",
+      "commonMistake": "Saying that the courts can make the laws."
+    }
+  ]
+}
